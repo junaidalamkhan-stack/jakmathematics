@@ -728,6 +728,7 @@
           "name": "Matrices and Determinants",
           "summary": "Order and types of matrices, addition and multiplication, determinants, inverses, and solving equations by matrix inversion and Cramer’s rule.",
           "booklet": "https://drive.google.com/file/d/1my6uDYXbW5tOmLzjjtCmwu1yY9MwmdS8/view",
+          "notesFolder": "https://drive.google.com/drive/folders/1FcyDkcsdzpS2FfetuIntDBeA0_zOBU4H",
           "playlists": [
             {
               "label": "English",
@@ -890,7 +891,7 @@
           "title": "What Is a Matrix? Order & Equality",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1oh4SipqZb3waEmL9ivrwlBbpJ-vskdU-/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -905,7 +906,7 @@
               "url": "https://www.youtube.com/watch?v=o-ga5SocijU"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 1
         },
         {
@@ -913,7 +914,7 @@
           "title": "Types of Matrices, Transpose & Symmetric",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1hh8gGj81v3gQZofnKDFyM8W5ACBxVLoA/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -928,7 +929,7 @@
               "url": "https://www.youtube.com/watch?v=BNa-MaoKua8"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 2
         },
         {
@@ -936,7 +937,7 @@
           "title": "Addition & Subtraction of Matrices",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1VKrw1_FF74KqfF_MnpHBJOUCToKWYJdR/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -951,7 +952,7 @@
               "url": "https://www.youtube.com/watch?v=kWPG-ZiX87E"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 3
         },
         {
@@ -959,7 +960,7 @@
           "title": "Laws of Addition, Additive Identity & Inverse",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1GB1Sl9ZMLtjMTvU3yTw_gcqYD5l0vf89/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -974,7 +975,7 @@
               "url": "https://www.youtube.com/watch?v=Xyv27rb18_Y"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 4
         },
         {
@@ -982,7 +983,7 @@
           "title": "Scalar & Matrix Multiplication",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1jDsnNY4pImTEXeFXP1dEbxgMagUzy9WO/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -997,7 +998,7 @@
               "url": "https://www.youtube.com/watch?v=roB7ixUkwDA"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 5
         },
         {
@@ -1005,7 +1006,7 @@
           "title": "Laws of Matrix Multiplication",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1pjFKR0Vye724ALMWjvagO6AQfiIF-MUf/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1020,7 +1021,7 @@
               "url": "https://www.youtube.com/watch?v=TEwI7Jj2dY0"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 6
         },
         {
@@ -1028,7 +1029,7 @@
           "title": "Determinant, Singular Matrix & Adjoint",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/11i0BLb0j78EMbsDm0SHeL5_bizXDs1op/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1043,7 +1044,7 @@
               "url": "https://www.youtube.com/watch?v=bi8gV8cGhB8"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 7
         },
         {
@@ -1051,7 +1052,7 @@
           "title": "Inverse of a 2×2 Matrix",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1oWOkPCucOIOT88JJFQwFu94kFxxi-QDx/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1066,7 +1067,7 @@
               "url": "https://www.youtube.com/watch?v=24eOoqJci_E"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 8
         },
         {
@@ -1074,7 +1075,7 @@
           "title": "Solving Equations by Matrix Inversion",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1kFbXmgbBOMrmrooVB58lyTtBP4GfxtmF/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1089,7 +1090,7 @@
               "url": "https://www.youtube.com/watch?v=vo9Gem83LbI"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 9
         },
         {
@@ -1097,7 +1098,7 @@
           "title": "Cramer’s Rule & Word Problems",
           "topic": "Matrices and Determinants",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1ULuhCtsTfXXWmvE65HbrQRhFXhAC6xPS/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1112,7 +1113,7 @@
               "url": "https://www.youtube.com/watch?v=-2gbsfGpnts"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-02",
           "unitNumber": 10
         },
         {
