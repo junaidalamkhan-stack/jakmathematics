@@ -865,6 +865,14 @@
             }
           ],
           "icon": "school"
+        },
+        {
+          "name": "Algebraic Manipulation",
+          "summary": "H.C.F. and L.C.M. of algebraic expressions, algebraic fractions and the four operations, square roots by factorisation and division, and partial fractions.",
+          "booklet": "https://drive.google.com/file/d/1PSATiWPzcf--N6AItf41JFqP88tD015i/view",
+          "notesFolder": "https://drive.google.com/drive/folders/1TLitzG0nUubMSscKlb7_lZTAKcCUZkdE",
+          "playlists": [],
+          "icon": "factor"
         }
       ],
       "lectures": [
@@ -2712,6 +2720,118 @@
             }
           ],
           "updated": "2026-11-24",
+          "unitNumber": 8
+        },
+        {
+          "number": 83,
+          "title": "Factors, Multiples, H.C.F. and L.C.M.",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1SoiQsl2M-7TWb8cegK9jMjNxUDjwWuXi/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 1
+        },
+        {
+          "number": 84,
+          "title": "The H.C.F.–L.C.M. Relationship and the Euclidean Algorithm",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1PsOw435K4FZJPWRTVNwnTrYdUdIeejdO/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 2
+        },
+        {
+          "number": 85,
+          "title": "Rational Expressions, Domain and Lowest Terms",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1E4YZuBPFIG1DrgbrlwMIUYSTDHFBvMts/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 3
+        },
+        {
+          "number": 86,
+          "title": "Operations on Algebraic Fractions",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1LUAkoR9y3NETxPq_My4gvp5yyLAtVGeO/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 4
+        },
+        {
+          "number": 87,
+          "title": "Square Roots by Factorisation",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1d_WT5K0gpn6JW4HU72gSurv5AypkAOPK/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 5
+        },
+        {
+          "number": 88,
+          "title": "Square Roots by Division",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1d_1WZbZdX0j08LyS1iQ5AjsDp2VbdPV2/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 6
+        },
+        {
+          "number": 89,
+          "title": "Partial Fractions I: Rules and Linear Factors",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1LuUxXqkYsIauRwaJgjzl7EvhfiU6Cq5z/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
+          "unitNumber": 7
+        },
+        {
+          "number": 90,
+          "title": "Partial Fractions II: Quadratic Factors and Improper Fractions",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/11XA8XCdYocMScTyXtZ3W6Z6yeYO3U7er/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [],
+          "updated": "2026-12-02",
           "unitNumber": 8
         }
       ]
