@@ -871,7 +871,16 @@
           "summary": "H.C.F. and L.C.M. of algebraic expressions, algebraic fractions and the four operations, square roots by factorisation and division, and partial fractions.",
           "booklet": "https://drive.google.com/file/d/1PSATiWPzcf--N6AItf41JFqP88tD015i/view",
           "notesFolder": "https://drive.google.com/drive/folders/1TLitzG0nUubMSscKlb7_lZTAKcCUZkdE",
-          "playlists": [],
+          "playlists": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/playlist?list=PLNHhonmNVQ8M"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/playlist?list=PLd-vs52xfdaY"
+            }
+          ],
           "icon": "factor"
         }
       ],
@@ -2724,115 +2733,279 @@
         },
         {
           "number": 83,
-          "title": "Factors, Multiples, H.C.F. and L.C.M.",
+          "title": "Factorisation: The Thread Through the Unit",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1SoiQsl2M-7TWb8cegK9jMjNxUDjwWuXi/view",
+          "lecture": "https://drive.google.com/file/d/1kZ5vk13HZd9aGbUnZY2ceq7SbZNdLcEc/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=3qYw3HJjd6I"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=sgPMxc4iydk"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 1
         },
         {
           "number": 84,
-          "title": "The H.C.F.–L.C.M. Relationship and the Euclidean Algorithm",
+          "title": "H.C.F. and L.C.M. by Factorisation",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1PsOw435K4FZJPWRTVNwnTrYdUdIeejdO/view",
+          "lecture": "https://drive.google.com/file/d/1CYYcqn_yk4ZW1Zea7bfCP2hKbfeJrk2m/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=C_4UbzpiGCo"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=4deSYttJ9pM"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 2
         },
         {
           "number": 85,
-          "title": "Rational Expressions, Domain and Lowest Terms",
+          "title": "H.C.F. and L.C.M. with Harder Patterns",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1E4YZuBPFIG1DrgbrlwMIUYSTDHFBvMts/view",
+          "lecture": "https://drive.google.com/file/d/1_5711F0dNZZ_LWOgZq3uxLkaXf8nSUwF/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=xyA75e34f2Q"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=svMY_jv2tSg"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 3
         },
         {
           "number": 86,
-          "title": "Operations on Algebraic Fractions",
+          "title": "The Product Relation and the Euclidean Algorithm",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1LUAkoR9y3NETxPq_My4gvp5yyLAtVGeO/view",
+          "lecture": "https://drive.google.com/file/d/1Y1U1tWugtjAAkm4gNH4zuTVi3ULD8ax2/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=qr46iI4TGJU"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=d4BORGUA09g"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 4
         },
         {
           "number": 87,
-          "title": "Square Roots by Factorisation",
+          "title": "Rational Expressions: Domain and Lowest Terms",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1d_WT5K0gpn6JW4HU72gSurv5AypkAOPK/view",
+          "lecture": "https://drive.google.com/file/d/1Bl_iFdZyddpowhcz5iyjEVJqhKKsdk4S/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=pMlWiVHA2wI"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=3955G9Ip7zQ"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 5
         },
         {
           "number": 88,
-          "title": "Square Roots by Division",
+          "title": "Multiplying, Dividing and Subtracting Fractions",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1d_1WZbZdX0j08LyS1iQ5AjsDp2VbdPV2/view",
+          "lecture": "https://drive.google.com/file/d/1lR2Nd35jUVNg9OiMYHDzCe0Iqw25ZfKo/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=-6KUrLzcm1Q"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=9yO47vGmaAo"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 6
         },
         {
           "number": 89,
-          "title": "Partial Fractions I: Rules and Linear Factors",
+          "title": "Adding Fractions and Complex Fractions",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/1LuUxXqkYsIauRwaJgjzl7EvhfiU6Cq5z/view",
+          "lecture": "https://drive.google.com/file/d/1fprdByFbgWthzzsY3ZDsj78N0zZ3ATtU/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=-MzQjuJp1uU"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=zGz9i2IBhws"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 7
         },
         {
           "number": 90,
-          "title": "Partial Fractions II: Quadratic Factors and Improper Fractions",
+          "title": "Square Roots by Factorisation",
           "topic": "Algebraic Manipulation",
           "summary": "",
-          "lecture": "https://drive.google.com/file/d/11XA8XCdYocMScTyXtZ3W6Z6yeYO3U7er/view",
+          "lecture": "https://drive.google.com/file/d/19_S7J5IYNADC4bTPggknca8fcdxpLY6o/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "",
-          "videos": [],
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=KKjaKbD_pBU"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=x4BvQzg6Fgs"
+            }
+          ],
           "updated": "2026-12-02",
           "unitNumber": 8
+        },
+        {
+          "number": 91,
+          "title": "Square Roots by Division",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/14TCyw7amRFuy-jVFikEBuuaU5j78EN31/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=TolA-K_nn5U"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=0H-nIdHogRI"
+            }
+          ],
+          "updated": "2026-12-02",
+          "unitNumber": 9
+        },
+        {
+          "number": 92,
+          "title": "Partial Fractions: Setting Up",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1hz3koyyZvB4BzM7foVuEOYL60SfVKify/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=16C9UFKBo6U"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=LrmoQ40rZzA"
+            }
+          ],
+          "updated": "2026-12-02",
+          "unitNumber": 10
+        },
+        {
+          "number": 93,
+          "title": "Partial Fractions with Linear Factors",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1AzB__thhK0Zvb7rxj_1N9QYd2_4DQWna/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=0AdCQkJK1sY"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=R2TKLRivK4k"
+            }
+          ],
+          "updated": "2026-12-02",
+          "unitNumber": 11
+        },
+        {
+          "number": 94,
+          "title": "Quadratic Factors, Improper Fractions and Review",
+          "topic": "Algebraic Manipulation",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1FPBfuOW0_hFtaVy8Y008qa9_5HCqp5xl/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=Errcjw5kwVw"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=bFdno3ZlmhY"
+            }
+          ],
+          "updated": "2026-12-02",
+          "unitNumber": 12
         }
       ]
     },
