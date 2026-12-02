@@ -839,6 +839,7 @@
           "name": "Logarithms",
           "summary": "Scientific notation, the definition of a logarithm, ln and antilog, the laws of logarithms, change of base, exponential equations, and logarithmic scales.",
           "booklet": "https://drive.google.com/file/d/1koWPpGzQwQtYX7WaJHxci39SM0_Pn2Tu/view",
+          "notesFolder": "https://drive.google.com/drive/folders/1qHmL0WIdP0i7dv0w8nr7uyVi2Bwm2iwc",
           "playlists": [
             {
               "label": "English",
@@ -2369,7 +2370,7 @@
           "title": "Scientific Notation",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/19peInBSToY8tP1jIzeUcZr99JCdruv8h/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2384,7 +2385,7 @@
               "url": "https://www.youtube.com/watch?v=6xiVXJFg2M0"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 1
         },
         {
@@ -2392,7 +2393,7 @@
           "title": "Definition and Conditions",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1qOonP-QAsKu5z3DL03KYSj-kdme99dYs/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2407,7 +2408,7 @@
               "url": "https://www.youtube.com/watch?v=GqnXna3bXt4"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 2
         },
         {
@@ -2415,7 +2416,7 @@
           "title": "Evaluating Logarithms, ln and Antilog",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1ufxq57RYFgUgEnWef33iS9Sq8LVtMl1f/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2430,7 +2431,7 @@
               "url": "https://www.youtube.com/watch?v=zAETDfggpgY"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 3
         },
         {
@@ -2438,7 +2439,7 @@
           "title": "Product, Quotient and Power Laws",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1fi5w31aKYDgLV1qnb-mMwHXQsyQBSds8/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2453,7 +2454,7 @@
               "url": "https://www.youtube.com/watch?v=nNALV_23mzQ"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 4
         },
         {
@@ -2461,7 +2462,7 @@
           "title": "Change of Base and Logarithmic Equations",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1qufJV6eonB5UAjpUA3SZkxAcYa73Fuwc/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2476,7 +2477,7 @@
               "url": "https://www.youtube.com/watch?v=SYG8u54vt2U"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 5
         },
         {
@@ -2484,7 +2485,7 @@
           "title": "Exponential Equations, Growth and Decay",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1KYlMKVeRdDkf4lnTQCYMGBt0vH5hXM7S/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2499,7 +2500,7 @@
               "url": "https://www.youtube.com/watch?v=xgfeC5lLxPE"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 6
         },
         {
@@ -2507,7 +2508,7 @@
           "title": "Logarithmic Scales in Science",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1y5dukUtNzUlKN11e7bbCZCZ3kQAMFVlx/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2522,7 +2523,7 @@
               "url": "https://www.youtube.com/watch?v=cBUKwifqjYQ"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 7
         },
         {
@@ -2530,7 +2531,7 @@
           "title": "Worked Problems and Unit Review",
           "topic": "Logarithms",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1yijB3gExEctyUA08bfpWGEvWTXPQSqx9/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2545,7 +2546,7 @@
               "url": "https://www.youtube.com/watch?v=Bqd7qqCbef8"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-02",
           "unitNumber": 8
         },
         {
