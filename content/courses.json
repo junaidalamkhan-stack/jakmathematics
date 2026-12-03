@@ -889,6 +889,23 @@
             }
           ],
           "icon": "factor"
+        },
+        {
+          "name": "Circles",
+          "summary": "Chords and the circle through three points, tangents and touching circles, arcs and central angles, arc length and sector area, angles in a segment and cyclic quadrilaterals.",
+          "booklet": "https://drive.google.com/file/d/1n8a-mm_ubyclOpLdvGGkAsqtJtdmFDAH/view",
+          "notesFolder": "https://drive.google.com/drive/folders/1aFUt9yyNTCINs5z4ro9Dm7AvLHRXZsJX",
+          "playlists": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/playlist?list=PLNg4WnA2ofvY"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/playlist?list=PLMN6_pQc6T8c"
+            }
+          ],
+          "icon": "curve"
         }
       ],
       "lectures": [
@@ -3012,6 +3029,282 @@
             }
           ],
           "updated": "2026-12-02",
+          "unitNumber": 12
+        },
+        {
+          "number": 95,
+          "title": "The Language of the Circle: Chord, Arc, Segment and Sector",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1FZP09a127axjLuI7zfIsxEgqr6m1cZr7/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=S3QDtwgGMr4"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=vaTZKvFcfrk"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 1
+        },
+        {
+          "number": 96,
+          "title": "Chords and the Circle Through Three Points",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1gNuj30p6Fi55tOj_xawXQUn2dM9YT9gX/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=bbg517UjPTQ"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=CTUQLSF0HSc"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 2
+        },
+        {
+          "number": 97,
+          "title": "The Perpendicular from the Centre Bisects a Chord",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1Po-bldkThUNXknKi6HCY8TDPjuHzGLhy/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=Xglg4GcUPHo"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=SOryvPNZUM0"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 3
+        },
+        {
+          "number": 98,
+          "title": "Congruent Chords and the Comparison Rule",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1q2twecaOivgEdIWWMPYstS6B7u8NB__q/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=EdP2Tpilf30"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=7gEhk9yj1z8"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 4
+        },
+        {
+          "number": 99,
+          "title": "Tangents and the Right Angle",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1_KUcLcNEUJJ-rs5iS825DotFlzAdFYCU/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=jm_iMk6p-kw"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=wurQFCmG97A"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 5
+        },
+        {
+          "number": 100,
+          "title": "Two Tangents from an External Point",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1nxaj6jfKUVriI3nkhLJ98kJ2GgjMplKb/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=4qFYeGp2k6Y"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=e98oPF7GFq4"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 6
+        },
+        {
+          "number": 101,
+          "title": "Touching Circles and Common Tangents",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1o5qC3QAKLR9kyZ69Qjrlu7IOaGpH990e/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=Nc8tVmYZ_aQ"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=S7EEeFW3zs4"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 7
+        },
+        {
+          "number": 102,
+          "title": "Chords, Arcs and Central Angles",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1FTpJF0fb3R3hOOhEdnrZykSTjHmui-yY/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=NFKnLMLnFHA"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=43njrEpDazg"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 8
+        },
+        {
+          "number": 103,
+          "title": "Arc Length, Radians and Sector Area",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1bLIvh89bngAwGtNR8SHbVHaTT2D9TKEl/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=IsAaZzNO_mo"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=vxWyjGY3FVY"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 9
+        },
+        {
+          "number": 104,
+          "title": "The Angle at the Centre (Master Theorem)",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1n1arU63MOR_z6b0OysseGwmR8_62UlpK/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=krkjg4G937s"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=RNkXQF0q7rw"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 10
+        },
+        {
+          "number": 105,
+          "title": "Cyclic Quadrilaterals and the Tangent–Chord Angle",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1_27S97OPqH7fH9Rt5vOi6nEOFOprKBep/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=nuI3tkxOVxw"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=j7S_dnzPZeE"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 11
+        },
+        {
+          "number": 106,
+          "title": "Mixed Practice and Review of Circles",
+          "topic": "Circles",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1gm7auOEAzHVTdTWAqCRityqljHVqJJ6N/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=IcQZ8XGRBy0"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=3e4v3CQbuYY"
+            }
+          ],
+          "updated": "2026-12-03",
           "unitNumber": 12
         }
       ]
