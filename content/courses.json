@@ -788,7 +788,8 @@
               "url": "https://www.youtube.com/playlist?list=PLHtj_8SKhABs"
             }
           ],
-          "icon": "topology"
+          "icon": "topology",
+          "notesFolder": "https://drive.google.com/drive/folders/1iIGaSeSQr-wI_TjFIWhAESHg-k27I3nb"
         },
         {
           "name": "Complex Numbers",
@@ -1629,7 +1630,7 @@
           "title": "Sets and Set Notation",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/17gsWvgeRoL6bDp7YRhbFAwscKutgnd2K/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1644,7 +1645,7 @@
               "url": "https://www.youtube.com/watch?v=snbhhxvCfsM"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 1
         },
         {
@@ -1652,7 +1653,7 @@
           "title": "Complement, Union and Intersection",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1e6IM4S0df8i9kiZ7h7DhX5U0keHwI8ER/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1667,7 +1668,7 @@
               "url": "https://www.youtube.com/watch?v=HG11X3df4GI"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 2
         },
         {
@@ -1675,7 +1676,7 @@
           "title": "Difference and Symmetric Difference",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1_EMqokjXIuCKbG7zGwhVHpCIPg_PbtfR/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1690,7 +1691,7 @@
               "url": "https://www.youtube.com/watch?v=CxNlldaWEIw"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 3
         },
         {
@@ -1698,7 +1699,7 @@
           "title": "Laws of Union and Intersection",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1J2YY_Y_l1D8rPSviS0x_BhWgBLXFNwnj/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1713,7 +1714,7 @@
               "url": "https://www.youtube.com/watch?v=ks_aEM17Whw"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 4
         },
         {
@@ -1721,7 +1722,7 @@
           "title": "Venn Diagrams and Shading",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1-PVhyrg1Su51mFT0QNEfuOQzfmw4xPet/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1736,7 +1737,7 @@
               "url": "https://www.youtube.com/watch?v=EylnsVa87fM"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 5
         },
         {
@@ -1744,7 +1745,7 @@
           "title": "Counting with Sets and Inclusion–Exclusion",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1eL2fvnRm-XJ6cpdoiJpRNLR807Qqx08w/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1759,7 +1760,7 @@
               "url": "https://www.youtube.com/watch?v=Y-1tGRxdwpA"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 6
         },
         {
@@ -1767,7 +1768,7 @@
           "title": "Ordered Pairs and Cartesian Products",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1Q_gt1hfyBCBKGYS8or2_ezZB75j1It8r/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1782,7 +1783,7 @@
               "url": "https://www.youtube.com/watch?v=caRh-UPXntc"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 7
         },
         {
@@ -1790,7 +1791,7 @@
           "title": "Binary Relations, Domain, Range and Inverse",
           "topic": "Set Theory",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1FS1sdVNgpN-ntUHbAubKimP1Hn34Oomq/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1805,7 +1806,7 @@
               "url": "https://www.youtube.com/watch?v=wqSZ1BLaecY"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 8
         },
         {
