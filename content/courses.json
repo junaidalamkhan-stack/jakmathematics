@@ -833,7 +833,8 @@
               "url": "https://www.youtube.com/playlist?list=PLHwUGT2FwkD4"
             }
           ],
-          "icon": "group"
+          "icon": "group",
+          "notesFolder": "https://drive.google.com/drive/folders/1lRIikZL3pYC2PWN0-xqTYfpYPiDZwErX"
         },
         {
           "name": "Logarithms",
@@ -2180,7 +2181,7 @@
           "title": "The History of Numbers",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1fbRQtlfmvpQ-fatWt0jlNiuF8bTfQ__n/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2191,7 +2192,7 @@
               "url": "https://www.youtube.com/watch?v=F2M222pmJVI"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 1
         },
         {
@@ -2199,7 +2200,7 @@
           "title": "Number Sets from Natural to Real",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1yTTT9cGhv0IkT5hzgCMkUdbG40nFzYMa/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2210,7 +2211,7 @@
               "url": "https://www.youtube.com/watch?v=wZfis9CBbn0"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 2
         },
         {
@@ -2218,7 +2219,7 @@
           "title": "Terminating and Recurring Decimals",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1Fmliz9zpblcyQaL0MabYqABBLIasuUQq/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2229,7 +2230,7 @@
               "url": "https://www.youtube.com/watch?v=qvs5NKsNZfg"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 3
         },
         {
@@ -2237,7 +2238,7 @@
           "title": "Why √2 Is Irrational and the Density of Numbers",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1hkTLnxFTzS8oBt_QN_AU3G_zVxZebkfI/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2248,7 +2249,7 @@
               "url": "https://www.youtube.com/watch?v=XiOvHRqp5CM"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 4
         },
         {
@@ -2256,7 +2257,7 @@
           "title": "The Six Properties of Real Numbers",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1NZN2y83pIaBRrAknH5eY9gczC5O7AKEE/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2267,7 +2268,7 @@
               "url": "https://www.youtube.com/watch?v=3DkqVgG7DdA"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 5
         },
         {
@@ -2275,7 +2276,7 @@
           "title": "Signs, Derived Rules and Absolute Value",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1G9jAABEKbaXboYPBEEeWmKSJpFdKcy1v/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2286,7 +2287,7 @@
               "url": "https://www.youtube.com/watch?v=-EQkCggjg60"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 6
         },
         {
@@ -2294,7 +2295,7 @@
           "title": "Radicals and Rational Exponents",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1vP--jn9l5tMLz6wE9bPdGbIycZgjrfiT/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2305,7 +2306,7 @@
               "url": "https://www.youtube.com/watch?v=JcjXC5G0Jp4"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 7
         },
         {
@@ -2313,7 +2314,7 @@
           "title": "Simplifying and Rationalising Radicals",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1STG4n6L12BeotCVCZ9hRl6vM2oNjaT0o/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2324,7 +2325,7 @@
               "url": "https://www.youtube.com/watch?v=gkLlf_YCTHk"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 8
         },
         {
@@ -2332,7 +2333,7 @@
           "title": "Laws of Indices",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1n1a1qCVI1ts56atsRLjwhor7TpCNR-9n/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2343,7 +2344,7 @@
               "url": "https://www.youtube.com/watch?v=yEabqk0xyVQ"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 9
         },
         {
@@ -2351,7 +2352,7 @@
           "title": "Scientific Notation and Logarithmic Form",
           "topic": "Real Numbers",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1jCMmsEp7GfYu8xnpxgmDRfFSutmx9Y7P/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2362,7 +2363,7 @@
               "url": "https://www.youtube.com/watch?v=IF-UJ8dicGs"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 10
         },
         {
