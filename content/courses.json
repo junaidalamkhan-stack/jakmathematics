@@ -906,6 +906,23 @@
             }
           ],
           "icon": "curve"
+        },
+        {
+          "name": "Basic Statistics",
+          "summary": "Frequency tables, histograms, frequency polygons and cumulative frequency graphs, box plots, mean, median and mode, quartiles and percentiles, range, variance and standard deviation, scatter diagrams and correlation.",
+          "booklet": "https://drive.google.com/file/d/1UZFCdD0WDLWzx_gIZB0x8MjUcXzLrEyS/view",
+          "notesFolder": "https://drive.google.com/drive/folders/1y9KapAc_HjDscdjEyrsCMQWaUuOEDH_9",
+          "playlists": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/playlist?list=PLFA53zjVSpPk"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/playlist?list=PLa1IleN9DiPI"
+            }
+          ],
+          "icon": "graph"
         }
       ],
       "lectures": [
@@ -3302,6 +3319,282 @@
             {
               "label": "Urdu/Hindi",
               "url": "https://www.youtube.com/watch?v=3e4v3CQbuYY"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 12
+        },
+        {
+          "number": 107,
+          "title": "Frequency Tables: Classes, Boundaries and Tally",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1crp6KuldJgJU9zgMTA_LD0CSPg1q8j8z/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=OFyjOeUPlpg"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=gzqYcOMSvwU"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 1
+        },
+        {
+          "number": 108,
+          "title": "Histograms and Frequency Density",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1nBViYZg-hBNruDPVKHtDFu6AWmr5X908/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=vKKfflEO-nQ"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=rvNR2_QaaLg"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 2
+        },
+        {
+          "number": 109,
+          "title": "Frequency Polygons, Curves and Skewness",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/12T1ddLWNwQ8lkbjkxxeYLP4Ld1HslrrB/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=cOoUslK__7s"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=umOX23uGTC0"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 3
+        },
+        {
+          "number": 110,
+          "title": "Cumulative Frequency and Ogives",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/17Z-HpzZ44G1sJMTsI-JfOtEczdSHzksx/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=M4ZGNm-N_fs"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=549BN0S7sTA"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 4
+        },
+        {
+          "number": 111,
+          "title": "Box-and-Whisker Plots",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1uNNPlxSX1MS7TEAjrYR8bx9gPE6LcTD7/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=c-QGe__DQ_I"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=hzQBBHGdvUQ"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 5
+        },
+        {
+          "number": 112,
+          "title": "Arithmetic Mean and Weighted Mean",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1-syIog3F273ss16Jhn9kE4xlehJ4YmsR/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=Y8zD4jhyVy8"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=xcqpn4wlMcQ"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 6
+        },
+        {
+          "number": 113,
+          "title": "Median and Mode of Ungrouped Data",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1HR-aBrqkay7S0zOsWerApn__Lc22J5nW/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=25Eo-4Qka8E"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=5FkvBmKP2AA"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 7
+        },
+        {
+          "number": 114,
+          "title": "Mean, Median and Mode of Grouped Data",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1KrmLRtb_a1glzj_DELVXk3WJ-Uu0-zof/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=07heB2qei6k"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=k93OM-bLc9Y"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 8
+        },
+        {
+          "number": 115,
+          "title": "Quartiles, Deciles and Percentiles",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1Gu7UW0DrbdBSCfxAs2c4IsCQ-kBBXB4M/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=-hbi7XWk5UQ"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=3KAczM00Dvc"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 9
+        },
+        {
+          "number": 116,
+          "title": "Range, Variance and Standard Deviation",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1xR03BddKE6ESmw_wkFXm8jbG8GRvRYnl/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=Cvx6-K2X71o"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=iHzNN7oKJRU"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 10
+        },
+        {
+          "number": 117,
+          "title": "Coefficient of Variation",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1brb7GxOb2vINbe6WbqFsro6dsCFU8kSv/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=FANf0nTGlHc"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=5hSn8H891V0"
+            }
+          ],
+          "updated": "2026-12-03",
+          "unitNumber": 11
+        },
+        {
+          "number": 118,
+          "title": "Scatter Diagrams and Correlation",
+          "topic": "Basic Statistics",
+          "summary": "",
+          "lecture": "https://drive.google.com/file/d/1HaGlL9ZQGjvQXtgoevqii78NuIldoCco/view",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "videos": [
+            {
+              "label": "English",
+              "url": "https://www.youtube.com/watch?v=xHW0wK0lwDE"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=RJQKz9zCuFU"
             }
           ],
           "updated": "2026-12-03",
