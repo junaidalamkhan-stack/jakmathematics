@@ -755,7 +755,8 @@
               "url": "https://www.youtube.com/playlist?list=PLed0IGYNwuIs"
             }
           ],
-          "icon": "factor"
+          "icon": "factor",
+          "notesFolder": "https://drive.google.com/drive/folders/19VZ-FK1T1kGjjY6UE1WOS_pywuCec5el"
         },
         {
           "name": "Coordinate Geometry and Loci",
@@ -822,7 +823,8 @@
               "url": "https://www.youtube.com/playlist?list=PLGLvh56p38Kk"
             }
           ],
-          "icon": "curve"
+          "icon": "curve",
+          "notesFolder": "https://drive.google.com/drive/folders/1AGtvJ9Ve0eq1ZW4ySZW5GTzIiBTWK5NO"
         },
         {
           "name": "Real Numbers",
@@ -868,7 +870,8 @@
               "url": "https://www.youtube.com/playlist?list=PLPpC8aom-CZk"
             }
           ],
-          "icon": "school"
+          "icon": "school",
+          "notesFolder": "https://drive.google.com/drive/folders/1Gwz-BqELQIWG2YnGecEkWnXslXGPdgD8"
         },
         {
           "name": "Algebraic Manipulation",
@@ -1124,7 +1127,7 @@
           "title": "Why Factorise? Square Identities as Pictures",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1HkpcblPsfbNupnDd7QkI6p_khOAycMbb/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1139,7 +1142,7 @@
               "url": "https://www.youtube.com/watch?v=jbx3ZgyDfgQ"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 1
         },
         {
@@ -1147,7 +1150,7 @@
           "title": "(a+b+c)², Cubes & the SOAP Rule",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1ISE9bo7oU24J-yXuLrBUTlrKWNXwjU9A/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1162,7 +1165,7 @@
               "url": "https://www.youtube.com/watch?v=69KPhDU_Ugc"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 2
         },
         {
@@ -1170,7 +1173,7 @@
           "title": "Common Factors & Grouping (Types a, b)",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1aKH0MCM4lJOw4Xn7ToXweBYAErLUh5eI/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1185,7 +1188,7 @@
               "url": "https://www.youtube.com/watch?v=6kJ2Cp0eP3g"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 3
         },
         {
@@ -1193,7 +1196,7 @@
           "title": "Perfect Squares & Difference of Squares (Types c, d)",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1ONN__PgIfdYkV9hWk7btm_vN75zTiepT/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1208,7 +1211,7 @@
               "url": "https://www.youtube.com/watch?v=3Wt6Hkn5Hxc"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 4
         },
         {
@@ -1216,7 +1219,7 @@
           "title": "3+1 Split & Add-and-Subtract (Types e, f)",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1oLlSXchKaUo18Nu-8aOogiq_--iu271O/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1231,7 +1234,7 @@
               "url": "https://www.youtube.com/watch?v=CYeITChbGIU"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 5
         },
         {
@@ -1239,7 +1242,7 @@
           "title": "Splitting the Middle Term with Algebra Tiles (Type g)",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1mvmXtync0iETLJT5ihAbUIYdHdWVT6k_/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1254,7 +1257,7 @@
               "url": "https://www.youtube.com/watch?v=dlQt9CF87RE"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 6
         },
         {
@@ -1262,7 +1265,7 @@
           "title": "Perfect Cubes, Sum & Difference of Cubes (Types h, i)",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1R7uTQSzkP6YnTQ2kTOCR4wp9wQfbkHop/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1277,7 +1280,7 @@
               "url": "https://www.youtube.com/watch?v=MWeSIbeIW_E"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 7
         },
         {
@@ -1285,7 +1288,7 @@
           "title": "Zeros & the Remainder Theorem",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1ilSGD62iZDl-07_uxN678cMAw5LgaWZi/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1300,7 +1303,7 @@
               "url": "https://www.youtube.com/watch?v=GL-DcwaCeBA"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 8
         },
         {
@@ -1308,7 +1311,7 @@
           "title": "Quadratic Divisors, Factor Theorem & Synthetic Division",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1lXCmyYSjRc0L5rAdli4Ij5-nkEUmioEQ/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1323,7 +1326,7 @@
               "url": "https://www.youtube.com/watch?v=hGgbDxdyr1c"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 9
         },
         {
@@ -1331,7 +1334,7 @@
           "title": "Factorising Cubics & Solving Problems",
           "topic": "Factorisation",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1rX8IcfUOgZu7hyg7DCQbHwq9Q0oX8Lkg/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -1346,7 +1349,7 @@
               "url": "https://www.youtube.com/watch?v=hTJuZAF4edE"
             }
           ],
-          "updated": "2026-11-21",
+          "updated": "2026-12-03",
           "unitNumber": 10
         },
         {
@@ -1998,7 +2001,7 @@
           "title": "What Is a Quadratic Equation? Standard Form & Roots",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/18iLbMTuHLMFzjGmDrSIWYUz3Q2f_ANw2/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2013,7 +2016,7 @@
               "url": "https://www.youtube.com/watch?v=UiEhzz2wGSU"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 1
         },
         {
@@ -2021,7 +2024,7 @@
           "title": "Solving by Factorisation",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1GjkJLYm3KmsjJwYgxJ2_86W43KywlQnR/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2036,7 +2039,7 @@
               "url": "https://www.youtube.com/watch?v=RfnwSeIw5QA"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 2
         },
         {
@@ -2044,7 +2047,7 @@
           "title": "Completing the Square",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1w9Kkiv9sCwZhtzA-gKaIJNujto2M-SgD/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2059,7 +2062,7 @@
               "url": "https://www.youtube.com/watch?v=rULx86YY7rA"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 3
         },
         {
@@ -2067,7 +2070,7 @@
           "title": "The Quadratic Formula & the Discriminant",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1FMsq4Oe11ZA_wdCbHRD3e08u93ydBPX_/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2082,7 +2085,7 @@
               "url": "https://www.youtube.com/watch?v=YHgDZH-fEws"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 4
         },
         {
@@ -2090,7 +2093,7 @@
           "title": "Changing the Subject of a Formula",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1vw4jouqGtDVjRGD2eIsSRsuelo6Qo-L2/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2105,7 +2108,7 @@
               "url": "https://www.youtube.com/watch?v=B9I2qlmna6Y"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 5
         },
         {
@@ -2113,7 +2116,7 @@
           "title": "Reducible Equations I: Powers, Products and Radicals",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/16_526mAJQO0oRRLho2hbK-aioEemi_Xu/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2128,7 +2131,7 @@
               "url": "https://www.youtube.com/watch?v=DZ2DAOBYcXk"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 6
         },
         {
@@ -2136,7 +2139,7 @@
           "title": "Reducible Equations II: Exponential, Reciprocal and Radical Equations",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1qeiz5TWtCzZtkf4yoGoHjNHWCOLMf71P/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2151,7 +2154,7 @@
               "url": "https://www.youtube.com/watch?v=lItU2hfcH5s"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 7
         },
         {
@@ -2159,7 +2162,7 @@
           "title": "Quadratic Graphs & Applications",
           "topic": "Quadratic Equations",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1tWhd9m8KeTQBX574axsRl9GOFQ_fr4g6/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2174,7 +2177,7 @@
               "url": "https://www.youtube.com/watch?v=x5e7SMAfoxI"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 8
         },
         {
@@ -2556,7 +2559,7 @@
           "title": "Similarity and Scale Factor",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1_iCGNixyZCrtxMb025qbgi2FzXa2iHuZ/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2571,7 +2574,7 @@
               "url": "https://www.youtube.com/watch?v=sXl0yMaErPs"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 1
         },
         {
@@ -2579,7 +2582,7 @@
           "title": "Similar Triangles: AA, SSS and SAS",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/15qPgR34b0Yiqs7U1FCndgiEaTs8YQ2PO/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2594,7 +2597,7 @@
               "url": "https://www.youtube.com/watch?v=UkU0jtyZUTY"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 2
         },
         {
@@ -2602,7 +2605,7 @@
           "title": "Similar Squares and Rectangles",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/19dVSaqaJZHVrDai0Hf5euzE3J3z4RD3z/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2617,7 +2620,7 @@
               "url": "https://www.youtube.com/watch?v=BmlD-eRchbs"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 3
         },
         {
@@ -2625,7 +2628,7 @@
           "title": "Similar Cubes and Cuboids",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1BC4jkDmmrH4yt1hDQHYBEB8nuatuqgsI/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2640,7 +2643,7 @@
               "url": "https://www.youtube.com/watch?v=KDoawN5e_PY"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 4
         },
         {
@@ -2648,7 +2651,7 @@
           "title": "Similar Circles and Semicircles",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1Y0ynGquVaYDA5F54ENBWTSmwFJwZVWFx/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2663,7 +2666,7 @@
               "url": "https://www.youtube.com/watch?v=gGA4_w4ofBA"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 5
         },
         {
@@ -2671,7 +2674,7 @@
           "title": "Lengths, Perimeters and Areas",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1cwOcEHziIYlsiyvCjNP0HscJaxLxZfVV/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2686,7 +2689,7 @@
               "url": "https://www.youtube.com/watch?v=9VzoCcDFtws"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 6
         },
         {
@@ -2694,7 +2697,7 @@
           "title": "Volumes and Masses of Similar Solids",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1ireJDa6EhyXP1wak7osRPtQQPC33unn7/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2709,7 +2712,7 @@
               "url": "https://www.youtube.com/watch?v=paKswobiGPY"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 7
         },
         {
@@ -2717,7 +2720,7 @@
           "title": "Deciding Whether Two Figures Are Similar",
           "topic": "Similar Figures",
           "summary": "",
-          "lecture": "",
+          "lecture": "https://drive.google.com/file/d/1gzBhXzGoJM7Q2ibo1LLQgKgcLAHWlZg8/view",
           "slides": "",
           "notes": "",
           "extras": [],
@@ -2732,7 +2735,7 @@
               "url": "https://www.youtube.com/watch?v=Of1hr-vZGNE"
             }
           ],
-          "updated": "2026-11-24",
+          "updated": "2026-12-03",
           "unitNumber": 8
         },
         {
