@@ -53,6 +53,17 @@ if (data) {
       checkFile(l.lecture, lat + " lecture"); checkFile(l.slides, lat + " slides"); checkFile(l.notes, lat + " notes");
       for (const x of l.extras || []) { if (!x.url) err(`${lat}: extra "${x.label}" has no url`); checkFile(x.url, `${lat} extra "${x.label}"`); }
     }
+    const tn = new Set();
+    for (const t of (c.tutorials && c.tutorials.items) || []) {
+      const tat = `${at} tutorial ${t.number} (${t.title || "untitled"})`;
+      if (!Number.isInteger(t.number)) err(`${tat}: "number" must be a whole number`);
+      if (tn.has(t.number)) err(`${tat}: tutorial number used twice`); tn.add(t.number);
+      if (!t.title) err(`${tat}: "title" is required`);
+      if (t.updated && !/^\d{4}-\d{2}-\d{2}/.test(t.updated)) err(`${tat}: "updated" must look like 2026-09-29`);
+      if (t.video && !/^https:\/\//.test(t.video)) err(`${tat}: "video" must be a full https:// link`);
+      checkFile(t.homework, tat + " homework");
+    }
+    if (c.tutorials && c.tutorials.playlist && !/^https:\/\//.test(c.tutorials.playlist)) err(`${at}: tutorials "playlist" must be a full https:// link`);
   }
   for (const c of data.courses || []) if (c.coveredBy && !ids.has(c.coveredBy)) err(`courses.json ${c.title}: coveredBy "${c.coveredBy}" is not a course id`);
 }

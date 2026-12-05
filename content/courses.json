@@ -351,6 +351,79 @@
           "updated": "2026-11-23"
         }
       ],
+      "tutorials": {
+        "heading": "Tutorials",
+        "summary": "Step-by-step video solutions to the weekly homework. Open the homework, try it first, then watch the tutorial.",
+        "playlist": "https://www.youtube.com/playlist?list=PLENssMmmx4wU",
+        "items": [
+          {
+            "number": 6,
+            "title": "Span and Spanning Sets",
+            "covers": "Lectures 9–10",
+            "summary": "Redundant generators, the pivot test with a parameter, spanning sets in P₂ and M₂ₓ₂, and a spanning set for a null space.",
+            "homework": "https://drive.google.com/file/d/1568wOEaUgw47M2IcEV9Ewn_RZ1aRBRpX/view",
+            "homeworkLabel": "Weekly Homework 6",
+            "video": "https://www.youtube.com/watch?v=hmIiGg650GY",
+            "duration": "21:20",
+            "updated": "2026-12-05"
+          },
+          {
+            "number": 7,
+            "title": "Linear Independence and Bases",
+            "covers": "Lectures 11 and 13",
+            "summary": "Dependence relations and non-unique weights, a basis of P₂, shrinking a spanning set and extending an independent set to a basis.",
+            "homework": "https://drive.google.com/file/d/1YAuqpi-eTAfSJLG5G8JZq36RcROJrW-m/view",
+            "homeworkLabel": "Weekly Homework 7",
+            "video": "https://www.youtube.com/watch?v=Nz3dvPjh3CQ",
+            "duration": "23:34",
+            "updated": "2026-12-05"
+          },
+          {
+            "number": 8,
+            "title": "Dimension and Coordinates",
+            "covers": "Lectures 14–15",
+            "summary": "The dimension of a subspace, the Steinitz exchange lemma, coordinate vectors and change-of-coordinates matrices, and change of basis between two bases.",
+            "homework": "https://drive.google.com/file/d/1PByefNxrrD5_PkEQUdGl-9awQ5YLL6TD/view",
+            "homeworkLabel": "Weekly Homework 8",
+            "video": "https://www.youtube.com/watch?v=IRNNmVKCeXk",
+            "duration": "23:50",
+            "updated": "2026-12-05"
+          },
+          {
+            "number": 9,
+            "title": "Rank and Linear Transformations",
+            "covers": "Lectures 16–17",
+            "summary": "Row and column spaces, rank, the Rank–Nullity Theorem, proving and disproving linearity, and the matrix of a linear map.",
+            "homework": "https://drive.google.com/file/d/1I9tMu44X6pcAoJFoRmCycQvMmlPiwzuu/view",
+            "homeworkLabel": "Weekly Homework 9",
+            "video": "https://www.youtube.com/watch?v=38H6Xp5DG6g",
+            "duration": "21:47",
+            "updated": "2026-12-05"
+          },
+          {
+            "number": 10,
+            "title": "Image, Kernel and Representing Matrices",
+            "covers": "Lecture 19",
+            "summary": "Kernel and image of a linear map, Rank–Nullity in M₂ₓ₂, and the matrix of a linear map on polynomials.",
+            "homework": "https://drive.google.com/file/d/1BTxQxIJ5bH7M3n12hnuTP-l17icLaF0G/view",
+            "homeworkLabel": "Weekly Homework 10",
+            "video": "https://www.youtube.com/watch?v=IstXg15nhu4",
+            "duration": "22:00",
+            "updated": "2026-12-05"
+          },
+          {
+            "number": 11,
+            "title": "Eigenvalues, Eigenvectors and Eigenspaces",
+            "covers": "Lectures 21–22",
+            "summary": "Testing eigenvectors and eigenvalues, the characteristic polynomial, eigenspaces as lines and planes, and similarity.",
+            "homework": "https://drive.google.com/file/d/1NVAP5170zYhLKXvDUiIVbqWfnNQTReQu/view",
+            "homeworkLabel": "Weekly Homework 11",
+            "video": "https://www.youtube.com/watch?v=DtpMFNLiVcg",
+            "duration": "33:25",
+            "updated": "2026-12-05"
+          }
+        ]
+      },
       "coveredBy": "",
       "cvTitle": ""
     },

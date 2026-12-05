@@ -96,6 +96,30 @@ collections:
                     required: false
                     fields: [ { name: label, label: "Label (e.g. Urdu/Hindi)", widget: string, required: false }, { name: url, label: YouTube URL, widget: string } ]
                   - { name: updated, label: "Date posted / updated", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
+              - name: tutorials
+                label: "Tutorials (optional: homework PDFs with their video solutions, shown below the lectures)"
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { name: heading, label: Section heading, widget: string, default: Tutorials, required: false }
+                  - { name: summary, label: Short description, widget: text, required: false }
+                  - { name: playlist, label: "YouTube playlist URL", widget: string, required: false }
+                  - name: items
+                    label: Tutorials
+                    widget: list
+                    required: false
+                    summary: "{{fields.number}}. {{fields.title}}"
+                    fields:
+                      - { name: number, label: Tutorial number, widget: number, value_type: int }
+                      - { name: title, label: Title, widget: string }
+                      - { name: covers, label: "Lectures covered (e.g. Lectures 9–10)", widget: string, required: false }
+                      - { name: summary, label: Short summary, widget: text, required: false }
+                      - { name: homework, label: "Homework (PDF upload or Google Drive link)", widget: string, required: false }
+                      - { name: homeworkLabel, label: "Homework name (e.g. Weekly Homework 6)", widget: string, required: false }
+                      - { name: video, label: "YouTube video URL", widget: string, required: false }
+                      - { name: duration, label: "Video length (e.g. 21:20)", widget: string, required: false }
+                      - { name: updated, label: "Date posted / updated", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
 
   # ------------------------------------------------------------------ PROFILE
   - name: settings

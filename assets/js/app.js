@@ -378,7 +378,34 @@
       (types.length > 1 ? '<div class="chips" role="group" aria-label="Material type"><button class="filter-chip" type="button" data-type="all" aria-pressed="true">All</button>' + types.map(function (t) { return '<button class="filter-chip" type="button" data-type="' + esc(t) + '" aria-pressed="false">' + esc(TYPE_LABEL[t] || t) + '</button>'; }).join("") + '</div>' : "") +
       (topics.length > 1 ? '<label class="sr-only" for="topicSel">Topic</label><select class="select" id="topicSel"><option value="">All topics</option>' + topics.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join("") + '</select>' : "") +
       '<label style="display:flex;gap:.4rem;align-items:center;font-size:.875rem;color:var(--muted)"><input type="checkbox" id="availOnly"> Posted only</label>' +
-      '</div><div id="lecList"></div></div></section>');
+      '</div><div id="lecList"></div></div></section>') + tutorialSection(c);
+  }
+  // Tutorials: worked homework solutions on YouTube, each with its homework PDF (course.tutorials).
+  function tutorialSection(c) {
+    var t = c.tutorials;
+    if (!t || !(t.items || []).length) return "";
+    var head = '<div class="section-head"><div><h2>' + esc(t.heading || "Tutorials") + '</h2>' + (t.summary ? '<p>' + esc(t.summary) + '</p>' : "") + '</div>' +
+      (t.playlist ? '<a class="btn btn-video btn-sm" href="' + esc(t.playlist) + '" target="_blank" rel="noopener">' + I.youtube + 'Tutorials playlist</a>' : "") + '</div>';
+    var rows = t.items.slice().sort(function (a, b) { return a.number - b.number; }).map(function (x) {
+      var has = !!(x.homework || x.video);
+      var sub = [];
+      if (x.covers) sub.push('<span class="chip">' + esc(x.covers) + '</span>');
+      if (x.video) sub.push('<span class="chip chip-video">Video' + (x.duration ? " · " + esc(x.duration) : "") + '</span>');
+      if (has && x.updated) sub.push('<span class="mono">Updated ' + esc(fmtDate(x.updated)) + '</span>');
+      if (has && isNew(x.updated)) sub.push('<span class="chip chip-new">New</span>');
+      if (!has) sub.push('<span class="chip">Coming soon</span>');
+      var title = (x.homeworkLabel || "Weekly Homework " + x.number);
+      var acts = "";
+      if (x.homework) acts += '<button type="button" class="btn btn-primary btn-sm" data-view="' + esc(x.homework) + '" data-title="' + esc(title) + '" data-sub="' + esc(c.title + " · Tutorial " + x.number) + '">' + I.eye + 'View homework</button>' +
+        '<a class="btn btn-ghost btn-sm" href="' + esc(dlUrl(x.homework)) + '" download target="_blank" rel="noopener" aria-label="Download ' + esc(title) + '" title="Download ' + esc(title) + '">' + I.down + '</a>';
+      if (x.video) acts += '<a class="btn btn-video btn-sm" href="' + esc(x.video) + '" target="_blank" rel="noopener" aria-label="Watch tutorial ' + x.number + ' on YouTube">' + I.youtube + 'Watch tutorial</a>';
+      return '<li class="material' + (has ? "" : " pending") + '" id="tut-' + x.number + '">' +
+        '<div class="num">Tutorial<b>' + pad(x.number) + '</b></div>' +
+        '<div style="min-width:0"><h3>' + esc(x.title) + '</h3><div class="sub">' + sub.join("") + '</div>' +
+        (x.summary ? '<p class="summary">' + esc(x.summary) + '</p>' : "") + '</div>' +
+        '<div class="actions">' + acts + '</div></li>';
+    }).join("");
+    return '<section class="section" id="tutorials" style="padding-top:1rem"><div class="wrap">' + head + '<ul class="material-list">' + rows + '</ul></div></section>';
   }
   function unitIndex(c, name) {
     var u = c.units || [];
