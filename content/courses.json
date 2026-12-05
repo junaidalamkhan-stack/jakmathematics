@@ -13,6 +13,7 @@
       "description": "A first course in linear algebra in six units: linear systems and matrix algebra, determinants, vector spaces, linear transformations, eigenvalues and eigenvectors, and orthogonality. Each lecture states the definitions and theorems precisely and works through examples.",
       "prerequisites": "Calculus I (or equivalent mathematical maturity)",
       "textbook": "",
+      "book": "linear-algebra",
       "lectures": [
         {
           "number": 1,

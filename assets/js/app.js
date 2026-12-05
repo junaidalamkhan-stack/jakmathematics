@@ -369,7 +369,7 @@
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses">Courses</a> / ' + esc(c.title) + '</nav>' +
       '<h1>' + esc(c.title) + '</h1>' + (c.description ? '<p class="lede">' + esc(c.description) + '</p>' : "") +
       (c.status !== "active" ? '<p style="margin-top:1rem"><span class="chip">Not offered this term</span></p>' : "") +
-      '<div class="facts">' + facts + '</div>' +
+      '<div class="facts">' + facts + '</div>' + courseBook(c) +
       ((S.links || {}).youtube ? '<p class="unit-actions" style="margin-top:1rem"><a class="btn btn-ghost btn-sm" href="' + esc(S.links.youtube) + '" target="_blank" rel="noopener">' + I.youtube + 'JAK Mathematics on YouTube</a>' + (S.links.youtubeUrdu && (c.lectures || []).some(function (l) { return videosOf(l).some(function (v) { return v.label === "Urdu/Hindi"; }); }) ? '<a class="btn btn-ghost btn-sm" href="' + esc(S.links.youtubeUrdu) + '" target="_blank" rel="noopener">' + I.youtube + 'Ms Khudaija Junaid on YouTube (Urdu/Hindi)</a>' : "") + '</p>' : "") +
       '</div><span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span></div></section>' +
       ((c.units || []).length ? unitGrid(c) :
@@ -379,6 +379,15 @@
       (topics.length > 1 ? '<label class="sr-only" for="topicSel">Topic</label><select class="select" id="topicSel"><option value="">All topics</option>' + topics.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join("") + '</select>' : "") +
       '<label style="display:flex;gap:.4rem;align-items:center;font-size:.875rem;color:var(--muted)"><input type="checkbox" id="availOnly"> Posted only</label>' +
       '</div><div id="lecList"></div></div></section>') + tutorialSection(c);
+  }
+  // Course book: course.book is the id of a book in site.json → books; links to the Books page and opens the PDF.
+  function courseBook(c) {
+    var b = c.book && (S.books || []).filter(function (x) { return x.id === c.book; })[0];
+    if (!b) return "";
+    return '<p class="unit-actions" style="margin-top:1.25rem">' +
+      '<a class="btn btn-primary btn-sm" href="#books">Course book: ' + esc(b.title) + ' ' + I.arrow + '</a>' +
+      (b.pdf ? '<button type="button" class="btn btn-ghost btn-sm" data-view="' + esc(b.pdf) + '" data-title="' + esc(b.title) + '" data-sub="' + esc(b.subtitle || "") + '">' + I.eye + 'Read the book</button>' +
+        '<a class="btn btn-ghost btn-sm" href="' + esc(dlUrl(b.pdf)) + '" download target="_blank" rel="noopener">' + I.down + 'Download PDF</a>' : "") + '</p>';
   }
   // Tutorials: worked homework solutions on YouTube, each with its homework PDF (course.tutorials).
   function tutorialSection(c) {

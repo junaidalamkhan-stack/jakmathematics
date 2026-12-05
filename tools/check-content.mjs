@@ -65,6 +65,8 @@ if (data) {
     }
     if (c.tutorials && c.tutorials.playlist && !/^https:\/\//.test(c.tutorials.playlist)) err(`${at}: tutorials "playlist" must be a full https:// link`);
   }
+  const bookIds = new Set(((site && site.books) || []).map((b) => b.id));
+  for (const c of data.courses || []) if (c.book && !bookIds.has(c.book)) err(`courses.json ${c.title}: book "${c.book}" is not an id in site.json → books`);
   for (const c of data.courses || []) if (c.coveredBy && !ids.has(c.coveredBy)) err(`courses.json ${c.title}: coveredBy "${c.coveredBy}" is not a course id`);
 }
 
