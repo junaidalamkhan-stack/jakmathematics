@@ -364,7 +364,7 @@
     var topics = uniq((c.lectures || []).map(function (l) { return l.topic || "Lectures"; }));
     var types = uniq([].concat.apply([], (c.lectures || []).map(function (l) { return filesOf(l).map(function (f) { return f.type; }); })));
     var facts = [["Level", c.level], ["Offering", c.term], ["Prerequisites", c.prerequisites], ["Textbook", c.textbook], ["Materials", st.available + " of " + st.total + " lectures posted"]]
-      .filter(function (f) { return f[1]; }).map(function (f) { return '<div><span>' + f[0] + '</span><span>' + esc(f[1]) + '</span></div>'; }).join("");
+      .filter(function (f) { return f[1] && (c.hideFacts || []).indexOf(f[0]) < 0; }).map(function (f) { return '<div><span>' + f[0] + '</span><span>' + esc(f[1]) + '</span></div>'; }).join("");
     return '<section class="course-hero"><div class="wrap"><div>' +
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses">Courses</a> / ' + esc(c.title) + '</nav>' +
       '<h1>' + esc(c.title) + '</h1>' + (c.description ? '<p class="lede">' + esc(c.description) + '</p>' : "") +

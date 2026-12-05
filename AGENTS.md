@@ -72,6 +72,8 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 
 **Link a course to its book.** Set the course `book` to the `id` of a book in `site.json → books`. The course page then shows "Course book", "Read the book" and "Download PDF" buttons under the course facts; "Course book" goes to the Books page (`#books`). `linear-algebra` uses `"book": "linear-algebra"`.
 
+**Hide facts on a course page.** `hideFacts` lists facts not to show under the course title: any of `Level`, `Offering`, `Prerequisites`, `Textbook`, `Materials`. `linear-algebra` hides `Offering` and `Materials` (the term still shows on its course card).
+
 **Tutorials (homework with video solutions).** A course may have `tutorials: {heading, summary, playlist, items: [{number, title, covers, summary, homework, homeworkLabel, video, duration, updated}]}`. It is shown as a "Tutorials" section below the lectures on the course page (anchor `#tutorials`), one row per item with View/Download homework and Watch tutorial buttons, and a playlist button in the heading. `homework` is a PDF path or a Drive link shared "Anyone with the link". The course `linear-algebra` uses this for Tutorials 6–11: homework PDFs in the Drive folder `LinearAlgebra_Weekly_Homeworks`, videos from the "Linear Algebra Tutorials" playlist on the JAK Mathematics channel. To add a tutorial, append an item with the next `number` and set `updated` to today.
 
 **Add a SINGULAR library or repository (Developer page).** Append to `site.json → research.software`: `{name, title, platform, authors, text, availability, url, repo}`. Use `repo` for a GitHub URL; leave it empty for libraries shipped with SINGULAR. Other repositories on the GitHub profile are listed automatically on the live site.

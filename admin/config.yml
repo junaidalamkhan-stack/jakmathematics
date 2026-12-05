@@ -49,6 +49,7 @@ collections:
               - { name: prerequisites, label: Prerequisites, widget: string, required: false }
               - { name: textbook, label: Textbook, widget: string, required: false }
               - { name: book, label: "Course book (id of a book on the Books page, e.g. linear-algebra)", widget: string, required: false }
+              - { name: hideFacts, label: "Hide these facts on the course page", widget: select, multiple: true, options: [Level, Offering, Prerequisites, Textbook, Materials], required: false }
               - { name: cvTitle, label: "Name as listed on the CV, if different (optional)", widget: string, required: false }
               - { name: coveredBy, label: "Covered by another course page (id), optional", widget: string, required: false }
               - name: units

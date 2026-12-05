@@ -14,6 +14,10 @@
       "prerequisites": "Calculus I (or equivalent mathematical maturity)",
       "textbook": "",
       "book": "linear-algebra",
+      "hideFacts": [
+        "Offering",
+        "Materials"
+      ],
       "lectures": [
         {
           "number": 1,
