@@ -70,7 +70,7 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 
 **Units with a booklet or playlist.** A course may have `units: [{name, summary, booklet, playlists: [{label, url}]}]`. `name` must equal the `topic` of that unit's lectures; the booklet (PDF path or Drive link) and playlists are shown above those lectures. The course `matric-mathematics` (9th & 10th Mathematics, AKU-EB and other boards) uses this: one booklet per unit from the Drive folder `AKU-EB-9th & 10th-Mathematics`, and lectures that are video-only. `unitNumber` is the lecture number shown within its unit (the `number` stays unique across the course).
 
-**Link a course to its book.** Set the course `book` to the `id` of a book in `site.json → books`. The course page then shows "Course book", "Read the book" and "Download PDF" buttons under the course facts; "Course book" goes to the Books page (`#books`). `linear-algebra` uses `"book": "linear-algebra"`.
+**Link a course to its book.** Set the course `book` to the `id` of a book in `site.json → books`. The course page then shows "Course book", "Read the book" and "Download PDF" buttons under the course facts; "Course book" goes to the Books page (`#books`). `linear-algebra` and `graph-theory` use their own book ids.
 
 **Hide facts on a course page.** `hideFacts` lists facts not to show under the course title: any of `Level`, `Offering`, `Prerequisites`, `Textbook`, `Materials`. `linear-algebra` hides `Offering` and `Materials` (the term still shows on its course card).
 

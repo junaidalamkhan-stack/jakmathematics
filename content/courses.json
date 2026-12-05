@@ -445,6 +445,7 @@
       "description": "MTS-457 Graph Theory. The course begins with the Königsberg bridge problem and the basic language of graphs and multigraphs, then studies degree, paths and distance, isomorphism, subgraphs and complements, graphic sequences, bipartite graphs, trees and spanning trees, minimum spanning trees and shortest paths, Eulerian multigraphs and the Chinese postman problem, and Hamiltonian graphs and the travelling salesman problem.",
       "prerequisites": "Discrete Mathematics",
       "textbook": "Koh, Dong, Ng & Tay, Graph Theory: Undergraduate Mathematics",
+      "book": "graph-theory",
       "lectures": [
         {
           "number": 1,
