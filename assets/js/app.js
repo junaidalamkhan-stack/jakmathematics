@@ -308,7 +308,7 @@
         '<dt>' + ITEMS.filter(function (i) { return i.files.length && i.course.featured; }).length + '</dt><dd>lectures with materials online</dd>' +
       '</dl><div class="hero-awards"><p class="eyebrow">Recognition</p><ul>' + (S.awards || []).slice().sort(function (x, y) { return (y.year || "").localeCompare(x.year || "") || (y.teaching ? 1 : 0) - (x.teaching ? 1 : 0); }).map(function (a) { return '<li class="award-line">' + I.medal + '<span><strong>' + esc(a.title) + '</strong>, ' + esc(a.year) + '<br><span class="muted">' + esc(a.body) + '</span></span></li>'; }).join("") + '</ul></div>' +
       '</aside></div></section>' + ann +
-    '<section class="section"><div class="wrap"><div class="section-head"><div><h2>' + esc(S.coursesHeading || "Courses") + '</h2><p>' + esc(S.coursesIntro || "") + '</p></div><a class="link-arrow" href="#courses">All courses ' + I.arrow + '</a></div>' +
+    '<section class="section"><div class="wrap"><div class="section-head"><div>' + (S.coursesHeading ? '<h2>' + esc(S.coursesHeading) + '</h2>' : '') + (S.coursesIntro ? '<p>' + esc(S.coursesIntro) + '</p>' : '') + '</div><a class="link-arrow" href="#courses">All courses ' + I.arrow + '</a></div>' +
       '<div class="course-grid course-grid-fit">' + feat.map(courseCard).join("") + '</div></div></section>' +
     '';
   }
