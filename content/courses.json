@@ -426,6 +426,36 @@
             "video": "https://www.youtube.com/watch?v=DtpMFNLiVcg",
             "duration": "33:25",
             "updated": "2026-12-05"
+          },
+          {
+            "number": 100,
+            "tag": "Final",
+            "numLabel": "Exam",
+            "title": "Final Exam Review: Model Final Paper",
+            "covers": "Final exam · Q1–6",
+            "summary": "A complete worked solution of the model final paper in three parts. Part 1: bases, coordinates and rank (Q1–2). Part 2: linear maps and diagonalisation (Q3–4). Part 3: orthogonality and True or False (Q5–6).",
+            "homework": "https://drive.google.com/file/d/1sCKHK_VvTDfkk23ncM5pekCwCMAUqbU0/view",
+            "homeworkLabel": "Model Final Paper with Answer Key",
+            "viewLabel": "View paper",
+            "videos": [
+              {
+                "label": "Part 1",
+                "url": "https://www.youtube.com/watch?v=PwTwjEOrrJI",
+                "duration": "19:38"
+              },
+              {
+                "label": "Part 2",
+                "url": "https://www.youtube.com/watch?v=uku8CZfZMok",
+                "duration": "16:35"
+              },
+              {
+                "label": "Part 3",
+                "url": "https://www.youtube.com/watch?v=OGjo3FW2vDg",
+                "duration": "12:03"
+              }
+            ],
+            "duration": "48:16",
+            "updated": "2026-12-12"
           }
         ]
       },

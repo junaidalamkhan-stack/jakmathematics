@@ -397,20 +397,27 @@
     var head = '<div class="section-head"><div><h2>' + esc(t.heading || "Tutorials") + '</h2>' + (t.summary ? '<p>' + esc(t.summary) + '</p>' : "") + '</div>' +
       (t.playlist ? '<a class="btn btn-video btn-sm" href="' + esc(t.playlist) + '" target="_blank" rel="noopener">' + I.youtube + 'Tutorials playlist</a>' : "") + '</div>';
     var rows = t.items.slice().sort(function (a, b) { return a.number - b.number; }).map(function (x) {
-      var has = !!(x.homework || x.video);
+      var has = !!(x.homework || x.video || (x.videos || []).length);
       var sub = [];
       if (x.covers) sub.push('<span class="chip">' + esc(x.covers) + '</span>');
+      var vids = (x.videos || []).filter(function (v) { return v && v.url; });
       if (x.video) sub.push('<span class="chip chip-video">Video' + (x.duration ? " · " + esc(x.duration) : "") + '</span>');
+      else if (vids.length) sub.push('<span class="chip chip-video">' + vids.length + (vids.length === 1 ? " video" : " videos") + (x.duration ? " · " + esc(x.duration) : "") + '</span>');
       if (has && x.updated) sub.push('<span class="mono">Updated ' + esc(fmtDate(x.updated)) + '</span>');
       if (has && isNew(x.updated)) sub.push('<span class="chip chip-new">New</span>');
       if (!has) sub.push('<span class="chip">Coming soon</span>');
       var title = (x.homeworkLabel || "Weekly Homework " + x.number);
       var acts = "";
-      if (x.homework) acts += '<button type="button" class="btn btn-primary btn-sm" data-view="' + esc(x.homework) + '" data-title="' + esc(title) + '" data-sub="' + esc(c.title + " · Tutorial " + x.number) + '">' + I.eye + 'View homework</button>' +
+      var tag = x.tag || "Tutorial";
+      if (x.homework) acts += '<button type="button" class="btn btn-primary btn-sm" data-view="' + esc(x.homework) + '" data-title="' + esc(title) + '" data-sub="' + esc(c.title + " · " + (x.tag ? x.title : "Tutorial " + x.number)) + '">' + I.eye + esc(x.viewLabel || "View homework") + '</button>' +
         '<a class="btn btn-ghost btn-sm" href="' + esc(dlUrl(x.homework)) + '" download target="_blank" rel="noopener" aria-label="Download ' + esc(title) + '" title="Download ' + esc(title) + '">' + I.down + '</a>';
       if (x.video) acts += '<a class="btn btn-video btn-sm" href="' + esc(x.video) + '" target="_blank" rel="noopener" aria-label="Watch tutorial ' + x.number + ' on YouTube">' + I.youtube + 'Watch tutorial</a>';
+      vids.forEach(function (v, i) {
+        var lab = v.label || "Part " + (i + 1);
+        acts += '<a class="btn btn-video btn-sm" href="' + esc(v.url) + '" target="_blank" rel="noopener" aria-label="Watch ' + esc(x.title + ", " + lab) + ' on YouTube"' + (v.duration ? ' title="' + esc(lab + " · " + v.duration) + '"' : "") + '>' + I.youtube + esc(lab) + '</a>';
+      });
       return '<li class="material' + (has ? "" : " pending") + '" id="tut-' + x.number + '">' +
-        '<div class="num">Tutorial<b>' + pad(x.number) + '</b></div>' +
+        '<div class="num">' + esc(tag) + '<b>' + esc(x.numLabel || pad(x.number)) + '</b></div>' +
         '<div style="min-width:0"><h3>' + esc(x.title) + '</h3><div class="sub">' + sub.join("") + '</div>' +
         (x.summary ? '<p class="summary">' + esc(x.summary) + '</p>' : "") + '</div>' +
         '<div class="actions">' + acts + '</div></li>';

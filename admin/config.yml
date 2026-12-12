@@ -121,6 +121,15 @@ collections:
                       - { name: homeworkLabel, label: "Homework name (e.g. Weekly Homework 6)", widget: string, required: false }
                       - { name: video, label: "YouTube video URL", widget: string, required: false }
                       - { name: duration, label: "Video length (e.g. 21:20)", widget: string, required: false }
+                      - name: videos
+                        label: "Several videos (optional, e.g. a review in parts; one button each)"
+                        widget: list
+                        required: false
+                        summary: "{{fields.label}}"
+                        fields: [ { name: label, label: "Button text (e.g. Part 1)", widget: string, required: false }, { name: url, label: YouTube URL, widget: string }, { name: duration, label: "Length (e.g. 19:38)", widget: string, required: false } ]
+                      - { name: tag, label: "Row tag instead of 'Tutorial' (e.g. Final)", widget: string, required: false }
+                      - { name: numLabel, label: "Text instead of the number (e.g. Exam)", widget: string, required: false }
+                      - { name: viewLabel, label: "View button text (default: View homework)", widget: string, required: false }
                       - { name: updated, label: "Date posted / updated", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
 
   # ------------------------------------------------------------------ PROFILE

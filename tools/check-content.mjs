@@ -61,6 +61,7 @@ if (data) {
       if (!t.title) err(`${tat}: "title" is required`);
       if (t.updated && !/^\d{4}-\d{2}-\d{2}/.test(t.updated)) err(`${tat}: "updated" must look like 2026-09-29`);
       if (t.video && !/^https:\/\//.test(t.video)) err(`${tat}: "video" must be a full https:// link`);
+      for (const v of t.videos || []) if (!/^https:\/\//.test(v.url || "")) err(`${tat}: each entry in "videos" needs a full https:// url`);
       checkFile(t.homework, tat + " homework");
     }
     if (c.tutorials && c.tutorials.playlist && !/^https:\/\//.test(c.tutorials.playlist)) err(`${at}: tutorials "playlist" must be a full https:// link`);
