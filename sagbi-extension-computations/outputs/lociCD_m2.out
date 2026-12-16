@@ -1,0 +1,31 @@
+---- cusp k[x^2,x^3]
+  presentation: {z1^3-z2^2}
+  D^(1): {z2, z1}
+  D^(2): {1}
+  D^(3): {1}
+  e0 = 2
+---- k[x,xy], variable y
+  presentation: {}
+  D^(1): {z1}
+  D^(2): {z1}
+  D^(3): {z1}
+  e0 = 1
+---- k[x+y,xy], variable x
+  presentation: {}
+  D^(1): {}
+  D^(2): {1}
+  D^(3): {1}
+  e0 = 2
+---- A[ax] over k[a,b]/(ab)
+  presentation: {a*b, z*b}
+  D^(1): {a, z*b}
+  D^(2): {a, z*b}
+  D^(3): {a, z*b}
+  e0 = 1
+---- k[x^3,x^4+x]
+  presentation: {z1^4+3*z1^3-z2^3+3*z1^2+z1}
+  D^(1): {z1+1, z2^2}
+  D^(2): {z2, z1+1}
+  D^(3): {1}
+  D^(4): {1}
+  e0 = 3

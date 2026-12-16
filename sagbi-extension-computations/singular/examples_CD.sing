@@ -1,0 +1,43 @@
+LIB "lociCD.lib";
+// ---------- 1. cusp R = k[x^2,x^3] in k[x] ----------
+ring S1 = 0,(x,z(1..2)),(dp(1),dp(2));
+ideal I = z(1)-x^2, z(2)-x^3;
+showCD(CDfromIprime(I,3), "cusp k[x^2,x^3] in k[x], variable x");
+// ---------- 2. blow-up chart R = k[x,xy] in k[x,y] ----------
+ring B = 0,(x,y,z(1..2)),dp;
+ideal I = z(1)-x, z(2)-x*y;
+ideal Ipy = eliminate(I, x);         // I cap k[y,z]
+ideal Ipx = eliminate(I, y);         // I cap k[x,z]
+ring S2y = 0,(y,z(1..2)),(dp(1),dp(2)); ideal Ip = imap(B,Ipy);
+showCD(CDfromIprime(Ip,3), "k[x,xy] in k[x,y], variable y  (z1=x, z2=xy)");
+ring S2x = 0,(x,z(1..2)),(dp(1),dp(2)); ideal Ip = imap(B,Ipx);
+showCD(CDfromIprime(Ip,3), "k[x,xy] in k[x,y], variable x");
+// ---------- 3. symmetric polynomials R = k[x+y,xy] ----------
+ring B3 = 0,(x,y,z(1..2)),dp;
+ideal I = z(1)-x-y, z(2)-x*y;
+ideal Ipx = eliminate(I, y); ideal Ipy = eliminate(I, x);
+ring S3x = 0,(x,z(1..2)),(dp(1),dp(2)); ideal Ip = imap(B3,Ipx);
+showCD(CDfromIprime(Ip,3), "k[x+y,xy], variable x");
+ring S3y = 0,(y,z(1..2)),(dp(1),dp(2)); ideal Ip = imap(B3,Ipy);
+showCD(CDfromIprime(Ip,3), "k[x+y,xy], variable y");
+// ---------- 4. Example 6.7: A = k[a,b]/(ab), R = A[ax] in A[x] ----------
+ring S4 = 0,(x,z,a,b),(dp(1),dp(3));
+ideal I = z-a*x, a*b;
+showCD(CDfromIprime(I,3), "A=k[a,b]/(ab), R=A[ax], variable x");
+// ---------- 5. Example 3.11: A = k[a,b]/(ab), R = A[bx+y] in A[x,y] ----------
+ring B5 = 0,(x,y,z,a,b),dp;
+ideal I = z-b*x-y, a*b;
+ideal Ipx = eliminate(I, y); ideal Ipy = eliminate(I, x);
+ring S5x = 0,(x,z,a,b),(dp(1),dp(3)); ideal Ip = imap(B5,Ipx);
+showCD(CDfromIprime(Ip,3), "A=k[a,b]/(ab), R=A[bx+y], variable x");
+ring S5y = 0,(y,z,a,b),(dp(1),dp(3)); ideal Ip = imap(B5,Ipy);
+showCD(CDfromIprime(Ip,3), "A=k[a,b]/(ab), R=A[bx+y], variable y");
+// ---------- 6. Example 5.5: Rees algebra R = A[ax,bx], A = k[a,b] ----------
+ring S6 = 0,(x,z(1..2),a,b),(dp(1),dp(4));
+ideal I = z(1)-a*x, z(2)-b*x;
+showCD(CDfromIprime(I,3), "A=k[a,b], R=A[ax,bx], variable x");
+// ---------- 7. a non-trivial integral relation of degree 3 ----------
+ring S7 = 0,(x,z(1..2)),(dp(1),dp(2));
+ideal I = z(1)-x^3, z(2)-x^4-x;
+showCD(CDfromIprime(I,4), "k[x^3, x^4+x] in k[x], variable x");
+quit;

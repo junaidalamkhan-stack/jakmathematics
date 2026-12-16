@@ -1,0 +1,7 @@
+x^2 * x  -> normal form 0
+x^3 * x  -> normal form 0
+x^3+1 * x  -> normal form 0
+x^8+2*x^5+x^2 * x  -> normal form 0
+1 * x  -> normal form x
+x * y  -> normal form 0
+1 * y  -> normal form y

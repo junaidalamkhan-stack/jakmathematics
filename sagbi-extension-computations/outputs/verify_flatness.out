@@ -1,0 +1,5 @@
+H_1 Koszul(x, xy):   cokernel matrix {{x}}
+H_1 Koszul(x, xy-1): S^0
+k[x,y] as R2-module: R2^2, free: true, rank 2
+k[t] over the cusp: cokernel matrix {{v, u^2}, {-u, -v}}, number of generators 2
+Fitting ideal Fitt_1 (rank-1 locus): ideal(u,v)

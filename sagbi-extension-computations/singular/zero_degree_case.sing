@@ -1,0 +1,11 @@
+LIB "lociCD.lib";
+// Theorem 6.11, case with no Groebner basis element of positive degree in x_i:
+// R = Q[y] in Q[x,y], x_i = x. Expected: C = D = 0, e0 = 0.
+ring big = 0,(x,y,z1),dp;
+ideal I = z1 - y;
+ideal Ie = eliminate(I, y);
+ring r = 0,(x,z1),(dp(1),dp(1));
+ideal Ip = imap(big, Ie);
+list L = CDfromIprime(Ip, 3);
+showCD(L, "R = Q[y], variable x");
+quit;

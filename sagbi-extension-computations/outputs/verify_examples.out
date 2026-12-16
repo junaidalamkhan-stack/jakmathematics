@@ -1,0 +1,48 @@
+char 0:
+  (ax+y)^1 = xa+y
+  (ax+y)^2 = 2xya+y2
+  (ax+y)^3 = 3xy2a+y3
+  (ax+y)^4 = 4xy3a+y4
+  (ax+y)^5 = 5xy4a+y5
+  (ax+y)^6 = 6xy5a+y6
+  (ax+y)^7 = 7xy6a+y7
+char 2:
+  (ax+y)^1 = xa+y
+  (ax+y)^2 = y2
+  (ax+y)^3 = xy2a+y3
+  (ax+y)^4 = y4
+  (ax+y)^5 = xy4a+y5
+  (ax+y)^6 = y6
+  (ax+y)^7 = xy6a+y7
+char 3:
+  (ax+y)^1 = xa+y
+  (ax+y)^2 = -xya+y2
+  (ax+y)^3 = y3
+  (ax+y)^4 = xy3a+y4
+  (ax+y)^5 = -xy4a+y5
+  (ax+y)^6 = y6
+  (ax+y)^7 = xy6a+y7
+char 5:
+  (ax+y)^1 = xa+y
+  (ax+y)^2 = 2xya+y2
+  (ax+y)^3 = -2xy2a+y3
+  (ax+y)^4 = -xy3a+y4
+  (ax+y)^5 = y5
+  (ax+y)^6 = xy5a+y6
+  (ax+y)^7 = 2xy6a+y7
+char 7:
+  (ax+y)^1 = xa+y
+  (ax+y)^2 = 2xya+y2
+  (ax+y)^3 = 3xy2a+y3
+  (ax+y)^4 = -3xy3a+y4
+  (ax+y)^5 = -2xy4a+y5
+  (ax+y)^6 = -xy5a+y6
+  (ax+y)^7 = y7
+Ann(b)   = a
+Ann(b^2) = a
+Ann(b^5) = a
+is a in (a^2) + (ab)?  reduce(a, std(a^2, ab)) = a
+A=k[a]/(a^2-a): Ann(a) = a-1  ((1-a) is idempotent mod a^2-a: 0)
+kernel of A[s,t] -> A[x,y,z]: 0
+SAGBI basis of k[x,xy]:    x,xy
+SAGBI basis of k[x+y,xy]:  x+y,xy

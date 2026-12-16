@@ -1,0 +1,134 @@
+---- cusp k[x^2,x^3] in k[x], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=z(1)^3-z(2)^2
+D^(1) = C :
+_[1]=z(2)
+_[2]=z(1)
+D^(2) :
+_[1]=1
+D^(3) :
+_[1]=1
+D (all leading coefficients):
+_[1]=1
+stabilisation bound e0 = 2
+---- k[x,xy] in k[x,y], variable y  (z1=x, z2=xy) ----
+presentation of R (ideal of k[z,a]):
+_[1]=0
+D^(1) = C :
+_[1]=z(1)
+D^(2) :
+_[1]=z(1)
+D^(3) :
+_[1]=z(1)
+D (all leading coefficients):
+_[1]=z(1)
+stabilisation bound e0 = 1
+---- k[x,xy] in k[x,y], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=0
+D^(1) = C :
+_[1]=1
+D^(2) :
+_[1]=1
+D^(3) :
+_[1]=1
+D (all leading coefficients):
+_[1]=1
+stabilisation bound e0 = 1
+---- k[x+y,xy], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=0
+D^(1) = C :
+_[1]=0
+D^(2) :
+_[1]=1
+D^(3) :
+_[1]=1
+D (all leading coefficients):
+_[1]=1
+stabilisation bound e0 = 2
+---- k[x+y,xy], variable y ----
+presentation of R (ideal of k[z,a]):
+_[1]=0
+D^(1) = C :
+_[1]=0
+D^(2) :
+_[1]=1
+D^(3) :
+_[1]=1
+D (all leading coefficients):
+_[1]=1
+stabilisation bound e0 = 2
+---- A=k[a,b]/(ab), R=A[ax], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=ab
+_[2]=zb
+D^(1) = C :
+_[1]=a
+_[2]=zb
+D^(2) :
+_[1]=a
+_[2]=zb
+D^(3) :
+_[1]=a
+_[2]=zb
+D (all leading coefficients):
+_[1]=a
+_[2]=zb
+stabilisation bound e0 = 1
+---- A=k[a,b]/(ab), R=A[bx+y], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=ab
+D^(1) = C :
+_[1]=ab
+D^(2) :
+_[1]=ab
+D^(3) :
+_[1]=ab
+D (all leading coefficients):
+_[1]=ab
+stabilisation bound e0 = 0
+---- A=k[a,b]/(ab), R=A[bx+y], variable y ----
+presentation of R (ideal of k[z,a]):
+_[1]=ab
+D^(1) = C :
+_[1]=a
+D^(2) :
+_[1]=a
+D^(3) :
+_[1]=a
+D (all leading coefficients):
+_[1]=a
+stabilisation bound e0 = 1
+---- A=k[a,b], R=A[ax,bx], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=z(2)*a-z(1)*b
+D^(1) = C :
+_[1]=b
+_[2]=a
+D^(2) :
+_[1]=b
+_[2]=a
+D^(3) :
+_[1]=b
+_[2]=a
+D (all leading coefficients):
+_[1]=b
+_[2]=a
+stabilisation bound e0 = 1
+---- k[x^3, x^4+x] in k[x], variable x ----
+presentation of R (ideal of k[z,a]):
+_[1]=z(1)^4+3*z(1)^3-z(2)^3+3*z(1)^2+z(1)
+D^(1) = C :
+_[1]=z(1)+1
+_[2]=z(2)^2
+D^(2) :
+_[1]=z(2)
+_[2]=z(1)+1
+D^(3) :
+_[1]=1
+D^(4) :
+_[1]=1
+D (all leading coefficients):
+_[1]=1
+stabilisation bound e0 = 3

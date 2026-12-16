@@ -1,0 +1,50 @@
+// lociCD.lib  (SINGULAR)  --  Algorithm of Theorem 6.11 in "SAGBI bases and extension of scalars" (version 8)
+// Input : the ideal Ip = I cap k[x_i, z, a], where I = (z_1-g_1,...,z_s-g_s) + J
+//         in k[x, z, a], computed in a ring whose FIRST variable is x_i and whose
+//         ordering is the block order (dp(1), dp(N-1)), i.e. x_i-degree first.
+// Output: list L with
+//   L[1] = presentation ideal  I cap k[z,a]  (so R = k[z,a]/L[1]),
+//   L[2] = list of the ideals D^(e), e = 1..emax (ideals of k[z,a] containing L[1]);
+//          D^(1) = C_i,
+//   L[3] = D_i,
+//   L[4] = e0 = maximal x_i-degree in the Groebner basis (D_i = D^(e0)).
+proc CDfromIprime(ideal Ip, int emax)
+{
+  ideal G = std(Ip);
+  int N = nvars(basering);
+  intvec wx = 0:N; wx[1] = 1;
+  ideal Iza; ideal Dall; int e0 = 0; int k; int d; int e;
+  list lcs; list degs;
+  for (k=1; k<=size(G); k++) {
+    d = deg(G[k], wx);
+    if (d<=0) { Iza = Iza + G[k]; }
+    else {
+      matrix cf = coeffs(G[k], var(1));
+      lcs = insert(lcs, cf[d+1,1], size(lcs)); degs = insert(degs, d, size(degs));
+      if (d > e0) { e0 = d; }
+      kill cf;
+    }
+  }
+  Iza = std(Iza);
+  list De;
+  for (e=1; e<=emax; e++) {
+    ideal T = Iza;
+    for (k=1; k<=size(lcs); k++) { if (degs[k] <= e) { T = T + lcs[k]; } }
+    De[e] = std(T); kill T;
+  }
+  ideal T = Iza;
+  for (k=1; k<=size(lcs); k++) { T = T + lcs[k]; }
+  return(list(Iza, De, std(T), e0));
+}
+proc showCD(list L, string name)
+{
+  "---- " + name + " ----";
+  "presentation of R (ideal of k[z,a]):"; L[1];
+  int e;
+  for (e=1; e<=size(L[2]); e++) {
+    if (e==1) { "D^(1) = C :"; } else { "D^(" + string(e) + ") :"; }
+    L[2][e];
+  }
+  "D (all leading coefficients):"; L[3];
+  "stabilisation bound e0 = " + string(L[4]);
+}
