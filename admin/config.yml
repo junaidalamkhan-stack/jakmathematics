@@ -15,8 +15,8 @@ backend:
 media_folder: materials/uploads
 public_folder: materials/uploads
 
-site_url: https://junaidalamkhan-stack.github.io/jakmathematics/
-display_url: https://junaidalamkhan-stack.github.io/jakmathematics/
+site_url: https://jakmathematics.com/
+display_url: https://jakmathematics.com/
 locale: en
 
 collections:
