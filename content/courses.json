@@ -3717,6 +3717,136 @@
       ]
     },
     {
+      "id": "9709-pure-mathematics-1-solutions",
+      "title": "9709 Pure Mathematics 1: Solutions",
+      "level": "Secondary",
+      "status": "active",
+      "featured": false,
+      "order": 4,
+      "icon": "integral",
+      "term": "AS & A Level · Paper 1",
+      "summary": "Chapter-by-chapter worked solutions to the exercises in the Cambridge Pure Mathematics 1 coursebook (syllabus 9709).",
+      "description": "Worked solutions for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), following the chapters of the Pure Mathematics 1 Coursebook by Sue Pemberton (Cambridge University Press). Each chapter’s solutions are posted here as a PDF.",
+      "prerequisites": "",
+      "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 1 Coursebook, Sue Pemberton (Cambridge University Press)",
+      "itemLabel": "Chapter",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Quadratics",
+          "topic": "Chapter solutions",
+          "summary": "Factorisation, completing the square, the quadratic formula, simultaneous equations, maximum and minimum values, quadratic inequalities, the discriminant and the intersection of a line and a curve.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 2,
+          "title": "Functions",
+          "topic": "Chapter solutions",
+          "summary": "Definition of a function, composite and inverse functions, the graph of a function and its inverse, and transformations: translations, reflections, stretches and combinations.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 3,
+          "title": "Coordinate geometry",
+          "topic": "Chapter solutions",
+          "summary": "Length and midpoint of a line segment, parallel and perpendicular lines, equations of straight lines, the equation of a circle, and intersections of lines and circles.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 4,
+          "title": "Circular measure",
+          "topic": "Chapter solutions",
+          "summary": "Radians, arc length and the area of a sector.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 5,
+          "title": "Trigonometry",
+          "topic": "Chapter solutions",
+          "summary": "Trigonometric ratios of general angles, graphs, inverse trigonometric functions, trigonometric equations and identities.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 6,
+          "title": "Series",
+          "topic": "Chapter solutions",
+          "summary": "Binomial expansion and binomial coefficients, arithmetic and geometric progressions, and infinite geometric series.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 7,
+          "title": "Differentiation",
+          "topic": "Chapter solutions",
+          "summary": "Derivatives and gradient functions, the chain rule, tangents and normals, and second derivatives.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 8,
+          "title": "Further differentiation",
+          "topic": "Chapter solutions",
+          "summary": "Increasing and decreasing functions, stationary points, practical maximum and minimum problems, and connected rates of change.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 9,
+          "title": "Integration",
+          "topic": "Chapter solutions",
+          "summary": "Integration as the reverse of differentiation, definite integrals, areas under and between curves, improper integrals and volumes of revolution.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        }
+      ]
+    },
+    {
       "id": "calculus",
       "title": "Calculus",
       "level": "Undergraduate",
