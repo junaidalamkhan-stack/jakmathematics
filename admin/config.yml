@@ -50,6 +50,7 @@ collections:
               - { name: textbook, label: Textbook, widget: string, required: false }
               - { name: book, label: "Course book (id of a book on the Books page, e.g. linear-algebra)", widget: string, required: false }
               - { name: itemLabel, label: "Row label instead of 'Lecture' (e.g. Chapter), optional", widget: string, required: false }
+              - { name: countLabel, label: "Word used in counts, plural (e.g. sections), optional", widget: string, required: false }
               - { name: hideFacts, label: "Hide these facts on the course page", widget: select, multiple: true, options: [Level, Offering, Prerequisites, Textbook, Materials], required: false }
               - { name: cvTitle, label: "Name as listed on the CV, if different (optional)", widget: string, required: false }
               - { name: coveredBy, label: "Covered by another course page (id), optional", widget: string, required: false }
@@ -92,6 +93,8 @@ collections:
                       - { name: type, label: Type, widget: select, options: [lecture, problems, solutions, notes, slides, other], default: other }
                       - { name: url, label: File, widget: file }
                   - { name: unitNumber, label: "Number shown within its unit (optional)", widget: number, value_type: int, required: false }
+                  - { name: tag, label: "Row label instead of the course's (e.g. Review), optional", widget: string, required: false }
+                  - { name: numLabel, label: "Text instead of the number (e.g. Paper), optional", widget: string, required: false }
                   - { name: video, label: "YouTube video URL (optional)", widget: string, required: false }
                   - name: videos
                     label: "More videos (e.g. English and Urdu/Hindi versions)"
