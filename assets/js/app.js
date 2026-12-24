@@ -288,7 +288,7 @@
       return '<a class="btn btn-video btn-sm" href="' + esc(v.url) + '" target="_blank" rel="noopener" aria-label="Watch lecture ' + l.number + (v.label ? " in " + esc(v.label) : "") + ' on YouTube">' + I.youtube + esc(txt) + '</a>';
     }).join("");
     var actions = has ? fileButtons(item, opts.compact) + vid + (opts.compact ? "" : '<button type="button" class="icon-btn" data-share="lecture-' + esc(item.course.id) + "-" + l.number + '" aria-label="Copy link to this lecture" title="Copy link">' + I.link + '</button>') : "";
-    return '<li class="material' + (has ? "" : " pending") + (!opts.compact && item.files.length > 3 ? " many" : "") + '"' + (opts.showCourse ? "" : ' id="lec-' + l.number + '"') + '>' +
+    return '<li class="material' + (has ? "" : " pending") + (!opts.compact && item.files.length > 2 ? " many" : "") + '"' + (opts.showCourse ? "" : ' id="lec-' + l.number + '"') + '>' +
       '<div class="num">' + esc(rowTag(item.course, l)) + '<b>' + esc(rowNum(l)) + '</b></div>' +
       '<div style="min-width:0"><h3>' + esc(l.title) + '</h3><div class="sub">' + sub.join("") + '</div>' +
       (l.summary && !opts.showCourse ? '<p class="summary">' + esc(l.summary) + '</p>' : "") + '</div>' +
