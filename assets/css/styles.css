@@ -204,6 +204,8 @@ main { display: block; }
 .material .summary { font-size: var(--t-sm); color: var(--muted); margin-top: .35rem; max-width: 46rem; }
 .material .actions { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: flex-end; }
 .material.pending h3 { color: var(--muted); }
+/* A row with many files puts its buttons on their own line under the title. */
+.material.many .actions { grid-column: 2 / -1; justify-content: flex-start; }
 .material.flash { animation: flash 1.6s ease-out; }
 @keyframes flash { from { background: var(--accent-soft); } to { background: transparent; } }
 @media (max-width: 680px) {
