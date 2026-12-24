@@ -4303,7 +4303,8 @@
         }
       ],
       "related": [
-        "9709-pure-mathematics-1-past-papers"
+        "9709-pure-mathematics-1-past-papers",
+        "9709-pure-mathematics-2-3-solutions"
       ]
     },
     {
@@ -4589,6 +4590,609 @@
               "label": "Mark-scheme solutions",
               "type": "solutions",
               "url": "materials/9709-pure-mathematics-1-past-papers/chapter-09-integration/P1-09-integration-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "9709-pure-mathematics-2-3-solutions",
+      "cover": "materials/9709-pure-mathematics-2-3-solutions/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 2 & 3, coursebook by Sue Pemberton and Julianne Hughes, worked exercise solutions",
+      "title": "9709 Pure Mathematics 2 & 3: Solutions",
+      "level": "Secondary",
+      "group": "school",
+      "status": "active",
+      "featured": false,
+      "order": 6,
+      "icon": "integral",
+      "term": "AS & A Level \u00b7 Papers 2 & 3",
+      "summary": "Chapter-by-chapter worked solutions to the Cambridge Pure Mathematics 2 & 3 coursebook (syllabus 9709), with the four cross-topic reviews.",
+      "description": "Worked solutions for Cambridge International AS & A Level Mathematics 9709, Papers 2 and 3 (Pure Mathematics 2 & 3), following the chapters of the Pure Mathematics 2 & 3 Coursebook by Sue Pemberton and Julianne Hughes (Cambridge University Press): solutions to each chapter's exercises, the end-of-chapter reviews and the four cross-topic review exercises. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 2 & 3 Coursebook, Sue Pemberton and Julianne Hughes (Cambridge University Press)",
+      "itemLabel": "Chapter",
+      "countLabel": "sections",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "9709-pure-mathematics-1-solutions"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Algebra",
+          "topic": "Coursebook solutions",
+          "summary": "The modulus function and its graphs, modulus inequalities, division of polynomials, and the factor and remainder theorems.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 1A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-exercise-1a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-exercise-1b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-exercise-1c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-exercise-1d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-exercise-1e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-exercise-1f-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/P23-01-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 2,
+          "title": "Logarithmic and exponential functions",
+          "topic": "Coursebook solutions",
+          "summary": "Logarithms to base 10 and base a, the laws of logarithms, logarithmic and exponential equations and inequalities, natural logarithms, and reducing relationships to linear form.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 2A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2f-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2G",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2g-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2H",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-exercise-2h-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/P23-02-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 3,
+          "title": "Trigonometry",
+          "topic": "Coursebook solutions",
+          "summary": "Cosecant, secant and cotangent, compound and double angle formulae, further identities, and the forms R sin(\u03b8 \u00b1 \u03b1) and R cos(\u03b8 \u00b1 \u03b1).",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 3A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/P23-03-exercise-3a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/P23-03-exercise-3b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/P23-03-exercise-3c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/P23-03-exercise-3d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/P23-03-exercise-3e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/P23-03-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 4,
+          "title": "Cross-topic review exercise 1",
+          "topic": "Coursebook solutions",
+          "summary": "Algebra, logarithms and trigonometry: mixed questions on Chapters 1 to 3.",
+          "tag": "Review",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Cross-topic review 1",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-1/P23-cross-topic-review-1-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 5,
+          "title": "Differentiation",
+          "topic": "Coursebook solutions",
+          "summary": "The product and quotient rules, derivatives of exponential, logarithmic and trigonometric functions, and implicit and parametric differentiation.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 4A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4f-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4G",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-exercise-4g-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/P23-04-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 6,
+          "title": "Integration",
+          "topic": "Coursebook solutions",
+          "summary": "Integrating exponential functions, 1/(ax + b), and trigonometric functions, and the trapezium rule.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 5A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/P23-05-exercise-5a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/P23-05-exercise-5b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/P23-05-exercise-5c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/P23-05-exercise-5d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/P23-05-exercise-5e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/P23-05-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 7,
+          "title": "Numerical solutions of equations",
+          "topic": "Coursebook solutions",
+          "summary": "Locating a root, improving a solution by iteration, and using iteration in other topics.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 6A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-06-numerical-solutions-of-equations/P23-06-exercise-6a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-06-numerical-solutions-of-equations/P23-06-exercise-6b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-06-numerical-solutions-of-equations/P23-06-exercise-6c-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-06-numerical-solutions-of-equations/P23-06-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 8,
+          "title": "Cross-topic review exercise 2",
+          "topic": "Coursebook solutions",
+          "summary": "Calculus and numerical solutions: mixed questions on Chapters 4 to 6.",
+          "tag": "Review",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Cross-topic review 2",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-2/P23-cross-topic-review-2-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 9,
+          "title": "Further algebra",
+          "topic": "Coursebook solutions",
+          "summary": "Improper algebraic fractions, partial fractions, and binomial expansions of (1 + x)\u207f and (a + x)\u207f, including with partial fractions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 7A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/P23-07-exercise-7a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/P23-07-exercise-7b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/P23-07-exercise-7c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/P23-07-exercise-7d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/P23-07-exercise-7e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/P23-07-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 10,
+          "title": "Further calculus",
+          "topic": "Coursebook solutions",
+          "summary": "The derivative of tan\u207b\u00b9x, integrating 1/(x\u00b2 + a\u00b2) and kf\u2032(x)/f(x), integration by substitution, by partial fractions and by parts.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 8A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-exercise-8a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-exercise-8b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-exercise-8c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-exercise-8d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-exercise-8e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-exercise-8f-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/P23-08-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 11,
+          "title": "Cross-topic review exercise 3",
+          "topic": "Coursebook solutions",
+          "summary": "Further algebra and further calculus: mixed questions on Chapters 7 and 8.",
+          "tag": "Review",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Cross-topic review 3",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-3/P23-cross-topic-review-3-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 12,
+          "title": "Vectors",
+          "topic": "Coursebook solutions",
+          "summary": "Displacement and position vectors, the scalar product, the vector equation of a line, and intersecting lines.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 9A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-exercise-9a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-exercise-9b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-exercise-9c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-exercise-9d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-exercise-9e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 13,
+          "title": "Differential equations",
+          "topic": "Coursebook solutions",
+          "summary": "Separating the variables, and forming a differential equation from a problem.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 10A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-10-differential-equations/P23-10-exercise-10a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 10B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-10-differential-equations/P23-10-exercise-10b-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-10-differential-equations/P23-10-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 14,
+          "title": "Complex numbers",
+          "topic": "Coursebook solutions",
+          "summary": "Imaginary numbers, working with complex numbers, Argand diagrams, modulus and argument, equations with complex roots, and loci in the Argand diagram.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Exercise 11A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/P23-11-exercise-11a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 11B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/P23-11-exercise-11b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 11C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/P23-11-exercise-11c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 11D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/P23-11-exercise-11d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 11E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/P23-11-exercise-11e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/P23-11-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 15,
+          "title": "Cross-topic review exercise 4",
+          "topic": "Coursebook solutions",
+          "summary": "Vectors, differential equations and complex numbers: mixed questions on Chapters 9 to 11.",
+          "tag": "Review",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Cross-topic review 4",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-4/P23-cross-topic-review-4-solutions.pdf"
             }
           ],
           "video": "",
