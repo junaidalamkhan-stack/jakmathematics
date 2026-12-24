@@ -4257,118 +4257,262 @@
           "number": 14,
           "title": "Quadratics",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 1,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-01-quadratics/P1-01-quadratics-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-01-quadratics/P1-01-quadratics-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-01-quadratics/P1-01-quadratics-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 15,
           "title": "Functions",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-02-functions/P1-02-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-02-functions/P1-02-functions-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-02-functions/P1-02-functions-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 16,
           "title": "Coordinate geometry",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 3,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-03-coordinate-geometry/P1-03-coordinate-geometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-03-coordinate-geometry/P1-03-coordinate-geometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-03-coordinate-geometry/P1-03-coordinate-geometry-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 17,
           "title": "Circular measure",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-04-circular-measure/P1-04-circular-measure-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-04-circular-measure/P1-04-circular-measure-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-04-circular-measure/P1-04-circular-measure-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 18,
           "title": "Trigonometry",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 5,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-05-trigonometry/P1-05-trigonometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-05-trigonometry/P1-05-trigonometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-05-trigonometry/P1-05-trigonometry-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 19,
           "title": "Series",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 6,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-06-series/P1-06-series-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-06-series/P1-06-series-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-06-series/P1-06-series-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 20,
           "title": "Differentiation",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 7,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-07-differentiation/P1-07-differentiation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-07-differentiation/P1-07-differentiation-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-07-differentiation/P1-07-differentiation-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 21,
           "title": "Further differentiation",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 8,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-08-further-differentiation/P1-08-further-differentiation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-08-further-differentiation/P1-08-further-differentiation-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-08-further-differentiation/P1-08-further-differentiation-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 22,
           "title": "Integration",
           "topic": "Topic-wise past papers",
-          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, with worked solutions marked as in the official mark scheme.",
+          "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 9,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-09-integration/P1-09-integration-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-09-integration/P1-09-integration-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-past-papers/chapter-09-integration/P1-09-integration-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         }
       ]
     },
