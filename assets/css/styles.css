@@ -207,6 +207,8 @@ main { display: block; }
 .material .summary { font-size: var(--t-sm); color: var(--muted); margin-top: .35rem; max-width: 46rem; }
 .material .actions { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: flex-end; }
 .material.pending h3 { color: var(--muted); }
+.material .row-cover { float: left; width: 11rem; margin: .1rem var(--s-4) .3rem 0; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); line-height: 0; }
+.material .row-cover img { width: 100%; height: auto; display: block; }
 /* A row with many files puts its buttons on their own line under the title. */
 .material.many .actions { grid-column: 2 / -1; justify-content: flex-start; }
 .material.flash { animation: flash 1.6s ease-out; }
@@ -215,6 +217,7 @@ main { display: block; }
   .material { grid-template-columns: 3rem minmax(0, 1fr); padding: var(--s-4); }
   .material .actions { grid-column: 1 / -1; justify-content: flex-start; }
   .material .num b { font-size: 1.3rem; }
+  .material .row-cover { width: 7.5rem; margin-right: var(--s-3, .75rem); }
 }
 
 /* ---------- Course page ---------- */

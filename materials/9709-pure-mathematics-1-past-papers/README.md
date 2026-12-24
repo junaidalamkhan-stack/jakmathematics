@@ -17,3 +17,5 @@ https://jakmathematics.com/#course-9709-pure-mathematics-1-past-papers
    and `"updated"` to today's date.
 
 PDFs only.
+
+Each `chapter-NN-<title>/` folder also holds that chapter's banner (`chapter-NN-<title>-cover-1200.jpg`, with `-640.webp` and `-1200.webp`), set as the chapter row's `cover` in `content/courses.json`.

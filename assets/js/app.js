@@ -302,7 +302,7 @@
     var actions = has ? fileButtons(item, opts.compact) + vid + (opts.compact ? "" : '<button type="button" class="icon-btn" data-share="' + esc(lectureHref(item)) + '" aria-label="Copy link to this lecture" title="Copy link">' + I.link + '</button>') : "";
     return '<li class="material' + (has ? "" : " pending") + (!opts.compact && item.files.length > 2 ? " many" : "") + '"' + (opts.showCourse ? "" : ' id="lec-' + l.number + '"') + '>' +
       '<div class="num">' + esc(rowTag(item.course, l)) + '<b>' + esc(rowNum(l)) + '</b></div>' +
-      '<div style="min-width:0"><h3>' + title + '</h3><div class="sub">' + sub.join("") + '</div>' +
+      '<div style="min-width:0">' + (l.cover && !opts.showCourse && !opts.compact ? coverImg(l, "row-cover", "(min-width: 700px) 11rem, 7.5rem", true) : "") + '<h3>' + title + '</h3><div class="sub">' + sub.join("") + '</div>' +
       (l.summary && !opts.showCourse ? '<p class="summary">' + esc(l.summary) + '</p>' : "") + '</div>' +
       '<div class="actions">' + actions + '</div></li>';
   }
