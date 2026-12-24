@@ -493,7 +493,7 @@
         lecs.forEach(function (l) { videosOf(l).forEach(function (v) { nv++; if (v.label && langs.indexOf(v.label) < 0) langs.push(v.label); }); });
         var meta = [u.booklet ? "Booklet" : "", lecs.length + (lecs.length === 1 ? " lecture" : " lectures"), langs.join(" & ")].filter(Boolean).join(" · ");
         return '<a class="course-card" href="#unit-' + esc(c.id) + '-' + (i + 1) + '">' +
-          '<span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span>' +
+          (u.cover ? coverImg(u, "card-cover", "(min-width: 700px) 22rem, 92vw", true) : '<span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span>') +
           '<div><span class="eyebrow">Unit ' + (i + 1) + '</span><h3>' + esc(u.name) + '</h3></div>' +
           '<p>' + esc(u.summary || "") + '</p>' +
           '<div class="course-meta"><span class="count">' + esc(meta) + '</span><span class="go">Open unit →</span></div></a>';
@@ -509,7 +509,7 @@
     return '<section class="course-hero"><div class="wrap"><div>' +
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / <a href="#course-' + esc(c.id) + '">' + esc(c.title) + '</a> / ' + esc(u.name) + '</nav>' +
       '<p class="eyebrow">Unit ' + n + ' of ' + total + '</p><h1>' + esc(u.name) + '</h1>' + (u.summary ? '<p class="lede">' + esc(u.summary) + '</p>' : "") +
-      '</div><span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span></div></section>' +
+      '</div>' + (u.cover ? coverImg(u, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span>') + '</div></section>' +
       '<section class="section" style="padding-top:2rem"><div class="wrap">' + unitBar(c, u.name, true) +
       '<ul class="material-list">' + lecs.map(function (l) { return materialRow({ course: c, lec: l, files: filesOf(l) }); }).join("") + '</ul>' + nav +
       '</div></section>';

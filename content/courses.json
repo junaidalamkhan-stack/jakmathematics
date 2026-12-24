@@ -863,7 +863,9 @@
               "url": "https://www.youtube.com/playlist?list=PLTI5auTNbhr8"
             }
           ],
-          "icon": "matrix"
+          "icon": "matrix",
+          "cover": "materials/matric-mathematics/units/unit-01-matrices-and-determinants-cover-1200.jpg",
+          "coverAlt": "Unit 1: Matrices and Determinants, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         },
         {
           "name": "Factorisation",
@@ -880,6 +882,8 @@
             }
           ],
           "icon": "factor",
+          "cover": "materials/matric-mathematics/units/unit-02-factorisation-cover-1200.jpg",
+          "coverAlt": "Unit 2: Factorisation, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics",
           "notesFolder": "https://drive.google.com/drive/folders/19VZ-FK1T1kGjjY6UE1WOS_pywuCec5el"
         },
         {
@@ -897,7 +901,9 @@
               "url": "https://www.youtube.com/playlist?list=PLfPoRtvnjxAI"
             }
           ],
-          "icon": "axes"
+          "icon": "axes",
+          "cover": "materials/matric-mathematics/units/unit-03-coordinate-geometry-and-loci-cover-1200.jpg",
+          "coverAlt": "Unit 3: Coordinate Geometry and Loci, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         },
         {
           "name": "Set Theory",
@@ -914,6 +920,8 @@
             }
           ],
           "icon": "topology",
+          "cover": "materials/matric-mathematics/units/unit-04-set-theory-cover-1200.jpg",
+          "coverAlt": "Unit 4: Set Theory, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics",
           "notesFolder": "https://drive.google.com/drive/folders/1iIGaSeSQr-wI_TjFIWhAESHg-k27I3nb"
         },
         {
@@ -931,7 +939,9 @@
               "url": "https://www.youtube.com/playlist?list=PLFH8vsuF6Wiw"
             }
           ],
-          "icon": "axes"
+          "icon": "axes",
+          "cover": "materials/matric-mathematics/units/unit-05-complex-numbers-cover-1200.jpg",
+          "coverAlt": "Unit 5: Complex Numbers, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         },
         {
           "name": "Quadratic Equations",
@@ -948,6 +958,8 @@
             }
           ],
           "icon": "curve",
+          "cover": "materials/matric-mathematics/units/unit-06-quadratic-equations-cover-1200.jpg",
+          "coverAlt": "Unit 6: Quadratic Equations, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics",
           "notesFolder": "https://drive.google.com/drive/folders/1AGtvJ9Ve0eq1ZW4ySZW5GTzIiBTWK5NO"
         },
         {
@@ -965,6 +977,8 @@
             }
           ],
           "icon": "group",
+          "cover": "materials/matric-mathematics/units/unit-07-real-numbers-cover-1200.jpg",
+          "coverAlt": "Unit 7: Real Numbers, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics",
           "notesFolder": "https://drive.google.com/drive/folders/1lRIikZL3pYC2PWN0-xqTYfpYPiDZwErX"
         },
         {
@@ -982,7 +996,9 @@
               "url": "https://www.youtube.com/playlist?list=PLOjxw9PxoB7o"
             }
           ],
-          "icon": "integral"
+          "icon": "integral",
+          "cover": "materials/matric-mathematics/units/unit-08-logarithms-cover-1200.jpg",
+          "coverAlt": "Unit 8: Logarithms, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         },
         {
           "name": "Similar Figures",
@@ -999,6 +1015,8 @@
             }
           ],
           "icon": "school",
+          "cover": "materials/matric-mathematics/units/unit-09-similar-figures-cover-1200.jpg",
+          "coverAlt": "Unit 9: Similar Figures, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics",
           "notesFolder": "https://drive.google.com/drive/folders/1Gwz-BqELQIWG2YnGecEkWnXslXGPdgD8"
         },
         {
@@ -1016,7 +1034,9 @@
               "url": "https://www.youtube.com/playlist?list=PLd-vs52xfdaY"
             }
           ],
-          "icon": "factor"
+          "icon": "factor",
+          "cover": "materials/matric-mathematics/units/unit-10-algebraic-manipulation-cover-1200.jpg",
+          "coverAlt": "Unit 10: Algebraic Manipulation, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         },
         {
           "name": "Circles",
@@ -1033,7 +1053,9 @@
               "url": "https://www.youtube.com/playlist?list=PLMN6_pQc6T8c"
             }
           ],
-          "icon": "curve"
+          "icon": "curve",
+          "cover": "materials/matric-mathematics/units/unit-11-circles-cover-1200.jpg",
+          "coverAlt": "Unit 11: Circles, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         },
         {
           "name": "Basic Statistics",
@@ -1050,7 +1072,9 @@
               "url": "https://www.youtube.com/playlist?list=PLa1IleN9DiPI"
             }
           ],
-          "icon": "graph"
+          "icon": "graph",
+          "cover": "materials/matric-mathematics/units/unit-12-basic-statistics-cover-1200.jpg",
+          "coverAlt": "Unit 12: Basic Statistics, 9th and 10th Mathematics (AKU-EB and other boards), JAK Mathematics"
         }
       ],
       "lectures": [
