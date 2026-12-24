@@ -826,7 +826,7 @@
     },
     {
       "id": "matric-mathematics",
-      "cover": "materials/matric-mathematics/cover-1200.jpg",
+      "cover": "materials/matric-mathematics/cover-v2-1200.jpg",
       "coverAlt": "JAK Mathematics: 9th and 10th Mathematics, AKU-EB and other boards, PDF booklet and YouTube lectures for every unit",
       "title": "9th & 10th Mathematics: AKU-EB and Other Boards",
       "level": "Secondary",
@@ -837,7 +837,7 @@
       "icon": "school",
       "term": "Class 9\u201310",
       "summary": "Booklets and video lectures for Class 9 and 10 Mathematics, from sets, real numbers and logarithms to matrices, quadratic equations, coordinate geometry and similar figures.",
-      "description": "9th & 10th Mathematics for AKU-EB and other boards. Each unit has a booklet (PDF) and a series of video lectures on YouTube, in English and, for every unit except Real Numbers, in Urdu/Hindi.",
+      "description": "9th & 10th Mathematics for AKU-EB and other boards. Each unit has a booklet (PDF) and a series of video lectures on YouTube, in English and in Urdu/Hindi.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
@@ -953,6 +953,10 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/playlist?list=PLHwUGT2FwkD4"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/playlist?list=PLOzYg1d1gigo"
             }
           ],
           "icon": "group",
@@ -2347,9 +2351,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=F2M222pmJVI"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=D065a9o24ho"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 1
         },
         {
@@ -2366,9 +2374,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=wZfis9CBbn0"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=lCvlaDVYFbU"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 2
         },
         {
@@ -2385,9 +2397,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=qvs5NKsNZfg"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=h24VWA_cneE"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 3
         },
         {
@@ -2404,9 +2420,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=XiOvHRqp5CM"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=YQuj-m9h_jg"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 4
         },
         {
@@ -2423,9 +2443,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=3DkqVgG7DdA"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=TP2j1swHZXI"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 5
         },
         {
@@ -2442,9 +2466,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=-EQkCggjg60"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=WFzCzpyVEXE"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 6
         },
         {
@@ -2461,9 +2489,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=JcjXC5G0Jp4"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=_DY10l3EoBA"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 7
         },
         {
@@ -2480,9 +2512,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=gkLlf_YCTHk"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=Q8mwk2_o3Ow"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 8
         },
         {
@@ -2499,9 +2535,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=yEabqk0xyVQ"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=KYqmSqdlepQ"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 9
         },
         {
@@ -2518,9 +2558,13 @@
             {
               "label": "English",
               "url": "https://www.youtube.com/watch?v=IF-UJ8dicGs"
+            },
+            {
+              "label": "Urdu/Hindi",
+              "url": "https://www.youtube.com/watch?v=1SMaa_KRwWQ"
             }
           ],
-          "updated": "2026-12-03",
+          "updated": "2026-12-24",
           "unitNumber": 10
         },
         {
