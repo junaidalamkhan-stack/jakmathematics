@@ -4626,10 +4626,19 @@
       "description": "Worked solutions for Cambridge International AS & A Level Mathematics 9709, Papers 2 and 3 (Pure Mathematics 2 & 3), following the chapters of the Pure Mathematics 2 & 3 Coursebook by Sue Pemberton and Julianne Hughes (Cambridge University Press): solutions to each chapter's exercises, the end-of-chapter reviews and the four cross-topic review exercises. Everything is posted as PDFs.",
       "prerequisites": "",
       "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 2 & 3 Coursebook, Sue Pemberton and Julianne Hughes (Cambridge University Press)",
+      "textbookInfo": {
+        "title": "Cambridge International AS & A Level Mathematics: Pure Mathematics 2 & 3 Coursebook",
+        "authors": "Sue Pemberton and Julianne Hughes \u00b7 Series editor: Julian Gilbey",
+        "publisher": "Cambridge University Press, 2018 (1st edition)",
+        "isbn": "9781108407199",
+        "url": "https://www.cambridge.org/9781108407199",
+        "urlLabel": "See the book on Cambridge's website"
+      },
       "itemLabel": "Chapter",
       "countLabel": "sections",
       "hideFacts": [
-        "Prerequisites"
+        "Prerequisites",
+        "Textbook"
       ],
       "coveredBy": "",
       "cvTitle": "",
