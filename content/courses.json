@@ -3785,10 +3785,19 @@
       "description": "Worked solutions for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), following the chapters of the Pure Mathematics 1 Coursebook by Sue Pemberton (Cambridge University Press): solutions to each chapter's exercises, the cross-topic review exercises and the practice exam-style paper. Everything is posted as PDFs. Topic-wise past-paper questions are in their own course.",
       "prerequisites": "",
       "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 1 Coursebook, Sue Pemberton (Cambridge University Press)",
+      "textbookInfo": {
+        "title": "Cambridge International AS & A Level Mathematics: Pure Mathematics 1 Coursebook",
+        "authors": "Sue Pemberton \u00b7 Series editor: Julian Gilbey",
+        "publisher": "Cambridge University Press, 2018 (1st edition)",
+        "isbn": "9781108407144",
+        "url": "https://www.cambridge.org/9781108407144",
+        "urlLabel": "See the book on Cambridge's website"
+      },
       "itemLabel": "Chapter",
       "countLabel": "sections",
       "hideFacts": [
-        "Prerequisites"
+        "Prerequisites",
+        "Textbook"
       ],
       "coveredBy": "",
       "cvTitle": "",
