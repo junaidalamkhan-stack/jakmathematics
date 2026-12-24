@@ -39,6 +39,7 @@ if (data) {
     if (!c.title) err(`${at}: "title" is required`);
     if (!["active", "archived"].includes(c.status)) err(`${at}: "status" must be "active" or "archived"`);
     if (!["Undergraduate", "Graduate", "Secondary"].includes(c.level)) warn(`${at}: level "${c.level}" is not Undergraduate/Graduate`);
+    if (c.group && !["university", "school"].includes(c.group)) err(`${at}: "group" must be "university" or "school"`);
     if (c.status === "active" && !c.summary) warn(`${at}: active course has no summary for its card`);
     const nums = new Set();
     for (const l of c.lectures || []) {

@@ -19,7 +19,8 @@ This is the teaching website of Dr. Junaid Alam Khan (Associate Professor of Mat
     {
       "id": "linear-algebra",          // URL id: lowercase, digits, hyphens; unique; page is #course-<id>
       "title": "Linear Algebra",
-      "level": "Undergraduate",        // "Undergraduate" | "Graduate"
+      "level": "Undergraduate",        // "Undergraduate" | "Graduate" | "Secondary"
+      "group": "university",           // Courses page tab: "university" | "school" (School & College); if missing, Secondary → school, others → university
       "status": "active",              // "active" = has a course page; "archived" = listed under "Also taught"
       "featured": true,                // show card on the homepage
       "order": 1,                      // sort order (smaller first)
@@ -62,7 +63,9 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 
 **Activate a course from the CV list.** Find it in `courses.json` (all CV courses are already present as `archived`), set `status` to `"active"`, write `summary` and `description`, choose an `icon`, optionally `featured: true`, and add lectures.
 
-**Add a brand-new course.** Append a course object with a new unique `id` and a suitable `order`.
+**Add a brand-new course.** Append a course object with a new unique `id`, a suitable `order` and its `group`.
+
+**Courses page tabs.** The Courses page has two tabs, University (`#courses-university`) and School & College (`#courses-school`). Each course's `group` decides its tab: `linear-algebra` and `graph-theory` are `university`; `matric-mathematics` and `9709-pure-mathematics-1-solutions` are `school`. "Also taught" (archived IBA courses) shows under University. `#courses` opens the tab the visitor last used, or University. To move a course, change its `group`.
 
 **Update the homepage notice.** `site.json → announcement` (`show`, `text`, `link`).
 

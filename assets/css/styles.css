@@ -432,3 +432,15 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .hero-awards .award-line { padding-top: 0; border-top: 0; }
 
 .contact-card { max-width: 44rem; }
+
+/* ---------- Course group tabs (Courses page) ---------- */
+.course-tabs { display: flex; gap: .25rem; border-bottom: 1px solid var(--line); margin-bottom: var(--s-4); }
+.course-tab {
+  display: inline-flex; align-items: baseline; gap: .45rem; padding: .7rem 1rem; margin-bottom: -1px;
+  font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent;
+}
+.course-tab:hover { color: var(--ink); }
+.course-tab[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+.course-tab .count { font-family: var(--f-mono); font-size: var(--t-xs); font-weight: 400; color: var(--muted); }
+.course-tab-intro { margin: 0 0 var(--s-4); font-size: var(--t-sm); }
+@media (max-width: 520px) { .course-tab { flex: 1; justify-content: center; padding: .7rem .5rem; } }

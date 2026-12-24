@@ -39,6 +39,7 @@ collections:
               - { name: id, label: "Web address (short id, e.g. linear-algebra)", widget: string, pattern: ["^[a-z0-9-]+$", "Lowercase letters, digits and hyphens only"] }
               - { name: title, label: Course title, widget: string }
               - { name: level, label: Level, widget: select, options: [Undergraduate, Graduate, Secondary] }
+              - { name: group, label: "Courses tab (university or school)", widget: select, options: [{ label: University, value: university }, { label: "School & College", value: school }], required: false }
               - { name: status, label: "Status (active = has a course page)", widget: select, options: [active, archived], default: archived }
               - { name: featured, label: Show on homepage, widget: boolean, default: false }
               - { name: order, label: "Order (smaller comes first)", widget: number, value_type: int, default: 50 }
