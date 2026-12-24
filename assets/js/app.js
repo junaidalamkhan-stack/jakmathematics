@@ -254,7 +254,7 @@
     var files = compact ? item.files.slice(0, 1) : item.files;
     return files.map(function (f, i) {
       var cls = "btn " + (i === 0 ? "btn-primary" : "btn-ghost") + " btn-sm";
-      var label = compact ? "View" : "View " + f.label.toLowerCase();
+      var label = compact ? "View" : "View " + f.label.charAt(0).toLowerCase() + f.label.slice(1);
       var view = (/\.pdf($|\?)/i.test(f.url) || driveId(f.url))
         ? '<button type="button" class="' + cls + '" data-view="' + esc(f.url) + '" data-title="' + esc(item.lec.title + " — " + f.label) + '" data-sub="' + esc(sub) + '">' + I.eye + esc(label) + '</button>'
         : '<a class="' + cls + '" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + I.eye + esc(f.label) + '</a>';
@@ -274,7 +274,7 @@
   function materialRow(item, opts) {
     opts = opts || {};
     var l = item.lec, has = item.files.length || !!l_video(item);
-    var types = item.files.map(function (f) { return '<span class="chip">' + esc(TYPE_LABEL[f.type] || f.label) + '</span>'; }).join("");
+    var types = uniq(item.files.map(function (f) { return TYPE_LABEL[f.type] || f.label; })).map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join("");
     var sub = [];
     if (opts.showCourse) sub.push('<a href="#course-' + esc(item.course.id) + '">' + esc(item.course.title) + '</a>');
     if (has) sub.push(types);

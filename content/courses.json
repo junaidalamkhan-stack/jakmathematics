@@ -3750,9 +3750,60 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 1A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1f-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1G",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1g-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1H",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1h-solutions.pdf"
+            },
+            {
+              "label": "Exercise 1I",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-exercise-1i-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/P1-01-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 2,
