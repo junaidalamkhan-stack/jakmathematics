@@ -458,4 +458,7 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .course-tab[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
 .course-tab .count { font-family: var(--f-mono); font-size: var(--t-xs); font-weight: 400; color: var(--muted); }
 .course-tab-intro { margin: 0 0 var(--s-4); font-size: var(--t-sm); }
-@media (max-width: 520px) { .course-tab { flex: 1; justify-content: center; padding: .7rem .5rem; } }
+@media (max-width: 520px) {
+  .course-tabs { overflow-x: auto; scrollbar-width: none; }
+  .course-tab { flex: 1 1 auto; justify-content: center; padding: .7rem .35rem; gap: .3rem; white-space: nowrap; font-size: .95rem; }
+}
