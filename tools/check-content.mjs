@@ -74,6 +74,14 @@ if (data) {
   const bookIds = new Set(((site && site.books) || []).map((b) => b.id));
   for (const c of data.courses || []) if (c.book && !bookIds.has(c.book)) err(`courses.json ${c.title}: book "${c.book}" is not an id in site.json → books`);
   for (const c of data.courses || []) if (c.coveredBy && !ids.has(c.coveredBy)) err(`courses.json ${c.title}: coveredBy "${c.coveredBy}" is not a course id`);
+  const byId = new Map((data.courses || []).map((c) => [c.id, c]));
+  for (const c of data.courses || []) {
+    for (const k of c.children || []) {
+      if (!byId.has(k)) err(`courses.json ${c.title}: child "${k}" is not a course id`);
+      else if (byId.get(k).parent !== c.id) err(`courses.json ${c.title}: child "${k}" must have "parent": "${c.id}"`);
+    }
+    if (c.parent && !(byId.get(c.parent)?.children || []).includes(c.id)) err(`courses.json ${c.title}: parent "${c.parent}" does not list it in "children"`);
+  }
 }
 
 for (const w of warnings) console.log("warning: " + w);

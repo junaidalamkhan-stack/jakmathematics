@@ -3795,7 +3795,33 @@
       ]
     },
     {
+      "id": "9709-pure-mathematics-1",
+      "cover": "materials/9709-pure-mathematics-1/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 1, Syllabus 9709 Paper 1, solutions and past papers",
+      "title": "9709 Pure Mathematics 1",
+      "level": "Secondary",
+      "group": "school",
+      "status": "active",
+      "featured": true,
+      "order": 4,
+      "icon": "integral",
+      "term": "AS & A Level · Paper 1",
+      "summary": "Cambridge 9709 Paper 1 in one place: worked solutions to the coursebook exercises and topic-wise past papers from 2018 to 2026.",
+      "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), in two folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 1 Coursebook, and Paper 1 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions.",
+      "prerequisites": "",
+      "textbook": "",
+      "coveredBy": "",
+      "cvTitle": "",
+      "children": [
+        "9709-pure-mathematics-1-solutions",
+        "9709-pure-mathematics-1-past-papers"
+      ],
+      "lectures": []
+    },
+    {
       "id": "9709-pure-mathematics-1-solutions",
+      "parent": "9709-pure-mathematics-1",
+      "folderLabel": "Coursebook Solutions",
       "cover": "materials/9709-pure-mathematics-1-solutions/cover-1200.jpg",
       "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 1, coursebook by Sue Pemberton, worked exercise solutions",
       "title": "9709 Pure Mathematics 1: Solutions",
@@ -4365,6 +4391,7 @@
     },
     {
       "id": "9709-pure-mathematics-1-past-papers",
+      "parent": "9709-pure-mathematics-1",
       "cover": "materials/9709-pure-mathematics-1-past-papers/cover-navy-1200.jpg",
       "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 1, topic-wise past papers with answer keys and mark-scheme solutions",
       "title": "9709 Pure Mathematics 1: Topic-wise Past Papers",
@@ -4672,7 +4699,33 @@
       ]
     },
     {
+      "id": "9709-pure-mathematics-2-3",
+      "cover": "materials/9709-pure-mathematics-2-3/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 2 & 3, Syllabus 9709 Papers 2 and 3, solutions and past papers",
+      "title": "9709 Pure Mathematics 2 & 3",
+      "level": "Secondary",
+      "group": "school",
+      "status": "active",
+      "featured": true,
+      "order": 6,
+      "icon": "integral",
+      "term": "AS & A Level · Papers 2 & 3",
+      "summary": "Cambridge 9709 Papers 2 and 3 in one place: worked solutions to the coursebook exercises and topic-wise past papers from 2018 to 2026.",
+      "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 2 and Paper 3 (Pure Mathematics 2 & 3), in two folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 2 & 3 Coursebook, and Paper 2 and Paper 3 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions.",
+      "prerequisites": "",
+      "textbook": "",
+      "coveredBy": "",
+      "cvTitle": "",
+      "children": [
+        "9709-pure-mathematics-2-3-solutions",
+        "9709-pure-mathematics-2-3-past-papers"
+      ],
+      "lectures": []
+    },
+    {
       "id": "9709-pure-mathematics-2-3-solutions",
+      "parent": "9709-pure-mathematics-2-3",
+      "folderLabel": "Coursebook Solutions",
       "cover": "materials/9709-pure-mathematics-2-3-solutions/cover-1200.jpg",
       "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 2 & 3, coursebook by Sue Pemberton and Julianne Hughes, worked exercise solutions",
       "title": "9709 Pure Mathematics 2 & 3: Solutions",
@@ -5308,6 +5361,7 @@
     },
     {
       "id": "9709-pure-mathematics-2-3-past-papers",
+      "parent": "9709-pure-mathematics-2-3",
       "cover": "materials/9709-pure-mathematics-2-3-past-papers/cover-copper-1200.jpg",
       "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 2 & 3, topic-wise past papers with answer keys and mark-scheme solutions",
       "title": "9709 Pure Mathematics 2 & 3: Topic-wise Past Papers",

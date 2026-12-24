@@ -97,6 +97,12 @@
   }
   function active() { return COURSES.filter(function (c) { return c.status === "active"; }); }
   function findCourse(id) { for (var i = 0; i < COURSES.length; i++) if (COURSES[i].id === id) return COURSES[i]; return null; }
+  // Folders: a course with "children" is a folder page that holds other courses (its subfolders).
+  // A child sets "parent"; it keeps its own page and URL but is listed inside the folder, not on the Courses tab.
+  function parentOf(c) { var p = c && c.parent ? findCourse(c.parent) : null; return p && p.status === "active" ? p : null; }
+  function childrenOf(c) { return (c.children || []).map(findCourse).filter(function (x) { return x && x.status === "active"; }); }
+  function topLevel(c) { return !parentOf(c); }
+  function shortTitle(c) { var p = parentOf(c); return c.folderLabel || (p && c.title.indexOf(p.title + ":") === 0 ? c.title.slice(p.title.length + 1).trim() : c.title); }
   function filesOf(lec) {
     var f = [];
     if (lec.lecture) f.push({ type: "lecture", label: "Lecture", url: lec.lecture });
@@ -236,13 +242,13 @@
 
   /* ---------------- Shared fragments ---------------- */
   function courseCard(c) {
-    var st = courseStats(c);
-    var count = st.available ? st.available + " of " + st.total + " posted" : "Coming soon";
+    var st = courseStats(c), kids = childrenOf(c);
+    var count = kids.length ? kids.length + " folders" : st.available ? st.available + " of " + st.total + " posted" : "Coming soon";
     return '<a class="course-card" href="#course-' + esc(c.id) + '">' +
       (c.cover ? coverImg(c, "card-cover", "(min-width: 700px) 22rem, 92vw", true) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') +
       '<div><span class="eyebrow">' + esc(c.level) + (c.term ? " · " + esc(c.term) : "") + '</span><h3>' + esc(c.title) + '</h3></div>' +
       '<p>' + esc(c.summary) + '</p>' +
-      '<div class="course-meta"><span class="count">' + count + '</span><span class="go">View course →</span></div></a>';
+      '<div class="course-meta"><span class="count">' + count + '</span><span class="go">' + (kids.length ? "Open folder" : "View course") + ' →</span></div></a>';
   }
   // Course cover image: course.cover is the path of a 1200px JPEG; WebP copies at 640 and 1200 px sit beside it (cover-640.webp, cover-1200.webp).
   function coverImg(c, cls, sizes, lazy) {
@@ -309,7 +315,7 @@
 
   /* ---------------- Pages ---------------- */
   function pageHome() {
-    var feat = active().filter(function (c) { return c.featured; });
+    var feat = uniq(active().filter(function (c) { return c.featured; }).map(function (c) { return parentOf(c) || c; }));
     var guide = ITEMS.find(function (item) { return item.course.featured && item.lec.page; });
     var latest = ITEMS.filter(function (i) { return i.files.length && i.course.featured; }).sort(function (a, b) { return a.updated < b.updated ? 1 : a.updated > b.updated ? -1 : b.lec.number - a.lec.number; }).slice(0, 6);
     var teachAwards = (S.awards || []).filter(function (a) { return a.teaching; });
@@ -363,12 +369,12 @@
   function pageCourses(tab) {
     var g = groupOf(tab) || groupOf(store("coursesTab")) || GROUPS[0];
     store("coursesTab", g.id);
-    var act = active().filter(function (c) { return courseGroup(c) === g.id; });
+    var act = active().filter(function (c) { return courseGroup(c) === g.id && topLevel(c); });
     var arch = COURSES.filter(function (c) { return c.status !== "active" && courseGroup(c) === g.id; });
     return '<section class="page-head"><div class="wrap"><p class="eyebrow">Courses</p><h1>Course materials</h1><p>Choose a course to see its lectures, grouped by topic. Each lecture opens in the viewer and can be downloaded as a PDF.</p></div></section>' +
       '<section class="section"><div class="wrap">' +
       '<nav class="course-tabs" aria-label="Course groups">' + GROUPS.map(function (x) {
-        var n = active().filter(function (c) { return courseGroup(c) === x.id; }).length;
+        var n = active().filter(function (c) { return courseGroup(c) === x.id && topLevel(c); }).length;
         return '<a class="course-tab" href="#courses-' + x.id + '"' + (x === g ? ' aria-current="page"' : '') + '>' + esc(x.label) + ' <span class="count">' + n + '</span></a>';
       }).join("") + '</nav>' +
       '<p class="muted course-tab-intro">' + esc(g.intro) + '</p>' +
@@ -397,13 +403,14 @@
   function pageCourse(id) {
     var c = findCourse(id);
     if (!c) return pageNotFound();
+    if ((c.children || []).length) return pageFolder(c);
     var st = courseStats(c);
     var topics = uniq((c.lectures || []).map(function (l) { return l.topic || "Lectures"; }));
     var types = uniq([].concat.apply([], (c.lectures || []).map(function (l) { return filesOf(l).map(function (f) { return f.type; }); })));
     var facts = [["Level", c.level], ["Offering", c.term], ["Prerequisites", c.prerequisites], ["Textbook", c.textbook], ["Materials", st.available + " of " + st.total + " " + countWord(c, true) + " posted"]]
       .filter(function (f) { return f[1] && (c.hideFacts || []).indexOf(f[0]) < 0; }).map(function (f) { return '<div><span>' + f[0] + '</span><span>' + esc(f[1]) + '</span></div>'; }).join("");
     return '<section class="course-hero"><div class="wrap"><div>' +
-      '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / ' + esc(c.title) + '</nav>' +
+      crumbs(c) +
       '<h1>' + esc(c.title) + '</h1>' + (c.description ? '<p class="lede">' + esc(c.description) + '</p>' : "") +
       (c.status !== "active" ? '<p style="margin-top:1rem"><span class="chip">Not offered this term</span></p>' : "") +
       '<div class="facts">' + facts + '</div>' + textbookBox(c) + courseBook(c) + relatedLinks(c) +
@@ -416,6 +423,25 @@
       (topics.length > 1 ? '<label class="sr-only" for="topicSel">Topic</label><select class="select" id="topicSel"><option value="">All topics</option>' + topics.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join("") + '</select>' : "") +
       '<label style="display:flex;gap:.4rem;align-items:center;font-size:.875rem;color:var(--muted)"><input type="checkbox" id="availOnly"> Posted only</label>' +
       '</div><div id="lecList"></div></div></section>') + tutorialSection(c);
+  }
+  // Breadcrumb: Courses tab / folder (if any) / this course.
+  function crumbs(c) {
+    var p = parentOf(c);
+    return '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / ' +
+      (p ? '<a href="#course-' + esc(p.id) + '">' + esc(p.title) + '</a> / ' + esc(shortTitle(c)) : esc(c.title)) + '</nav>';
+  }
+  // Folder page: banner, intro and a card for each subfolder (course.children).
+  function pageFolder(c) {
+    var kids = childrenOf(c);
+    return '<section class="course-hero"><div class="wrap"><div>' + crumbs(c) +
+      '<h1>' + esc(c.title) + '</h1>' + (c.description ? '<p class="lede">' + esc(c.description) + '</p>' : "") +
+      '<div class="facts">' + [["Level", c.level], ["Offering", c.term], ["Textbook", c.textbook], ["Contents", kids.length + " folders"]]
+        .filter(function (f) { return f[1] && (c.hideFacts || []).indexOf(f[0]) < 0; }).map(function (f) { return '<div><span>' + f[0] + '</span><span>' + esc(f[1]) + '</span></div>'; }).join("") + '</div>' +
+      relatedLinks(c) +
+      '</div>' + (c.cover ? coverImg(c, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') + '</div></section>' +
+      '<section class="section" style="padding-top:2rem"><div class="wrap"><h2 style="margin-bottom:1rem">In this folder</h2>' +
+      (kids.length ? '<div class="course-grid course-grid-fit">' + kids.map(courseCard).join("") + '</div>' : '<div class="empty">Nothing here yet.</div>') +
+      '</div></section>';
   }
   // Textbook box: course.textbookInfo = {title, authors, publisher, isbn, url, urlLabel}; text only, no cover image.
   function textbookBox(c) {
