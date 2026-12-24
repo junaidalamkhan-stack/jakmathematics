@@ -3,7 +3,7 @@
 Cambridge International AS & A Level Mathematics 9709, Paper 1 past-paper questions,
 grouped by the chapters of the Pure Mathematics 1 Coursebook, with worked solutions
 marked as in the official mark scheme. One folder per chapter.
-Shown on the website as its own course, with the banner `cover-1200.jpg` (and WebP copies), at
+Shown on the website as its own course, with the banner `cover-navy-1200.jpg` (and WebP copies), at
 https://jakmathematics.com/#course-9709-pure-mathematics-1-past-papers
 
 ## Posting a chapter's past papers
