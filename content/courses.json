@@ -34,7 +34,7 @@
         },
         {
           "number": 2,
-          "title": "Gauss–Jordan and Special Classes of Systems",
+          "title": "Gauss\u2013Jordan and Special Classes of Systems",
           "topic": "Unit 1: Linear Systems and Matrix Algebra",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1S9tvYOJin4gG_zyGTJREoMTDvAI1UsRA/view",
@@ -70,7 +70,7 @@
         },
         {
           "number": 5,
-          "title": "Invertibility: Elementary Matrices to Gauss–Jordan Inversion",
+          "title": "Invertibility: Elementary Matrices to Gauss\u2013Jordan Inversion",
           "topic": "Unit 1: Linear Systems and Matrix Algebra",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1FlHaSgSkRwdDGPLvtZ9yAJWeYPN1zocU/view",
@@ -106,7 +106,7 @@
         },
         {
           "number": 8,
-          "title": "Vector Spaces — Axioms and Examples",
+          "title": "Vector Spaces \u2014 Axioms and Examples",
           "topic": "Unit 3: Vector Spaces",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1t-wZd1SI5g37Kt6cA8P07lzE_vs5Qgxe/view",
@@ -214,7 +214,7 @@
         },
         {
           "number": 17,
-          "title": "Linear Transformations — Definition and Properties",
+          "title": "Linear Transformations \u2014 Definition and Properties",
           "topic": "Unit 4: Linear Transformations",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1CCE0wj4JvqUHoMHWWiI5WLihc-IDV5X0/view",
@@ -346,7 +346,7 @@
         },
         {
           "number": 28,
-          "title": "The Gram–Schmidt Process",
+          "title": "The Gram\u2013Schmidt Process",
           "topic": "Unit 6: Orthogonality",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1LHu2WXwNj0IdE1HZs800x5mIvODRLS-Z/view",
@@ -365,8 +365,8 @@
           {
             "number": 6,
             "title": "Span and Spanning Sets",
-            "covers": "Lectures 9–10",
-            "summary": "Redundant generators, the pivot test with a parameter, spanning sets in P₂ and M₂ₓ₂, and a spanning set for a null space.",
+            "covers": "Lectures 9\u201310",
+            "summary": "Redundant generators, the pivot test with a parameter, spanning sets in P\u2082 and M\u2082\u2093\u2082, and a spanning set for a null space.",
             "homework": "https://drive.google.com/file/d/1568wOEaUgw47M2IcEV9Ewn_RZ1aRBRpX/view",
             "homeworkLabel": "Weekly Homework 6",
             "video": "https://www.youtube.com/watch?v=hmIiGg650GY",
@@ -377,7 +377,7 @@
             "number": 7,
             "title": "Linear Independence and Bases",
             "covers": "Lectures 11 and 13",
-            "summary": "Dependence relations and non-unique weights, a basis of P₂, shrinking a spanning set and extending an independent set to a basis.",
+            "summary": "Dependence relations and non-unique weights, a basis of P\u2082, shrinking a spanning set and extending an independent set to a basis.",
             "homework": "https://drive.google.com/file/d/1YAuqpi-eTAfSJLG5G8JZq36RcROJrW-m/view",
             "homeworkLabel": "Weekly Homework 7",
             "video": "https://www.youtube.com/watch?v=Nz3dvPjh3CQ",
@@ -387,7 +387,7 @@
           {
             "number": 8,
             "title": "Dimension and Coordinates",
-            "covers": "Lectures 14–15",
+            "covers": "Lectures 14\u201315",
             "summary": "The dimension of a subspace, the Steinitz exchange lemma, coordinate vectors and change-of-coordinates matrices, and change of basis between two bases.",
             "homework": "https://drive.google.com/file/d/1PByefNxrrD5_PkEQUdGl-9awQ5YLL6TD/view",
             "homeworkLabel": "Weekly Homework 8",
@@ -398,8 +398,8 @@
           {
             "number": 9,
             "title": "Rank and Linear Transformations",
-            "covers": "Lectures 16–17",
-            "summary": "Row and column spaces, rank, the Rank–Nullity Theorem, proving and disproving linearity, and the matrix of a linear map.",
+            "covers": "Lectures 16\u201317",
+            "summary": "Row and column spaces, rank, the Rank\u2013Nullity Theorem, proving and disproving linearity, and the matrix of a linear map.",
             "homework": "https://drive.google.com/file/d/1I9tMu44X6pcAoJFoRmCycQvMmlPiwzuu/view",
             "homeworkLabel": "Weekly Homework 9",
             "video": "https://www.youtube.com/watch?v=38H6Xp5DG6g",
@@ -410,7 +410,7 @@
             "number": 10,
             "title": "Image, Kernel and Representing Matrices",
             "covers": "Lecture 19",
-            "summary": "Kernel and image of a linear map, Rank–Nullity in M₂ₓ₂, and the matrix of a linear map on polynomials.",
+            "summary": "Kernel and image of a linear map, Rank\u2013Nullity in M\u2082\u2093\u2082, and the matrix of a linear map on polynomials.",
             "homework": "https://drive.google.com/file/d/1BTxQxIJ5bH7M3n12hnuTP-l17icLaF0G/view",
             "homeworkLabel": "Weekly Homework 10",
             "video": "https://www.youtube.com/watch?v=IstXg15nhu4",
@@ -420,7 +420,7 @@
           {
             "number": 11,
             "title": "Eigenvalues, Eigenvectors and Eigenspaces",
-            "covers": "Lectures 21–22",
+            "covers": "Lectures 21\u201322",
             "summary": "Testing eigenvectors and eigenvalues, the characteristic polynomial, eigenspaces as lines and planes, and similarity.",
             "homework": "https://drive.google.com/file/d/1NVAP5170zYhLKXvDUiIVbqWfnNQTReQu/view",
             "homeworkLabel": "Weekly Homework 11",
@@ -433,8 +433,8 @@
             "tag": "Final",
             "numLabel": "Exam",
             "title": "Final Exam Review: Model Final Paper",
-            "covers": "Final exam · Q1–6",
-            "summary": "A complete worked solution of the model final paper in three parts. Part 1: bases, coordinates and rank (Q1–2). Part 2: linear maps and diagonalisation (Q3–4). Part 3: orthogonality and True or False (Q5–6).",
+            "covers": "Final exam \u00b7 Q1\u20136",
+            "summary": "A complete worked solution of the model final paper in three parts. Part 1: bases, coordinates and rank (Q1\u20132). Part 2: linear maps and diagonalisation (Q3\u20134). Part 3: orthogonality and True or False (Q5\u20136).",
             "homework": "https://drive.google.com/file/d/1sCKHK_VvTDfkk23ncM5pekCwCMAUqbU0/view",
             "homeworkLabel": "Model Final Paper with Answer Key",
             "viewLabel": "View paper",
@@ -472,9 +472,9 @@
       "featured": true,
       "order": 2,
       "icon": "graph",
-      "term": "Fall 2026 · MTS-457",
+      "term": "Fall 2026 \u00b7 MTS-457",
       "summary": "Graphs and multigraphs, isomorphism, trees and spanning trees, shortest paths, Eulerian and Hamiltonian graphs, and the travelling salesman problem.",
-      "description": "The course begins with the Königsberg bridge problem and the basic language of graphs and multigraphs, then studies degree, paths and distance, isomorphism, subgraphs and complements, graphic sequences, bipartite graphs, trees and spanning trees, minimum spanning trees and shortest paths, Eulerian multigraphs and the Chinese postman problem, and Hamiltonian graphs and the travelling salesman problem.",
+      "description": "The course begins with the K\u00f6nigsberg bridge problem and the basic language of graphs and multigraphs, then studies degree, paths and distance, isomorphism, subgraphs and complements, graphic sequences, bipartite graphs, trees and spanning trees, minimum spanning trees and shortest paths, Eulerian multigraphs and the Chinese postman problem, and Hamiltonian graphs and the travelling salesman problem.",
       "prerequisites": "Discrete Mathematics",
       "textbook": "Koh, Dong, Ng & Tay, Graph Theory: Undergraduate Mathematics",
       "book": "graph-theory",
@@ -488,7 +488,7 @@
           "number": 1,
           "title": "Origins of Graph Theory",
           "topic": "Unit I",
-          "summary": "The Königsberg bridge problem.",
+          "summary": "The K\u00f6nigsberg bridge problem.",
           "lecture": "https://drive.google.com/file/d/1OOap9gonDl6zz7BIdJ665okECguGOgdT/view",
           "slides": "",
           "notes": "",
@@ -596,7 +596,7 @@
           "number": 10,
           "title": "Graphic Sequences",
           "topic": "Unit II",
-          "summary": "Havel–Hakimi, Erdős–Gallai, and graph realisations.",
+          "summary": "Havel\u2013Hakimi, Erd\u0151s\u2013Gallai, and graph realisations.",
           "lecture": "https://drive.google.com/file/d/1VDDm0NJL0k_PhVO0xv7hm6pkr3Y53HtE/view",
           "slides": "",
           "notes": "",
@@ -608,7 +608,7 @@
           "number": 11,
           "title": "Bipartite Graphs",
           "topic": "Unit III",
-          "summary": "Two-colouring, odd cycles and König's theorem.",
+          "summary": "Two-colouring, odd cycles and K\u00f6nig's theorem.",
           "lecture": "https://drive.google.com/file/d/1zSW7SoOJT4mS53w5ReTSTufejvU0yXG3/view",
           "slides": "",
           "notes": "",
@@ -620,7 +620,7 @@
           "number": 12,
           "title": "Trees and Their Characterisations",
           "topic": "Unit III",
-          "summary": "Leaves, unique paths, e(T) = v(T) − 1, and leaf-deletion induction.",
+          "summary": "Leaves, unique paths, e(T) = v(T) \u2212 1, and leaf-deletion induction.",
           "lecture": "https://drive.google.com/file/d/1XiIANAG6aDZrGRVRhlNrTbp7f9WGCHU5/view",
           "slides": "",
           "notes": "",
@@ -644,7 +644,7 @@
           "number": 14,
           "title": "Counting Spanning Trees",
           "topic": "Unit III",
-          "summary": "Deletion–contraction, recursive counting, and reduction rules.",
+          "summary": "Deletion\u2013contraction, recursive counting, and reduction rules.",
           "lecture": "https://drive.google.com/file/d/153ziqi9BmEGke_k2YH5pozjoqWuAdy14/view",
           "slides": "",
           "notes": "",
@@ -654,9 +654,9 @@
         },
         {
           "number": 15,
-          "title": "Matrix–Tree Theorem and Cayley's Formula",
+          "title": "Matrix\u2013Tree Theorem and Cayley's Formula",
           "topic": "Unit III",
-          "summary": "The Laplacian L = D − A, Kirchhoff's cofactor theorem, and Prüfer sequences.",
+          "summary": "The Laplacian L = D \u2212 A, Kirchhoff's cofactor theorem, and Pr\u00fcfer sequences.",
           "lecture": "https://drive.google.com/file/d/1soCIHBUHxwGqxvVEHZ32nNmGWtmzd60c/view",
           "slides": "",
           "notes": "",
@@ -678,9 +678,9 @@
         },
         {
           "number": 17,
-          "title": "Weighted Graphs II — Shortest Paths",
+          "title": "Weighted Graphs II \u2014 Shortest Paths",
           "topic": "Unit III",
-          "summary": "Dijkstra’s algorithm, its correctness, and the effect of negative weights.",
+          "summary": "Dijkstra\u2019s algorithm, its correctness, and the effect of negative weights.",
           "lecture": "https://drive.google.com/file/d/1tcRKYBc5jrBKj_sJjY-pwTLTRw_XFQsx/view",
           "slides": "",
           "notes": "",
@@ -704,7 +704,7 @@
           "number": 19,
           "title": "Characterising Eulerian Multigraphs",
           "topic": "Unit IV",
-          "summary": "Even degrees, cycle decompositions, circuit splicing, Toida–McKee.",
+          "summary": "Even degrees, cycle decompositions, circuit splicing, Toida\u2013McKee.",
           "lecture": "https://drive.google.com/file/d/1DyKaBXdyhD875w_pNsKhrkxA1SHc3HxV/view",
           "slides": "",
           "notes": "",
@@ -728,7 +728,7 @@
           "number": 21,
           "title": "Finding Euler Circuits and Trails",
           "topic": "Unit IV",
-          "summary": "Fleury’s bridge-avoiding walk; Hierholzer’s circuit splicing and stack method.",
+          "summary": "Fleury\u2019s bridge-avoiding walk; Hierholzer\u2019s circuit splicing and stack method.",
           "lecture": "https://drive.google.com/file/d/1qyluQd1z4xREMaoDICALQWnzwcMVi_2O/view",
           "slides": "",
           "notes": "",
@@ -788,7 +788,7 @@
           "number": 26,
           "title": "Sufficient Conditions for Hamiltonicity",
           "topic": "Unit V",
-          "summary": "Dirac, Ore, crossing-edge lemma, Bondy–Chvátal closure.",
+          "summary": "Dirac, Ore, crossing-edge lemma, Bondy\u2013Chv\u00e1tal closure.",
           "lecture": "https://drive.google.com/file/d/1SJBVJe-D4nHtAw7W2He14iEchg8voDiT/view",
           "slides": "",
           "notes": "",
@@ -833,7 +833,7 @@
       "featured": true,
       "order": 3,
       "icon": "school",
-      "term": "Class 9–10",
+      "term": "Class 9\u201310",
       "summary": "Booklets and video lectures for Class 9 and 10 Mathematics, from sets, real numbers and logarithms to matrices, quadratic equations, coordinate geometry and similar figures.",
       "description": "9th & 10th Mathematics for AKU-EB and other boards. Each unit has a booklet (PDF) and a series of video lectures on YouTube, in English and, for every unit except Real Numbers, in Urdu/Hindi.",
       "prerequisites": "",
@@ -843,7 +843,7 @@
       "units": [
         {
           "name": "Matrices and Determinants",
-          "summary": "Order and types of matrices, addition and multiplication, determinants, inverses, and solving equations by matrix inversion and Cramer’s rule.",
+          "summary": "Order and types of matrices, addition and multiplication, determinants, inverses, and solving equations by matrix inversion and Cramer\u2019s rule.",
           "booklet": "https://drive.google.com/file/d/1my6uDYXbW5tOmLzjjtCmwu1yY9MwmdS8/view",
           "notesFolder": "https://drive.google.com/drive/folders/1FcyDkcsdzpS2FfetuIntDBeA0_zOBU4H",
           "playlists": [
@@ -860,7 +860,7 @@
         },
         {
           "name": "Factorisation",
-          "summary": "Algebraic identities, the factorisation types (a)–(i), the remainder and factor theorems, synthetic division and factorising cubics.",
+          "summary": "Algebraic identities, the factorisation types (a)\u2013(i), the remainder and factor theorems, synthetic division and factorising cubics.",
           "booklet": "https://drive.google.com/file/d/1To-g0Tpym9l-yoERhKwiww0SYfwOF89u/view",
           "playlists": [
             {
@@ -1206,7 +1206,7 @@
         },
         {
           "number": 8,
-          "title": "Inverse of a 2×2 Matrix",
+          "title": "Inverse of a 2\u00d72 Matrix",
           "topic": "Matrices and Determinants",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1oWOkPCucOIOT88JJFQwFu94kFxxi-QDx/view",
@@ -1252,7 +1252,7 @@
         },
         {
           "number": 10,
-          "title": "Cramer’s Rule & Word Problems",
+          "title": "Cramer\u2019s Rule & Word Problems",
           "topic": "Matrices and Determinants",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1ULuhCtsTfXXWmvE65HbrQRhFXhAC6xPS/view",
@@ -1298,7 +1298,7 @@
         },
         {
           "number": 12,
-          "title": "(a+b+c)², Cubes & the SOAP Rule",
+          "title": "(a+b+c)\u00b2, Cubes & the SOAP Rule",
           "topic": "Factorisation",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1ISE9bo7oU24J-yXuLrBUTlrKWNXwjU9A/view",
@@ -1666,7 +1666,7 @@
         },
         {
           "number": 28,
-          "title": "Slope–Intercept & Point–Slope Forms",
+          "title": "Slope\u2013Intercept & Point\u2013Slope Forms",
           "topic": "Coordinate Geometry and Loci",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1cuo4VPXZ4TYln74HlOWGkEmbZbHCBFLO/view",
@@ -1896,7 +1896,7 @@
         },
         {
           "number": 38,
-          "title": "Counting with Sets and Inclusion–Exclusion",
+          "title": "Counting with Sets and Inclusion\u2013Exclusion",
           "topic": "Set Theory",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1eL2fvnRm-XJ6cpdoiJpRNLR807Qqx08w/view",
@@ -2390,7 +2390,7 @@
         },
         {
           "number": 60,
-          "title": "Why √2 Is Irrational and the Density of Numbers",
+          "title": "Why \u221a2 Is Irrational and the Density of Numbers",
           "topic": "Real Numbers",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1hkTLnxFTzS8oBt_QN_AU3G_zVxZebkfI/view",
@@ -3397,7 +3397,7 @@
         },
         {
           "number": 105,
-          "title": "Cyclic Quadrilaterals and the Tangent–Chord Angle",
+          "title": "Cyclic Quadrilaterals and the Tangent\u2013Chord Angle",
           "topic": "Circles",
           "summary": "",
           "lecture": "https://drive.google.com/file/d/1_27S97OPqH7fH9Rt5vOi6nEOFOprKBep/view",
@@ -3730,9 +3730,9 @@
       "featured": false,
       "order": 4,
       "icon": "integral",
-      "term": "AS & A Level · Paper 1",
-      "summary": "Chapter-by-chapter worked solutions to the Cambridge Pure Mathematics 1 coursebook (syllabus 9709), plus topic-wise past-paper questions with mark-scheme solutions.",
-      "description": "Worked solutions for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), following the chapters of the Pure Mathematics 1 Coursebook by Sue Pemberton (Cambridge University Press): solutions to each chapter's exercises, the cross-topic review exercises and the practice exam-style paper, and topic-wise Cambridge past-paper questions for each chapter with worked solutions marked as in the mark scheme. Everything is posted as PDFs.",
+      "term": "AS & A Level \u00b7 Paper 1",
+      "summary": "Chapter-by-chapter worked solutions to the Cambridge Pure Mathematics 1 coursebook (syllabus 9709), with the cross-topic reviews and a practice paper.",
+      "description": "Worked solutions for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), following the chapters of the Pure Mathematics 1 Coursebook by Sue Pemberton (Cambridge University Press): solutions to each chapter's exercises, the cross-topic review exercises and the practice exam-style paper. Everything is posted as PDFs. Topic-wise past-paper questions are in their own course.",
       "prerequisites": "",
       "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 1 Coursebook, Sue Pemberton (Cambridge University Press)",
       "itemLabel": "Chapter",
@@ -4254,9 +4254,41 @@
           "extras": [],
           "video": "",
           "updated": ""
-        },
+        }
+      ],
+      "related": [
+        "9709-pure-mathematics-1-past-papers"
+      ]
+    },
+    {
+      "id": "9709-pure-mathematics-1-past-papers",
+      "cover": "materials/9709-pure-mathematics-1-past-papers/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 1, topic-wise past papers with answer keys and mark-scheme solutions",
+      "title": "9709 Pure Mathematics 1: Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "school",
+      "status": "active",
+      "featured": false,
+      "order": 5,
+      "icon": "integral",
+      "term": "AS & A Level \u00b7 Paper 1",
+      "summary": "Cambridge 9709 Paper 1 past-paper questions from 2018 to 2026, sorted by coursebook chapter, each with an answer key and mark-scheme solutions.",
+      "description": "Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1) past-paper questions from 2018 to 2026, grouped by the chapters of the Pure Mathematics 1 Coursebook. Each chapter has the questions, a short answer key and full worked solutions marked as in the mark scheme. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 1 Coursebook, Sue Pemberton (Cambridge University Press)",
+      "itemLabel": "Chapter",
+      "countLabel": "sections",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "9709-pure-mathematics-1-solutions"
+      ],
+      "lectures": [
         {
-          "number": 14,
+          "number": 1,
           "title": "Quadratics",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4285,7 +4317,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 15,
+          "number": 2,
           "title": "Functions",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4314,7 +4346,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 16,
+          "number": 3,
           "title": "Coordinate geometry",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4343,7 +4375,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 17,
+          "number": 4,
           "title": "Circular measure",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4372,7 +4404,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 18,
+          "number": 5,
           "title": "Trigonometry",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4401,7 +4433,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 19,
+          "number": 6,
           "title": "Series",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4430,7 +4462,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 20,
+          "number": 7,
           "title": "Differentiation",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4459,7 +4491,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 21,
+          "number": 8,
           "title": "Further differentiation",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4488,7 +4520,7 @@
           "updated": "2026-12-24"
         },
         {
-          "number": 22,
+          "number": 9,
           "title": "Integration",
           "topic": "Topic-wise past papers",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
@@ -4536,7 +4568,7 @@
           "number": 1,
           "title": "Limits and Continuity",
           "topic": "Limits",
-          "summary": "Informal and ε–δ limits, limit laws, continuity, the Intermediate Value Theorem.",
+          "summary": "Informal and \u03b5\u2013\u03b4 limits, limit laws, continuity, the Intermediate Value Theorem.",
           "lecture": "",
           "slides": "",
           "notes": "",

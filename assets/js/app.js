@@ -398,7 +398,7 @@
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / ' + esc(c.title) + '</nav>' +
       '<h1>' + esc(c.title) + '</h1>' + (c.description ? '<p class="lede">' + esc(c.description) + '</p>' : "") +
       (c.status !== "active" ? '<p style="margin-top:1rem"><span class="chip">Not offered this term</span></p>' : "") +
-      '<div class="facts">' + facts + '</div>' + courseBook(c) +
+      '<div class="facts">' + facts + '</div>' + courseBook(c) + relatedLinks(c) +
       ((S.links || {}).youtube ? '<p class="unit-actions" style="margin-top:1rem"><a class="btn btn-ghost btn-sm" href="' + esc(S.links.youtube) + '" target="_blank" rel="noopener">' + I.youtube + 'JAK Mathematics on YouTube</a>' + (S.links.youtubeUrdu && (c.lectures || []).some(function (l) { return videosOf(l).some(function (v) { return v.label === "Urdu/Hindi"; }); }) ? '<a class="btn btn-ghost btn-sm" href="' + esc(S.links.youtubeUrdu) + '" target="_blank" rel="noopener">' + I.youtube + 'Ms Khudaija Junaid on YouTube (Urdu/Hindi)</a>' : "") + '</p>' : "") +
       '</div>' + (c.cover ? coverImg(c, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') + '</div></section>' +
       ((c.units || []).length ? unitGrid(c) :
@@ -408,6 +408,12 @@
       (topics.length > 1 ? '<label class="sr-only" for="topicSel">Topic</label><select class="select" id="topicSel"><option value="">All topics</option>' + topics.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join("") + '</select>' : "") +
       '<label style="display:flex;gap:.4rem;align-items:center;font-size:.875rem;color:var(--muted)"><input type="checkbox" id="availOnly"> Posted only</label>' +
       '</div><div id="lecList"></div></div></section>') + tutorialSection(c);
+  }
+  // Related courses: course.related lists course ids, shown as buttons under the facts.
+  function relatedLinks(c) {
+    var r = (c.related || []).map(findCourse).filter(Boolean);
+    if (!r.length) return "";
+    return '<p class="unit-actions" style="margin-top:1.25rem">' + r.map(function (x) { return '<a class="btn btn-ghost btn-sm" href="#course-' + esc(x.id) + '">See also: ' + esc(x.title) + ' →</a>'; }).join("") + '</p>';
   }
   // Course book: course.book is the id of a book in site.json → books; links to the Books page and opens the PDF.
   function courseBook(c) {
