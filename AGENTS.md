@@ -95,6 +95,8 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 
 `name, shortName, title, department, institution, institutionShort, email, links{github,youtube,youtubeUrdu,linkedin,scholar,researchgate,iba}, cvPdf, photo, heroIntro, announcement{show,text,link}, teachingSummary, teachingApproach[{title,text}], officeHours, office, studentNote, bio[paragraphs], education[{degree,institution,period,details[]}], appointments[{role,institution,period}], leadership[{role,institution,period,details[]}], service[{role,period}], awards[{title,body,year,teaching}], supervision{phd[],masters[],undergraduate[] of {student,title,year}}, research{summary,interests[{title,text}],software[{name,title,platform,authors,text,availability,url,repo}],publications[{title,authors,venue,year,doi,url}]}, devLinks[{title,text,url}], technologies[{name,text}]`
 
+**After changing `app.js` or `styles.css`,** raise the `?v=` date in their two links in `index.html` (e.g. `?v=20261224`) so browsers load the new files instead of a cached copy.
+
 ## Checking your work
 
 ```bash
