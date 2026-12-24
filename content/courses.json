@@ -4704,6 +4704,7 @@
       "coveredBy": "",
       "cvTitle": "",
       "related": [
+        "9709-pure-mathematics-2-3-past-papers",
         "9709-pure-mathematics-1-solutions"
       ],
       "lectures": [
@@ -5302,6 +5303,376 @@
           ],
           "video": "",
           "updated": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "9709-pure-mathematics-2-3-past-papers",
+      "cover": "materials/9709-pure-mathematics-2-3-past-papers/cover-copper-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 2 & 3, topic-wise past papers with answer keys and mark-scheme solutions",
+      "title": "9709 Pure Mathematics 2 & 3: Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "school",
+      "status": "active",
+      "featured": true,
+      "order": 7,
+      "icon": "integral",
+      "term": "AS & A Level \u00b7 Papers 2 & 3",
+      "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions from 2018 to 2026, sorted by coursebook chapter, each with an answer key and mark-scheme solutions.",
+      "description": "Cambridge International AS & A Level Mathematics 9709, Paper 2 and Paper 3 (Pure Mathematics 2 & 3) past-paper questions from 2018 to 2026, grouped by the chapters of the Pure Mathematics 2 & 3 Coursebook. Chapters 1 to 6 cover Paper 2 and Paper 3; Chapters 7 to 11 are Paper 3 only. Each chapter has the questions, a short answer key and full worked solutions marked as in the mark scheme. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "Cambridge International AS & A Level Mathematics: Pure Mathematics 2 & 3 Coursebook, Sue Pemberton and Julianne Hughes (Cambridge University Press)",
+      "itemLabel": "Chapter",
+      "countLabel": "sections",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "9709-pure-mathematics-2-3-solutions"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Algebra",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-01-algebra/chapter-01-algebra-cover-1200.jpg",
+          "coverAlt": "Chapter 1: Algebra, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-01-algebra/P23-01-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-01-algebra/P23-01-algebra-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-01-algebra/P23-01-algebra-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 2,
+          "title": "Logarithmic and exponential functions",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-02-logarithmic-and-exponential-functions/chapter-02-logarithmic-and-exponential-functions-cover-1200.jpg",
+          "coverAlt": "Chapter 2: Logarithmic and exponential functions, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-02-logarithmic-and-exponential-functions/P23-02-logarithmic-and-exponential-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-02-logarithmic-and-exponential-functions/P23-02-logarithmic-and-exponential-functions-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-02-logarithmic-and-exponential-functions/P23-02-logarithmic-and-exponential-functions-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 3,
+          "title": "Trigonometry",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-03-trigonometry/chapter-03-trigonometry-cover-1200.jpg",
+          "coverAlt": "Chapter 3: Trigonometry, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-03-trigonometry/P23-03-trigonometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-03-trigonometry/P23-03-trigonometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-03-trigonometry/P23-03-trigonometry-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 4,
+          "title": "Differentiation",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-04-differentiation/chapter-04-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 4: Differentiation, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-04-differentiation/P23-04-differentiation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-04-differentiation/P23-04-differentiation-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-04-differentiation/P23-04-differentiation-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 5,
+          "title": "Integration",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-05-integration/chapter-05-integration-cover-1200.jpg",
+          "coverAlt": "Chapter 5: Integration, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-05-integration/P23-05-integration-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-05-integration/P23-05-integration-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-05-integration/P23-05-integration-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 6,
+          "title": "Numerical solutions of equations",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-06-numerical-solutions-of-equations/chapter-06-numerical-solutions-of-equations-cover-1200.jpg",
+          "coverAlt": "Chapter 6: Numerical solutions of equations, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-06-numerical-solutions-of-equations/P23-06-numerical-solutions-of-equations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-06-numerical-solutions-of-equations/P23-06-numerical-solutions-of-equations-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-06-numerical-solutions-of-equations/P23-06-numerical-solutions-of-equations-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 7,
+          "title": "Further algebra",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-07-further-algebra/chapter-07-further-algebra-cover-1200.jpg",
+          "coverAlt": "Chapter 7: Further algebra, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-07-further-algebra/P23-07-further-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-07-further-algebra/P23-07-further-algebra-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-07-further-algebra/P23-07-further-algebra-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 8,
+          "title": "Further calculus",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-08-further-calculus/chapter-08-further-calculus-cover-1200.jpg",
+          "coverAlt": "Chapter 8: Further calculus, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-08-further-calculus/P23-08-further-calculus-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-08-further-calculus/P23-08-further-calculus-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-08-further-calculus/P23-08-further-calculus-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 9,
+          "title": "Vectors",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-09-vectors/chapter-09-vectors-cover-1200.jpg",
+          "coverAlt": "Chapter 9: Vectors, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-09-vectors/P23-09-vectors-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-09-vectors/P23-09-vectors-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-09-vectors/P23-09-vectors-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 10,
+          "title": "Differential equations",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-10-differential-equations/chapter-10-differential-equations-cover-1200.jpg",
+          "coverAlt": "Chapter 10: Differential equations, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-10-differential-equations/P23-10-differential-equations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-10-differential-equations/P23-10-differential-equations-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-10-differential-equations/P23-10-differential-equations-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 11,
+          "title": "Complex numbers",
+          "topic": "Topic-wise past papers",
+          "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-11-complex-numbers/chapter-11-complex-numbers-cover-1200.jpg",
+          "coverAlt": "Chapter 11: Complex numbers, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-11-complex-numbers/P23-11-complex-numbers-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-11-complex-numbers/P23-11-complex-numbers-past-paper-answers.pdf"
+            },
+            {
+              "label": "Mark-scheme solutions",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-past-papers/chapter-11-complex-numbers/P23-11-complex-numbers-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
         }
       ]
     },
