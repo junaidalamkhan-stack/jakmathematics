@@ -44,6 +44,8 @@ collections:
               - { name: featured, label: Show on homepage, widget: boolean, default: false }
               - { name: order, label: "Order (smaller comes first)", widget: number, value_type: int, default: 50 }
               - { name: icon, label: Icon, widget: select, options: [matrix, graph, integral, group, topology, curve, arrow, school], default: matrix }
+              - { name: cover, label: "Cover image (path to a 1200px JPEG, with cover-640.webp and cover-1200.webp beside it), optional", widget: string, required: false }
+              - { name: coverAlt, label: "Cover image description (alt text)", widget: string, required: false }
               - { name: term, label: "Offering (e.g. Fall 2026)", widget: string, required: false }
               - { name: summary, label: One-line summary (course card), widget: string, required: false }
               - { name: description, label: Course description, widget: text, required: false }

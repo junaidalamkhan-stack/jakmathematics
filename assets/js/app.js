@@ -237,10 +237,16 @@
     var st = courseStats(c);
     var count = st.available ? st.available + " of " + st.total + " posted" : "Coming soon";
     return '<a class="course-card" href="#course-' + esc(c.id) + '">' +
-      '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>' +
+      (c.cover ? coverImg(c, "card-cover", "(min-width: 700px) 22rem, 92vw", true) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') +
       '<div><span class="eyebrow">' + esc(c.level) + (c.term ? " · " + esc(c.term) : "") + '</span><h3>' + esc(c.title) + '</h3></div>' +
       '<p>' + esc(c.summary) + '</p>' +
       '<div class="course-meta"><span class="count">' + count + '</span><span class="go">View course →</span></div></a>';
+  }
+  // Course cover image: course.cover is the path of a 1200px JPEG; WebP copies at 640 and 1200 px sit beside it (cover-640.webp, cover-1200.webp).
+  function coverImg(c, cls, sizes, lazy) {
+    var base = c.cover.replace(/-\d+\.(jpe?g|png|webp)$/i, "");
+    return '<picture class="' + cls + '"><source type="image/webp" srcset="' + esc(base) + '-640.webp 640w, ' + esc(base) + '-1200.webp 1200w" sizes="' + sizes + '">' +
+      '<img src="' + esc(c.cover) + '" alt="' + esc(c.coverAlt || "") + '" width="1200" height="676"' + (lazy ? ' loading="lazy"' : "") + ' decoding="async"></picture>';
   }
   // Google Drive links: preview in Drive's own viewer, download through Drive.
   function driveId(u) {
@@ -394,7 +400,7 @@
       (c.status !== "active" ? '<p style="margin-top:1rem"><span class="chip">Not offered this term</span></p>' : "") +
       '<div class="facts">' + facts + '</div>' + courseBook(c) +
       ((S.links || {}).youtube ? '<p class="unit-actions" style="margin-top:1rem"><a class="btn btn-ghost btn-sm" href="' + esc(S.links.youtube) + '" target="_blank" rel="noopener">' + I.youtube + 'JAK Mathematics on YouTube</a>' + (S.links.youtubeUrdu && (c.lectures || []).some(function (l) { return videosOf(l).some(function (v) { return v.label === "Urdu/Hindi"; }); }) ? '<a class="btn btn-ghost btn-sm" href="' + esc(S.links.youtubeUrdu) + '" target="_blank" rel="noopener">' + I.youtube + 'Ms Khudaija Junaid on YouTube (Urdu/Hindi)</a>' : "") + '</p>' : "") +
-      '</div><span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span></div></section>' +
+      '</div>' + (c.cover ? coverImg(c, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') + '</div></section>' +
       ((c.units || []).length ? unitGrid(c) :
       '<section class="section" style="padding-top:2rem"><div class="wrap">' +
       '<div class="toolbar"><div class="field">' + I.search + '<label class="sr-only" for="lecFilter">Filter lectures</label><input class="input" id="lecFilter" type="search" placeholder="Filter ' + esc(countWord(c, true)) + ' in ' + esc(c.title) + '…"></div>' +

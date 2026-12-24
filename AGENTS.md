@@ -103,3 +103,5 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 node tools/check-content.mjs         # must print "Content OK"
 python3 -m http.server 8000          # then open http://localhost:8000/#course-<id>
 ```
+
+**Course cover image.** A course may set `cover` (path to a 1200 px wide JPEG, e.g. `materials/<course-id>/cover-1200.jpg`) and `coverAlt` (a short description). Put WebP copies named `cover-640.webp` and `cover-1200.webp` in the same folder; the page picks the right size. The cover replaces the icon at the top of the course card and beside the title on the course page (above the title on phones). Keep the images 16:9 (1200×676). `9709-pure-mathematics-1-solutions` uses one.
