@@ -826,6 +826,8 @@
     },
     {
       "id": "matric-mathematics",
+      "cover": "materials/matric-mathematics/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: 9th and 10th Mathematics, AKU-EB and other boards, PDF booklet and YouTube lectures for every unit",
       "title": "9th & 10th Mathematics: AKU-EB and Other Boards",
       "level": "Secondary",
       "group": "school",
