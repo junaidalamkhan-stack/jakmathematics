@@ -5043,26 +5043,6 @@
         },
         {
           "number": 11,
-          "title": "Cross-topic review exercise 3",
-          "topic": "Coursebook solutions",
-          "summary": "Further algebra and further calculus: mixed questions on Chapters 7 and 8.",
-          "tag": "Review",
-          "unitNumber": 3,
-          "lecture": "",
-          "slides": "",
-          "notes": "",
-          "extras": [
-            {
-              "label": "Cross-topic review 3",
-              "type": "solutions",
-              "url": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-3/P23-cross-topic-review-3-solutions.pdf"
-            }
-          ],
-          "video": "",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 12,
           "title": "Vectors",
           "topic": "Coursebook solutions",
           "summary": "Displacement and position vectors, the scalar product, the vector equation of a line, and intersecting lines.",
@@ -5100,6 +5080,26 @@
               "label": "End-of-chapter review",
               "type": "solutions",
               "url": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/P23-09-end-of-chapter-review-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 12,
+          "title": "Cross-topic review exercise 3",
+          "topic": "Coursebook solutions",
+          "summary": "Further algebra and further calculus: mixed questions on the topics of Chapters 7 and 8.",
+          "tag": "Review",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Cross-topic review 3",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-3/P23-cross-topic-review-3-solutions.pdf"
             }
           ],
           "video": "",

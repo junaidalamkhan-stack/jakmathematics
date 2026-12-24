@@ -108,5 +108,5 @@ python3 -m http.server 8000          # then open http://localhost:8000/#course-<
 
 **Related courses.** `related: ["<course-id>", …]` puts a "See also: <title>" button for each under the facts on the course page. The two 9709 Pure Mathematics 1 courses link to each other this way: `9709-pure-mathematics-1-solutions` (coursebook solutions) and `9709-pure-mathematics-1-past-papers` (topic-wise past papers, files in `materials/9709-pure-mathematics-1-past-papers/`, cover in the same folder).
 
-**Pure Mathematics 2 & 3 solutions.** Course `9709-pure-mathematics-2-3-solutions` follows the same pattern as the P1 coursebook solutions: rows in book order (Chapters 1–3, Cross-topic review 1, Chapters 4–6, Review 2, Chapters 7–8, Review 3, Chapters 9–11, Review 4), files in `materials/9709-pure-mathematics-2-3-solutions/` (see its README). It and `9709-pure-mathematics-1-solutions` link to each other with `related`.
+**Pure Mathematics 2 & 3 solutions.** Course `9709-pure-mathematics-2-3-solutions` follows the same pattern as the P1 coursebook solutions: rows in book order (Chapters 1–3, Cross-topic review 1, Chapters 4–6, Review 2, Chapters 7–9, Review 3, Chapters 10–11, Review 4), files in `materials/9709-pure-mathematics-2-3-solutions/` (see its README). It and `9709-pure-mathematics-1-solutions` link to each other with `related`.
 
