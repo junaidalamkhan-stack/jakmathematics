@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linear Systems and Gaussian Elimination | JAK Mathematics</title>
+  <meta name="description" content="Learn Gaussian elimination with a worked two-equation example, elementary row operations and back substitution. Read Dr. Junaid Alam Khan’s lecture notes or watch the video.">
+  <link rel="canonical" href="https://jakmathematics.com/courses/linear-algebra/gaussian-elimination/">
+  <meta property="og:url" content="https://jakmathematics.com/courses/linear-algebra/gaussian-elimination/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Linear Systems and Gaussian Elimination | JAK Mathematics">
+  <meta property="og:description" content="Solve a pair of linear equations by eliminating a variable, then check the result against both equations. Includes the Lecture 1 notes and video.">
+  <link rel="stylesheet" href="../../../assets/css/styles.css">
+  <style>
+    .lesson { padding-block: var(--s-6); }
+    .lesson section + section { margin-top: var(--s-6); }
+    .lesson h2 { margin-bottom: var(--s-3); }
+    .lesson li + li { margin-top: var(--s-2); }
+    .lesson table { border-collapse: collapse; margin-block: var(--s-4); }
+    .lesson th, .lesson td { padding: .4rem .7rem; border-bottom: 1px solid var(--line); text-align: right; }
+    .lesson th:first-child { text-align: left; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#lesson">Skip to lesson</a>
+  <header class="site-header">
+    <div class="wrap header-row"><a class="brand brand-name" href="../../../">JAK Mathematics</a></div>
+  </header>
+  <main id="lesson" tabindex="-1">
+    <div class="page-head"><div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../#course-linear-algebra">Linear Algebra</a> / Lecture 1</nav>
+      <h1>Linear Systems and Gaussian Elimination</h1>
+      <p>Dr. Junaid Alam Khan · Undergraduate Linear Algebra</p>
+      <p>Gaussian elimination uses elementary row operations to eliminate coefficients below each pivot. For a system with one solution, back substitution then gives the value of every unknown.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1eoml9y1z9so_I5FxIDvykhkP2T1c--Pm/view">Read the lecture notes (PDF)</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=VW2gY7OLeZs">Watch Lecture 1 on YouTube</a>
+      </div>
+    </div></div>
+    <div class="wrap lesson"><div class="prose">
+      <section aria-labelledby="example">
+        <h2 id="example">What do two canteen receipts tell us?</h2>
+        <p>Suppose a canteen charges the same price for each sandwich and the same price for each juice. Two students place these orders.</p>
+        <table aria-label="Two canteen orders in Pakistani rupees">
+          <thead><tr><th scope="col">Order</th><th scope="col">Sandwiches</th><th scope="col">Juices</th><th scope="col">Total (Rs)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A</th><td>1</td><td>1</td><td>350</td></tr>
+            <tr><th scope="row">B</th><td>2</td><td>3</td><td>820</td></tr>
+          </tbody>
+        </table>
+        <p>Twice order A costs Rs 700. Order B contains exactly one more juice than twice order A. The difference, Rs 120, is the price of that juice. This comparison is a row operation.</p>
+      </section>
+      <section aria-labelledby="eliminate">
+        <h2 id="eliminate">From the receipts to a row operation</h2>
+        <ol>
+          <li>Let <var>x</var> be the price of a sandwich and <var>y</var> the price of a juice. The equations are <var>x</var> + <var>y</var> = 350 and 2<var>x</var> + 3<var>y</var> = 820.</li>
+          <li>Keep the first equation. Replace the second equation by the second minus twice the first, written <span aria-label="row two is replaced by row two minus twice row one">R<sub>2</sub> ← R<sub>2</sub> − 2R<sub>1</sub></span>. The new second equation is <var>y</var> = 820 − 700 = 120.</li>
+          <li>Substitute 120 into the first equation. This gives <var>x</var> = 350 − 120 = 230. The prices satisfy order B because 2 × 230 + 3 × 120 = 820.</li>
+        </ol>
+        <p>The new system has the same solutions because the row operation is reversible. Adding twice the first equation back to the new second equation recovers the original order B.</p>
+      </section>
+      <section aria-labelledby="practice">
+        <h2 id="practice">Try another pair of orders</h2>
+        <p>A sandwich and a juice cost Rs 300 together. Two sandwiches and three juices cost Rs 710. Write the two equations, label your row operation, and check both prices in the original equations.</p>
+        <details><summary>Check your prices</summary><p>One juice costs Rs 110 and one sandwich costs Rs 190. The second order costs 2 × 190 + 3 × 110 = Rs 710.</p></details>
+      </section>
+      <p class="hero-cta"><a href="../../../#lecture-linear-algebra-2">Next lecture · Gauss–Jordan and Special Classes of Systems</a></p>
+    </div></div>
+  </main>
+</body>
+</html>

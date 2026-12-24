@@ -7,6 +7,7 @@
   var PDFJS_VERSION = "3.11.174";
   var PDFJS_BASE = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/" + PDFJS_VERSION + "/";
   var NEW_DAYS = 14;
+  var homeTitle = document.title;
 
   var S = null;            // site.json
   var COURSES = [];        // all courses
@@ -90,8 +91,8 @@
       window.addEventListener("hashchange", route);
       route();
     }).catch(function (err) {
-      $("#main").innerHTML = '<div class="wrap loading-shell"><h2>Course materials could not be loaded</h2><p class="muted" style="margin-top:1rem">' + esc(err.message) +
-        '</p><p class="muted">If you opened this file directly from your computer, run a local web server instead (see README.md).</p></div>';
+      var localHelp = location.protocol === "file:" ? "<p>Open the site through a local web server as described in README.md.</p>" : "";
+      $("#main").insertAdjacentHTML("beforeend", '<div class="wrap"><p role="status">The course catalogue could not be loaded. ' + esc(err.message) + '</p>' + localHelp + '</div>');
     });
   }
   function active() { return COURSES.filter(function (c) { return c.status === "active"; }); }
@@ -122,11 +123,11 @@
   function rowNum(l) { return l.numLabel || pad(l.unitNumber || l.number); }
   function courseStats(c) {
     var lecs = c.lectures || [], avail = 0, files = 0;
-    lecs.forEach(function (l) { var f = filesOf(l).length; files += f; if (f || videosOf(l).length) avail++; });
+    lecs.forEach(function (l) { var f = filesOf(l).length; files += f; if (f || l.page || videosOf(l).length) avail++; });
     return { total: lecs.length, available: avail, files: files };
   }
   function lastUpdated() {
-    var m = ""; ITEMS.forEach(function (i) { if ((i.files.length || videosOf(i.lec).length) && i.updated > m) m = i.updated; }); return m;
+    var m = ""; ITEMS.forEach(function (i) { if ((i.files.length || i.lec.page || videosOf(i.lec).length) && i.updated > m) m = i.updated; }); return m;
   }
   function yearsTeaching() {
     var start = 2011; (S.appointments || []).forEach(function (a) { var y = parseInt((a.period || "").replace(/.*?(\d{4}).*/, "$1"), 10); if (/Professor/.test(a.role) && y && y < start) start = y; });
@@ -161,7 +162,7 @@
       var v = e.target.closest("[data-view]");
       if (v) { e.preventDefault(); openViewer(v.getAttribute("data-view"), v.getAttribute("data-title"), v.getAttribute("data-sub")); return; }
       var s = e.target.closest("[data-share]");
-      if (s) { e.preventDefault(); copyText(location.href.split("#")[0] + "#" + s.getAttribute("data-share"), "Link copied"); return; }
+      if (s) { e.preventDefault(); copyText(new URL(s.getAttribute("data-share"), document.baseURI).href, "Link copied"); return; }
       var c = e.target.closest("[data-copy]");
       if (c) { e.preventDefault(); copyText(c.getAttribute("data-copy"), "Copied"); }
     });
@@ -224,7 +225,8 @@
     } else if (changed) { window.scrollTo(0, 0); }
   }
   function pageTitle(view) {
-    var n = S.name, map = { home: "Mathematics Teaching", courses: "Courses", teaching: "Teaching", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
+    if (view === "home") return homeTitle;
+    var n = S.name, map = { courses: "Courses", teaching: "Teaching", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
     if (view.indexOf("courses-") === 0 && groupOf(view.slice(8))) return groupOf(view.slice(8)).label + " courses · " + n;
     if (view.indexOf("course-") === 0) { var c = findCourse(view.slice(7)); return (c ? c.title : "Course") + " · " + n; }
     var um = /^unit-(.+)-(\d+)$/.exec(view);
@@ -277,9 +279,12 @@
     return v;
   }
   function l_video(item) { return item.lec && videosOf(item.lec).length > 0; }
+  function lectureHref(item) {
+    return item.lec.page || "#lecture-" + item.course.id + "-" + item.lec.number;
+  }
   function materialRow(item, opts) {
     opts = opts || {};
-    var l = item.lec, has = item.files.length || !!l_video(item);
+    var l = item.lec, has = item.files.length || l.page || !!l_video(item);
     var types = uniq(item.files.map(function (f) { return TYPE_LABEL[f.type] || f.label; })).map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join("");
     var sub = [];
     if (opts.showCourse) sub.push('<a href="#course-' + esc(item.course.id) + '">' + esc(item.course.title) + '</a>');
@@ -293,10 +298,11 @@
       var txt = opts.compact ? (v.label || "Video") : (v.label ? "Watch · " + v.label : "Watch video");
       return '<a class="btn btn-video btn-sm" href="' + esc(v.url) + '" target="_blank" rel="noopener" aria-label="Watch lecture ' + l.number + (v.label ? " in " + esc(v.label) : "") + ' on YouTube">' + I.youtube + esc(txt) + '</a>';
     }).join("");
-    var actions = has ? fileButtons(item, opts.compact) + vid + (opts.compact ? "" : '<button type="button" class="icon-btn" data-share="lecture-' + esc(item.course.id) + "-" + l.number + '" aria-label="Copy link to this lecture" title="Copy link">' + I.link + '</button>') : "";
+    var title = l.page ? '<a href="' + esc(l.page) + '">' + esc(l.title) + '</a>' : esc(l.title);
+    var actions = has ? fileButtons(item, opts.compact) + vid + (opts.compact ? "" : '<button type="button" class="icon-btn" data-share="' + esc(lectureHref(item)) + '" aria-label="Copy link to this lecture" title="Copy link">' + I.link + '</button>') : "";
     return '<li class="material' + (has ? "" : " pending") + (!opts.compact && item.files.length > 2 ? " many" : "") + '"' + (opts.showCourse ? "" : ' id="lec-' + l.number + '"') + '>' +
       '<div class="num">' + esc(rowTag(item.course, l)) + '<b>' + esc(rowNum(l)) + '</b></div>' +
-      '<div style="min-width:0"><h3>' + esc(l.title) + '</h3><div class="sub">' + sub.join("") + '</div>' +
+      '<div style="min-width:0"><h3>' + title + '</h3><div class="sub">' + sub.join("") + '</div>' +
       (l.summary && !opts.showCourse ? '<p class="summary">' + esc(l.summary) + '</p>' : "") + '</div>' +
       '<div class="actions">' + actions + '</div></li>';
   }
@@ -304,6 +310,7 @@
   /* ---------------- Pages ---------------- */
   function pageHome() {
     var feat = active().filter(function (c) { return c.featured; });
+    var guide = ITEMS.find(function (item) { return item.course.featured && item.lec.page; });
     var latest = ITEMS.filter(function (i) { return i.files.length && i.course.featured; }).sort(function (a, b) { return a.updated < b.updated ? 1 : a.updated > b.updated ? -1 : b.lec.number - a.lec.number; }).slice(0, 6);
     var teachAwards = (S.awards || []).filter(function (a) { return a.teaching; });
     var covering = COURSES.map(function (c) { return c.coveredBy; });
@@ -321,11 +328,12 @@
       '<aside class="hero-card" aria-label="Teaching at a glance">' + (S.photo ? '<div class="hero-id"><img class="portrait" src="' + esc(S.photo) + '" alt="Portrait of ' + esc(S.name) + '" width="250" height="344"><div><strong>' + esc(S.name) + '</strong><span>' + esc(S.title) + '</span><span>' + esc(S.institutionShort || S.institution) + '</span>' + '<a class="cv-link" href="#cv">' + I.eye + 'View CV</a>' + '</div></div>' : "") + '<dl>' +
         '<dt>' + yearsTeaching() + '</dt><dd>years teaching at IBA Karachi</dd>' +
         '<dt>' + nCourses + '</dt><dd>undergraduate and graduate courses taught</dd>' +
-        '<dt>' + ITEMS.filter(function (i) { return i.files.length && i.course.featured; }).length + '</dt><dd>lectures with materials online</dd>' +
+        '<dt>' + ITEMS.filter(function (i) { return (i.files.length || i.lec.page) && i.course.featured; }).length + '</dt><dd>lectures with materials online</dd>' +
       '</dl><div class="hero-awards"><p class="eyebrow">Recognition</p><ul>' + (S.awards || []).slice().sort(function (x, y) { return (y.year || "").localeCompare(x.year || "") || (y.teaching ? 1 : 0) - (x.teaching ? 1 : 0); }).map(function (a) { return '<li class="award-line">' + I.medal + '<span><strong>' + esc(a.title) + '</strong>, ' + esc(a.year) + '<br><span class="muted">' + esc(a.body) + '</span></span></li>'; }).join("") + '</ul></div>' +
       '</aside></div></section>' + ann +
     '<section class="section"><div class="wrap"><div class="section-head"><div>' + (S.coursesHeading ? '<h2>' + esc(S.coursesHeading) + '</h2>' : '') + (S.coursesIntro ? '<p>' + esc(S.coursesIntro) + '</p>' : '') + '</div><a class="link-arrow" href="#courses">All courses ' + I.arrow + '</a></div>' +
-      '<div class="course-grid course-grid-fit">' + feat.map(courseCard).join("") + '</div></div></section>' +
+      '<div class="course-grid course-grid-fit">' + feat.map(courseCard).join("") + '</div>' +
+      (guide ? '<p class="hero-cta"><a href="' + esc(guide.lec.page) + '">Read ' + esc(guide.lec.title) + '</a></p>' : "") + '</div></section>' +
     '';
   }
   var SOCIAL = [["github", "GitHub"], ["youtube", "YouTube · JAK Mathematics"], ["whatsapp", "WhatsApp Channel"], ["youtubeUrdu", "YouTube · Ms Khudaija Junaid"], ["linkedin", "LinkedIn"], ["scholar", "Google Scholar"], ["researchgate", "ResearchGate"]];
@@ -532,7 +540,7 @@
     function draw() {
       var ql = f.q.trim().toLowerCase();
       var items = (c.lectures || []).map(function (l) { return { course: c, lec: l, files: filesOf(l) }; }).filter(function (it) {
-        if (f.avail && !it.files.length && !videosOf(it.lec).length) return false;
+        if (f.avail && !it.files.length && !it.lec.page && !videosOf(it.lec).length) return false;
         if (f.topic && (it.lec.topic || "Lectures") !== f.topic) return false;
         if (f.type !== "all" && !it.files.some(function (x) { return x.type === f.type; })) return false;
         if (ql) { var hay = [it.lec.title, it.lec.topic, it.lec.summary, "lecture " + it.lec.number].join(" ").toLowerCase(); if (hay.indexOf(ql) < 0) return false; }
@@ -826,13 +834,13 @@
   function runSearch(q) {
     var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
     var pool = active().map(function (c) { return { kind: "Course", title: c.title, sub: c.summary, href: "#course-" + c.id, hay: [c.title, c.summary, c.description, c.level].join(" ") }; })
-      .concat(ITEMS.map(function (i) { return { kind: i.files.length ? (TYPE_LABEL[i.files[0].type] || "Lecture") : videosOf(i.lec).length ? "Video" : "Soon", title: rowTag(i.course, i.lec) + " " + rowNum(i.lec) + " — " + i.lec.title, sub: i.course.title + (i.lec.topic ? " · " + i.lec.topic : ""), href: "#lecture-" + i.course.id + "-" + i.lec.number, hay: [i.lec.title, i.lec.topic, i.lec.summary, i.course.title, "lecture " + i.lec.number].join(" "), has: i.files.length }; }));
+      .concat(ITEMS.map(function (i) { return { kind: i.files.length ? (TYPE_LABEL[i.files[0].type] || "Lecture") : i.lec.page ? "Lecture" : videosOf(i.lec).length ? "Video" : "Soon", title: rowTag(i.course, i.lec) + " " + rowNum(i.lec) + " — " + i.lec.title, sub: i.course.title + (i.lec.topic ? " · " + i.lec.topic : ""), href: lectureHref(i), hay: [i.lec.title, i.lec.topic, i.lec.summary, i.course.title, "lecture " + i.lec.number].join(" "), has: i.files.length || !!i.lec.page }; }));
     if (!terms.length) sResults = pool.filter(function (p) { return p.kind === "Course"; });
     else sResults = pool.filter(function (p) { var h = p.hay.toLowerCase(); return terms.every(function (t) { return h.indexOf(t) >= 0; }); })
       .sort(function (a, b) { return (b.kind === "Course") - (a.kind === "Course") || (b.has ? 1 : 0) - (a.has ? 1 : 0); }).slice(0, 30);
     sIdx = 0;
     $("#searchResults").innerHTML = sResults.length ? sResults.map(function (r, i) {
-      return '<li><a href="' + r.href + '"' + (i === 0 ? ' class="active"' : "") + '><span class="r-title">' + esc(r.title) + '</span><span class="chip' + (r.kind === "Course" ? " chip-accent" : "") + '">' + esc(r.kind) + '</span><span class="r-sub">' + esc(r.sub) + '</span></a></li>';
+      return '<li><a href="' + esc(r.href) + '"' + (i === 0 ? ' class="active"' : "") + '><span class="r-title">' + esc(r.title) + '</span><span class="chip' + (r.kind === "Course" ? " chip-accent" : "") + '">' + esc(r.kind) + '</span><span class="r-sub">' + esc(r.sub) + '</span></a></li>';
     }).join("") : '<li class="none">Nothing matches “' + esc(q) + '”. Try a topic such as “eigenvalues”, “trees” or “Lagrange”.</li>';
   }
 

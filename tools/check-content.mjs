@@ -47,6 +47,10 @@ if (data) {
       if (!Number.isInteger(l.number)) err(`${lat}: "number" must be a whole number`);
       if (nums.has(l.number)) err(`${lat}: lecture number used twice`); nums.add(l.number);
       if (!l.title) err(`${lat}: "title" is required`);
+      if (l.page) {
+        if (/^(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)+$/.test(l.page)) checkFile(l.page + "index.html", lat + " lesson page");
+        else err(`${lat}: "page" must be a relative directory of lowercase URL slugs ending in /`);
+      }
       if (l.updated && !/^\d{4}-\d{2}-\d{2}/.test(l.updated)) err(`${lat}: "updated" must look like 2026-09-29`);
       if ((l.lecture || l.slides || l.notes || (l.extras || []).length) && !l.updated) warn(`${lat}: has files but no "updated" date, so it will not appear under Latest materials`);
       if (l.video && !/^https:\/\//.test(l.video)) err(`${lat}: "video" must be a full https:// link`);

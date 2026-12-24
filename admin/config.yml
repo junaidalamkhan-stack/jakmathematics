@@ -83,6 +83,7 @@ collections:
                 fields:
                   - { name: number, label: Lecture number, widget: number, value_type: int }
                   - { name: title, label: Lecture title, widget: string }
+                  - { name: page, label: "Lesson page directory (e.g. courses/linear-algebra/gaussian-elimination/)", widget: string, required: false }
                   - { name: topic, label: "Topic / unit (lectures are grouped by this)", widget: string, required: false }
                   - { name: summary, label: Short summary, widget: text, required: false }
                   - { name: lecture, label: "Lecture (PDF upload or Google Drive link)", widget: string, required: false }

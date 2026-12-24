@@ -26,13 +26,14 @@
           "number": 1,
           "title": "Linear Systems and Gaussian Elimination",
           "topic": "Unit 1: Linear Systems and Matrix Algebra",
-          "summary": "",
+          "summary": "Use elementary row operations and back substitution to solve a system of linear equations.",
+          "page": "courses/linear-algebra/gaussian-elimination/",
           "lecture": "https://drive.google.com/file/d/1eoml9y1z9so_I5FxIDvykhkP2T1c--Pm/view",
           "slides": "",
           "notes": "",
           "extras": [],
           "video": "https://www.youtube.com/watch?v=VW2gY7OLeZs",
-          "updated": "2026-11-23"
+          "updated": "2026-12-23"
         },
         {
           "number": 2,
