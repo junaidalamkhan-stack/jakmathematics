@@ -3814,9 +3814,55 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 2A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2f-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2G",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2g-solutions.pdf"
+            },
+            {
+              "label": "Exercise 2H",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-exercise-2h-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/P1-02-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 3,
@@ -3827,9 +3873,40 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 3A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/P1-03-exercise-3a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/P1-03-exercise-3b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/P1-03-exercise-3c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/P1-03-exercise-3d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 3E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/P1-03-exercise-3e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/P1-03-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 4,
@@ -3854,9 +3931,30 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 4A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-04-circular-measure/P1-04-exercise-4a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-04-circular-measure/P1-04-exercise-4b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 4C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-04-circular-measure/P1-04-exercise-4c-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-04-circular-measure/P1-04-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 6,
@@ -3867,9 +3965,55 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 5A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5f-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5G",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5g-solutions.pdf"
+            },
+            {
+              "label": "Exercise 5H",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-exercise-5h-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/P1-05-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 7,
@@ -3880,9 +4024,45 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 6A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-exercise-6a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-exercise-6b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-exercise-6c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-exercise-6d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-exercise-6e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 6F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-exercise-6f-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/P1-06-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 8,
@@ -3907,9 +4087,35 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 7A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/P1-07-exercise-7a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/P1-07-exercise-7b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/P1-07-exercise-7c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 7D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/P1-07-exercise-7d-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/P1-07-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 10,
@@ -3920,9 +4126,40 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 8A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/P1-08-exercise-8a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/P1-08-exercise-8b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/P1-08-exercise-8c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/P1-08-exercise-8d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 8E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/P1-08-exercise-8e-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/P1-08-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 11,
@@ -3933,9 +4170,60 @@
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Exercise 9A",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9a-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9B",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9b-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9C",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9c-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9D",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9d-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9E",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9e-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9F",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9f-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9G",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9g-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9H",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9h-solutions.pdf"
+            },
+            {
+              "label": "Exercise 9I",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-exercise-9i-solutions.pdf"
+            },
+            {
+              "label": "End-of-chapter review",
+              "type": "solutions",
+              "url": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/P1-09-end-of-chapter-review-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-24"
         },
         {
           "number": 12,
