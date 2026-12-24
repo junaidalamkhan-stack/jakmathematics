@@ -359,16 +359,20 @@
   }
 
   // Course groups: the tabs on the Courses page. A course's "group" picks its tab;
-  // without one, Secondary courses go under School & College and the rest under University.
+  // without one, Secondary courses go under Cambridge Board and the rest under University.
+  // "school" (the old School & College tab) is an alias of "cambridge", so old #courses-school links still work.
   var GROUPS = [
     { id: "university", label: "University", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
-    { id: "school", label: "School & College", intro: "Class 9 and 10 (AKU-EB and other boards) and Cambridge AS & A Level Mathematics." }
+    { id: "aku-eb", label: "AKU-EB", intro: "Class 9 and 10 Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." },
+    { id: "cambridge", label: "Cambridge Board", intro: "Cambridge International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." }
   ];
-  function groupOf(id) { for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i].id === id) return GROUPS[i]; return null; }
-  function courseGroup(c) { return groupOf(c.group) ? c.group : (c.level === "Secondary" ? "school" : "university"); }
+  var GROUP_ALIAS = { school: "cambridge" };
+  function groupOf(id) { id = GROUP_ALIAS[id] || id; for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i].id === id) return GROUPS[i]; return null; }
+  function courseGroup(c) { return groupOf(c.group) ? groupOf(c.group).id : (c.level === "Secondary" ? "cambridge" : "university"); }
   function pageCourses(tab) {
     var g = groupOf(tab) || groupOf(store("coursesTab")) || GROUPS[0];
     store("coursesTab", g.id);
+    if (tab && tab !== g.id && groupOf(tab) && history.replaceState) history.replaceState(null, "", "#courses-" + g.id);
     var act = active().filter(function (c) { return courseGroup(c) === g.id && topLevel(c); });
     var arch = COURSES.filter(function (c) { return c.status !== "active" && courseGroup(c) === g.id; });
     return '<section class="page-head"><div class="wrap"><p class="eyebrow">Courses</p><h1>Course materials</h1><p>Choose a course to see its lectures, grouped by topic. Each lecture opens in the viewer and can be downloaded as a PDF.</p></div></section>' +
