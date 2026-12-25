@@ -6396,6 +6396,271 @@
       ]
     },
     {
+      "id": "0580-igcse-mathematics",
+      "cover": "materials/0580-igcse-mathematics/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE Mathematics 0580, Core and Extended, topic-wise past papers",
+      "title": "0580 IGCSE Mathematics",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 10,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Core & Extended",
+      "summary": "Cambridge IGCSE Mathematics 0580 in one place: topic-wise past papers from 2020 to 2026, with answer keys and worked solutions.",
+      "description": "Everything for Cambridge IGCSE Mathematics 0580, Core and Extended: past-paper questions from February/March 2020 to May/June 2026, sorted by the topics and subtopics of the 2025\u20132027 syllabus, each with an answer key and worked solutions.",
+      "prerequisites": "",
+      "textbook": "",
+      "coveredBy": "",
+      "cvTitle": "",
+      "children": [
+        "0580-igcse-mathematics-past-papers"
+      ]
+    },
+    {
+      "id": "0580-igcse-mathematics-past-papers",
+      "parent": "0580-igcse-mathematics",
+      "folderLabel": "Topic-wise Past Papers",
+      "cover": "materials/0580-igcse-mathematics-past-papers/cover-spruce-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE Mathematics 0580, topic-wise past papers with answer keys and worked solutions",
+      "title": "0580 IGCSE Mathematics: Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 11,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Core & Extended \u00b7 Papers 1 to 4",
+      "summary": "Cambridge IGCSE Mathematics 0580 Core and Extended past-paper questions from 2020 to 2026, sorted by syllabus topic and subtopic, with answer keys and worked solutions.",
+      "description": "Cambridge IGCSE Mathematics 0580 past-paper questions from February/March 2020 to May/June 2026, Core (Papers 1 and 3) and Extended (Papers 2 and 4), sorted by the topics and subtopics of the 2025\u20132027 syllabus. Each subtopic has the questions, a short answer key and full worked solutions marked as in the mark scheme. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "sections",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "0607-igcse-international-mathematics-past-papers"
+      ],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions, answer keys and worked solutions, subtopic by subtopic.",
+      "units": [
+        {
+          "name": "Number",
+          "label": "Topic 1",
+          "icon": "integral",
+          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, standard form, estimation, limits of accuracy, ratio, rates, percentages, money, exponential growth and decay, and surds.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-01-number/topic-01-number-cover-1200.jpg",
+          "coverAlt": "Topic 1: Number, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Algebra and graphs",
+          "label": "Topic 2",
+          "icon": "integral",
+          "summary": "Algebraic manipulation, algebraic fractions, indices, equations, inequalities, sequences, proportion, graphs in practical situations, graphs of functions, differentiation and functions.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/topic-02-algebra-and-graphs-cover-1200.jpg",
+          "coverAlt": "Topic 2: Algebra and graphs, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Coordinate geometry",
+          "label": "Topic 3",
+          "icon": "integral",
+          "summary": "Coordinates, drawing linear graphs, gradient, length and midpoint of a line segment, the equation of a line, and parallel and perpendicular lines.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/topic-03-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 3: Coordinate geometry, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Geometry",
+          "label": "Topic 4",
+          "icon": "integral",
+          "summary": "Geometrical terms, constructions and scale drawings, similarity and congruence, symmetry, angles and circle theorems.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/topic-04-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 4: Geometry, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Mensuration",
+          "label": "Topic 5",
+          "icon": "integral",
+          "summary": "Units of measure, perimeter and area, circles, arcs and sectors, surface area and volume, and compound shapes and parts of shapes.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/topic-05-mensuration-cover-1200.jpg",
+          "coverAlt": "Topic 5: Mensuration, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Trigonometry",
+          "label": "Topic 6",
+          "icon": "integral",
+          "summary": "Pythagoras' theorem, right-angled triangles, exact values and trigonometric functions, the sine and cosine rules, bearings and 3D problems.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/topic-06-trigonometry-cover-1200.jpg",
+          "coverAlt": "Topic 6: Trigonometry, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Transformations and vectors",
+          "label": "Topic 7",
+          "icon": "integral",
+          "summary": "Reflections, rotations, translations and enlargements, vectors in two dimensions, magnitude, and vector geometry.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/topic-07-transformations-and-vectors-cover-1200.jpg",
+          "coverAlt": "Topic 7: Transformations and vectors, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Probability",
+          "label": "Topic 8",
+          "icon": "integral",
+          "summary": "Introduction to probability, relative and expected frequency, probability of combined events, and conditional probability.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/topic-08-probability-cover-1200.jpg",
+          "coverAlt": "Topic 8: Probability, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Statistics",
+          "label": "Topic 9",
+          "icon": "integral",
+          "summary": "Classifying and tabulating data, statistical charts and diagrams, averages and range, scatter diagrams, cumulative frequency and histograms.",
+          "cover": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/topic-09-statistics-cover-1200.jpg",
+          "coverAlt": "Topic 9: Statistics, IGCSE Mathematics 0580 topic-wise past papers, JAK Mathematics"
+        }
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Number",
+          "topic": "Number",
+          "summary": "Core and Extended past-paper questions on number, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 2,
+          "numLabel": "E2.5",
+          "tag": "Subtopic",
+          "title": "E2.5 Equations",
+          "topic": "Algebra and graphs",
+          "summary": "341 Core and Extended questions on equations from February/March 2020 to May/June 2026 (Papers 1 to 4), in 12 sections from linear and simultaneous equations to quadratics and changing the subject, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 3,
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Core and Extended past-paper questions on coordinate geometry, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 4,
+          "title": "Geometry",
+          "topic": "Geometry",
+          "summary": "Core and Extended past-paper questions on geometry, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 5,
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Core and Extended past-paper questions on mensuration, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 6,
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Core and Extended past-paper questions on trigonometry, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 7,
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "summary": "Core and Extended past-paper questions on transformations and vectors, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 8,
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Core and Extended past-paper questions on probability, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 9,
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Core and Extended past-paper questions on statistics, 2020 to 2026, sorted by syllabus subtopic, with answer keys and worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        }
+      ]
+    },
+    {
       "id": "0607-igcse-international-mathematics",
       "cover": "materials/0607-igcse-international-mathematics/cover-1200.jpg",
       "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Extended, topic-wise past papers",
@@ -6404,7 +6669,7 @@
       "group": "cambridge",
       "status": "active",
       "featured": true,
-      "order": 10,
+      "order": 12,
       "icon": "integral",
       "term": "IGCSE \u00b7 Extended",
       "summary": "Cambridge IGCSE International Mathematics 0607 in one place: Extended topic-wise past papers from 2020 to 2026, with worked solutions.",
@@ -6428,7 +6693,7 @@
       "group": "cambridge",
       "status": "active",
       "featured": true,
-      "order": 11,
+      "order": 13,
       "icon": "integral",
       "term": "IGCSE \u00b7 Extended \u00b7 Papers 2 & 4",
       "summary": "Cambridge IGCSE International Mathematics 0607 Extended Paper 2 and Paper 4 past-paper questions from 2020 to 2026, sorted by syllabus topic, with worked solutions.",
