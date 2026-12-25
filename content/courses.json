@@ -6701,7 +6701,7 @@
       "prerequisites": "",
       "textbook": "",
       "itemLabel": "Topic",
-      "countLabel": "topics",
+      "countLabel": "sections",
       "hideFacts": [
         "Prerequisites"
       ],
@@ -6809,9 +6809,245 @@
         },
         {
           "number": 2,
-          "title": "Algebra",
+          "numLabel": "E2.1",
+          "tag": "Subtopic",
+          "title": "E2.1 Introduction to algebra",
           "topic": "Algebra",
-          "summary": "393 Extended Paper 2 and Paper 4 questions on Algebra from May/June 2020 to March 2026: 292 sorted by subtopic (E2.1 to E2.8) and 101 more with an Algebra part, with worked solutions marked as in the mark scheme.",
+          "summary": "5 Extended Paper 2 and Paper 4 questions on introduction to algebra, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-1-introduction-to-algebra/0607-extended-e2.1-introduction-to-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-1-introduction-to-algebra/0607-extended-e2.1-introduction-to-algebra-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 3,
+          "numLabel": "E2.2",
+          "tag": "Subtopic",
+          "title": "E2.2 Algebraic manipulation",
+          "topic": "Algebra",
+          "summary": "52 Extended Paper 2 and Paper 4 questions on algebraic manipulation, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-2-algebraic-manipulation/0607-extended-e2.2-algebraic-manipulation-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-2-algebraic-manipulation/0607-extended-e2.2-algebraic-manipulation-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 4,
+          "numLabel": "E2.3",
+          "tag": "Subtopic",
+          "title": "E2.3 Algebraic fractions",
+          "topic": "Algebra",
+          "summary": "27 Extended Paper 2 and Paper 4 questions on algebraic fractions, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-3-algebraic-fractions/0607-extended-e2.3-algebraic-fractions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-3-algebraic-fractions/0607-extended-e2.3-algebraic-fractions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 5,
+          "numLabel": "E2.4",
+          "tag": "Subtopic",
+          "title": "E2.4 Indices II",
+          "topic": "Algebra",
+          "summary": "20 Extended Paper 2 and Paper 4 questions on indices ii, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-4-indices-ii/0607-extended-e2.4-indices-ii-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-4-indices-ii/0607-extended-e2.4-indices-ii-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 6,
+          "numLabel": "E2.5",
+          "tag": "Subtopic",
+          "title": "E2.5 Equations",
+          "topic": "Algebra",
+          "summary": "110 Extended Paper 2 and Paper 4 questions on equations, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-5-equations/0607-extended-e2.5-equations-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-5-equations/0607-extended-e2.5-equations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 7,
+          "numLabel": "E2.6",
+          "tag": "Subtopic",
+          "title": "E2.6 Inequalities",
+          "topic": "Algebra",
+          "summary": "21 Extended Paper 2 and Paper 4 questions on inequalities, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-6-inequalities/0607-extended-e2.6-inequalities-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-6-inequalities/0607-extended-e2.6-inequalities-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 8,
+          "numLabel": "E2.7",
+          "tag": "Subtopic",
+          "title": "E2.7 Sequences",
+          "topic": "Algebra",
+          "summary": "27 Extended Paper 2 and Paper 4 questions on sequences, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-7-sequences/0607-extended-e2.7-sequences-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-7-sequences/0607-extended-e2.7-sequences-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 9,
+          "numLabel": "E2.8",
+          "tag": "Subtopic",
+          "title": "E2.8 Proportion",
+          "topic": "Algebra",
+          "summary": "30 Extended Paper 2 and Paper 4 questions on proportion, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-8-proportion/0607-extended-e2.8-proportion-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-8-proportion/0607-extended-e2.8-proportion-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 10,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with an Algebra part",
+          "topic": "Algebra",
+          "summary": "101 questions from other topics, such as functions and geometry, that have at least one Algebra part, printed in full, with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/part-b-mixed-questions/0607-extended-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/part-b-mixed-questions/0607-extended-part-b-mixed-questions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 11,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Algebra in one booklet",
+          "topic": "Algebra",
+          "summary": "All 393 Algebra questions (E2.1 to E2.8 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
@@ -6832,7 +7068,7 @@
           "updated": "2026-12-25"
         },
         {
-          "number": 3,
+          "number": 12,
           "title": "Functions",
           "topic": "Functions",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on functions, 2020 to 2026, with worked solutions.",
@@ -6845,7 +7081,7 @@
           "updated": ""
         },
         {
-          "number": 4,
+          "number": 13,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with worked solutions.",
@@ -6858,7 +7094,7 @@
           "updated": ""
         },
         {
-          "number": 5,
+          "number": 14,
           "title": "Geometry",
           "topic": "Geometry",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with worked solutions.",
@@ -6871,7 +7107,7 @@
           "updated": ""
         },
         {
-          "number": 6,
+          "number": 15,
           "title": "Mensuration",
           "topic": "Mensuration",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with worked solutions.",
@@ -6884,7 +7120,7 @@
           "updated": ""
         },
         {
-          "number": 7,
+          "number": 16,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with worked solutions.",
@@ -6897,7 +7133,7 @@
           "updated": ""
         },
         {
-          "number": 8,
+          "number": 17,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with worked solutions.",
@@ -6910,7 +7146,7 @@
           "updated": ""
         },
         {
-          "number": 9,
+          "number": 18,
           "title": "Probability",
           "topic": "Probability",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with worked solutions.",
@@ -6923,7 +7159,7 @@
           "updated": ""
         },
         {
-          "number": 10,
+          "number": 19,
           "title": "Statistics",
           "topic": "Statistics",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on statistics, 2020 to 2026, with worked solutions.",
