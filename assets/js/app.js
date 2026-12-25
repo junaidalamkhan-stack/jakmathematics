@@ -243,7 +243,7 @@
   /* ---------------- Shared fragments ---------------- */
   function courseCard(c) {
     var st = courseStats(c), kids = childrenOf(c);
-    var count = kids.length ? kids.length + " folders" : st.available ? st.available + " of " + st.total + " posted" : "Coming soon";
+    var count = kids.length ? kids.length + (kids.length === 1 ? " folder" : " folders") : st.available ? st.available + " of " + st.total + " posted" : "Coming soon";
     return '<a class="course-card" href="#course-' + esc(c.id) + '">' +
       (c.cover ? coverImg(c, "card-cover", "(min-width: 700px) 22rem, 92vw", true) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') +
       '<div><span class="eyebrow">' + esc(c.level) + (c.term ? " · " + esc(c.term) : "") + '</span><h3>' + esc(c.title) + '</h3></div>' +
@@ -439,7 +439,7 @@
     var kids = childrenOf(c);
     return '<section class="course-hero"><div class="wrap"><div>' + crumbs(c) +
       '<h1>' + esc(c.title) + '</h1>' + (c.description ? '<p class="lede">' + esc(c.description) + '</p>' : "") +
-      '<div class="facts">' + [["Level", c.level], ["Offering", c.term], ["Textbook", c.textbook], ["Contents", kids.length + " folders"]]
+      '<div class="facts">' + [["Level", c.level], ["Offering", c.term], ["Textbook", c.textbook], ["Contents", kids.length + (kids.length === 1 ? " folder" : " folders")]]
         .filter(function (f) { return f[1] && (c.hideFacts || []).indexOf(f[0]) < 0; }).map(function (f) { return '<div><span>' + f[0] + '</span><span>' + esc(f[1]) + '</span></div>'; }).join("") + '</div>' +
       relatedLinks(c) +
       '</div>' + (c.cover ? coverImg(c, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') + '</div></section>' +
