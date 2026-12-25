@@ -6396,6 +6396,283 @@
       ]
     },
     {
+      "id": "0607-igcse-international-mathematics",
+      "cover": "materials/0607-igcse-international-mathematics/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Extended, topic-wise past papers",
+      "title": "0607 IGCSE International Mathematics",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 10,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Extended",
+      "summary": "Cambridge IGCSE International Mathematics 0607 in one place: Extended topic-wise past papers from 2020 to 2026, with worked solutions.",
+      "description": "Everything for Cambridge IGCSE International Mathematics 0607: Extended tier (Papers 2 and 4) past-paper questions from May/June 2020 to March 2026, sorted by the ten topics of the 2025\u20132027 syllabus, with worked solutions marked as in the mark scheme.",
+      "prerequisites": "",
+      "textbook": "",
+      "coveredBy": "",
+      "cvTitle": "",
+      "children": [
+        "0607-igcse-international-mathematics-past-papers"
+      ]
+    },
+    {
+      "id": "0607-igcse-international-mathematics-past-papers",
+      "parent": "0607-igcse-international-mathematics",
+      "folderLabel": "Extended: Topic-wise Past Papers",
+      "cover": "materials/0607-igcse-international-mathematics-past-papers/cover-ocean-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Extended, topic-wise past papers with worked solutions",
+      "title": "0607 IGCSE International Mathematics: Extended Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 11,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Extended \u00b7 Papers 2 & 4",
+      "summary": "Cambridge IGCSE International Mathematics 0607 Extended Paper 2 and Paper 4 past-paper questions from 2020 to 2026, sorted by syllabus topic, with worked solutions.",
+      "description": "Cambridge IGCSE International Mathematics 0607, Extended tier: past-paper questions from all Paper 2 and Paper 4 question papers from May/June 2020 to March 2026, sorted by the ten topics of the 2025\u20132027 syllabus. Paper 2 is a non-calculator paper; a graphic display calculator is allowed in Paper 4. Each topic has the questions and full worked solutions marked as in the mark scheme. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "topics",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions and worked solutions.",
+      "units": [
+        {
+          "name": "Number",
+          "label": "Topic 1",
+          "icon": "integral",
+          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, standard form, estimation, bounds, ratio, rates, percentages, exponential growth and decay, and surds.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/topic-01-number-cover-1200.jpg",
+          "coverAlt": "Topic 1: Number, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Algebra",
+          "label": "Topic 2",
+          "icon": "integral",
+          "summary": "Introduction to algebra, algebraic manipulation, algebraic fractions, indices, equations, inequalities, sequences and proportion.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/topic-02-algebra-cover-1200.jpg",
+          "coverAlt": "Topic 2: Algebra, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Functions",
+          "label": "Topic 3",
+          "icon": "integral",
+          "summary": "Notation and domain and range, recognising and sketching graphs of functions, transformations of graphs, composite and inverse functions, and logarithmic functions.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/topic-03-functions-cover-1200.jpg",
+          "coverAlt": "Topic 3: Functions, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Coordinate geometry",
+          "label": "Topic 4",
+          "icon": "integral",
+          "summary": "Coordinates, drawing and interpreting straight-line graphs, gradient, length and midpoint of a line segment, the equation of a line, and parallel and perpendicular lines.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-04-coordinate-geometry/topic-04-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 4: Coordinate geometry, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Geometry",
+          "label": "Topic 5",
+          "icon": "integral",
+          "summary": "Geometrical terms, geometrical constructions, scale drawings, similarity and congruence, symmetry, angles and circle theorems.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-05-geometry/topic-05-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 5: Geometry, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Mensuration",
+          "label": "Topic 6",
+          "icon": "integral",
+          "summary": "Units of measure, perimeter and area, circles, arcs and sectors, surface area and volume, and compound shapes and parts of shapes.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-06-mensuration/topic-06-mensuration-cover-1200.jpg",
+          "coverAlt": "Topic 6: Mensuration, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Trigonometry",
+          "label": "Topic 7",
+          "icon": "integral",
+          "summary": "Pythagoras' theorem, right-angled triangles, exact values, trigonometric functions and equations, the sine and cosine rules, and bearings and 3D problems.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-07-trigonometry/topic-07-trigonometry-cover-1200.jpg",
+          "coverAlt": "Topic 7: Trigonometry, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Transformations and vectors",
+          "label": "Topic 8",
+          "icon": "integral",
+          "summary": "Reflections, rotations, translations and enlargements, vectors in two dimensions, magnitude, and vector geometry.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-08-transformations-and-vectors/topic-08-transformations-and-vectors-cover-1200.jpg",
+          "coverAlt": "Topic 8: Transformations and vectors, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Probability",
+          "label": "Topic 9",
+          "icon": "integral",
+          "summary": "Introduction to probability, relative and expected frequency, probability of combined events, and conditional probability.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-09-probability/topic-09-probability-cover-1200.jpg",
+          "coverAlt": "Topic 9: Probability, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Statistics",
+          "label": "Topic 10",
+          "icon": "integral",
+          "summary": "Classifying and tabulating data, statistical charts, averages and measures of spread, scatter diagrams and correlation, cumulative frequency and histograms.",
+          "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-10-statistics/topic-10-statistics-cover-1200.jpg",
+          "coverAlt": "Topic 10: Statistics, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
+        }
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Number",
+          "topic": "Number",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on number, 2020 to 2026, with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 2,
+          "title": "Algebra",
+          "topic": "Algebra",
+          "summary": "393 Extended Paper 2 and Paper 4 questions on Algebra from May/June 2020 to March 2026: 292 sorted by subtopic (E2.1 to E2.8) and 101 more with an Algebra part, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/0607-extended-02-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/0607-extended-02-algebra-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 3,
+          "title": "Functions",
+          "topic": "Functions",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on functions, 2020 to 2026, with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 4,
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 5,
+          "title": "Geometry",
+          "topic": "Geometry",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 6,
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 7,
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 8,
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 9,
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 10,
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Extended Paper 2 and Paper 4 past-paper questions on statistics, 2020 to 2026, with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        }
+      ]
+    },
+    {
       "id": "calculus",
       "title": "Calculus",
       "level": "Undergraduate",

@@ -364,7 +364,7 @@
   var GROUPS = [
     { id: "university", label: "University", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
     { id: "aku-eb", label: "AKU-EB", intro: "Class 9 and 10 Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." },
-    { id: "cambridge", label: "Cambridge Board", intro: "Cambridge O Level Mathematics (4024) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." }
+    { id: "cambridge", label: "Cambridge Board", intro: "Cambridge O Level Mathematics (4024), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." }
   ];
   var GROUP_ALIAS = { school: "cambridge" };
   function groupOf(id) { id = GROUP_ALIAS[id] || id; for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i].id === id) return GROUPS[i]; return null; }
