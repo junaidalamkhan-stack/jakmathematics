@@ -6135,6 +6135,267 @@
       "unitsIntro": "Open a topic for its past-paper questions, answer key and mark-scheme solutions."
     },
     {
+      "id": "4024-o-level-mathematics",
+      "cover": "materials/4024-o-level-mathematics/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge O Level Mathematics, Syllabus 4024 Papers 1 and 2, topic-wise past papers",
+      "title": "4024 O Level Mathematics",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 8,
+      "icon": "integral",
+      "term": "O Level \u00b7 Papers 1 & 2",
+      "summary": "Cambridge O Level Mathematics 4024 in one place: topic-wise past papers from 2020 to 2026, with answer keys and worked solutions.",
+      "description": "Everything for Cambridge O Level Mathematics (Syllabus D) 4024, Papers 1 and 2: past-paper questions from May/June 2020 to May/June 2026, sorted by the nine topics of the 2025\u20132027 syllabus, each with an answer key and worked solutions.",
+      "prerequisites": "",
+      "textbook": "",
+      "coveredBy": "",
+      "cvTitle": "",
+      "children": [
+        "4024-o-level-mathematics-past-papers"
+      ]
+    },
+    {
+      "id": "4024-o-level-mathematics-past-papers",
+      "parent": "4024-o-level-mathematics",
+      "folderLabel": "Topic-wise Past Papers",
+      "cover": "materials/4024-o-level-mathematics-past-papers/cover-olive-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge O Level Mathematics 4024, topic-wise past papers with answer keys and worked solutions",
+      "title": "4024 O Level Mathematics: Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 9,
+      "icon": "integral",
+      "term": "O Level \u00b7 Papers 1 & 2",
+      "summary": "Cambridge O Level Mathematics 4024 Paper 1 and Paper 2 past-paper questions from 2020 to 2026, sorted by syllabus topic, with answer keys and worked solutions.",
+      "description": "Cambridge O Level Mathematics (Syllabus D) 4024 past-paper questions from all Paper 1 and Paper 2 question papers from May/June 2020 to May/June 2026, sorted by the nine topics of the 2025\u20132027 syllabus. Paper 1 is a non-calculator paper; a calculator is allowed in Paper 2. Each topic has the questions, a short answer key and full worked solutions. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "topics",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions, answer key and worked solutions.",
+      "units": [
+        {
+          "name": "Number",
+          "label": "Topic 1",
+          "icon": "integral",
+          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, standard form, estimation, limits of accuracy, ratio, rates, percentages, money, time, exponential growth and decay, and surds.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-01-number/topic-01-number-cover-1200.jpg",
+          "coverAlt": "Topic 1: Number, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Algebra and graphs",
+          "label": "Topic 2",
+          "icon": "integral",
+          "summary": "Algebraic expressions and formulas, indices, equations and inequalities, sequences, proportion, and functions and their graphs.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-02-algebra-and-graphs/topic-02-algebra-and-graphs-cover-1200.jpg",
+          "coverAlt": "Topic 2: Algebra and graphs, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Coordinate geometry",
+          "label": "Topic 3",
+          "icon": "integral",
+          "summary": "Coordinates, straight-line graphs, gradient, length and midpoint of a line segment, the equation of a line, and parallel and perpendicular lines.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-03-coordinate-geometry/topic-03-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 3: Coordinate geometry, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Geometry",
+          "label": "Topic 4",
+          "icon": "integral",
+          "summary": "Geometrical terms, constructions and scale drawings, similarity and congruence, symmetry, angle properties and circle theorems.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-04-geometry/topic-04-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 4: Geometry, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Mensuration",
+          "label": "Topic 5",
+          "icon": "integral",
+          "summary": "Units of measure, perimeter and area, circles, arcs and sectors, and surface area and volume of solids and compound shapes.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-05-mensuration/topic-05-mensuration-cover-1200.jpg",
+          "coverAlt": "Topic 5: Mensuration, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Trigonometry",
+          "label": "Topic 6",
+          "icon": "integral",
+          "summary": "Pythagoras' theorem, trigonometry in right-angled triangles, exact values, the sine and cosine rules, bearings and three-dimensional problems.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-06-trigonometry/topic-06-trigonometry-cover-1200.jpg",
+          "coverAlt": "Topic 6: Trigonometry, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Transformations and vectors",
+          "label": "Topic 7",
+          "icon": "integral",
+          "summary": "Reflections, rotations, translations and enlargements, vectors in two dimensions, magnitude, and vector geometry.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-07-transformations-and-vectors/topic-07-transformations-and-vectors-cover-1200.jpg",
+          "coverAlt": "Topic 7: Transformations and vectors, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Probability",
+          "label": "Topic 8",
+          "icon": "integral",
+          "summary": "Probability of single events, relative frequency, combined events with tree and Venn diagrams, and conditional probability.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-08-probability/topic-08-probability-cover-1200.jpg",
+          "coverAlt": "Topic 8: Probability, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Statistics",
+          "label": "Topic 9",
+          "icon": "integral",
+          "summary": "Types of data, statistical charts and diagrams, averages and range, scatter diagrams and correlation, cumulative frequency and histograms.",
+          "cover": "materials/4024-o-level-mathematics-past-papers/topic-09-statistics/topic-09-statistics-cover-1200.jpg",
+          "coverAlt": "Topic 9: Statistics, O Level Mathematics 4024 topic-wise past papers, JAK Mathematics"
+        }
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Number",
+          "topic": "Number",
+          "summary": "289 Paper 1 and Paper 2 questions on Number from May/June 2020 to May/June 2026, sorted by subtopic (1.1 to 1.18), and 48 more questions with a Number part, each with an answer key and full worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-01-number/4024-01-number-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-01-number/4024-01-number-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-01-number/4024-01-number-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 2,
+          "title": "Algebra and graphs",
+          "topic": "Algebra and graphs",
+          "summary": "Paper 1 and Paper 2 past-paper questions on algebra and graphs, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 3,
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Paper 1 and Paper 2 past-paper questions on coordinate geometry, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 4,
+          "title": "Geometry",
+          "topic": "Geometry",
+          "summary": "Paper 1 and Paper 2 past-paper questions on geometry, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 5,
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Paper 1 and Paper 2 past-paper questions on mensuration, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 6,
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Paper 1 and Paper 2 past-paper questions on trigonometry, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 7,
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "summary": "Paper 1 and Paper 2 past-paper questions on transformations and vectors, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 8,
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Paper 1 and Paper 2 past-paper questions on probability, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 9,
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Paper 1 and Paper 2 past-paper questions on statistics, 2020 to 2026, with an answer key and worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        }
+      ]
+    },
+    {
       "id": "calculus",
       "title": "Calculus",
       "level": "Undergraduate",
