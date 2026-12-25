@@ -3805,7 +3805,7 @@
       "featured": true,
       "order": 4,
       "icon": "integral",
-      "term": "AS & A Level · Paper 1",
+      "term": "AS & A Level \u00b7 Paper 1",
       "summary": "Cambridge 9709 Paper 1 in one place: worked solutions to the coursebook exercises and topic-wise past papers from 2018 to 2026.",
       "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), in two folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 1 Coursebook, and Paper 1 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions.",
       "prerequisites": "",
@@ -3856,7 +3856,7 @@
         {
           "number": 1,
           "title": "Quadratics",
-          "topic": "Coursebook solutions",
+          "topic": "Quadratics",
           "summary": "Factorisation, completing the square, the quadratic formula, simultaneous equations, maximum and minimum values, quadratic inequalities, the discriminant and the intersection of a line and a curve.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/chapter-01-quadratics-cover-1200.jpg",
           "coverAlt": "Chapter 1: Quadratics, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -3922,7 +3922,7 @@
         {
           "number": 2,
           "title": "Functions",
-          "topic": "Coursebook solutions",
+          "topic": "Functions",
           "summary": "Definition of a function, composite and inverse functions, the graph of a function and its inverse, and transformations: translations, reflections, stretches and combinations.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/chapter-02-functions-cover-1200.jpg",
           "coverAlt": "Chapter 2: Functions, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -3983,7 +3983,7 @@
         {
           "number": 3,
           "title": "Coordinate geometry",
-          "topic": "Coursebook solutions",
+          "topic": "Coordinate geometry",
           "summary": "Length and midpoint of a line segment, parallel and perpendicular lines, equations of straight lines, the equation of a circle, and intersections of lines and circles.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/chapter-03-coordinate-geometry-cover-1200.jpg",
           "coverAlt": "Chapter 3: Coordinate geometry, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4029,7 +4029,7 @@
         {
           "number": 4,
           "title": "Cross-topic review exercise 1",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 1",
           "summary": "Mixed questions drawing on the preceding chapters: quadratics, functions and coordinate geometry.",
           "tag": "Review",
           "unitNumber": 1,
@@ -4043,7 +4043,7 @@
         {
           "number": 5,
           "title": "Circular measure",
-          "topic": "Coursebook solutions",
+          "topic": "Circular measure",
           "summary": "Radians, arc length and the area of a sector.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-04-circular-measure/chapter-04-circular-measure-cover-1200.jpg",
           "coverAlt": "Chapter 4: Circular measure, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4079,7 +4079,7 @@
         {
           "number": 6,
           "title": "Trigonometry",
-          "topic": "Coursebook solutions",
+          "topic": "Trigonometry",
           "summary": "Trigonometric ratios of general angles, graphs, inverse trigonometric functions, trigonometric equations and identities.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/chapter-05-trigonometry-cover-1200.jpg",
           "coverAlt": "Chapter 5: Trigonometry, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4140,7 +4140,7 @@
         {
           "number": 7,
           "title": "Series",
-          "topic": "Coursebook solutions",
+          "topic": "Series",
           "summary": "Binomial expansion and binomial coefficients, arithmetic and geometric progressions, and infinite geometric series.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/chapter-06-series-cover-1200.jpg",
           "coverAlt": "Chapter 6: Series, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4191,7 +4191,7 @@
         {
           "number": 8,
           "title": "Cross-topic review exercise 2",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 2",
           "summary": "Mixed questions drawing on topics from across the preceding chapters.",
           "tag": "Review",
           "unitNumber": 2,
@@ -4205,7 +4205,7 @@
         {
           "number": 9,
           "title": "Differentiation",
-          "topic": "Coursebook solutions",
+          "topic": "Differentiation",
           "summary": "Derivatives and gradient functions, the chain rule, tangents and normals, and second derivatives.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/chapter-07-differentiation-cover-1200.jpg",
           "coverAlt": "Chapter 7: Differentiation, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4246,7 +4246,7 @@
         {
           "number": 10,
           "title": "Further differentiation",
-          "topic": "Coursebook solutions",
+          "topic": "Further differentiation",
           "summary": "Increasing and decreasing functions, stationary points, practical maximum and minimum problems, and connected rates of change.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/chapter-08-further-differentiation-cover-1200.jpg",
           "coverAlt": "Chapter 8: Further differentiation, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4292,7 +4292,7 @@
         {
           "number": 11,
           "title": "Integration",
-          "topic": "Coursebook solutions",
+          "topic": "Integration",
           "summary": "Integration as the reverse of differentiation, definite integrals, areas under and between curves, improper integrals and volumes of revolution.",
           "cover": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/chapter-09-integration-cover-1200.jpg",
           "coverAlt": "Chapter 9: Integration, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
@@ -4358,7 +4358,7 @@
         {
           "number": 12,
           "title": "Cross-topic review exercise 3",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 3",
           "summary": "Mixed questions drawing on topics from across the preceding chapters.",
           "tag": "Review",
           "unitNumber": 3,
@@ -4372,7 +4372,7 @@
         {
           "number": 13,
           "title": "Practice exam-style paper",
-          "topic": "Coursebook solutions",
+          "topic": "Practice exam-style paper",
           "summary": "A full practice paper in the style of 9709 Paper 1, with worked solutions.",
           "tag": "Practice",
           "numLabel": "Paper",
@@ -4387,7 +4387,116 @@
       "related": [
         "9709-pure-mathematics-1-past-papers",
         "9709-pure-mathematics-2-3-solutions"
-      ]
+      ],
+      "units": [
+        {
+          "name": "Quadratics",
+          "icon": "integral",
+          "label": "Chapter 1",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-01-quadratics/chapter-01-quadratics-cover-1200.jpg",
+          "coverAlt": "Chapter 1: Quadratics, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Factorisation, completing the square, the quadratic formula, simultaneous equations, maximum and minimum values, quadratic inequalities, the discriminant and the intersection of a line and a curve."
+        },
+        {
+          "name": "Functions",
+          "icon": "integral",
+          "label": "Chapter 2",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-02-functions/chapter-02-functions-cover-1200.jpg",
+          "coverAlt": "Chapter 2: Functions, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Definition of a function, composite and inverse functions, the graph of a function and its inverse, and transformations: translations, reflections, stretches and combinations."
+        },
+        {
+          "name": "Coordinate geometry",
+          "icon": "integral",
+          "label": "Chapter 3",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-03-coordinate-geometry/chapter-03-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Chapter 3: Coordinate geometry, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Length and midpoint of a line segment, parallel and perpendicular lines, equations of straight lines, the equation of a circle, and intersections of lines and circles."
+        },
+        {
+          "name": "Cross-topic review exercise 1",
+          "icon": "integral",
+          "label": "Review 1",
+          "cover": "materials/9709-pure-mathematics-1-solutions/cross-topic-review-1/cross-topic-review-1-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 1, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Mixed questions drawing on the preceding chapters: quadratics, functions and coordinate geometry."
+        },
+        {
+          "name": "Circular measure",
+          "icon": "integral",
+          "label": "Chapter 4",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-04-circular-measure/chapter-04-circular-measure-cover-1200.jpg",
+          "coverAlt": "Chapter 4: Circular measure, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Radians, arc length and the area of a sector."
+        },
+        {
+          "name": "Trigonometry",
+          "icon": "integral",
+          "label": "Chapter 5",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-05-trigonometry/chapter-05-trigonometry-cover-1200.jpg",
+          "coverAlt": "Chapter 5: Trigonometry, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Trigonometric ratios of general angles, graphs, inverse trigonometric functions, trigonometric equations and identities."
+        },
+        {
+          "name": "Series",
+          "icon": "integral",
+          "label": "Chapter 6",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-06-series/chapter-06-series-cover-1200.jpg",
+          "coverAlt": "Chapter 6: Series, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Binomial expansion and binomial coefficients, arithmetic and geometric progressions, and infinite geometric series."
+        },
+        {
+          "name": "Cross-topic review exercise 2",
+          "icon": "integral",
+          "label": "Review 2",
+          "cover": "materials/9709-pure-mathematics-1-solutions/cross-topic-review-2/cross-topic-review-2-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 2, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Mixed questions drawing on topics from across the preceding chapters."
+        },
+        {
+          "name": "Differentiation",
+          "icon": "integral",
+          "label": "Chapter 7",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-07-differentiation/chapter-07-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 7: Differentiation, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Derivatives and gradient functions, the chain rule, tangents and normals, and second derivatives."
+        },
+        {
+          "name": "Further differentiation",
+          "icon": "integral",
+          "label": "Chapter 8",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-08-further-differentiation/chapter-08-further-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 8: Further differentiation, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Increasing and decreasing functions, stationary points, practical maximum and minimum problems, and connected rates of change."
+        },
+        {
+          "name": "Integration",
+          "icon": "integral",
+          "label": "Chapter 9",
+          "cover": "materials/9709-pure-mathematics-1-solutions/chapter-09-integration/chapter-09-integration-cover-1200.jpg",
+          "coverAlt": "Chapter 9: Integration, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Integration as the reverse of differentiation, definite integrals, areas under and between curves, improper integrals and volumes of revolution."
+        },
+        {
+          "name": "Cross-topic review exercise 3",
+          "icon": "integral",
+          "label": "Review 3",
+          "cover": "materials/9709-pure-mathematics-1-solutions/cross-topic-review-3/cross-topic-review-3-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 3, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "Mixed questions drawing on topics from across the preceding chapters."
+        },
+        {
+          "name": "Practice exam-style paper",
+          "icon": "integral",
+          "label": "Practice paper",
+          "cover": "materials/9709-pure-mathematics-1-solutions/practice-exam-paper/practice-exam-style-paper-cover-1200.jpg",
+          "coverAlt": "Practice exam-style paper, 9709 Pure Mathematics 1 worked exercise solutions, JAK Mathematics",
+          "summary": "A full practice paper in the style of 9709 Paper 1, with worked solutions."
+        }
+      ],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its worked exercise solutions."
     },
     {
       "id": "9709-pure-mathematics-1-past-papers",
@@ -4420,7 +4529,7 @@
         {
           "number": 1,
           "title": "Quadratics",
-          "topic": "Topic-wise past papers",
+          "topic": "Quadratics",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-01-quadratics/chapter-01-quadratics-cover-1200.jpg",
           "coverAlt": "Chapter 1: Quadratics, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4451,7 +4560,7 @@
         {
           "number": 2,
           "title": "Functions",
-          "topic": "Topic-wise past papers",
+          "topic": "Functions",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-02-functions/chapter-02-functions-cover-1200.jpg",
           "coverAlt": "Chapter 2: Functions, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4482,7 +4591,7 @@
         {
           "number": 3,
           "title": "Coordinate geometry",
-          "topic": "Topic-wise past papers",
+          "topic": "Coordinate geometry",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-03-coordinate-geometry/chapter-03-coordinate-geometry-cover-1200.jpg",
           "coverAlt": "Chapter 3: Coordinate geometry, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4513,7 +4622,7 @@
         {
           "number": 4,
           "title": "Circular measure",
-          "topic": "Topic-wise past papers",
+          "topic": "Circular measure",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-04-circular-measure/chapter-04-circular-measure-cover-1200.jpg",
           "coverAlt": "Chapter 4: Circular measure, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4544,7 +4653,7 @@
         {
           "number": 5,
           "title": "Trigonometry",
-          "topic": "Topic-wise past papers",
+          "topic": "Trigonometry",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-05-trigonometry/chapter-05-trigonometry-cover-1200.jpg",
           "coverAlt": "Chapter 5: Trigonometry, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4575,7 +4684,7 @@
         {
           "number": 6,
           "title": "Series",
-          "topic": "Topic-wise past papers",
+          "topic": "Series",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-06-series/chapter-06-series-cover-1200.jpg",
           "coverAlt": "Chapter 6: Series, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4606,7 +4715,7 @@
         {
           "number": 7,
           "title": "Differentiation",
-          "topic": "Topic-wise past papers",
+          "topic": "Differentiation",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-07-differentiation/chapter-07-differentiation-cover-1200.jpg",
           "coverAlt": "Chapter 7: Differentiation, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4637,7 +4746,7 @@
         {
           "number": 8,
           "title": "Further differentiation",
-          "topic": "Topic-wise past papers",
+          "topic": "Further differentiation",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-08-further-differentiation/chapter-08-further-differentiation-cover-1200.jpg",
           "coverAlt": "Chapter 8: Further differentiation, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4668,7 +4777,7 @@
         {
           "number": 9,
           "title": "Integration",
-          "topic": "Topic-wise past papers",
+          "topic": "Integration",
           "summary": "Cambridge 9709 Paper 1 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-09-integration/chapter-09-integration-cover-1200.jpg",
           "coverAlt": "Chapter 9: Integration, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
@@ -4696,7 +4805,84 @@
           "video": "",
           "updated": "2026-12-24"
         }
-      ]
+      ],
+      "units": [
+        {
+          "name": "Quadratics",
+          "icon": "integral",
+          "label": "Chapter 1",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-01-quadratics/chapter-01-quadratics-cover-1200.jpg",
+          "coverAlt": "Chapter 1: Quadratics, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Factorisation, completing the square, the quadratic formula, simultaneous equations, maximum and minimum values, quadratic inequalities, the discriminant and the intersection of a line and a curve."
+        },
+        {
+          "name": "Functions",
+          "icon": "integral",
+          "label": "Chapter 2",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-02-functions/chapter-02-functions-cover-1200.jpg",
+          "coverAlt": "Chapter 2: Functions, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Definition of a function, composite and inverse functions, the graph of a function and its inverse, and transformations: translations, reflections, stretches and combinations."
+        },
+        {
+          "name": "Coordinate geometry",
+          "icon": "integral",
+          "label": "Chapter 3",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-03-coordinate-geometry/chapter-03-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Chapter 3: Coordinate geometry, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Length and midpoint of a line segment, parallel and perpendicular lines, equations of straight lines, the equation of a circle, and intersections of lines and circles."
+        },
+        {
+          "name": "Circular measure",
+          "icon": "integral",
+          "label": "Chapter 4",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-04-circular-measure/chapter-04-circular-measure-cover-1200.jpg",
+          "coverAlt": "Chapter 4: Circular measure, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Radians, arc length and the area of a sector."
+        },
+        {
+          "name": "Trigonometry",
+          "icon": "integral",
+          "label": "Chapter 5",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-05-trigonometry/chapter-05-trigonometry-cover-1200.jpg",
+          "coverAlt": "Chapter 5: Trigonometry, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Trigonometric ratios of general angles, graphs, inverse trigonometric functions, trigonometric equations and identities."
+        },
+        {
+          "name": "Series",
+          "icon": "integral",
+          "label": "Chapter 6",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-06-series/chapter-06-series-cover-1200.jpg",
+          "coverAlt": "Chapter 6: Series, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Binomial expansion and binomial coefficients, arithmetic and geometric progressions, and infinite geometric series."
+        },
+        {
+          "name": "Differentiation",
+          "icon": "integral",
+          "label": "Chapter 7",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-07-differentiation/chapter-07-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 7: Differentiation, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Derivatives and gradient functions, the chain rule, tangents and normals, and second derivatives."
+        },
+        {
+          "name": "Further differentiation",
+          "icon": "integral",
+          "label": "Chapter 8",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-08-further-differentiation/chapter-08-further-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 8: Further differentiation, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Increasing and decreasing functions, stationary points, practical maximum and minimum problems, and connected rates of change."
+        },
+        {
+          "name": "Integration",
+          "icon": "integral",
+          "label": "Chapter 9",
+          "cover": "materials/9709-pure-mathematics-1-past-papers/chapter-09-integration/chapter-09-integration-cover-1200.jpg",
+          "coverAlt": "Chapter 9: Integration, 9709 Pure Mathematics 1 topic-wise past papers, JAK Mathematics",
+          "summary": "Integration as the reverse of differentiation, definite integrals, areas under and between curves, improper integrals and volumes of revolution."
+        }
+      ],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions, answer key and mark-scheme solutions."
     },
     {
       "id": "9709-pure-mathematics-2-3",
@@ -4709,7 +4895,7 @@
       "featured": true,
       "order": 6,
       "icon": "integral",
-      "term": "AS & A Level · Papers 2 & 3",
+      "term": "AS & A Level \u00b7 Papers 2 & 3",
       "summary": "Cambridge 9709 Papers 2 and 3 in one place: worked solutions to the coursebook exercises and topic-wise past papers from 2018 to 2026.",
       "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 2 and Paper 3 (Pure Mathematics 2 & 3), in two folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 2 & 3 Coursebook, and Paper 2 and Paper 3 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions.",
       "prerequisites": "",
@@ -4764,7 +4950,7 @@
         {
           "number": 1,
           "title": "Algebra",
-          "topic": "Coursebook solutions",
+          "topic": "Algebra",
           "summary": "The modulus function and its graphs, modulus inequalities, division of polynomials, and the factor and remainder theorems.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/chapter-01-algebra-cover-1200.jpg",
           "coverAlt": "Chapter 1: Algebra, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -4815,7 +5001,7 @@
         {
           "number": 2,
           "title": "Logarithmic and exponential functions",
-          "topic": "Coursebook solutions",
+          "topic": "Logarithmic and exponential functions",
           "summary": "Logarithms to base 10 and base a, the laws of logarithms, logarithmic and exponential equations and inequalities, natural logarithms, and reducing relationships to linear form.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/chapter-02-logarithmic-and-exponential-functions-cover-1200.jpg",
           "coverAlt": "Chapter 2: Logarithmic and exponential functions, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -4876,7 +5062,7 @@
         {
           "number": 3,
           "title": "Trigonometry",
-          "topic": "Coursebook solutions",
+          "topic": "Trigonometry",
           "summary": "Cosecant, secant and cotangent, compound and double angle formulae, further identities, and the forms R sin(\u03b8 \u00b1 \u03b1) and R cos(\u03b8 \u00b1 \u03b1).",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/chapter-03-trigonometry-cover-1200.jpg",
           "coverAlt": "Chapter 3: Trigonometry, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -4922,7 +5108,7 @@
         {
           "number": 4,
           "title": "Cross-topic review exercise 1",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 1",
           "summary": "Algebra, logarithms and trigonometry: mixed questions on Chapters 1 to 3.",
           "tag": "Review",
           "unitNumber": 1,
@@ -4942,7 +5128,7 @@
         {
           "number": 5,
           "title": "Differentiation",
-          "topic": "Coursebook solutions",
+          "topic": "Differentiation",
           "summary": "The product and quotient rules, derivatives of exponential, logarithmic and trigonometric functions, and implicit and parametric differentiation.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/chapter-04-differentiation-cover-1200.jpg",
           "coverAlt": "Chapter 4: Differentiation, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -4998,7 +5184,7 @@
         {
           "number": 6,
           "title": "Integration",
-          "topic": "Coursebook solutions",
+          "topic": "Integration",
           "summary": "Integrating exponential functions, 1/(ax + b), and trigonometric functions, and the trapezium rule.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/chapter-05-integration-cover-1200.jpg",
           "coverAlt": "Chapter 5: Integration, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5044,7 +5230,7 @@
         {
           "number": 7,
           "title": "Numerical solutions of equations",
-          "topic": "Coursebook solutions",
+          "topic": "Numerical solutions of equations",
           "summary": "Locating a root, improving a solution by iteration, and using iteration in other topics.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-06-numerical-solutions-of-equations/chapter-06-numerical-solutions-of-equations-cover-1200.jpg",
           "coverAlt": "Chapter 6: Numerical solutions of equations, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5080,7 +5266,7 @@
         {
           "number": 8,
           "title": "Cross-topic review exercise 2",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 2",
           "summary": "Calculus and numerical solutions: mixed questions on Chapters 4 to 6.",
           "tag": "Review",
           "unitNumber": 2,
@@ -5100,7 +5286,7 @@
         {
           "number": 9,
           "title": "Further algebra",
-          "topic": "Coursebook solutions",
+          "topic": "Further algebra",
           "summary": "Improper algebraic fractions, partial fractions, and binomial expansions of (1 + x)\u207f and (a + x)\u207f, including with partial fractions.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/chapter-07-further-algebra-cover-1200.jpg",
           "coverAlt": "Chapter 7: Further algebra, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5146,7 +5332,7 @@
         {
           "number": 10,
           "title": "Further calculus",
-          "topic": "Coursebook solutions",
+          "topic": "Further calculus",
           "summary": "The derivative of tan\u207b\u00b9x, integrating 1/(x\u00b2 + a\u00b2) and kf\u2032(x)/f(x), integration by substitution, by partial fractions and by parts.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/chapter-08-further-calculus-cover-1200.jpg",
           "coverAlt": "Chapter 8: Further calculus, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5197,7 +5383,7 @@
         {
           "number": 11,
           "title": "Vectors",
-          "topic": "Coursebook solutions",
+          "topic": "Vectors",
           "summary": "Displacement and position vectors, the scalar product, the vector equation of a line, and intersecting lines.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/chapter-09-vectors-cover-1200.jpg",
           "coverAlt": "Chapter 9: Vectors, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5243,7 +5429,7 @@
         {
           "number": 12,
           "title": "Cross-topic review exercise 3",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 3",
           "summary": "Further algebra and further calculus: mixed questions on the topics of Chapters 7 and 8.",
           "tag": "Review",
           "unitNumber": 3,
@@ -5263,7 +5449,7 @@
         {
           "number": 13,
           "title": "Differential equations",
-          "topic": "Coursebook solutions",
+          "topic": "Differential equations",
           "summary": "Separating the variables, and forming a differential equation from a problem.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-10-differential-equations/chapter-10-differential-equations-cover-1200.jpg",
           "coverAlt": "Chapter 10: Differential equations, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5294,7 +5480,7 @@
         {
           "number": 14,
           "title": "Complex numbers",
-          "topic": "Coursebook solutions",
+          "topic": "Complex numbers",
           "summary": "Imaginary numbers, working with complex numbers, Argand diagrams, modulus and argument, equations with complex roots, and loci in the Argand diagram.",
           "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/chapter-11-complex-numbers-cover-1200.jpg",
           "coverAlt": "Chapter 11: Complex numbers, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
@@ -5340,7 +5526,7 @@
         {
           "number": 15,
           "title": "Cross-topic review exercise 4",
-          "topic": "Coursebook solutions",
+          "topic": "Cross-topic review exercise 4",
           "summary": "Vectors, differential equations and complex numbers: mixed questions on Chapters 9 to 11.",
           "tag": "Review",
           "unitNumber": 4,
@@ -5357,7 +5543,132 @@
           "video": "",
           "updated": "2026-12-24"
         }
-      ]
+      ],
+      "units": [
+        {
+          "name": "Algebra",
+          "icon": "integral",
+          "label": "Chapter 1",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-01-algebra/chapter-01-algebra-cover-1200.jpg",
+          "coverAlt": "Chapter 1: Algebra, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "The modulus function and its graphs, modulus inequalities, division of polynomials, and the factor and remainder theorems."
+        },
+        {
+          "name": "Logarithmic and exponential functions",
+          "icon": "integral",
+          "label": "Chapter 2",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-02-logarithmic-and-exponential-functions/chapter-02-logarithmic-and-exponential-functions-cover-1200.jpg",
+          "coverAlt": "Chapter 2: Logarithmic and exponential functions, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Logarithms to base 10 and base a, the laws of logarithms, logarithmic and exponential equations and inequalities, natural logarithms, and reducing relationships to linear form."
+        },
+        {
+          "name": "Trigonometry",
+          "icon": "integral",
+          "label": "Chapter 3",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-03-trigonometry/chapter-03-trigonometry-cover-1200.jpg",
+          "coverAlt": "Chapter 3: Trigonometry, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Cosecant, secant and cotangent, compound and double angle formulae, further identities, and the forms R sin(\u03b8 \u00b1 \u03b1) and R cos(\u03b8 \u00b1 \u03b1)."
+        },
+        {
+          "name": "Cross-topic review exercise 1",
+          "icon": "integral",
+          "label": "Review 1",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-1/cross-topic-review-1-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 1, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Algebra, logarithms and trigonometry: mixed questions on Chapters 1 to 3."
+        },
+        {
+          "name": "Differentiation",
+          "icon": "integral",
+          "label": "Chapter 4",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-04-differentiation/chapter-04-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 4: Differentiation, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "The product and quotient rules, derivatives of exponential, logarithmic and trigonometric functions, and implicit and parametric differentiation."
+        },
+        {
+          "name": "Integration",
+          "icon": "integral",
+          "label": "Chapter 5",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-05-integration/chapter-05-integration-cover-1200.jpg",
+          "coverAlt": "Chapter 5: Integration, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Integrating exponential functions, 1/(ax + b), and trigonometric functions, and the trapezium rule."
+        },
+        {
+          "name": "Numerical solutions of equations",
+          "icon": "integral",
+          "label": "Chapter 6",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-06-numerical-solutions-of-equations/chapter-06-numerical-solutions-of-equations-cover-1200.jpg",
+          "coverAlt": "Chapter 6: Numerical solutions of equations, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Locating a root, improving a solution by iteration, and using iteration in other topics."
+        },
+        {
+          "name": "Cross-topic review exercise 2",
+          "icon": "integral",
+          "label": "Review 2",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-2/cross-topic-review-2-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 2, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Calculus and numerical solutions: mixed questions on Chapters 4 to 6."
+        },
+        {
+          "name": "Further algebra",
+          "icon": "integral",
+          "label": "Chapter 7",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-07-further-algebra/chapter-07-further-algebra-cover-1200.jpg",
+          "coverAlt": "Chapter 7: Further algebra, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Improper algebraic fractions, partial fractions, and binomial expansions of (1 + x)\u207f and (a + x)\u207f, including with partial fractions."
+        },
+        {
+          "name": "Further calculus",
+          "icon": "integral",
+          "label": "Chapter 8",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-08-further-calculus/chapter-08-further-calculus-cover-1200.jpg",
+          "coverAlt": "Chapter 8: Further calculus, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "The derivative of tan\u207b\u00b9x, integrating 1/(x\u00b2 + a\u00b2) and kf\u2032(x)/f(x), integration by substitution, by partial fractions and by parts."
+        },
+        {
+          "name": "Vectors",
+          "icon": "integral",
+          "label": "Chapter 9",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-09-vectors/chapter-09-vectors-cover-1200.jpg",
+          "coverAlt": "Chapter 9: Vectors, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Displacement and position vectors, the scalar product, the vector equation of a line, and intersecting lines."
+        },
+        {
+          "name": "Cross-topic review exercise 3",
+          "icon": "integral",
+          "label": "Review 3",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-3/cross-topic-review-3-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 3, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Further algebra and further calculus: mixed questions on the topics of Chapters 7 and 8."
+        },
+        {
+          "name": "Differential equations",
+          "icon": "integral",
+          "label": "Chapter 10",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-10-differential-equations/chapter-10-differential-equations-cover-1200.jpg",
+          "coverAlt": "Chapter 10: Differential equations, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Separating the variables, and forming a differential equation from a problem."
+        },
+        {
+          "name": "Complex numbers",
+          "icon": "integral",
+          "label": "Chapter 11",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/chapter-11-complex-numbers/chapter-11-complex-numbers-cover-1200.jpg",
+          "coverAlt": "Chapter 11: Complex numbers, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Imaginary numbers, working with complex numbers, Argand diagrams, modulus and argument, equations with complex roots, and loci in the Argand diagram."
+        },
+        {
+          "name": "Cross-topic review exercise 4",
+          "icon": "integral",
+          "label": "Review 4",
+          "cover": "materials/9709-pure-mathematics-2-3-solutions/cross-topic-review-4/cross-topic-review-4-cover-1200.jpg",
+          "coverAlt": "Cross-topic review exercise 4, 9709 Pure Mathematics 2 & 3 worked exercise solutions, JAK Mathematics",
+          "summary": "Vectors, differential equations and complex numbers: mixed questions on Chapters 9 to 11."
+        }
+      ],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its worked exercise solutions."
     },
     {
       "id": "9709-pure-mathematics-2-3-past-papers",
@@ -5390,7 +5701,7 @@
         {
           "number": 1,
           "title": "Algebra",
-          "topic": "Topic-wise past papers",
+          "topic": "Algebra",
           "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-01-algebra/chapter-01-algebra-cover-1200.jpg",
           "coverAlt": "Chapter 1: Algebra, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5421,7 +5732,7 @@
         {
           "number": 2,
           "title": "Logarithmic and exponential functions",
-          "topic": "Topic-wise past papers",
+          "topic": "Logarithmic and exponential functions",
           "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-02-logarithmic-and-exponential-functions/chapter-02-logarithmic-and-exponential-functions-cover-1200.jpg",
           "coverAlt": "Chapter 2: Logarithmic and exponential functions, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5452,7 +5763,7 @@
         {
           "number": 3,
           "title": "Trigonometry",
-          "topic": "Topic-wise past papers",
+          "topic": "Trigonometry",
           "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-03-trigonometry/chapter-03-trigonometry-cover-1200.jpg",
           "coverAlt": "Chapter 3: Trigonometry, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5483,7 +5794,7 @@
         {
           "number": 4,
           "title": "Differentiation",
-          "topic": "Topic-wise past papers",
+          "topic": "Differentiation",
           "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-04-differentiation/chapter-04-differentiation-cover-1200.jpg",
           "coverAlt": "Chapter 4: Differentiation, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5514,7 +5825,7 @@
         {
           "number": 5,
           "title": "Integration",
-          "topic": "Topic-wise past papers",
+          "topic": "Integration",
           "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-05-integration/chapter-05-integration-cover-1200.jpg",
           "coverAlt": "Chapter 5: Integration, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5545,7 +5856,7 @@
         {
           "number": 6,
           "title": "Numerical solutions of equations",
-          "topic": "Topic-wise past papers",
+          "topic": "Numerical solutions of equations",
           "summary": "Cambridge 9709 Paper 2 and Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-06-numerical-solutions-of-equations/chapter-06-numerical-solutions-of-equations-cover-1200.jpg",
           "coverAlt": "Chapter 6: Numerical solutions of equations, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5576,7 +5887,7 @@
         {
           "number": 7,
           "title": "Further algebra",
-          "topic": "Topic-wise past papers",
+          "topic": "Further algebra",
           "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-07-further-algebra/chapter-07-further-algebra-cover-1200.jpg",
           "coverAlt": "Chapter 7: Further algebra, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5607,7 +5918,7 @@
         {
           "number": 8,
           "title": "Further calculus",
-          "topic": "Topic-wise past papers",
+          "topic": "Further calculus",
           "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-08-further-calculus/chapter-08-further-calculus-cover-1200.jpg",
           "coverAlt": "Chapter 8: Further calculus, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5638,7 +5949,7 @@
         {
           "number": 9,
           "title": "Vectors",
-          "topic": "Topic-wise past papers",
+          "topic": "Vectors",
           "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-09-vectors/chapter-09-vectors-cover-1200.jpg",
           "coverAlt": "Chapter 9: Vectors, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5669,7 +5980,7 @@
         {
           "number": 10,
           "title": "Differential equations",
-          "topic": "Topic-wise past papers",
+          "topic": "Differential equations",
           "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-10-differential-equations/chapter-10-differential-equations-cover-1200.jpg",
           "coverAlt": "Chapter 10: Differential equations, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5700,7 +6011,7 @@
         {
           "number": 11,
           "title": "Complex numbers",
-          "topic": "Topic-wise past papers",
+          "topic": "Complex numbers",
           "summary": "Cambridge 9709 Paper 3 past-paper questions on this chapter, 2018 to 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-11-complex-numbers/chapter-11-complex-numbers-cover-1200.jpg",
           "coverAlt": "Chapter 11: Complex numbers, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
@@ -5728,7 +6039,100 @@
           "video": "",
           "updated": "2026-12-25"
         }
-      ]
+      ],
+      "units": [
+        {
+          "name": "Algebra",
+          "icon": "integral",
+          "label": "Chapter 1",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-01-algebra/chapter-01-algebra-cover-1200.jpg",
+          "coverAlt": "Chapter 1: Algebra, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "The modulus function and its graphs, modulus inequalities, division of polynomials, and the factor and remainder theorems."
+        },
+        {
+          "name": "Logarithmic and exponential functions",
+          "icon": "integral",
+          "label": "Chapter 2",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-02-logarithmic-and-exponential-functions/chapter-02-logarithmic-and-exponential-functions-cover-1200.jpg",
+          "coverAlt": "Chapter 2: Logarithmic and exponential functions, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Logarithms to base 10 and base a, the laws of logarithms, logarithmic and exponential equations and inequalities, natural logarithms, and reducing relationships to linear form."
+        },
+        {
+          "name": "Trigonometry",
+          "icon": "integral",
+          "label": "Chapter 3",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-03-trigonometry/chapter-03-trigonometry-cover-1200.jpg",
+          "coverAlt": "Chapter 3: Trigonometry, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Cosecant, secant and cotangent, compound and double angle formulae, further identities, and the forms R sin(\u03b8 \u00b1 \u03b1) and R cos(\u03b8 \u00b1 \u03b1)."
+        },
+        {
+          "name": "Differentiation",
+          "icon": "integral",
+          "label": "Chapter 4",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-04-differentiation/chapter-04-differentiation-cover-1200.jpg",
+          "coverAlt": "Chapter 4: Differentiation, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "The product and quotient rules, derivatives of exponential, logarithmic and trigonometric functions, and implicit and parametric differentiation."
+        },
+        {
+          "name": "Integration",
+          "icon": "integral",
+          "label": "Chapter 5",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-05-integration/chapter-05-integration-cover-1200.jpg",
+          "coverAlt": "Chapter 5: Integration, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Integrating exponential functions, 1/(ax + b), and trigonometric functions, and the trapezium rule."
+        },
+        {
+          "name": "Numerical solutions of equations",
+          "icon": "integral",
+          "label": "Chapter 6",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-06-numerical-solutions-of-equations/chapter-06-numerical-solutions-of-equations-cover-1200.jpg",
+          "coverAlt": "Chapter 6: Numerical solutions of equations, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Locating a root, improving a solution by iteration, and using iteration in other topics."
+        },
+        {
+          "name": "Further algebra",
+          "icon": "integral",
+          "label": "Chapter 7",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-07-further-algebra/chapter-07-further-algebra-cover-1200.jpg",
+          "coverAlt": "Chapter 7: Further algebra, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Improper algebraic fractions, partial fractions, and binomial expansions of (1 + x)\u207f and (a + x)\u207f, including with partial fractions."
+        },
+        {
+          "name": "Further calculus",
+          "icon": "integral",
+          "label": "Chapter 8",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-08-further-calculus/chapter-08-further-calculus-cover-1200.jpg",
+          "coverAlt": "Chapter 8: Further calculus, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "The derivative of tan\u207b\u00b9x, integrating 1/(x\u00b2 + a\u00b2) and kf\u2032(x)/f(x), integration by substitution, by partial fractions and by parts."
+        },
+        {
+          "name": "Vectors",
+          "icon": "integral",
+          "label": "Chapter 9",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-09-vectors/chapter-09-vectors-cover-1200.jpg",
+          "coverAlt": "Chapter 9: Vectors, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Displacement and position vectors, the scalar product, the vector equation of a line, and intersecting lines."
+        },
+        {
+          "name": "Differential equations",
+          "icon": "integral",
+          "label": "Chapter 10",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-10-differential-equations/chapter-10-differential-equations-cover-1200.jpg",
+          "coverAlt": "Chapter 10: Differential equations, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Separating the variables, and forming a differential equation from a problem."
+        },
+        {
+          "name": "Complex numbers",
+          "icon": "integral",
+          "label": "Chapter 11",
+          "cover": "materials/9709-pure-mathematics-2-3-past-papers/chapter-11-complex-numbers/chapter-11-complex-numbers-cover-1200.jpg",
+          "coverAlt": "Chapter 11: Complex numbers, 9709 Pure Mathematics 2 & 3 topic-wise past papers, JAK Mathematics",
+          "summary": "Imaginary numbers, working with complex numbers, Argand diagrams, modulus and argument, equations with complex roots, and loci in the Argand diagram."
+        }
+      ],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions, answer key and mark-scheme solutions."
     },
     {
       "id": "calculus",

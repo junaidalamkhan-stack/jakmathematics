@@ -517,16 +517,19 @@
   }
   // Units shown as compact cards, like the course cards; each opens its own page.
   function unitGrid(c) {
-    return '<section class="section" style="padding-top:2rem"><div class="wrap"><div class="section-head"><div><h2>Units</h2><p>Open a unit for its booklet and video lectures.</p></div></div>' +
+    var uw = c.unitWord || "Unit";
+    return '<section class="section" style="padding-top:2rem"><div class="wrap"><div class="section-head"><div><h2>' + esc(c.unitsHeading || "Units") + '</h2><p>' + esc(c.unitsIntro || "Open a unit for its booklet and video lectures.") + '</p></div></div>' +
       '<div class="course-grid course-grid-fit">' + c.units.map(function (u, i) {
         var lecs = unitLectures(c, u), nv = 0, langs = [];
         lecs.forEach(function (l) { videosOf(l).forEach(function (v) { nv++; if (v.label && langs.indexOf(v.label) < 0) langs.push(v.label); }); });
-        var meta = [u.booklet ? "Booklet" : "", lecs.length + (lecs.length === 1 ? " lecture" : " lectures"), langs.join(" & ")].filter(Boolean).join(" · ");
+        var nf = 0; lecs.forEach(function (l) { nf += filesOf(l).length; });
+        var meta = c.unitWord ? (nf ? nf + (nf === 1 ? " PDF" : " PDFs") : "Coming soon") :
+          [u.booklet ? "Booklet" : "", lecs.length + (lecs.length === 1 ? " lecture" : " lectures"), langs.join(" & ")].filter(Boolean).join(" · ");
         return '<a class="course-card" href="#unit-' + esc(c.id) + '-' + (i + 1) + '">' +
           (u.cover ? coverImg(u, "card-cover", "(min-width: 700px) 22rem, 92vw", true) : '<span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span>') +
-          '<div><span class="eyebrow">Unit ' + (i + 1) + '</span><h3>' + esc(u.name) + '</h3></div>' +
+          '<div><span class="eyebrow">' + esc(u.label || (uw + ' ' + (i + 1))) + '</span><h3>' + esc(u.name) + '</h3></div>' +
           '<p>' + esc(u.summary || "") + '</p>' +
-          '<div class="course-meta"><span class="count">' + esc(meta) + '</span><span class="go">Open unit →</span></div></a>';
+          '<div class="course-meta"><span class="count">' + esc(meta) + '</span><span class="go">Open ' + esc(uw.toLowerCase()) + ' →</span></div></a>';
       }).join("") + '</div></div></section>';
   }
   function pageUnit(cid, n) {
@@ -538,10 +541,10 @@
       (n < total ? '<a class="btn btn-ghost btn-sm" href="#unit-' + esc(c.id) + '-' + (n + 1) + '">' + esc(c.units[n].name) + ' →</a>' : '<span></span>') + '</div>';
     return '<section class="course-hero"><div class="wrap"><div>' +
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / <a href="#course-' + esc(c.id) + '">' + esc(c.title) + '</a> / ' + esc(u.name) + '</nav>' +
-      '<p class="eyebrow">Unit ' + n + ' of ' + total + '</p><h1>' + esc(u.name) + '</h1>' + (u.summary ? '<p class="lede">' + esc(u.summary) + '</p>' : "") +
+      '<p class="eyebrow">' + (u.label ? esc(u.label) + ' · ' + n + ' of ' + total : esc(c.unitWord || "Unit") + ' ' + n + ' of ' + total) + '</p><h1>' + esc(u.name) + '</h1>' + (u.summary ? '<p class="lede">' + esc(u.summary) + '</p>' : "") +
       '</div>' + (u.cover ? coverImg(u, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span>') + '</div></section>' +
       '<section class="section" style="padding-top:2rem"><div class="wrap">' + unitBar(c, u.name, true) +
-      '<ul class="material-list">' + lecs.map(function (l) { return materialRow({ course: c, lec: l, files: filesOf(l) }); }).join("") + '</ul>' + nav +
+      '<ul class="material-list">' + lecs.map(function (l) { if (u.cover && l.cover) l = Object.assign({}, l, { cover: "" }); return materialRow({ course: c, lec: l, files: filesOf(l) }); }).join("") + '</ul>' + nav +
       '</div></section>';
   }
   // Unit-level resources: a booklet PDF and YouTube playlists shown above the unit's lectures.
