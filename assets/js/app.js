@@ -562,6 +562,7 @@
     (u.playlists || []).forEach(function (pl) {
       if (pl && pl.url) b += '<a class="btn btn-video btn-sm" href="' + esc(pl.url) + '" target="_blank" rel="noopener">' + I.youtube + 'Playlist' + (pl.label ? " · " + esc(pl.label) : "") + '</a>';
     });
+    if (!b && (hideSummary || !u.summary)) return "";
     return '<div class="unit-bar">' + (u.summary && !hideSummary ? '<p>' + esc(u.summary) + '</p>' : "") + (b ? '<div class="unit-actions">' + b + '</div>' : "") + '</div>';
   }
   function bindCourse(id) {
