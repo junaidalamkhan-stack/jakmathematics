@@ -6557,6 +6557,192 @@
         },
         {
           "number": 2,
+          "numLabel": "C1.2",
+          "tag": "Subtopic",
+          "title": "C1.2 Sets",
+          "topic": "Number",
+          "summary": "46 Core Paper 1 and Paper 3 questions on sets (270 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-2-sets/0580-C1.2-sets-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-2-sets/0580-C1.2-sets-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-2-sets/0580-C1.2-sets-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 3,
+          "numLabel": "C1.3",
+          "tag": "Subtopic",
+          "title": "C1.3 Powers and roots",
+          "topic": "Number",
+          "summary": "82 Core Paper 1 and Paper 3 questions on powers and roots (422 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-3-powers-and-roots/0580-C1.3-powers-and-roots-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-3-powers-and-roots/0580-C1.3-powers-and-roots-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-3-powers-and-roots/0580-C1.3-powers-and-roots-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 4,
+          "numLabel": "C1.4",
+          "tag": "Subtopic",
+          "title": "C1.4 Fractions, decimals and percentages",
+          "topic": "Number",
+          "summary": "91 Core Paper 1 and Paper 3 questions on fractions, decimals and percentages (501 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-4-fractions-decimals-percentages/0580-C1.4-fractions-decimals-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-4-fractions-decimals-percentages/0580-C1.4-fractions-decimals-percentages-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-4-fractions-decimals-percentages/0580-C1.4-fractions-decimals-percentages-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 5,
+          "numLabel": "C1.5",
+          "tag": "Subtopic",
+          "title": "C1.5 Ordering",
+          "topic": "Number",
+          "summary": "29 Core Paper 1 and Paper 3 questions on ordering (156 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-5-ordering/0580-C1.5-ordering-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-5-ordering/0580-C1.5-ordering-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-5-ordering/0580-C1.5-ordering-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 6,
+          "numLabel": "C1.6",
+          "tag": "Subtopic",
+          "title": "C1.6 The four operations",
+          "topic": "Number",
+          "summary": "157 Core Paper 1 and Paper 3 questions on the four operations (695 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-6-four-operations/0580-C1.6-four-operations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-6-four-operations/0580-C1.6-four-operations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-6-four-operations/0580-C1.6-four-operations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 7,
+          "numLabel": "C1.7",
+          "tag": "Subtopic",
+          "title": "C1.7 Indices I",
+          "topic": "Number",
+          "summary": "48 Core Paper 1 and Paper 3 questions on indices I (336 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-7-indices-1/0580-C1.7-indices-1-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-7-indices-1/0580-C1.7-indices-1-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-7-indices-1/0580-C1.7-indices-1-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 8,
           "numLabel": "C2.5",
           "tag": "Subtopic",
           "title": "C2.5 and E2.5 Equations (Core and Extended together)",
@@ -6587,7 +6773,7 @@
           "updated": "2026-12-25"
         },
         {
-          "number": 3,
+          "number": 9,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -6600,7 +6786,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 4,
+          "number": 10,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -6613,7 +6799,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 5,
+          "number": 11,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -6626,7 +6812,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 6,
+          "number": 12,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -6639,7 +6825,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 7,
+          "number": 13,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -6652,7 +6838,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 8,
+          "number": 14,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -6665,7 +6851,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 9,
+          "number": 15,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
