@@ -6335,14 +6335,30 @@
           "number": 4,
           "title": "Geometry",
           "topic": "Geometry",
-          "summary": "Paper 1 and Paper 2 past-paper questions on geometry, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "103 Paper 1 and Paper 2 questions on geometry from May/June 2020 to May/June 2026, sorted by subtopic (4.1 to 4.7), and 36 more questions with a geometry part, each with an answer key and full worked solutions.",
           "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-04-geometry/4024-04-geometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-04-geometry/4024-04-geometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-04-geometry/4024-04-geometry-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 5,
@@ -6390,14 +6406,30 @@
           "number": 7,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
-          "summary": "Paper 1 and Paper 2 past-paper questions on transformations and vectors, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "58 Paper 1 and Paper 2 questions on transformations and vectors from May/June 2020 to May/June 2026, sorted by subtopic (7.1 to 7.4), and 1 more question with a vectors part, each with an answer key and full worked solutions.",
           "unitNumber": 7,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-07-transformations-and-vectors/4024-07-transformations-and-vectors-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-07-transformations-and-vectors/4024-07-transformations-and-vectors-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-07-transformations-and-vectors/4024-07-transformations-and-vectors-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 8,
