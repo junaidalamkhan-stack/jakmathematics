@@ -9703,32 +9703,161 @@
         },
         {
           "number": 47,
-          "title": "Mensuration",
+          "numLabel": "E5.4",
+          "tag": "Subtopic",
+          "title": "E5.4 Surface area and volume",
           "topic": "Mensuration",
+          "summary": "69 Extended Paper 2 and Paper 4 questions on surface area and volume (625 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 5,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-4-surface-area-and-volume/0580-E5.4-surface-area-and-volume-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-4-surface-area-and-volume/0580-E5.4-surface-area-and-volume-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-4-surface-area-and-volume/0580-E5.4-surface-area-and-volume-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 48,
-          "title": "Trigonometry",
+          "numLabel": "E5.5",
+          "tag": "Subtopic",
+          "title": "E5.5 Compound shapes and parts of shapes",
+          "topic": "Mensuration",
+          "summary": "44 Extended Paper 2 and Paper 4 questions on compound shapes and parts of shapes (358 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-5-compound-shapes/0580-E5.5-compound-shapes-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-5-compound-shapes/0580-E5.5-compound-shapes-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-5-compound-shapes/0580-E5.5-compound-shapes-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 49,
+          "numLabel": "E6.1",
+          "tag": "Subtopic",
+          "title": "E6.1 Pythagoras\u2019 theorem",
           "topic": "Trigonometry",
+          "summary": "32 Extended Paper 2 and Paper 4 questions on Pythagoras\u2019 theorem (321 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 6,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-1-pythagoras-theorem/0580-E6.1-pythagoras-theorem-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-1-pythagoras-theorem/0580-E6.1-pythagoras-theorem-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-1-pythagoras-theorem/0580-E6.1-pythagoras-theorem-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
-          "number": 49,
+          "number": 50,
+          "numLabel": "E6.2",
+          "tag": "Subtopic",
+          "title": "E6.2 Right-angled triangles",
+          "topic": "Trigonometry",
+          "summary": "68 Extended Paper 2 and Paper 4 questions on right-angled triangles (703 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-2-right-angled-triangles/0580-E6.2-right-angled-triangles-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-2-right-angled-triangles/0580-E6.2-right-angled-triangles-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-2-right-angled-triangles/0580-E6.2-right-angled-triangles-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 51,
+          "numLabel": "E6.3",
+          "tag": "Subtopic",
+          "title": "E6.3 Exact trigonometric values",
+          "topic": "Trigonometry",
+          "summary": "17 Extended Paper 2 and Paper 4 questions on exact trigonometric values (82 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-3-exact-trigonometric-values/0580-E6.3-exact-trigonometric-values-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-3-exact-trigonometric-values/0580-E6.3-exact-trigonometric-values-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-3-exact-trigonometric-values/0580-E6.3-exact-trigonometric-values-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 52,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -9741,7 +9870,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 50,
+          "number": 53,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9754,7 +9883,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 51,
+          "number": 54,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
