@@ -8649,6 +8649,254 @@
         },
         {
           "number": 13,
+          "numLabel": "E1.13",
+          "tag": "Subtopic",
+          "title": "E1.13 Percentages",
+          "topic": "Number",
+          "summary": "114 Extended Paper 2 and Paper 4 questions on percentages (840 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-13-percentages/0580-E1.13-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-13-percentages/0580-E1.13-percentages-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-13-percentages/0580-E1.13-percentages-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 14,
+          "numLabel": "E1.14",
+          "tag": "Subtopic",
+          "title": "E1.14 Using a calculator",
+          "topic": "Number",
+          "summary": "21 Extended Paper 2 and Paper 4 questions on using a calculator (30 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-14-using-a-calculator/0580-E1.14-using-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-14-using-a-calculator/0580-E1.14-using-a-calculator-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-14-using-a-calculator/0580-E1.14-using-a-calculator-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 15,
+          "numLabel": "E1.15",
+          "tag": "Subtopic",
+          "title": "E1.15 Time",
+          "topic": "Number",
+          "summary": "44 Extended Paper 2 and Paper 4 questions on time (304 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-15-time/0580-E1.15-time-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-15-time/0580-E1.15-time-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-15-time/0580-E1.15-time-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 16,
+          "numLabel": "E1.16",
+          "tag": "Subtopic",
+          "title": "E1.16 Money",
+          "topic": "Number",
+          "summary": "48 Extended Paper 2 and Paper 4 questions on money (332 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-16-money/0580-E1.16-money-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-16-money/0580-E1.16-money-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-16-money/0580-E1.16-money-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 17,
+          "numLabel": "E1.17",
+          "tag": "Subtopic",
+          "title": "E1.17 Exponential growth and decay",
+          "topic": "Number",
+          "summary": "28 Extended Paper 2 and Paper 4 questions on exponential growth and decay (229 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-17-exponential-growth-and-decay/0580-E1.17-exponential-growth-and-decay-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-17-exponential-growth-and-decay/0580-E1.17-exponential-growth-and-decay-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-17-exponential-growth-and-decay/0580-E1.17-exponential-growth-and-decay-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 18,
+          "numLabel": "E1.18",
+          "tag": "Subtopic",
+          "title": "E1.18 Surds",
+          "topic": "Number",
+          "summary": "20 Extended Paper 2 and Paper 4 questions on surds (107 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-18-surds/0580-E1.18-surds-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-18-surds/0580-E1.18-surds-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-18-surds/0580-E1.18-surds-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 19,
+          "numLabel": "E2.1",
+          "tag": "Subtopic",
+          "title": "E2.1 Introduction to algebra",
+          "topic": "Algebra and graphs",
+          "summary": "34 Extended Paper 2 and Paper 4 questions on introduction to algebra (237 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-1-introduction-to-algebra/0580-E2.1-introduction-to-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-1-introduction-to-algebra/0580-E2.1-introduction-to-algebra-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-1-introduction-to-algebra/0580-E2.1-introduction-to-algebra-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 20,
+          "numLabel": "E2.2",
+          "tag": "Subtopic",
+          "title": "E2.2 Algebraic manipulation",
+          "topic": "Algebra and graphs",
+          "summary": "84 Extended Paper 2 and Paper 4 questions on algebraic manipulation (596 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-2-algebraic-manipulation/0580-E2.2-algebraic-manipulation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-2-algebraic-manipulation/0580-E2.2-algebraic-manipulation-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-2-algebraic-manipulation/0580-E2.2-algebraic-manipulation-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 21,
           "numLabel": "E2.5",
           "tag": "Subtopic",
           "title": "E2.5 Equations",
@@ -8679,7 +8927,7 @@
           "updated": "2026-12-25"
         },
         {
-          "number": 14,
+          "number": 22,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -8692,7 +8940,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 15,
+          "number": 23,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -8705,7 +8953,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 16,
+          "number": 24,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -8718,7 +8966,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 17,
+          "number": 25,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -8731,7 +8979,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 18,
+          "number": 26,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -8744,7 +8992,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 19,
+          "number": 27,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -8757,7 +9005,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 20,
+          "number": 28,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
