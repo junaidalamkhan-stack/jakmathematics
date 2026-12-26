@@ -9951,6 +9951,99 @@
         },
         {
           "number": 55,
+          "numLabel": "E6.4",
+          "tag": "Subtopic",
+          "title": "E6.4 Trigonometric functions",
+          "topic": "Trigonometry",
+          "summary": "39 Extended Paper 2 and Paper 4 questions on trigonometric functions (201 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-4-trigonometric-functions/0580-E6.4-trigonometric-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-4-trigonometric-functions/0580-E6.4-trigonometric-functions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-4-trigonometric-functions/0580-E6.4-trigonometric-functions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 56,
+          "numLabel": "E6.5",
+          "tag": "Subtopic",
+          "title": "E6.5 Non-right-angled triangles",
+          "topic": "Trigonometry",
+          "summary": "74 Extended Paper 2 and Paper 4 questions on non-right-angled triangles (776 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-5-non-right-angled-triangles/0580-E6.5-non-right-angled-triangles-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-5-non-right-angled-triangles/0580-E6.5-non-right-angled-triangles-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-5-non-right-angled-triangles/0580-E6.5-non-right-angled-triangles-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 57,
+          "numLabel": "E6.6",
+          "tag": "Subtopic",
+          "title": "E6.6 Pythagoras and trigonometry in 3D",
+          "topic": "Trigonometry",
+          "summary": "43 Extended Paper 2 and Paper 4 questions on Pythagoras and trigonometry in 3D (367 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-6-pythagoras-and-trigonometry-in-3d/0580-E6.6-pythagoras-and-trigonometry-in-3d-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-6-pythagoras-and-trigonometry-in-3d/0580-E6.6-pythagoras-and-trigonometry-in-3d-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-06-trigonometry/e6-6-pythagoras-and-trigonometry-in-3d/0580-E6.6-pythagoras-and-trigonometry-in-3d-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 58,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -9963,7 +10056,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 56,
+          "number": 59,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9976,7 +10069,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 57,
+          "number": 60,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
