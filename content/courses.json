@@ -6454,7 +6454,7 @@
           "name": "Number",
           "label": "Topic 1",
           "icon": "integral",
-          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, standard form, estimation, limits of accuracy, ratio, rates, percentages, money, exponential growth and decay, and surds.",
+          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, ordering, the four operations, indices, standard form, estimation, limits of accuracy, ratio and proportion, rates, percentages, using a calculator, time and money.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/topic-01-number-core-cover-1200.jpg",
           "coverAlt": "Topic 1: Number, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6462,7 +6462,7 @@
           "name": "Algebra and graphs",
           "label": "Topic 2",
           "icon": "integral",
-          "summary": "Algebraic manipulation, algebraic fractions, indices, equations, inequalities, sequences, proportion, graphs in practical situations, graphs of functions, differentiation and functions.",
+          "summary": "Introduction to algebra, algebraic manipulation, indices, equations, inequalities, sequences, graphs in practical situations and graphs of functions.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/topic-02-algebra-and-graphs-core-cover-1200.jpg",
           "coverAlt": "Topic 2: Algebra and graphs, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6470,7 +6470,7 @@
           "name": "Coordinate geometry",
           "label": "Topic 3",
           "icon": "integral",
-          "summary": "Coordinates, drawing linear graphs, gradient, length and midpoint of a line segment, the equation of a line, and parallel and perpendicular lines.",
+          "summary": "Coordinates, drawing linear graphs, gradient, the equation of a line, and parallel lines.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/topic-03-coordinate-geometry-core-cover-1200.jpg",
           "coverAlt": "Topic 3: Coordinate geometry, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6478,7 +6478,7 @@
           "name": "Geometry",
           "label": "Topic 4",
           "icon": "integral",
-          "summary": "Geometrical terms, constructions and scale drawings, similarity and congruence, symmetry, angles and circle theorems.",
+          "summary": "Geometrical terms, constructions and scale drawings, similarity, symmetry, angles and circle theorems.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/topic-04-geometry-core-cover-1200.jpg",
           "coverAlt": "Topic 4: Geometry, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6494,7 +6494,7 @@
           "name": "Trigonometry",
           "label": "Topic 6",
           "icon": "integral",
-          "summary": "Pythagoras' theorem, right-angled triangles, exact values and trigonometric functions, the sine and cosine rules, bearings and 3D problems.",
+          "summary": "Bearings, Pythagoras' theorem and right-angled triangles.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/topic-06-trigonometry-core-cover-1200.jpg",
           "coverAlt": "Topic 6: Trigonometry, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6502,7 +6502,7 @@
           "name": "Transformations and vectors",
           "label": "Topic 7",
           "icon": "integral",
-          "summary": "Reflections, rotations, translations and enlargements, vectors in two dimensions, magnitude, and vector geometry.",
+          "summary": "Reflections, rotations, translations and enlargements, and vectors in two dimensions.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/topic-07-transformations-and-vectors-core-cover-1200.jpg",
           "coverAlt": "Topic 7: Transformations and vectors, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6510,7 +6510,7 @@
           "name": "Probability",
           "label": "Topic 8",
           "icon": "integral",
-          "summary": "Introduction to probability, relative and expected frequency, probability of combined events, and conditional probability.",
+          "summary": "Introduction to probability, relative and expected frequencies, and probability of combined events.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/topic-08-probability-core-cover-1200.jpg",
           "coverAlt": "Topic 8: Probability, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6518,7 +6518,7 @@
           "name": "Statistics",
           "label": "Topic 9",
           "icon": "integral",
-          "summary": "Classifying and tabulating data, statistical charts and diagrams, averages and range, scatter diagrams, cumulative frequency and histograms.",
+          "summary": "Classifying and tabulating data, interpreting statistical data, averages and range, statistical charts and diagrams, and scatter diagrams.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/topic-09-statistics-core-cover-1200.jpg",
           "coverAlt": "Topic 9: Statistics, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         }
