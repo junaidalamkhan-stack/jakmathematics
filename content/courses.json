@@ -7022,11 +7022,11 @@
         },
         {
           "number": 17,
-          "numLabel": "C2.5",
+          "numLabel": "C2.1",
           "tag": "Subtopic",
-          "title": "C2.5 and E2.5 Equations (Core and Extended together)",
+          "title": "C2.1 Introduction to algebra",
           "topic": "Algebra and graphs",
-          "summary": "341 Core and Extended questions on equations from February/March 2020 to May/June 2026 (Papers 1 to 4), in 12 sections from linear and simultaneous equations to quadratics and changing the subject, with an answer key and worked solutions marked as in the mark scheme.",
+          "summary": "64 Core Paper 1 and Paper 3 questions on introduction to algebra (452 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
@@ -7035,24 +7035,117 @@
             {
               "label": "Past-paper questions",
               "type": "problems",
-              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-past-papers.pdf"
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-1-introduction-to-algebra/0580-C2.1-introduction-to-algebra-past-papers.pdf"
             },
             {
               "label": "Answer key",
               "type": "solutions",
-              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-answers.pdf"
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-1-introduction-to-algebra/0580-C2.1-introduction-to-algebra-answers.pdf"
             },
             {
               "label": "Worked solutions",
               "type": "solutions",
-              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-solutions.pdf"
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-1-introduction-to-algebra/0580-C2.1-introduction-to-algebra-solutions.pdf"
             }
           ],
           "video": "",
-          "updated": "2026-12-25"
+          "updated": "2026-12-26"
         },
         {
           "number": 18,
+          "numLabel": "C2.2",
+          "tag": "Subtopic",
+          "title": "C2.2 Algebraic manipulation",
+          "topic": "Algebra and graphs",
+          "summary": "75 Core Paper 1 and Paper 3 questions on algebraic manipulation (395 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-2-algebraic-manipulation/0580-C2.2-algebraic-manipulation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-2-algebraic-manipulation/0580-C2.2-algebraic-manipulation-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-2-algebraic-manipulation/0580-C2.2-algebraic-manipulation-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 19,
+          "numLabel": "C2.4",
+          "tag": "Subtopic",
+          "title": "C2.4 Indices II",
+          "topic": "Algebra and graphs",
+          "summary": "38 Core Paper 1 and Paper 3 questions on indices II (205 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-4-indices-ii/0580-C2.4-indices-ii-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-4-indices-ii/0580-C2.4-indices-ii-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-4-indices-ii/0580-C2.4-indices-ii-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 20,
+          "numLabel": "C2.5",
+          "tag": "Subtopic",
+          "title": "C2.5 Equations",
+          "topic": "Algebra and graphs",
+          "summary": "143 Core Paper 1 and Paper 3 questions on equations (880 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-5-equations/0580-C2.5-equations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-5-equations/0580-C2.5-equations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-5-equations/0580-C2.5-equations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 21,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -7065,7 +7158,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 19,
+          "number": 22,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -7078,7 +7171,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 20,
+          "number": 23,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -7091,7 +7184,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 21,
+          "number": 24,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -7104,7 +7197,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 22,
+          "number": 25,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -7117,7 +7210,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 23,
+          "number": 26,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7130,7 +7223,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 24,
+          "number": 27,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
