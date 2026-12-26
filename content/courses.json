@@ -9703,6 +9703,99 @@
         },
         {
           "number": 47,
+          "numLabel": "E5.1",
+          "tag": "Subtopic",
+          "title": "E5.1 Units of measure",
+          "topic": "Mensuration",
+          "summary": "26 Extended Paper 2 and Paper 4 questions on units of measure (267 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-1-units-of-measure/0580-E5.1-units-of-measure-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-1-units-of-measure/0580-E5.1-units-of-measure-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-1-units-of-measure/0580-E5.1-units-of-measure-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 48,
+          "numLabel": "E5.2",
+          "tag": "Subtopic",
+          "title": "E5.2 Area and perimeter",
+          "topic": "Mensuration",
+          "summary": "33 Extended Paper 2 and Paper 4 questions on area and perimeter (264 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-2-area-and-perimeter/0580-E5.2-area-and-perimeter-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-2-area-and-perimeter/0580-E5.2-area-and-perimeter-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-2-area-and-perimeter/0580-E5.2-area-and-perimeter-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 49,
+          "numLabel": "E5.3",
+          "tag": "Subtopic",
+          "title": "E5.3 Circles, arcs and sectors",
+          "topic": "Mensuration",
+          "summary": "56 Extended Paper 2 and Paper 4 questions on circles, arcs and sectors (465 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-3-circles-arcs-and-sectors/0580-E5.3-circles-arcs-and-sectors-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-3-circles-arcs-and-sectors/0580-E5.3-circles-arcs-and-sectors-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-05-mensuration/e5-3-circles-arcs-and-sectors/0580-E5.3-circles-arcs-and-sectors-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 50,
           "numLabel": "E5.4",
           "tag": "Subtopic",
           "title": "E5.4 Surface area and volume",
@@ -9733,7 +9826,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 48,
+          "number": 51,
           "numLabel": "E5.5",
           "tag": "Subtopic",
           "title": "E5.5 Compound shapes and parts of shapes",
@@ -9764,7 +9857,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 49,
+          "number": 52,
           "numLabel": "E6.1",
           "tag": "Subtopic",
           "title": "E6.1 Pythagoras\u2019 theorem",
@@ -9795,7 +9888,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 50,
+          "number": 53,
           "numLabel": "E6.2",
           "tag": "Subtopic",
           "title": "E6.2 Right-angled triangles",
@@ -9826,7 +9919,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 51,
+          "number": 54,
           "numLabel": "E6.3",
           "tag": "Subtopic",
           "title": "E6.3 Exact trigonometric values",
@@ -9857,7 +9950,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 52,
+          "number": 55,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -9870,7 +9963,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 53,
+          "number": 56,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9883,7 +9976,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 54,
+          "number": 57,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
