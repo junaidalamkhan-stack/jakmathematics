@@ -25,7 +25,7 @@ PAGES = [
     },
     {
         "parent": "0580-igcse-mathematics",
-        "child": "0580-igcse-mathematics-past-papers",
+        "child": ["0580-igcse-mathematics-core-past-papers", "0580-igcse-mathematics-past-papers"],
         "title": "IGCSE Maths 0580 Past Papers by Topic, with Solutions",
         "h1": "Cambridge IGCSE Mathematics 0580: Topic-wise Past Papers with Answers and Worked Solutions",
         "level": "Cambridge IGCSE",
