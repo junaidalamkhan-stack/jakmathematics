@@ -6435,27 +6435,59 @@
           "number": 8,
           "title": "Probability",
           "topic": "Probability",
-          "summary": "Paper 1 and Paper 2 past-paper questions on probability, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "38 Paper 1 and Paper 2 questions on probability from May/June 2020 to May/June 2026, sorted by subtopic (8.1 to 8.3), and 14 more questions with a probability part, each with an answer key and full worked solutions.",
           "unitNumber": 8,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-08-probability/4024-08-probability-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-08-probability/4024-08-probability-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-08-probability/4024-08-probability-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 9,
           "title": "Statistics",
           "topic": "Statistics",
-          "summary": "Paper 1 and Paper 2 past-paper questions on statistics, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "83 Paper 1 and Paper 2 questions on statistics from May/June 2020 to May/June 2026, sorted by subtopic (9.1 to 9.7), and 7 more questions with a statistics part, each with an answer key and full worked solutions.",
           "unitNumber": 9,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-09-statistics/4024-09-statistics-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-09-statistics/4024-09-statistics-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-09-statistics/4024-09-statistics-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         }
       ]
     },
