@@ -10044,19 +10044,130 @@
         },
         {
           "number": 58,
-          "title": "Transformations and vectors",
+          "numLabel": "E7.1",
+          "tag": "Subtopic",
+          "title": "E7.1 Transformations",
           "topic": "Transformations and vectors",
+          "summary": "48 Extended Paper 2 and Paper 4 questions on transformations (339 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 7,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-1-transformations/0580-E7.1-transformations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-1-transformations/0580-E7.1-transformations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-1-transformations/0580-E7.1-transformations-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 59,
+          "numLabel": "E7.2",
+          "tag": "Subtopic",
+          "title": "E7.2 Vectors in two dimensions",
+          "topic": "Transformations and vectors",
+          "summary": "53 Extended Paper 2 and Paper 4 questions on vectors in two dimensions (349 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-2-vectors-in-two-dimensions/0580-E7.2-vectors-in-two-dimensions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-2-vectors-in-two-dimensions/0580-E7.2-vectors-in-two-dimensions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-2-vectors-in-two-dimensions/0580-E7.2-vectors-in-two-dimensions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 60,
+          "numLabel": "E7.3",
+          "tag": "Subtopic",
+          "title": "E7.3 Magnitude of a vector",
+          "topic": "Transformations and vectors",
+          "summary": "27 Extended Paper 2 and Paper 4 questions on magnitude of a vector (219 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-3-magnitude-of-a-vector/0580-E7.3-magnitude-of-a-vector-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-3-magnitude-of-a-vector/0580-E7.3-magnitude-of-a-vector-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-3-magnitude-of-a-vector/0580-E7.3-magnitude-of-a-vector-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 61,
+          "numLabel": "E7.4",
+          "tag": "Subtopic",
+          "title": "E7.4 Vector geometry",
+          "topic": "Transformations and vectors",
+          "summary": "39 Extended Paper 2 and Paper 4 questions on vector geometry (269 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-4-vector-geometry/0580-E7.4-vector-geometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-4-vector-geometry/0580-E7.4-vector-geometry-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-07-transformations-and-vectors/e7-4-vector-geometry/0580-E7.4-vector-geometry-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 62,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -10069,7 +10180,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 60,
+          "number": 63,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
