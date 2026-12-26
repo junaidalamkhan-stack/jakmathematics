@@ -6743,6 +6743,161 @@
         },
         {
           "number": 8,
+          "numLabel": "C1.8",
+          "tag": "Subtopic",
+          "title": "C1.8 Standard form",
+          "topic": "Number",
+          "summary": "49 Core Paper 1 and Paper 3 questions on standard form (267 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-8-standard-form/0580-C1.8-standard-form-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-8-standard-form/0580-C1.8-standard-form-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-8-standard-form/0580-C1.8-standard-form-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 9,
+          "numLabel": "C1.9",
+          "tag": "Subtopic",
+          "title": "C1.9 Estimation",
+          "topic": "Number",
+          "summary": "88 Core Paper 1 and Paper 3 questions on estimation (483 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-9-estimation/0580-C1.9-estimation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-9-estimation/0580-C1.9-estimation-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-9-estimation/0580-C1.9-estimation-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 10,
+          "numLabel": "C1.10",
+          "tag": "Subtopic",
+          "title": "C1.10 Limits of accuracy",
+          "topic": "Number",
+          "summary": "43 Core Paper 1 and Paper 3 questions on limits of accuracy (296 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-10-limits-of-accuracy/0580-C1.10-limits-of-accuracy-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-10-limits-of-accuracy/0580-C1.10-limits-of-accuracy-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-10-limits-of-accuracy/0580-C1.10-limits-of-accuracy-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 11,
+          "numLabel": "C1.11",
+          "tag": "Subtopic",
+          "title": "C1.11 Ratio and proportion",
+          "topic": "Number",
+          "summary": "79 Core Paper 1 and Paper 3 questions on ratio and proportion (696 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-11-ratio-and-proportion/0580-C1.11-ratio-and-proportion-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-11-ratio-and-proportion/0580-C1.11-ratio-and-proportion-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-11-ratio-and-proportion/0580-C1.11-ratio-and-proportion-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 12,
+          "numLabel": "C1.12",
+          "tag": "Subtopic",
+          "title": "C1.12 Rates",
+          "topic": "Number",
+          "summary": "77 Core Paper 1 and Paper 3 questions on rates (675 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-12-rates/0580-C1.12-rates-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-12-rates/0580-C1.12-rates-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-12-rates/0580-C1.12-rates-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 13,
           "numLabel": "C2.5",
           "tag": "Subtopic",
           "title": "C2.5 and E2.5 Equations (Core and Extended together)",
@@ -6773,7 +6928,7 @@
           "updated": "2026-12-25"
         },
         {
-          "number": 9,
+          "number": 14,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -6786,7 +6941,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 10,
+          "number": 15,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -6799,7 +6954,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 11,
+          "number": 16,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -6812,7 +6967,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 12,
+          "number": 17,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -6825,7 +6980,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 13,
+          "number": 18,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -6838,7 +6993,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 14,
+          "number": 19,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -6851,7 +7006,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 15,
+          "number": 20,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
