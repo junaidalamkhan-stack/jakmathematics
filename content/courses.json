@@ -8897,11 +8897,11 @@
         },
         {
           "number": 21,
-          "numLabel": "E2.5",
+          "numLabel": "E2.3",
           "tag": "Subtopic",
-          "title": "E2.5 Equations",
+          "title": "E2.3 Algebraic fractions",
           "topic": "Algebra and graphs",
-          "summary": "341 Core and Extended questions on equations from February/March 2020 to May/June 2026 (Papers 1 to 4), in 12 sections from linear and simultaneous equations to quadratics and changing the subject, with an answer key and worked solutions marked as in the mark scheme.",
+          "summary": "55 Extended Paper 2 and Paper 4 questions on algebraic fractions (418 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
@@ -8910,24 +8910,179 @@
             {
               "label": "Past-paper questions",
               "type": "problems",
-              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-past-papers.pdf"
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-3-algebraic-fractions/0580-E2.3-algebraic-fractions-past-papers.pdf"
             },
             {
               "label": "Answer key",
               "type": "solutions",
-              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-answers.pdf"
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-3-algebraic-fractions/0580-E2.3-algebraic-fractions-answers.pdf"
             },
             {
               "label": "Worked solutions",
               "type": "solutions",
-              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/0580-E2.5-equations-solutions.pdf"
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-3-algebraic-fractions/0580-E2.3-algebraic-fractions-solutions.pdf"
             }
           ],
           "video": "",
-          "updated": "2026-12-25"
+          "updated": "2026-12-26"
         },
         {
           "number": 22,
+          "numLabel": "E2.4",
+          "tag": "Subtopic",
+          "title": "E2.4 Indices II",
+          "topic": "Algebra and graphs",
+          "summary": "55 Extended Paper 2 and Paper 4 questions on indices II (316 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-4-indices-ii/0580-E2.4-indices-ii-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-4-indices-ii/0580-E2.4-indices-ii-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-4-indices-ii/0580-E2.4-indices-ii-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 23,
+          "numLabel": "E2.5",
+          "tag": "Subtopic",
+          "title": "E2.5 Equations",
+          "topic": "Algebra and graphs",
+          "summary": "211 Extended Paper 2 and Paper 4 questions on equations (1655 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-5-equations/0580-E2.5-equations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-5-equations/0580-E2.5-equations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-5-equations/0580-E2.5-equations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 24,
+          "numLabel": "E2.6",
+          "tag": "Subtopic",
+          "title": "E2.6 Inequalities",
+          "topic": "Algebra and graphs",
+          "summary": "38 Extended Paper 2 and Paper 4 questions on inequalities (261 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-6-inequalities/0580-E2.6-inequalities-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-6-inequalities/0580-E2.6-inequalities-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-6-inequalities/0580-E2.6-inequalities-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 25,
+          "numLabel": "E2.7",
+          "tag": "Subtopic",
+          "title": "E2.7 Sequences",
+          "topic": "Algebra and graphs",
+          "summary": "46 Extended Paper 2 and Paper 4 questions on sequences (259 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-7-sequences/0580-E2.7-sequences-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-7-sequences/0580-E2.7-sequences-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-7-sequences/0580-E2.7-sequences-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 26,
+          "numLabel": "E2.8",
+          "tag": "Subtopic",
+          "title": "E2.8 Proportion",
+          "topic": "Algebra and graphs",
+          "summary": "33 Extended Paper 2 and Paper 4 questions on proportion (136 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-8-proportion/0580-E2.8-proportion-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-8-proportion/0580-E2.8-proportion-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-8-proportion/0580-E2.8-proportion-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 27,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -8940,7 +9095,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 23,
+          "number": 28,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -8953,7 +9108,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 24,
+          "number": 29,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -8966,7 +9121,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 25,
+          "number": 30,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -8979,7 +9134,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 26,
+          "number": 31,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -8992,7 +9147,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 27,
+          "number": 32,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9005,7 +9160,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 28,
+          "number": 33,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
