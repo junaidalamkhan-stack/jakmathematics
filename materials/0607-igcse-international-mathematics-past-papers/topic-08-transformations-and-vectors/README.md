@@ -1,5 +1,3 @@
-# Topic 8: Transformations and vectors, past-paper questions (Extended)
+# 0607 Extended, Topic 8: Transformations and vectors
 
-Cambridge IGCSE International Mathematics 0607, Extended (Papers 2 and 4), past-paper questions on Topic 8 (Transformations and vectors),
-2020 to 2026, with worked solutions. Put the PDFs here as `0607-extended-08-transformations-and-vectors-past-papers.pdf` (questions) and
-`0607-extended-08-transformations-and-vectors-past-paper-solutions.pdf` (worked solutions). See the README one folder up for how to show them on the website.
+The full questions booklet and worked solutions are in this folder. Each subtopic (E8.1 to E8.3) has its own subfolder, and `part-b-mixed-questions/` holds the questions from other topics that have a Transformations and vectors part. The solutions files start with the marks key.
