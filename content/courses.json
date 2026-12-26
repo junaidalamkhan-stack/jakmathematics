@@ -7456,19 +7456,130 @@
         },
         {
           "number": 31,
-          "title": "Geometry",
+          "numLabel": "C4.1",
+          "tag": "Subtopic",
+          "title": "C4.1 Geometrical terms",
           "topic": "Geometry",
+          "summary": "102 Core Paper 1 and Paper 3 questions on geometrical terms (690 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-1-geometrical-terms/0580-C4.1-geometrical-terms-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-1-geometrical-terms/0580-C4.1-geometrical-terms-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-1-geometrical-terms/0580-C4.1-geometrical-terms-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 32,
+          "numLabel": "C4.2",
+          "tag": "Subtopic",
+          "title": "C4.2 Geometrical constructions",
+          "topic": "Geometry",
+          "summary": "101 Core Paper 1 and Paper 3 questions on geometrical constructions (613 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-2-geometrical-constructions/0580-C4.2-geometrical-constructions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-2-geometrical-constructions/0580-C4.2-geometrical-constructions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-2-geometrical-constructions/0580-C4.2-geometrical-constructions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 33,
+          "numLabel": "C4.3",
+          "tag": "Subtopic",
+          "title": "C4.3 Scale drawings",
+          "topic": "Geometry",
+          "summary": "50 Core Paper 1 and Paper 3 questions on scale drawings (326 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-3-scale-drawings/0580-C4.3-scale-drawings-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-3-scale-drawings/0580-C4.3-scale-drawings-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-3-scale-drawings/0580-C4.3-scale-drawings-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 34,
+          "numLabel": "C4.4",
+          "tag": "Subtopic",
+          "title": "C4.4 Similarity",
+          "topic": "Geometry",
+          "summary": "27 Core Paper 1 and Paper 3 questions on similarity (145 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-4-similarity/0580-C4.4-similarity-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-4-similarity/0580-C4.4-similarity-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-4-similarity/0580-C4.4-similarity-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 35,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -7481,7 +7592,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 33,
+          "number": 36,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -7494,7 +7605,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 34,
+          "number": 37,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -7507,7 +7618,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 35,
+          "number": 38,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7520,7 +7631,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 36,
+          "number": 39,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
