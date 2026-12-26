@@ -104,11 +104,11 @@ p { margin: 0; }
 .header-row { flex-wrap: wrap; row-gap: 0; min-height: 0; padding-top: .55rem; }
 .header-tools { margin-left: auto; }
 .nav {
-  order: 3; flex: 0 0 100%; margin: 0 0 0 -.7rem; padding: .35rem 0 .45rem; gap: .1rem;
+  order: 3; flex: 0 0 100%; margin: 0 0 0 -.5rem; padding: .35rem 0 .45rem; gap: .1rem;
   overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
 .nav::-webkit-scrollbar { display: none; }
-.nav a { flex: none; }
+.nav a { flex: none; padding: .45rem .5rem; }
 .menu-btn { display: none; }
 @media (max-width: 1100px) {
   .nav { margin: 0; }
