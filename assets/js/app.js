@@ -238,7 +238,7 @@
   }
   function pageTitle(view) {
     if (view === "home") return homeTitle;
-    var n = S.name, map = { courses: "Courses", teaching: "Teaching", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
+    var n = S.name, map = { courses: "Courses", teaching: "Online Tutoring", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
     if (view === "courses") return coursesGroup("").title + " · " + n;
     if (view.indexOf("courses-") === 0 && groupOf(view.slice(8))) return groupOf(view.slice(8)).title + " · " + n;
     if (view.indexOf("course-") === 0) { var c = findCourse(view.slice(7)); return (c ? c.title : "Course") + " · " + n; }
@@ -610,25 +610,48 @@
     draw();
   }
 
+  // The Teaching page (#teaching) is the online tutoring page; its wording lives in site.json "tutoring".
   function pageTeaching() {
-    var sv = S.supervision || {};
-    var ug = cvCourses("Undergraduate"), gr = cvCourses("Graduate");
+    var T = S.tutoring || {}, L = S.links || {};
+    var mail = "mailto:" + S.email + "?subject=" + encodeURIComponent(T.emailSubject || "Online maths tutoring enquiry");
+    var ug = cvCourses("Undergraduate");
+    var camb = active().filter(function (c) { return courseGroup(c) === "cambridge" && topLevel(c); });
+    var uni = active().filter(function (c) { return courseGroup(c) === "university" && topLevel(c); });
+    var posted = 0; active().forEach(function (c) { if (!(c.children || []).length) posted += courseStats(c).available; });
+    var teachAwards = (S.awards || []).filter(function (a) { return a.teaching; });
+    var guide = (groupOf("cambridge") || {}).guide;
+    var syms = ["∀", "⇒", "∴"];
     function tlist(list) {
       return '<ul class="taught">' + list.map(function (c) {
         var target = c.status === "active" ? c : (c.coveredBy ? findCourse(c.coveredBy) : null);
         return '<li>' + (target && target.status === "active" ? '<a href="#course-' + esc(target.id) + '">' + esc(cvName(c)) + '</a><span class="chip chip-accent">Materials</span>' : '<span>' + esc(cvName(c)) + '</span>') + '</li>';
       }).join("") + '</ul>';
     }
-    var syms = ["∀", "⇒", "∴"];
-    return '<section class="page-head"><div class="wrap"><p class="eyebrow">Teaching</p><h1>Teaching</h1><p>' + esc(S.teachingSummary) + '</p></div></section>' +
-      '<section class="section"><div class="wrap"><h2 style="margin-bottom:1.25rem">How the courses are taught</h2><div class="approach">' +
-      (S.teachingApproach || []).map(function (a, i) { return '<div class="panel"><span class="sym" aria-hidden="true">' + syms[i % 3] + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.text) + '</p></div>'; }).join("") +
+    var cta = '<a class="btn btn-primary" href="' + esc(mail) + '">Email about tutoring</a>';
+    return '<section class="page-head tutor-head"><div class="wrap"><div><p class="eyebrow">Online tutoring</p><h1>' + esc(T.heading || "Online maths tutoring") + '</h1><p>' + esc(T.intro || "") + '</p>' +
+      '<div class="hero-cta">' + cta + '<a class="btn btn-ghost" href="#tutor-material">See my free material</a></div>' +
+      '<dl class="tutor-stats"><div><dt>' + yearsTeaching() + '+</dt><dd>years teaching university mathematics</dd></div>' +
+      (teachAwards.length ? '<div><dt>' + esc(teachAwards[0].year) + '</dt><dd>' + esc(teachAwards[0].title) + '</dd></div>' : "") +
+      '<div><dt>Ph.D.</dt><dd>in Mathematics</dd></div>' +
+      '<div><dt>' + posted + '</dt><dd>free lessons, solutions and past-paper sets on this site</dd></div></dl></div>' +
+      (S.photo ? '<img class="portrait portrait-lg tutor-photo" src="' + esc(S.photo) + '" alt="Portrait of ' + esc(S.name) + '" width="250" height="344">' : "") + '</div></section>' +
+      '<section class="section"><div class="wrap"><div class="section-head"><div><h2>What I tutor</h2><p>One-to-one online lessons, planned around your syllabus and your exam date.</p></div></div><div class="approach tutor-levels">' +
+      (T.levels || []).map(function (l) { return '<a class="panel tutor-level" href="' + esc(l.link) + '"><span class="eyebrow">' + esc(l.codes) + '</span><h3>' + esc(l.title) + '</h3><p>' + esc(l.text) + '</p><span class="go">See the material →</span></a>'; }).join("") +
       '</div></div></section>' +
-      '<section class="section"><div class="wrap"><div class="section-head"><div><h2>Courses taught</h2><p>Courses marked “Materials” have a course page with lecture slides and notes.</p></div></div>' +
-      '<div class="two-col"><div><h3 style="margin-bottom:.5rem">Undergraduate</h3>' + tlist(ug) + '</div><div><h3 style="margin-bottom:.5rem">Graduate</h3>' + tlist(gr) + '</div></div></div></section>' +
-      '<section class="section"><div class="wrap"><div><h2>Recognition for teaching</h2><ul class="awards" style="margin-top:1rem">' + (S.awards || []).filter(function (a) { return a.teaching; }).map(awardRow).join("") + '</ul>' +
-      '<h2 style="margin-top:2.5rem">Tools used in teaching</h2><ul class="plain-list" style="margin-top:.75rem">' + (S.technologies || []).map(function (t) { return '<li><span><span class="pub-title">' + esc(t.name) + '</span><br><span class="muted">' + esc(t.text) + '</span></span><span></span></li>'; }).join("") + '</ul></div>' +
-      '</div></section>';
+      '<section class="section" id="tutor-material"><div class="wrap"><div class="section-head"><div><h2>Try my material first</h2><p>Everything below is free. It is the same material I use with students, so you can see how I explain before you book.</p></div></div>' +
+      (guide ? '<div class="guide-card" style="margin-bottom:1.5rem"><a class="guide-thumb" href="' + esc(guide.pdf) + '" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="' + esc(guide.cover) + '.webp"><img src="' + esc(guide.cover) + '.jpg" width="480" height="679" alt="Cover of ' + esc(guide.title) + '" loading="lazy" decoding="async"></picture></a><div><span class="eyebrow">New to Cambridge? · PDF · ' + guide.pages + ' pages</span><h2>' + esc(guide.title) + '</h2><p>Not sure which course or tier is right? This guide compares 4024, 0580, 0607 and Additional Mathematics, and explains which papers you sit.</p><p class="guide-actions"><a class="btn btn-ghost" href="' + esc(guide.pdf) + '" target="_blank" rel="noopener">Read the guide</a></p></div></div>' : "") +
+      '<h3 class="tutor-sub">Cambridge O Level, IGCSE and AS & A Level</h3><div class="course-grid">' + camb.map(courseCard).join("") + '</div>' +
+      '<h3 class="tutor-sub">University courses</h3><div class="course-grid">' + uni.map(courseCard).join("") + '</div>' +
+      (L.youtube ? '<p class="tutor-yt"><a class="btn btn-ghost" href="' + esc(L.youtube) + '" target="_blank" rel="noopener">' + I.youtube + 'Video lectures on YouTube</a><a class="btn btn-ghost" href="#books">Linear Algebra lecture notes</a></p>' : "") +
+      '</div></section>' +
+      '<section class="section"><div class="wrap"><h2 style="margin-bottom:1.25rem">How I teach</h2><div class="approach">' +
+      (T.approach || []).map(function (a, i) { return '<div class="panel"><span class="sym" aria-hidden="true">' + syms[i % 3] + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.text) + '</p></div>'; }).join("") +
+      '</div></div></section>' +
+      '<section class="section"><div class="wrap two-col"><div><h2>Recognition for teaching</h2><ul class="awards" style="margin-top:1rem">' + teachAwards.map(awardRow).join("") + '</ul></div>' +
+      '<div><h2>University courses I have taught</h2><p class="muted" style="margin-top:.35rem">At IBA Karachi since 2011. Courses marked “Materials” have lectures on this site.</p><div style="margin-top:.75rem">' + tlist(ug) + '</div></div></div></section>' +
+      '<section class="section"><div class="wrap"><div class="panel tutor-start"><h2>How to start</h2><ol class="tutor-steps">' +
+      (T.steps || []).map(function (st, i) { return '<li><span class="num">' + (i + 1) + '</span><div><h3>' + esc(st.title) + '</h3><p>' + esc(st.text) + '</p></div></li>'; }).join("") +
+      '</ol><div class="contact-line" style="margin-top:1.25rem"><span class="addr">' + esc(S.email) + '</span><button class="btn btn-ghost btn-sm" type="button" data-copy="' + esc(S.email) + '">Copy</button>' + cta + '</div></div></div></section>';
   }
 
   function timeline(list, roleKey, placeKey) {
@@ -800,7 +823,7 @@
   function renderFooter() {
     var lu = lastUpdated();
     $("#footer").innerHTML = '<div class="wrap"><div><strong>' + esc(S.name) + '</strong><br>' + esc(S.title) + '<br>' + esc(S.department) + ', ' + esc(S.institution) + '<br><span class="mono">' + esc(S.email) + '</span></div>' +
-      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge O &amp; A Level</a><a href="#courses-aku-eb">AKU-EB Matric &amp; Inter</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
+      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge O &amp; A Level</a><a href="#courses-aku-eb">AKU-EB Matric &amp; Inter</a><a href="#teaching">Online Tutoring</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
       '<div class="social">' + socialLinks("social-link social-sm") + '</div>' + (lu ? '<span class="mono">Materials last updated ' + esc(fmtDate(lu)) + '</span>' : "") + '</div></div>';
     $$("[data-bind]").forEach(function (el) {
       var k = el.getAttribute("data-bind");

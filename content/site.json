@@ -591,5 +591,58 @@
         "Each lecture gives the motivation, definitions, results with proofs and worked examples, followed by Check Yourself questions with answers, revision sheets, exercises and reading. Each unit ends with a short retrospective and a list of resources."
       ]
     }
-  ]
+  ],
+  "tutoring": {
+    "heading": "Online maths tutoring with Dr. Junaid Alam Khan",
+    "intro": "Online lessons for Cambridge O Level, IGCSE and AS & A Level Mathematics, and for university mathematics courses, from an Associate Professor of Mathematics at IBA Karachi and winner of the HEC Best University Teacher Award.",
+    "emailSubject": "Online maths tutoring enquiry",
+    "levels": [
+      {
+        "title": "Cambridge O Level and IGCSE",
+        "codes": "4024 · 0580 · 0607",
+        "text": "O Level Mathematics 4024, IGCSE Mathematics 0580 and IGCSE International Mathematics 0607, Core and Extended. We work topic by topic and practise past-paper questions the way examiners mark them.",
+        "link": "#courses-cambridge"
+      },
+      {
+        "title": "Cambridge AS & A Level",
+        "codes": "9709 · Pure 1, 2 & 3",
+        "text": "AS & A Level Mathematics 9709 Pure Mathematics 1, 2 and 3: coursebook exercises, exam technique, and topic-wise past papers with solutions that follow the mark scheme.",
+        "link": "#course-9709-pure-mathematics-1"
+      },
+      {
+        "title": "University mathematics",
+        "codes": "Undergraduate courses",
+        "text": "Calculus, Linear Algebra, Discrete Mathematics, Differential Equations, Abstract Algebra, Graph Theory and the other undergraduate courses I teach at IBA Karachi, from first-year methods to proofs.",
+        "link": "#courses-university"
+      }
+    ],
+    "approach": [
+      {
+        "title": "Understand first, then practise",
+        "text": "Each idea is explained with a worked example before you try questions on your own, so the method makes sense instead of being memorised."
+      },
+      {
+        "title": "Exam questions from the start",
+        "text": "For Cambridge students, real past-paper questions are used throughout, with answers written the way the mark scheme gives credit."
+      },
+      {
+        "title": "Your own pace and gaps",
+        "text": "Lessons follow your syllabus, your school or university course and your exam date, and spend the most time where you need it."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Email me",
+        "text": "Say your level and syllabus (for example 9709 Paper 1, IGCSE 0580 Extended or a university course), what you need help with, and your exam date or semester."
+      },
+      {
+        "title": "Agree a plan",
+        "text": "We agree lesson times that suit your time zone and decide which topics to cover first."
+      },
+      {
+        "title": "Learn online",
+        "text": "Lessons are online, so you can join from anywhere. Between lessons you can practise with the worked solutions and past papers on this site."
+      }
+    ]
+  }
 }
