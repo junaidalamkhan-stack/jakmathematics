@@ -6898,6 +6898,130 @@
         },
         {
           "number": 13,
+          "numLabel": "C1.13",
+          "tag": "Subtopic",
+          "title": "C1.13 Percentages",
+          "topic": "Number",
+          "summary": "139 Core Paper 1 and Paper 3 questions on percentages (1067 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-13-percentages/0580-C1.13-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-13-percentages/0580-C1.13-percentages-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-13-percentages/0580-C1.13-percentages-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 14,
+          "numLabel": "C1.14",
+          "tag": "Subtopic",
+          "title": "C1.14 Using a calculator",
+          "topic": "Number",
+          "summary": "22 Core Paper 1 and Paper 3 questions on using a calculator (69 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-14-using-a-calculator/0580-C1.14-using-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-14-using-a-calculator/0580-C1.14-using-a-calculator-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-14-using-a-calculator/0580-C1.14-using-a-calculator-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 15,
+          "numLabel": "C1.15",
+          "tag": "Subtopic",
+          "title": "C1.15 Time",
+          "topic": "Number",
+          "summary": "99 Core Paper 1 and Paper 3 questions on time (660 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-15-time/0580-C1.15-time-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-15-time/0580-C1.15-time-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-15-time/0580-C1.15-time-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 16,
+          "numLabel": "C1.16",
+          "tag": "Subtopic",
+          "title": "C1.16 Money",
+          "topic": "Number",
+          "summary": "104 Core Paper 1 and Paper 3 questions on money (853 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-16-money/0580-C1.16-money-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-16-money/0580-C1.16-money-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-01-number/c1-16-money/0580-C1.16-money-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 17,
           "numLabel": "C2.5",
           "tag": "Subtopic",
           "title": "C2.5 and E2.5 Equations (Core and Extended together)",
@@ -6928,7 +7052,7 @@
           "updated": "2026-12-25"
         },
         {
-          "number": 14,
+          "number": 18,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -6941,7 +7065,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 15,
+          "number": 19,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -6954,7 +7078,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 16,
+          "number": 20,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -6967,7 +7091,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 17,
+          "number": 21,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -6980,7 +7104,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 18,
+          "number": 22,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -6993,7 +7117,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 19,
+          "number": 23,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7006,7 +7130,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 20,
+          "number": 24,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
