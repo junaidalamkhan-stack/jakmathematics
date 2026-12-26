@@ -238,7 +238,7 @@
   }
   function pageTitle(view) {
     if (view === "home") return homeTitle;
-    var n = S.name, map = { courses: "Courses", teaching: "Online Tutoring", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
+    var n = S.name, map = { courses: "Courses", teaching: "Teaching", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
     if (view === "courses") return coursesGroup("").title + " · " + n;
     if (view.indexOf("courses-") === 0 && groupOf(view.slice(8))) return groupOf(view.slice(8)).title + " · " + n;
     if (view.indexOf("course-") === 0) { var c = findCourse(view.slice(7)); return (c ? c.title : "Course") + " · " + n; }
@@ -823,7 +823,7 @@
   function renderFooter() {
     var lu = lastUpdated();
     $("#footer").innerHTML = '<div class="wrap"><div><strong>' + esc(S.name) + '</strong><br>' + esc(S.title) + '<br>' + esc(S.department) + ', ' + esc(S.institution) + '<br><span class="mono">' + esc(S.email) + '</span></div>' +
-      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge O &amp; A Level</a><a href="#courses-aku-eb">AKU-EB Matric &amp; Inter</a><a href="#teaching">Online Tutoring</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
+      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge O &amp; A Level</a><a href="#courses-aku-eb">AKU-EB Matric &amp; Inter</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
       '<div class="social">' + socialLinks("social-link social-sm") + '</div>' + (lu ? '<span class="mono">Materials last updated ' + esc(fmtDate(lu)) + '</span>' : "") + '</div></div>';
     $$("[data-bind]").forEach(function (el) {
       var k = el.getAttribute("data-bind");

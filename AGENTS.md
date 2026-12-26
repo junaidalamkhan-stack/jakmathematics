@@ -9,7 +9,7 @@ This is the teaching website of Dr. Junaid Alam Khan (Associate Professor of Mat
 3. Paths are relative with no leading slash: `materials/linear-algebra/LA-03-independence.pdf`.
 4. Dates are `YYYY-MM-DD`. Set `updated` to today's date whenever you add or replace a lecture's files; this drives *Latest teaching materials* and the “New” badge (14 days).
 5. After every change run `node tools/check-content.mjs` and fix anything it reports.
-6. Teaching comes first: keep the three course tabs and Online Tutoring (the `#teaching` page) ahead of Research and Developer in the navigation.
+6. Teaching comes first: keep the three course tabs and Teaching (the `#teaching` page, which is the online tutoring page) ahead of Research and Developer in the navigation.
 
 ## `content/courses.json`
 
@@ -93,7 +93,7 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 
 ## `content/site.json` keys
 
-`name, shortName, title, department, institution, institutionShort, email, links{github,youtube,youtubeUrdu,linkedin,scholar,researchgate,iba}, cvPdf, photo, heroIntro, announcement{show,text,link}, teachingSummary, teachingApproach[{title,text}], officeHours, office, studentNote, bio[paragraphs], education[{degree,institution,period,details[]}], appointments[{role,institution,period}], leadership[{role,institution,period,details[]}], service[{role,period}], awards[{title,body,year,teaching}], supervision{phd[],masters[],undergraduate[] of {student,title,year}}, research{summary,interests[{title,text}],software[{name,title,platform,authors,text,availability,url,repo}],publications[{title,authors,venue,year,doi,url}]}, devLinks[{title,text,url}], technologies[{name,text}], tutoring{heading,intro,emailSubject,levels[{title,codes,text,link}],approach[{title,text}],steps[{title,text}]} (the Online Tutoring page, #teaching)`
+`name, shortName, title, department, institution, institutionShort, email, links{github,youtube,youtubeUrdu,linkedin,scholar,researchgate,iba}, cvPdf, photo, heroIntro, announcement{show,text,link}, teachingSummary, teachingApproach[{title,text}], officeHours, office, studentNote, bio[paragraphs], education[{degree,institution,period,details[]}], appointments[{role,institution,period}], leadership[{role,institution,period,details[]}], service[{role,period}], awards[{title,body,year,teaching}], supervision{phd[],masters[],undergraduate[] of {student,title,year}}, research{summary,interests[{title,text}],software[{name,title,platform,authors,text,availability,url,repo}],publications[{title,authors,venue,year,doi,url}]}, devLinks[{title,text,url}], technologies[{name,text}], tutoring{heading,intro,emailSubject,levels[{title,codes,text,link}],approach[{title,text}],steps[{title,text}]} (the online tutoring page, #teaching, menu tab "Teaching")`
 
 **After changing `app.js` or `styles.css`,** raise the `?v=` date in their two links in `index.html` (e.g. `?v=20261224`) so browsers load the new files instead of a cached copy.
 
