@@ -1,5 +1,3 @@
-# Topic 1: Number, past-paper questions (Extended)
+# 0607 Extended, Topic 1: Number
 
-Cambridge IGCSE International Mathematics 0607, Extended (Papers 2 and 4), past-paper questions on Topic 1 (Number),
-2020 to 2026, with worked solutions. Put the PDFs here as `0607-extended-01-number-past-papers.pdf` (questions) and
-`0607-extended-01-number-past-paper-solutions.pdf` (worked solutions). See the README one folder up for how to show them on the website.
+The full questions booklet and worked solutions are in this folder. Each subtopic (E1.1 to E1.17) has its own subfolder, and `part-b-mixed-questions/` holds the questions from other topics that have a Number part. The solutions files start with the marks key.

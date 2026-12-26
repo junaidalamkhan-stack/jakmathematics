@@ -6663,7 +6663,7 @@
     {
       "id": "0607-igcse-international-mathematics",
       "cover": "materials/0607-igcse-international-mathematics/cover-1200.jpg",
-      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Extended, topic-wise past papers",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Core and Extended, topic-wise past papers",
       "title": "0607 IGCSE International Mathematics",
       "level": "Secondary",
       "group": "cambridge",
@@ -6671,15 +6671,1027 @@
       "featured": true,
       "order": 12,
       "icon": "integral",
-      "term": "IGCSE \u00b7 Extended",
-      "summary": "Cambridge IGCSE International Mathematics 0607 in one place: Extended topic-wise past papers from 2020 to 2026, with worked solutions.",
-      "description": "Everything for Cambridge IGCSE International Mathematics 0607: Extended tier (Papers 2 and 4) past-paper questions from May/June 2020 to March 2026, sorted by the ten topics of the 2025\u20132027 syllabus, with worked solutions marked as in the mark scheme.",
+      "term": "IGCSE \u00b7 Core & Extended",
+      "summary": "Cambridge IGCSE International Mathematics 0607 in one place: Core and Extended topic-wise past papers from 2020 to 2026, with worked solutions.",
+      "description": "Everything for Cambridge IGCSE International Mathematics 0607, in two folders: Core (Papers 1 and 3) and Extended (Papers 2 and 4). Past-paper questions from May/June 2020 to March 2026 are sorted by the ten topics of the 2025\u20132027 syllabus and split by subtopic, with worked solutions marked as in the mark scheme.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
+        "0607-igcse-international-mathematics-core-past-papers",
         "0607-igcse-international-mathematics-past-papers"
+      ]
+    },
+    {
+      "id": "0607-igcse-international-mathematics-core-past-papers",
+      "parent": "0607-igcse-international-mathematics",
+      "folderLabel": "Core: Topic-wise Past Papers",
+      "cover": "materials/0607-igcse-international-mathematics-core-past-papers/cover-plum-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Core, topic-wise past papers with worked solutions",
+      "title": "0607 IGCSE International Mathematics: Core Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 13,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Core \u00b7 Papers 1 & 3",
+      "summary": "Cambridge IGCSE International Mathematics 0607 Core Paper 1 and Paper 3 past-paper questions from 2020 to 2026, sorted by syllabus topic, with worked solutions.",
+      "description": "Cambridge IGCSE International Mathematics 0607, Core tier: past-paper questions from all Paper 1 and Paper 3 question papers from May/June 2020 to March 2026, sorted by the ten topics of the 2025\u20132027 syllabus. Paper 1 is a non-calculator paper; a graphic display calculator is allowed in Paper 3. Each topic is split by subtopic, with the questions and full worked solutions marked as in the mark scheme. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "sections",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions and worked solutions.",
+      "units": [
+        {
+          "name": "Number",
+          "label": "Topic 1",
+          "icon": "integral",
+          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, ordering, the four operations, indices I, standard form, estimation, ratio and proportion, rates, percentages, using a calculator, time and money.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/topic-01-number-cover-1200.jpg",
+          "coverAlt": "Topic 1: Number, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Algebra",
+          "label": "Topic 2",
+          "icon": "integral",
+          "summary": "Introduction to algebra, algebraic manipulation, algebraic fractions, indices II, equations, inequalities and sequences.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/topic-02-algebra-cover-1200.jpg",
+          "coverAlt": "Topic 2: Algebra, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Functions",
+          "label": "Topic 3",
+          "icon": "integral",
+          "summary": "Graphs of functions, sketching graphs on a calculator and functions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/topic-03-functions-cover-1200.jpg",
+          "coverAlt": "Topic 3: Functions, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Coordinate geometry",
+          "label": "Topic 4",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/topic-04-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 4: Coordinate geometry, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Geometry",
+          "label": "Topic 5",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/topic-05-geometry-cover-1200.jpg",
+          "coverAlt": "Topic 5: Geometry, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Mensuration",
+          "label": "Topic 6",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/topic-06-mensuration-cover-1200.jpg",
+          "coverAlt": "Topic 6: Mensuration, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Trigonometry",
+          "label": "Topic 7",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/topic-07-trigonometry-cover-1200.jpg",
+          "coverAlt": "Topic 7: Trigonometry, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Transformations and vectors",
+          "label": "Topic 8",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/topic-08-transformations-and-vectors-cover-1200.jpg",
+          "coverAlt": "Topic 8: Transformations and vectors, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Probability",
+          "label": "Topic 9",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/topic-09-probability-cover-1200.jpg",
+          "coverAlt": "Topic 9: Probability, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Statistics",
+          "label": "Topic 10",
+          "icon": "integral",
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on statistics, with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/topic-10-statistics-cover-1200.jpg",
+          "coverAlt": "Topic 10: Statistics, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
+        }
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "C1.1",
+          "tag": "Subtopic",
+          "title": "C1.1 Types of number",
+          "topic": "Number",
+          "summary": "69 Core Paper 1 and Paper 3 questions on types of number, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-1-types-of-number/0607-core-c1.1-types-of-number-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-1-types-of-number/0607-core-c1.1-types-of-number-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "numLabel": "C1.2",
+          "tag": "Subtopic",
+          "title": "C1.2 Sets",
+          "topic": "Number",
+          "summary": "40 Core Paper 1 and Paper 3 questions on sets, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-2-sets/0607-core-c1.2-sets-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-2-sets/0607-core-c1.2-sets-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "numLabel": "C1.3",
+          "tag": "Subtopic",
+          "title": "C1.3 Powers and roots",
+          "topic": "Number",
+          "summary": "16 Core Paper 1 and Paper 3 questions on powers and roots, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-3-powers-and-roots/0607-core-c1.3-powers-and-roots-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-3-powers-and-roots/0607-core-c1.3-powers-and-roots-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "numLabel": "C1.4",
+          "tag": "Subtopic",
+          "title": "C1.4 Fractions, decimals and percentages",
+          "topic": "Number",
+          "summary": "27 Core Paper 1 and Paper 3 questions on fractions, decimals and percentages, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-4-fractions-decimals-and-percentages/0607-core-c1.4-fractions-decimals-and-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-4-fractions-decimals-and-percentages/0607-core-c1.4-fractions-decimals-and-percentages-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "numLabel": "C1.5",
+          "tag": "Subtopic",
+          "title": "C1.5 Ordering",
+          "topic": "Number",
+          "summary": "8 Core Paper 1 and Paper 3 questions on ordering, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-5-ordering/0607-core-c1.5-ordering-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-5-ordering/0607-core-c1.5-ordering-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "numLabel": "C1.6",
+          "tag": "Subtopic",
+          "title": "C1.6 The four operations",
+          "topic": "Number",
+          "summary": "51 Core Paper 1 and Paper 3 questions on the four operations, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-6-the-four-operations/0607-core-c1.6-the-four-operations-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-6-the-four-operations/0607-core-c1.6-the-four-operations-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "numLabel": "C1.7",
+          "tag": "Subtopic",
+          "title": "C1.7 Indices I",
+          "topic": "Number",
+          "summary": "12 Core Paper 1 and Paper 3 questions on indices I, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-7-indices-i/0607-core-c1.7-indices-i-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-7-indices-i/0607-core-c1.7-indices-i-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "numLabel": "C1.8",
+          "tag": "Subtopic",
+          "title": "C1.8 Standard form",
+          "topic": "Number",
+          "summary": "23 Core Paper 1 and Paper 3 questions on standard form, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-8-standard-form/0607-core-c1.8-standard-form-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-8-standard-form/0607-core-c1.8-standard-form-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "numLabel": "C1.9",
+          "tag": "Subtopic",
+          "title": "C1.9 Estimation",
+          "topic": "Number",
+          "summary": "16 Core Paper 1 and Paper 3 questions on estimation, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-9-estimation/0607-core-c1.9-estimation-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-9-estimation/0607-core-c1.9-estimation-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "numLabel": "C1.10",
+          "tag": "Subtopic",
+          "title": "C1.10 Ratio and proportion",
+          "topic": "Number",
+          "summary": "34 Core Paper 1 and Paper 3 questions on ratio and proportion, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-10-ratio-and-proportion/0607-core-c1.10-ratio-and-proportion-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-10-ratio-and-proportion/0607-core-c1.10-ratio-and-proportion-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "numLabel": "C1.11",
+          "tag": "Subtopic",
+          "title": "C1.11 Rates",
+          "topic": "Number",
+          "summary": "32 Core Paper 1 and Paper 3 questions on rates, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-11-rates/0607-core-c1.11-rates-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-11-rates/0607-core-c1.11-rates-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "numLabel": "C1.12",
+          "tag": "Subtopic",
+          "title": "C1.12 Percentages",
+          "topic": "Number",
+          "summary": "42 Core Paper 1 and Paper 3 questions on percentages, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-12-percentages/0607-core-c1.12-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-12-percentages/0607-core-c1.12-percentages-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "numLabel": "C1.13",
+          "tag": "Subtopic",
+          "title": "C1.13 Using a calculator",
+          "topic": "Number",
+          "summary": "13 Core Paper 1 and Paper 3 questions on using a calculator, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-13-using-a-calculator/0607-core-c1.13-using-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-13-using-a-calculator/0607-core-c1.13-using-a-calculator-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "numLabel": "C1.14",
+          "tag": "Subtopic",
+          "title": "C1.14 Time",
+          "topic": "Number",
+          "summary": "20 Core Paper 1 and Paper 3 questions on time, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-14-time/0607-core-c1.14-time-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-14-time/0607-core-c1.14-time-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "numLabel": "C1.15",
+          "tag": "Subtopic",
+          "title": "C1.15 Money",
+          "topic": "Number",
+          "summary": "32 Core Paper 1 and Paper 3 questions on money, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-15-money/0607-core-c1.15-money-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/c1-15-money/0607-core-c1.15-money-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Number part",
+          "topic": "Number",
+          "summary": "25 questions from other topics that have at least one Number part, printed in full, with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Number in one booklet",
+          "topic": "Number",
+          "summary": "All 460 Number questions (C1.1 to C1.15 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/0607-core-01-number-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-01-number/0607-core-01-number-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "numLabel": "C2.1",
+          "tag": "Subtopic",
+          "title": "C2.1 Introduction to algebra",
+          "topic": "Algebra",
+          "summary": "16 Core Paper 1 and Paper 3 questions on introduction to algebra, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-1-introduction-to-algebra/0607-core-c2.1-introduction-to-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-1-introduction-to-algebra/0607-core-c2.1-introduction-to-algebra-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "numLabel": "C2.2",
+          "tag": "Subtopic",
+          "title": "C2.2 Algebraic manipulation",
+          "topic": "Algebra",
+          "summary": "41 Core Paper 1 and Paper 3 questions on algebraic manipulation, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-2-algebraic-manipulation/0607-core-c2.2-algebraic-manipulation-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-2-algebraic-manipulation/0607-core-c2.2-algebraic-manipulation-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "numLabel": "C2.3",
+          "tag": "Subtopic",
+          "title": "C2.3 Algebraic fractions",
+          "topic": "Algebra",
+          "summary": "1 Core Paper 1 and Paper 3 question on algebraic fractions, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-3-algebraic-fractions/0607-core-c2.3-algebraic-fractions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-3-algebraic-fractions/0607-core-c2.3-algebraic-fractions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "numLabel": "C2.4",
+          "tag": "Subtopic",
+          "title": "C2.4 Indices II",
+          "topic": "Algebra",
+          "summary": "16 Core Paper 1 and Paper 3 questions on indices II, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-4-indices-ii/0607-core-c2.4-indices-ii-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-4-indices-ii/0607-core-c2.4-indices-ii-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "numLabel": "C2.5",
+          "tag": "Subtopic",
+          "title": "C2.5 Equations",
+          "topic": "Algebra",
+          "summary": "60 Core Paper 1 and Paper 3 questions on equations, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-5-equations/0607-core-c2.5-equations-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-5-equations/0607-core-c2.5-equations-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "numLabel": "C2.6",
+          "tag": "Subtopic",
+          "title": "C2.6 Inequalities",
+          "topic": "Algebra",
+          "summary": "15 Core Paper 1 and Paper 3 questions on inequalities, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-6-inequalities/0607-core-c2.6-inequalities-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-6-inequalities/0607-core-c2.6-inequalities-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "numLabel": "C2.7",
+          "tag": "Subtopic",
+          "title": "C2.7 Sequences",
+          "topic": "Algebra",
+          "summary": "36 Core Paper 1 and Paper 3 questions on sequences, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-7-sequences/0607-core-c2.7-sequences-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/c2-7-sequences/0607-core-c2.7-sequences-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with an Algebra part",
+          "topic": "Algebra",
+          "summary": "30 questions from other topics that have at least one Algebra part, printed in full, with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Algebra in one booklet",
+          "topic": "Algebra",
+          "summary": "All 215 Algebra questions (C2.1 to C2.7 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/0607-core-02-algebra-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-02-algebra/0607-core-02-algebra-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "numLabel": "C3.1",
+          "tag": "Subtopic",
+          "title": "C3.1 Graphs of functions",
+          "topic": "Functions",
+          "summary": "2 Core Paper 1 and Paper 3 questions on graphs of functions, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/c3-1-graphs-of-functions/0607-core-c3.1-graphs-of-functions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/c3-1-graphs-of-functions/0607-core-c3.1-graphs-of-functions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "numLabel": "C3.2",
+          "tag": "Subtopic",
+          "title": "C3.2 Sketching graphs on a calculator",
+          "topic": "Functions",
+          "summary": "36 Core Paper 1 and Paper 3 questions on sketching graphs on a calculator, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/c3-2-sketching-graphs-on-a-calculator/0607-core-c3.2-sketching-graphs-on-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/c3-2-sketching-graphs-on-a-calculator/0607-core-c3.2-sketching-graphs-on-a-calculator-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "numLabel": "C3.3",
+          "tag": "Subtopic",
+          "title": "C3.3 Functions",
+          "topic": "Functions",
+          "summary": "24 Core Paper 1 and Paper 3 questions on functions, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/c3-3-functions/0607-core-c3.3-functions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/c3-3-functions/0607-core-c3.3-functions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Functions part",
+          "topic": "Functions",
+          "summary": "4 questions from other topics that have at least one Functions part, printed in full, with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Functions in one booklet",
+          "topic": "Functions",
+          "summary": "All 66 Functions questions (C3.1 to C3.3 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/0607-core-03-functions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-03-functions/0607-core-03-functions-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 32,
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "unitNumber": 4,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 33,
+          "title": "Geometry",
+          "topic": "Geometry",
+          "unitNumber": 5,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 34,
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "unitNumber": 6,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 35,
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "unitNumber": 7,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 36,
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "unitNumber": 8,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 37,
+          "title": "Probability",
+          "topic": "Probability",
+          "unitNumber": 9,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 38,
+          "title": "Statistics",
+          "topic": "Statistics",
+          "unitNumber": 10,
+          "summary": "Core Paper 1 and Paper 3 past-paper questions on statistics, 2020 to 2026, with worked solutions.",
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        }
       ]
     },
     {
@@ -6716,7 +7728,7 @@
           "name": "Number",
           "label": "Topic 1",
           "icon": "integral",
-          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, standard form, estimation, bounds, ratio, rates, percentages, exponential growth and decay, and surds.",
+          "summary": "Types of number, sets, powers and roots, fractions, decimals and percentages, ordering, the four operations, indices I, standard form, estimation, ratio and proportion, rates, percentages, using a calculator, time, money, exponential growth and decay and surds.",
           "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/topic-01-number-cover-1200.jpg",
           "coverAlt": "Topic 1: Number, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
         },
@@ -6724,7 +7736,7 @@
           "name": "Algebra",
           "label": "Topic 2",
           "icon": "integral",
-          "summary": "Introduction to algebra, algebraic manipulation, algebraic fractions, indices, equations, inequalities, sequences and proportion.",
+          "summary": "Introduction to algebra, algebraic manipulation, algebraic fractions, indices II, equations, inequalities, sequences and proportion.",
           "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/topic-02-algebra-cover-1200.jpg",
           "coverAlt": "Topic 2: Algebra, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
         },
@@ -6732,7 +7744,7 @@
           "name": "Functions",
           "label": "Topic 3",
           "icon": "integral",
-          "summary": "Notation and domain and range, recognising and sketching graphs of functions, transformations of graphs, composite and inverse functions, and logarithmic functions.",
+          "summary": "Graphs of functions, sketching graphs on a calculator, functions, finding a quadratic function using given information and the logarithmic function.",
           "cover": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/topic-03-functions-cover-1200.jpg",
           "coverAlt": "Topic 3: Functions, IGCSE International Mathematics 0607 Extended topic-wise past papers, JAK Mathematics"
         },
@@ -6796,19 +7808,500 @@
       "lectures": [
         {
           "number": 1,
-          "title": "Number",
+          "numLabel": "E1.1",
+          "tag": "Subtopic",
+          "title": "E1.1 Types of number",
           "topic": "Number",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on number, 2020 to 2026, with worked solutions.",
+          "summary": "29 Extended Paper 2 and Paper 4 questions on types of number, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
           "unitNumber": 1,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-1-types-of-number/0607-extended-e1.1-types-of-number-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-1-types-of-number/0607-extended-e1.1-types-of-number-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 2,
+          "numLabel": "E1.2",
+          "tag": "Subtopic",
+          "title": "E1.2 Sets",
+          "topic": "Number",
+          "summary": "23 Extended Paper 2 and Paper 4 questions on sets, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-2-sets/0607-extended-e1.2-sets-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-2-sets/0607-extended-e1.2-sets-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "numLabel": "E1.3",
+          "tag": "Subtopic",
+          "title": "E1.3 Powers and roots",
+          "topic": "Number",
+          "summary": "8 Extended Paper 2 and Paper 4 questions on powers and roots, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-3-powers-and-roots/0607-extended-e1.3-powers-and-roots-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-3-powers-and-roots/0607-extended-e1.3-powers-and-roots-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "numLabel": "E1.4",
+          "tag": "Subtopic",
+          "title": "E1.4 Fractions, decimals and percentages",
+          "topic": "Number",
+          "summary": "6 Extended Paper 2 and Paper 4 questions on fractions, decimals and percentages, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-4-fractions-decimals-and-percentages/0607-extended-e1.4-fractions-decimals-and-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-4-fractions-decimals-and-percentages/0607-extended-e1.4-fractions-decimals-and-percentages-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "numLabel": "E1.5",
+          "tag": "Subtopic",
+          "title": "E1.5 Ordering",
+          "topic": "Number",
+          "summary": "3 Extended Paper 2 and Paper 4 questions on ordering, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-5-ordering/0607-extended-e1.5-ordering-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-5-ordering/0607-extended-e1.5-ordering-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "numLabel": "E1.6",
+          "tag": "Subtopic",
+          "title": "E1.6 The four operations",
+          "topic": "Number",
+          "summary": "42 Extended Paper 2 and Paper 4 questions on the four operations, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-6-the-four-operations/0607-extended-e1.6-the-four-operations-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-6-the-four-operations/0607-extended-e1.6-the-four-operations-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "numLabel": "E1.7",
+          "tag": "Subtopic",
+          "title": "E1.7 Indices I",
+          "topic": "Number",
+          "summary": "16 Extended Paper 2 and Paper 4 questions on indices I, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-7-indices-i/0607-extended-e1.7-indices-i-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-7-indices-i/0607-extended-e1.7-indices-i-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "numLabel": "E1.8",
+          "tag": "Subtopic",
+          "title": "E1.8 Standard form",
+          "topic": "Number",
+          "summary": "23 Extended Paper 2 and Paper 4 questions on standard form, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-8-standard-form/0607-extended-e1.8-standard-form-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-8-standard-form/0607-extended-e1.8-standard-form-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "numLabel": "E1.9",
+          "tag": "Subtopic",
+          "title": "E1.9 Estimation",
+          "topic": "Number",
+          "summary": "16 Extended Paper 2 and Paper 4 questions on estimation, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-9-estimation/0607-extended-e1.9-estimation-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-9-estimation/0607-extended-e1.9-estimation-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "numLabel": "E1.10",
+          "tag": "Subtopic",
+          "title": "E1.10 Ratio and proportion",
+          "topic": "Number",
+          "summary": "16 Extended Paper 2 and Paper 4 questions on ratio and proportion, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-10-ratio-and-proportion/0607-extended-e1.10-ratio-and-proportion-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-10-ratio-and-proportion/0607-extended-e1.10-ratio-and-proportion-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "numLabel": "E1.11",
+          "tag": "Subtopic",
+          "title": "E1.11 Rates",
+          "topic": "Number",
+          "summary": "14 Extended Paper 2 and Paper 4 questions on rates, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-11-rates/0607-extended-e1.11-rates-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-11-rates/0607-extended-e1.11-rates-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "numLabel": "E1.12",
+          "tag": "Subtopic",
+          "title": "E1.12 Percentages",
+          "topic": "Number",
+          "summary": "42 Extended Paper 2 and Paper 4 questions on percentages, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-12-percentages/0607-extended-e1.12-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-12-percentages/0607-extended-e1.12-percentages-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "numLabel": "E1.13",
+          "tag": "Subtopic",
+          "title": "E1.13 Using a calculator",
+          "topic": "Number",
+          "summary": "5 Extended Paper 2 and Paper 4 questions on using a calculator, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-13-using-a-calculator/0607-extended-e1.13-using-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-13-using-a-calculator/0607-extended-e1.13-using-a-calculator-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "numLabel": "E1.14",
+          "tag": "Subtopic",
+          "title": "E1.14 Time",
+          "topic": "Number",
+          "summary": "5 Extended Paper 2 and Paper 4 questions on time, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-14-time/0607-extended-e1.14-time-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-14-time/0607-extended-e1.14-time-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "numLabel": "E1.15",
+          "tag": "Subtopic",
+          "title": "E1.15 Money",
+          "topic": "Number",
+          "summary": "6 Extended Paper 2 and Paper 4 questions on money, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-15-money/0607-extended-e1.15-money-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-15-money/0607-extended-e1.15-money-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "numLabel": "E1.16",
+          "tag": "Subtopic",
+          "title": "E1.16 Exponential growth and decay",
+          "topic": "Number",
+          "summary": "8 Extended Paper 2 and Paper 4 questions on exponential growth and decay, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-16-exponential-growth-and-decay/0607-extended-e1.16-exponential-growth-and-decay-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-16-exponential-growth-and-decay/0607-extended-e1.16-exponential-growth-and-decay-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "numLabel": "E1.17",
+          "tag": "Subtopic",
+          "title": "E1.17 Surds",
+          "topic": "Number",
+          "summary": "32 Extended Paper 2 and Paper 4 questions on surds, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-17-surds/0607-extended-e1.17-surds-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/e1-17-surds/0607-extended-e1.17-surds-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Number part",
+          "topic": "Number",
+          "summary": "54 questions from other topics that have at least one Number part, printed in full, with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/part-b-mixed-questions/0607-extended-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/part-b-mixed-questions/0607-extended-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Number in one booklet",
+          "topic": "Number",
+          "summary": "All 348 Number questions (E1.1 to E1.17 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/0607-extended-01-number-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-01-number/0607-extended-01-number-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 20,
           "numLabel": "E2.1",
           "tag": "Subtopic",
           "title": "E2.1 Introduction to algebra",
@@ -6818,6 +8311,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6829,12 +8324,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-1-introduction-to-algebra/0607-extended-e2.1-introduction-to-algebra-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 3,
+          "number": 21,
           "numLabel": "E2.2",
           "tag": "Subtopic",
           "title": "E2.2 Algebraic manipulation",
@@ -6844,6 +8337,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6855,12 +8350,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-2-algebraic-manipulation/0607-extended-e2.2-algebraic-manipulation-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 4,
+          "number": 22,
           "numLabel": "E2.3",
           "tag": "Subtopic",
           "title": "E2.3 Algebraic fractions",
@@ -6870,6 +8363,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6881,21 +8376,21 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-3-algebraic-fractions/0607-extended-e2.3-algebraic-fractions-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 5,
+          "number": 23,
           "numLabel": "E2.4",
           "tag": "Subtopic",
           "title": "E2.4 Indices II",
           "topic": "Algebra",
-          "summary": "20 Extended Paper 2 and Paper 4 questions on indices ii, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "summary": "20 Extended Paper 2 and Paper 4 questions on indices II, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6907,12 +8402,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-4-indices-ii/0607-extended-e2.4-indices-ii-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 6,
+          "number": 24,
           "numLabel": "E2.5",
           "tag": "Subtopic",
           "title": "E2.5 Equations",
@@ -6922,6 +8415,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6933,12 +8428,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-5-equations/0607-extended-e2.5-equations-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 7,
+          "number": 25,
           "numLabel": "E2.6",
           "tag": "Subtopic",
           "title": "E2.6 Inequalities",
@@ -6948,6 +8441,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6959,12 +8454,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-6-inequalities/0607-extended-e2.6-inequalities-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 8,
+          "number": 26,
           "numLabel": "E2.7",
           "tag": "Subtopic",
           "title": "E2.7 Sequences",
@@ -6974,6 +8467,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -6985,12 +8480,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-7-sequences/0607-extended-e2.7-sequences-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 9,
+          "number": 27,
           "numLabel": "E2.8",
           "tag": "Subtopic",
           "title": "E2.8 Proportion",
@@ -7000,6 +8493,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -7011,21 +8506,21 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/e2-8-proportion/0607-extended-e2.8-proportion-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 10,
+          "number": 28,
           "numLabel": "B",
           "tag": "Mixed",
           "title": "Mixed questions with an Algebra part",
           "topic": "Algebra",
-          "summary": "101 questions from other topics, such as functions and geometry, that have at least one Algebra part, printed in full, with worked solutions.",
+          "summary": "101 questions from other topics that have at least one Algebra part, printed in full, with worked solutions.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -7037,12 +8532,10 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/part-b-mixed-questions/0607-extended-part-b-mixed-questions-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 11,
+          "number": 29,
           "numLabel": "All",
           "tag": "Booklet",
           "title": "All of Algebra in one booklet",
@@ -7052,6 +8545,8 @@
           "lecture": "",
           "slides": "",
           "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
           "extras": [
             {
               "label": "Past-paper questions",
@@ -7063,25 +8558,192 @@
               "type": "solutions",
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-02-algebra/0607-extended-02-algebra-past-paper-solutions.pdf"
             }
-          ],
-          "video": "",
-          "updated": "2026-12-25"
+          ]
         },
         {
-          "number": 12,
-          "title": "Functions",
+          "number": 30,
+          "numLabel": "E3.1",
+          "tag": "Subtopic",
+          "title": "E3.1 Graphs of functions",
           "topic": "Functions",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on functions, 2020 to 2026, with worked solutions.",
+          "summary": "8 Extended Paper 2 and Paper 4 questions on graphs of functions, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
           "unitNumber": 3,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-1-graphs-of-functions/0607-extended-e3.1-graphs-of-functions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-1-graphs-of-functions/0607-extended-e3.1-graphs-of-functions-solutions.pdf"
+            }
+          ]
         },
         {
-          "number": 13,
+          "number": 31,
+          "numLabel": "E3.2",
+          "tag": "Subtopic",
+          "title": "E3.2 Sketching graphs on a calculator",
+          "topic": "Functions",
+          "summary": "36 Extended Paper 2 and Paper 4 questions on sketching graphs on a calculator, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-2-sketching-graphs-on-a-calculator/0607-extended-e3.2-sketching-graphs-on-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-2-sketching-graphs-on-a-calculator/0607-extended-e3.2-sketching-graphs-on-a-calculator-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 32,
+          "numLabel": "E3.3",
+          "tag": "Subtopic",
+          "title": "E3.3 Functions",
+          "topic": "Functions",
+          "summary": "39 Extended Paper 2 and Paper 4 questions on functions, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-3-functions/0607-extended-e3.3-functions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-3-functions/0607-extended-e3.3-functions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "numLabel": "E3.4",
+          "tag": "Subtopic",
+          "title": "E3.4 Finding a quadratic function using given information",
+          "topic": "Functions",
+          "summary": "6 Extended Paper 2 and Paper 4 questions on finding a quadratic function using given information, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-4-finding-a-quadratic-function-using-given-information/0607-extended-e3.4-finding-a-quadratic-function-using-given-information-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-4-finding-a-quadratic-function-using-given-information/0607-extended-e3.4-finding-a-quadratic-function-using-given-information-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "numLabel": "E3.7",
+          "tag": "Subtopic",
+          "title": "E3.7 The logarithmic function",
+          "topic": "Functions",
+          "summary": "9 Extended Paper 2 and Paper 4 questions on the logarithmic function, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-7-the-logarithmic-function/0607-extended-e3.7-the-logarithmic-function-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/e3-7-the-logarithmic-function/0607-extended-e3.7-the-logarithmic-function-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Functions part",
+          "topic": "Functions",
+          "summary": "40 questions from other topics that have at least one Functions part, printed in full, with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/part-b-mixed-questions/0607-extended-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/part-b-mixed-questions/0607-extended-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 36,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Functions in one booklet",
+          "topic": "Functions",
+          "summary": "All 138 Functions questions (E3.1 to E3.7 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/0607-extended-03-functions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-past-papers/topic-03-functions/0607-extended-03-functions-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 37,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with worked solutions.",
@@ -7094,7 +8756,7 @@
           "updated": ""
         },
         {
-          "number": 14,
+          "number": 38,
           "title": "Geometry",
           "topic": "Geometry",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with worked solutions.",
@@ -7107,7 +8769,7 @@
           "updated": ""
         },
         {
-          "number": 15,
+          "number": 39,
           "title": "Mensuration",
           "topic": "Mensuration",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with worked solutions.",
@@ -7120,7 +8782,7 @@
           "updated": ""
         },
         {
-          "number": 16,
+          "number": 40,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with worked solutions.",
@@ -7133,7 +8795,7 @@
           "updated": ""
         },
         {
-          "number": 17,
+          "number": 41,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with worked solutions.",
@@ -7146,7 +8808,7 @@
           "updated": ""
         },
         {
-          "number": 18,
+          "number": 42,
           "title": "Probability",
           "topic": "Probability",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with worked solutions.",
@@ -7159,7 +8821,7 @@
           "updated": ""
         },
         {
-          "number": 19,
+          "number": 43,
           "title": "Statistics",
           "topic": "Statistics",
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on statistics, 2020 to 2026, with worked solutions.",

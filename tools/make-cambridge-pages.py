@@ -33,17 +33,17 @@ PAGES = [
             "These are Cambridge IGCSE Mathematics 0580 past-paper questions, Core (Papers 1 and 3) and Extended (Papers 2 and 4), sorted by the topics and subtopics of the 2025–2027 syllabus. They come from the question papers from February/March 2020 to May/June 2026.",
             "Each subtopic has three PDFs: the questions, a short answer key, and full worked solutions marked the way the mark scheme marks them. Try a question first, check the answer, then read the worked solution for any question you got wrong.",
         ],
-        "see_also": [("/0607-igcse-international-mathematics", "Cambridge IGCSE International Mathematics 0607: Extended topic-wise past papers"),
+        "see_also": [("/0607-igcse-international-mathematics", "Cambridge IGCSE International Mathematics 0607: Core and Extended topic-wise past papers"),
                      ("/4024-o-level-mathematics", "Cambridge O Level Mathematics 4024: topic-wise past papers")],
     },
     {
         "parent": "0607-igcse-international-mathematics",
-        "child": "0607-igcse-international-mathematics-past-papers",
+        "child": ["0607-igcse-international-mathematics-core-past-papers", "0607-igcse-international-mathematics-past-papers"],
         "title": "IGCSE 0607 International Maths Past Papers by Topic",
-        "h1": "Cambridge IGCSE International Mathematics 0607: Extended Topic-wise Past Papers with Worked Solutions",
+        "h1": "Cambridge IGCSE International Mathematics 0607: Core and Extended Topic-wise Past Papers with Worked Solutions",
         "level": "Cambridge IGCSE",
         "intro": [
-            "These are Cambridge IGCSE International Mathematics 0607 Extended past-paper questions, sorted by the ten topics of the 2025–2027 syllabus. They come from every Paper 2 and Paper 4 question paper from May/June 2020 to March 2026. Paper 2 is the non-calculator paper; a graphic display calculator is allowed in Paper 4.",
+            "These are Cambridge IGCSE International Mathematics 0607 past-paper questions, Core (Papers 1 and 3) and Extended (Papers 2 and 4), sorted by the ten topics of the 2025–2027 syllabus. They come from every question paper from May/June 2020 to March 2026. Papers 1 and 2 are non-calculator papers; a graphic display calculator is allowed in Papers 3 and 4.",
             "Each subtopic has the questions and full worked solutions marked the way the mark scheme marks them. Try a question first, then check your working against the solution.",
         ],
         "see_also": [("/0580-igcse-mathematics", "Cambridge IGCSE Mathematics 0580: topic-wise past papers"),
@@ -59,17 +59,20 @@ STYLE = ("body{max-width:62rem;margin:auto;padding:1.5rem;font:1.05rem/1.6 syste
          "h3{font-size:1rem;margin-bottom:.2rem}.toc{columns:2 16rem}.soon{color:#5a6878}")
 
 def build(p):
-    parent, child = courses[p["parent"]], courses[p["child"]]
+    kids = p["child"] if isinstance(p["child"], list) else [p["child"]]
+    parent, child = courses[p["parent"]], courses[kids[0]]
+    multi = len(kids) > 1
     url = f"{SITE}/{p['parent']}"
-    desc = child["summary"]
-    folder = f"/#course-{child['id']}"
-    rows = [l for l in child["lectures"]]
-    units = child["units"]
+    desc = parent["summary"] if multi else child["summary"]
+    folder = f"/#course-{parent['id'] if multi else child['id']}"
     toc, secs, parts = [], [], []
     posted_units = 0
-    for u in units:
-        uid = slug(f"{u['label']} {u['name']}")
-        name = f"{u['label']}: {u['name']}"
+    units = [(courses[k], u) for k in kids for u in courses[k]["units"]]
+    for kc, u in units:
+        rows = kc["lectures"]
+        tier = kc["folderLabel"].split(":")[0] if multi else ""
+        uid = slug(f"{tier} {u['label']} {u['name']}")
+        name = f"{tier} {u['label']}: {u['name']}".strip()
         toc.append(f'<li><a href="#{uid}">{e(name)}</a></li>')
         urows = [l for l in rows if l["topic"] == u["name"] and l.get("extras")]
         body = [f'<section id="{uid}"><h2>{e(name)}</h2><p>{e(u["summary"])}</p>']
@@ -98,7 +101,7 @@ def build(p):
             {"@type": "ListItem", "position": 1, "name": "JAK Mathematics", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": "Cambridge Board", "item": f"{SITE}/#courses-cambridge"},
             {"@type": "ListItem", "position": 3, "name": parent["title"], "item": url}]}]
-    cover = child["cover"]
+    cover = parent["cover"] if multi else child["cover"]
     title = f"{p['title']} | JAK Mathematics"
     intro = "".join(f"<p>{e(t)}</p>" for t in p["intro"])
     count = f"Topics posted so far: {posted_units} of {len(units)}."
@@ -112,8 +115,8 @@ def build(p):
         f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{STYLE}</style></head><body>'
         f'<nav><a href="/">JAK Mathematics</a> / <a href="/#courses-cambridge">Cambridge Board</a> / {e(parent["title"])}</nav>'
         f"<main><header><h1>{e(p['h1'])}</h1>{intro}"
-        f'<p>{e(count)} You can also browse them as topic folders on the <a href="{folder}">{e(child["title"])}</a> course page.</p>'
-        f'<img src="/{cover}" alt="{e(child["coverAlt"])}" width="1200" height="675" loading="lazy"></header>'
+        f'<p>{e(count)} You can also browse them as topic folders on the <a href="{folder}">{e(parent["title"] if multi else child["title"])}</a> course page.</p>'
+        f'<img src="/{cover}" alt="{e((parent if multi else child)["coverAlt"])}" width="1200" height="675" loading="lazy"></header>'
         f'<section><h2>Topics</h2><ol class="links toc">{"".join(toc)}</ol></section>'
         f'{"".join(secs)}<p>Also available: {also}.</p></main></body></html>\n'
     )
