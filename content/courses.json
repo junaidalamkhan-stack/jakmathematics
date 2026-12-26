@@ -6494,7 +6494,7 @@
           "name": "Trigonometry",
           "label": "Topic 6",
           "icon": "integral",
-          "summary": "Bearings, Pythagoras' theorem and right-angled triangles.",
+          "summary": "Pythagoras' theorem and right-angled triangles.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/topic-06-trigonometry-core-cover-1200.jpg",
           "coverAlt": "Topic 6: Trigonometry, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -7797,32 +7797,130 @@
         },
         {
           "number": 42,
-          "title": "Trigonometry",
+          "numLabel": "C5.5",
+          "tag": "Subtopic",
+          "title": "C5.5 Compound shapes and parts of shapes",
+          "topic": "Mensuration",
+          "summary": "45 Core Paper 1 and Paper 3 questions on compound shapes and parts of shapes (338 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-5-compound-shapes/0580-C5.5-compound-shapes-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-5-compound-shapes/0580-C5.5-compound-shapes-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-5-compound-shapes/0580-C5.5-compound-shapes-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 43,
+          "numLabel": "C6.1",
+          "tag": "Subtopic",
+          "title": "C6.1 Pythagoras\u2019 theorem",
           "topic": "Trigonometry",
+          "summary": "41 Core Paper 1 and Paper 3 questions on Pythagoras\u2019 theorem (311 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 6,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/c6-1-pythagoras-theorem/0580-C6.1-pythagoras-theorem-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/c6-1-pythagoras-theorem/0580-C6.1-pythagoras-theorem-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/c6-1-pythagoras-theorem/0580-C6.1-pythagoras-theorem-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
-          "number": 43,
-          "title": "Transformations and vectors",
+          "number": 44,
+          "numLabel": "C6.2",
+          "tag": "Subtopic",
+          "title": "C6.2 Right-angled triangles",
+          "topic": "Trigonometry",
+          "summary": "46 Core Paper 1 and Paper 3 questions on right-angled triangles (291 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/c6-2-right-angled-triangles/0580-C6.2-right-angled-triangles-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/c6-2-right-angled-triangles/0580-C6.2-right-angled-triangles-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-06-trigonometry/c6-2-right-angled-triangles/0580-C6.2-right-angled-triangles-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 45,
+          "numLabel": "C7.1",
+          "tag": "Subtopic",
+          "title": "C7.1 Transformations",
           "topic": "Transformations and vectors",
+          "summary": "52 Core Paper 1 and Paper 3 questions on transformations (461 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 7,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/c7-1-transformations/0580-C7.1-transformations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/c7-1-transformations/0580-C7.1-transformations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/c7-1-transformations/0580-C7.1-transformations-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
-          "number": 44,
+          "number": 46,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7835,7 +7933,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 45,
+          "number": 47,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
