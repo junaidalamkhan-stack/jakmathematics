@@ -8269,7 +8269,7 @@
           "name": "Statistics",
           "label": "Topic 9",
           "icon": "integral",
-          "summary": "Classifying and tabulating data, statistical charts and diagrams, averages and range, scatter diagrams, cumulative frequency and histograms.",
+          "summary": "Interpreting statistical data, averages and measures of spread, statistical charts and diagrams, scatter diagrams, cumulative frequency and histograms.",
           "cover": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/topic-09-statistics-ext-cover-1200.jpg",
           "coverAlt": "Topic 9: Statistics, IGCSE Mathematics 0580 Extended topic-wise past papers, JAK Mathematics"
         }
@@ -10292,16 +10292,189 @@
         },
         {
           "number": 66,
-          "title": "Statistics",
+          "numLabel": "E9.2",
+          "tag": "Subtopic",
+          "title": "E9.2 Interpreting statistical data",
           "topic": "Statistics",
+          "summary": "7 Extended Paper 2 and Paper 4 questions on interpreting statistical data (56 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 9,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-2-interpreting-data/0580-E9.2-interpreting-data-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-2-interpreting-data/0580-E9.2-interpreting-data-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-2-interpreting-data/0580-E9.2-interpreting-data-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on statistics, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 67,
+          "numLabel": "E9.3",
+          "tag": "Subtopic",
+          "title": "E9.3 Averages and measures of spread",
+          "topic": "Statistics",
+          "summary": "73 Extended Paper 2 and Paper 4 questions on averages and measures of spread (623 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-3-averages-and-spread/0580-E9.3-averages-and-spread-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-3-averages-and-spread/0580-E9.3-averages-and-spread-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-3-averages-and-spread/0580-E9.3-averages-and-spread-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 68,
+          "numLabel": "E9.4",
+          "tag": "Subtopic",
+          "title": "E9.4 Statistical charts and diagrams",
+          "topic": "Statistics",
+          "summary": "25 Extended Paper 2 and Paper 4 questions on statistical charts and diagrams (134 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-4-statistical-charts/0580-E9.4-statistical-charts-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-4-statistical-charts/0580-E9.4-statistical-charts-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-4-statistical-charts/0580-E9.4-statistical-charts-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 69,
+          "numLabel": "E9.5",
+          "tag": "Subtopic",
+          "title": "E9.5 Scatter diagrams",
+          "topic": "Statistics",
+          "summary": "14 Extended Paper 2 and Paper 4 questions on scatter diagrams (45 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-5-scatter-diagrams/0580-E9.5-scatter-diagrams-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-5-scatter-diagrams/0580-E9.5-scatter-diagrams-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-5-scatter-diagrams/0580-E9.5-scatter-diagrams-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 70,
+          "numLabel": "E9.6",
+          "tag": "Subtopic",
+          "title": "E9.6 Cumulative frequency diagrams",
+          "topic": "Statistics",
+          "summary": "22 Extended Paper 2 and Paper 4 questions on cumulative frequency diagrams (270 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-6-cumulative-frequency/0580-E9.6-cumulative-frequency-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-6-cumulative-frequency/0580-E9.6-cumulative-frequency-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-6-cumulative-frequency/0580-E9.6-cumulative-frequency-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 71,
+          "numLabel": "E9.7",
+          "tag": "Subtopic",
+          "title": "E9.7 Histograms",
+          "topic": "Statistics",
+          "summary": "37 Extended Paper 2 and Paper 4 questions on histograms (408 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-7-histograms/0580-E9.7-histograms-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-7-histograms/0580-E9.7-histograms-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-7-histograms/0580-E9.7-histograms-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
         }
       ]
     },
