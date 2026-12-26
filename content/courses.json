@@ -9083,6 +9083,161 @@
         },
         {
           "number": 27,
+          "numLabel": "E2.9",
+          "tag": "Subtopic",
+          "title": "E2.9 Graphs in practical situations",
+          "topic": "Algebra and graphs",
+          "summary": "25 Extended Paper 2 and Paper 4 questions on graphs in practical situations (104 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-9-graphs-in-practical-situations/0580-E2.9-graphs-in-practical-situations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-9-graphs-in-practical-situations/0580-E2.9-graphs-in-practical-situations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-9-graphs-in-practical-situations/0580-E2.9-graphs-in-practical-situations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 28,
+          "numLabel": "E2.10",
+          "tag": "Subtopic",
+          "title": "E2.10 Graphs of functions",
+          "topic": "Algebra and graphs",
+          "summary": "26 Extended Paper 2 and Paper 4 questions on graphs of functions (276 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-10-graphs-of-functions/0580-E2.10-graphs-of-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-10-graphs-of-functions/0580-E2.10-graphs-of-functions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-10-graphs-of-functions/0580-E2.10-graphs-of-functions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 29,
+          "numLabel": "E2.11",
+          "tag": "Subtopic",
+          "title": "E2.11 Sketching curves",
+          "topic": "Algebra and graphs",
+          "summary": "34 Extended Paper 2 and Paper 4 questions on sketching curves (343 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-11-sketching-curves/0580-E2.11-sketching-curves-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-11-sketching-curves/0580-E2.11-sketching-curves-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-11-sketching-curves/0580-E2.11-sketching-curves-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 30,
+          "numLabel": "E2.12",
+          "tag": "Subtopic",
+          "title": "E2.12 Differentiation",
+          "topic": "Algebra and graphs",
+          "summary": "55 Extended Paper 2 and Paper 4 questions on differentiation (542 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-12-differentiation/0580-E2.12-differentiation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-12-differentiation/0580-E2.12-differentiation-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-12-differentiation/0580-E2.12-differentiation-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 31,
+          "numLabel": "E2.13",
+          "tag": "Subtopic",
+          "title": "E2.13 Functions",
+          "topic": "Algebra and graphs",
+          "summary": "47 Extended Paper 2 and Paper 4 questions on functions (421 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-13-functions/0580-E2.13-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-13-functions/0580-E2.13-functions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-02-algebra-and-graphs/e2-13-functions/0580-E2.13-functions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 32,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -9095,7 +9250,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 28,
+          "number": 33,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -9108,7 +9263,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 29,
+          "number": 34,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -9121,7 +9276,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 30,
+          "number": 35,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -9134,7 +9289,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 31,
+          "number": 36,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -9147,7 +9302,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 32,
+          "number": 37,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9160,7 +9315,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 33,
+          "number": 38,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
