@@ -6741,7 +6741,7 @@
           "name": "Coordinate geometry",
           "label": "Topic 4",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, with worked solutions.",
+          "summary": "Coordinates, gradient of linear graphs, length and midpoint, equations of linear graphs and parallel lines.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/topic-04-coordinate-geometry-cover-1200.jpg",
           "coverAlt": "Topic 4: Coordinate geometry, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6749,7 +6749,7 @@
           "name": "Geometry",
           "label": "Topic 5",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, with worked solutions.",
+          "summary": "Geometrical terms, angle measurement in degrees, similarity, symmetry, angles, circle theorems I and circle theorems II.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/topic-05-geometry-cover-1200.jpg",
           "coverAlt": "Topic 5: Geometry, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6757,7 +6757,7 @@
           "name": "Mensuration",
           "label": "Topic 6",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, with worked solutions.",
+          "summary": "Units of measure, area and perimeter, circles, arcs and sectors, surface area and volume and compound shapes and parts of shapes.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/topic-06-mensuration-cover-1200.jpg",
           "coverAlt": "Topic 6: Mensuration, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6765,7 +6765,7 @@
           "name": "Trigonometry",
           "label": "Topic 7",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, with worked solutions.",
+          "summary": "Pythagoras\u2019 theorem and right-angled triangles.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/topic-07-trigonometry-cover-1200.jpg",
           "coverAlt": "Topic 7: Trigonometry, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6773,7 +6773,7 @@
           "name": "Transformations and vectors",
           "label": "Topic 8",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, with worked solutions.",
+          "summary": "Transformations.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/topic-08-transformations-and-vectors-cover-1200.jpg",
           "coverAlt": "Topic 8: Transformations and vectors, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6781,7 +6781,7 @@
           "name": "Probability",
           "label": "Topic 9",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, with worked solutions.",
+          "summary": "Introduction to probability, relative and expected frequencies and probability of combined events.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/topic-09-probability-cover-1200.jpg",
           "coverAlt": "Topic 9: Probability, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         },
@@ -6789,7 +6789,7 @@
           "name": "Statistics",
           "label": "Topic 10",
           "icon": "integral",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on statistics, with worked solutions.",
+          "summary": "Classifying statistical data, interpreting statistical data, discrete and continuous data, averages and range, averages on a calculator, statistical charts and diagrams and scatter diagrams.",
           "cover": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/topic-10-statistics-cover-1200.jpg",
           "coverAlt": "Topic 10: Statistics, IGCSE International Mathematics 0607 Core topic-wise past papers, JAK Mathematics"
         }
@@ -7603,94 +7603,1147 @@
         },
         {
           "number": 32,
-          "title": "Coordinate geometry",
+          "numLabel": "C4.1",
+          "tag": "Subtopic",
+          "title": "C4.1 Coordinates",
           "topic": "Coordinate geometry",
+          "summary": "19 Core Paper 1 and Paper 3 questions on coordinates, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
           "unitNumber": 4,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with worked solutions.",
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-1-coordinates/0607-core-c4.1-coordinates-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-1-coordinates/0607-core-c4.1-coordinates-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 33,
-          "title": "Geometry",
-          "topic": "Geometry",
-          "unitNumber": 5,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with worked solutions.",
+          "numLabel": "C4.2",
+          "tag": "Subtopic",
+          "title": "C4.2 Gradient of linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "3 Core Paper 1 and Paper 3 questions on gradient of linear graphs, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-2-gradient-of-linear-graphs/0607-core-c4.2-gradient-of-linear-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-2-gradient-of-linear-graphs/0607-core-c4.2-gradient-of-linear-graphs-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 34,
-          "title": "Mensuration",
-          "topic": "Mensuration",
-          "unitNumber": 6,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with worked solutions.",
+          "numLabel": "C4.3",
+          "tag": "Subtopic",
+          "title": "C4.3 Length and midpoint",
+          "topic": "Coordinate geometry",
+          "summary": "18 Core Paper 1 and Paper 3 questions on length and midpoint, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-3-length-and-midpoint/0607-core-c4.3-length-and-midpoint-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-3-length-and-midpoint/0607-core-c4.3-length-and-midpoint-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 35,
-          "title": "Trigonometry",
-          "topic": "Trigonometry",
-          "unitNumber": 7,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with worked solutions.",
+          "numLabel": "C4.4",
+          "tag": "Subtopic",
+          "title": "C4.4 Equations of linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "20 Core Paper 1 and Paper 3 questions on equations of linear graphs, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-4-equations-of-linear-graphs/0607-core-c4.4-equations-of-linear-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-4-equations-of-linear-graphs/0607-core-c4.4-equations-of-linear-graphs-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 36,
-          "title": "Transformations and vectors",
-          "topic": "Transformations and vectors",
-          "unitNumber": 8,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with worked solutions.",
+          "numLabel": "C4.5",
+          "tag": "Subtopic",
+          "title": "C4.5 Parallel lines",
+          "topic": "Coordinate geometry",
+          "summary": "8 Core Paper 1 and Paper 3 questions on parallel lines, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-5-parallel-lines/0607-core-c4.5-parallel-lines-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/c4-5-parallel-lines/0607-core-c4.5-parallel-lines-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 37,
-          "title": "Probability",
-          "topic": "Probability",
-          "unitNumber": 9,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with worked solutions.",
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Coordinate geometry part",
+          "topic": "Coordinate geometry",
+          "summary": "9 questions from other topics that have at least one Coordinate geometry part, printed in full, with worked solutions.",
+          "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
         },
         {
           "number": 38,
-          "title": "Statistics",
-          "topic": "Statistics",
-          "unitNumber": 10,
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on statistics, 2020 to 2026, with worked solutions.",
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Coordinate geometry in one booklet",
+          "topic": "Coordinate geometry",
+          "summary": "All 77 Coordinate geometry questions (C4.1 to C4.5 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/0607-core-04-coordinate-geometry-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-04-coordinate-geometry/0607-core-04-coordinate-geometry-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "numLabel": "C5.1",
+          "tag": "Subtopic",
+          "title": "C5.1 Geometrical terms",
+          "topic": "Geometry",
+          "summary": "25 Core Paper 1 and Paper 3 questions on geometrical terms, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-1-geometrical-terms/0607-core-c5.1-geometrical-terms-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-1-geometrical-terms/0607-core-c5.1-geometrical-terms-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "numLabel": "C5.2",
+          "tag": "Subtopic",
+          "title": "C5.2 Angle measurement in degrees",
+          "topic": "Geometry",
+          "summary": "19 Core Paper 1 and Paper 3 questions on angle measurement in degrees, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-2-angle-measurement-in-degrees/0607-core-c5.2-angle-measurement-in-degrees-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-2-angle-measurement-in-degrees/0607-core-c5.2-angle-measurement-in-degrees-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 41,
+          "numLabel": "C5.3",
+          "tag": "Subtopic",
+          "title": "C5.3 Similarity",
+          "topic": "Geometry",
+          "summary": "16 Core Paper 1 and Paper 3 questions on similarity, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-3-similarity/0607-core-c5.3-similarity-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-3-similarity/0607-core-c5.3-similarity-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 42,
+          "numLabel": "C5.4",
+          "tag": "Subtopic",
+          "title": "C5.4 Symmetry",
+          "topic": "Geometry",
+          "summary": "15 Core Paper 1 and Paper 3 questions on symmetry, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-4-symmetry/0607-core-c5.4-symmetry-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-4-symmetry/0607-core-c5.4-symmetry-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 43,
+          "numLabel": "C5.5",
+          "tag": "Subtopic",
+          "title": "C5.5 Angles",
+          "topic": "Geometry",
+          "summary": "53 Core Paper 1 and Paper 3 questions on angles, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-5-angles/0607-core-c5.5-angles-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-5-angles/0607-core-c5.5-angles-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 44,
+          "numLabel": "C5.6",
+          "tag": "Subtopic",
+          "title": "C5.6 Circle theorems I",
+          "topic": "Geometry",
+          "summary": "11 Core Paper 1 and Paper 3 questions on circle theorems I, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-6-circle-theorems-i/0607-core-c5.6-circle-theorems-i-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-6-circle-theorems-i/0607-core-c5.6-circle-theorems-i-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 45,
+          "numLabel": "C5.7",
+          "tag": "Subtopic",
+          "title": "C5.7 Circle theorems II",
+          "topic": "Geometry",
+          "summary": "1 Core Paper 1 and Paper 3 question on circle theorems II, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-7-circle-theorems-ii/0607-core-c5.7-circle-theorems-ii-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/c5-7-circle-theorems-ii/0607-core-c5.7-circle-theorems-ii-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 46,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Geometry part",
+          "topic": "Geometry",
+          "summary": "35 questions from other topics that have at least one Geometry part, printed in full, with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 47,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Geometry in one booklet",
+          "topic": "Geometry",
+          "summary": "All 175 Geometry questions (C5.1 to C5.7 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/0607-core-05-geometry-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-05-geometry/0607-core-05-geometry-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 48,
+          "numLabel": "C6.1",
+          "tag": "Subtopic",
+          "title": "C6.1 Units of measure",
+          "topic": "Mensuration",
+          "summary": "23 Core Paper 1 and Paper 3 questions on units of measure, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-1-units-of-measure/0607-core-c6.1-units-of-measure-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-1-units-of-measure/0607-core-c6.1-units-of-measure-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 49,
+          "numLabel": "C6.2",
+          "tag": "Subtopic",
+          "title": "C6.2 Area and perimeter",
+          "topic": "Mensuration",
+          "summary": "15 Core Paper 1 and Paper 3 questions on area and perimeter, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-2-area-and-perimeter/0607-core-c6.2-area-and-perimeter-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-2-area-and-perimeter/0607-core-c6.2-area-and-perimeter-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 50,
+          "numLabel": "C6.3",
+          "tag": "Subtopic",
+          "title": "C6.3 Circles, arcs and sectors",
+          "topic": "Mensuration",
+          "summary": "15 Core Paper 1 and Paper 3 questions on circles, arcs and sectors, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-3-circles-arcs-and-sectors/0607-core-c6.3-circles-arcs-and-sectors-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-3-circles-arcs-and-sectors/0607-core-c6.3-circles-arcs-and-sectors-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 51,
+          "numLabel": "C6.4",
+          "tag": "Subtopic",
+          "title": "C6.4 Surface area and volume",
+          "topic": "Mensuration",
+          "summary": "30 Core Paper 1 and Paper 3 questions on surface area and volume, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-4-surface-area-and-volume/0607-core-c6.4-surface-area-and-volume-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-4-surface-area-and-volume/0607-core-c6.4-surface-area-and-volume-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 52,
+          "numLabel": "C6.5",
+          "tag": "Subtopic",
+          "title": "C6.5 Compound shapes and parts of shapes",
+          "topic": "Mensuration",
+          "summary": "21 Core Paper 1 and Paper 3 questions on compound shapes and parts of shapes, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-5-compound-shapes-and-parts-of-shapes/0607-core-c6.5-compound-shapes-and-parts-of-shapes-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/c6-5-compound-shapes-and-parts-of-shapes/0607-core-c6.5-compound-shapes-and-parts-of-shapes-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Mensuration part",
+          "topic": "Mensuration",
+          "summary": "38 questions from other topics that have at least one Mensuration part, printed in full, with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Mensuration in one booklet",
+          "topic": "Mensuration",
+          "summary": "All 142 Mensuration questions (C6.1 to C6.5 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/0607-core-06-mensuration-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-06-mensuration/0607-core-06-mensuration-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "numLabel": "C7.1",
+          "tag": "Subtopic",
+          "title": "C7.1 Pythagoras\u2019 theorem",
+          "topic": "Trigonometry",
+          "summary": "4 Core Paper 1 and Paper 3 questions on pythagoras\u2019 theorem, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/c7-1-pythagoras-theorem/0607-core-c7.1-pythagoras-theorem-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/c7-1-pythagoras-theorem/0607-core-c7.1-pythagoras-theorem-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "numLabel": "C7.2",
+          "tag": "Subtopic",
+          "title": "C7.2 Right-angled triangles",
+          "topic": "Trigonometry",
+          "summary": "24 Core Paper 1 and Paper 3 questions on right-angled triangles, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/c7-2-right-angled-triangles/0607-core-c7.2-right-angled-triangles-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/c7-2-right-angled-triangles/0607-core-c7.2-right-angled-triangles-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Trigonometry part",
+          "topic": "Trigonometry",
+          "summary": "25 questions from other topics that have at least one Trigonometry part, printed in full, with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 58,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Trigonometry in one booklet",
+          "topic": "Trigonometry",
+          "summary": "All 53 Trigonometry questions (C7.1 to C7.2 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/0607-core-07-trigonometry-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-07-trigonometry/0607-core-07-trigonometry-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 59,
+          "numLabel": "C8.1",
+          "tag": "Subtopic",
+          "title": "C8.1 Transformations",
+          "topic": "Transformations and vectors",
+          "summary": "42 Core Paper 1 and Paper 3 questions on transformations, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/c8-1-transformations/0607-core-c8.1-transformations-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/c8-1-transformations/0607-core-c8.1-transformations-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 60,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Transformations and vectors part",
+          "topic": "Transformations and vectors",
+          "summary": "11 questions from other topics that have at least one Transformations and vectors part, printed in full, with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 61,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Transformations and vectors in one booklet",
+          "topic": "Transformations and vectors",
+          "summary": "All 53 Transformations and vectors questions (C8.1 to C8.1 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/0607-core-08-transformations-and-vectors-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-08-transformations-and-vectors/0607-core-08-transformations-and-vectors-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 62,
+          "numLabel": "C9.1",
+          "tag": "Subtopic",
+          "title": "C9.1 Introduction to probability",
+          "topic": "Probability",
+          "summary": "26 Core Paper 1 and Paper 3 questions on introduction to probability, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/c9-1-introduction-to-probability/0607-core-c9.1-introduction-to-probability-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/c9-1-introduction-to-probability/0607-core-c9.1-introduction-to-probability-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 63,
+          "numLabel": "C9.2",
+          "tag": "Subtopic",
+          "title": "C9.2 Relative and expected frequencies",
+          "topic": "Probability",
+          "summary": "12 Core Paper 1 and Paper 3 questions on relative and expected frequencies, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/c9-2-relative-and-expected-frequencies/0607-core-c9.2-relative-and-expected-frequencies-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/c9-2-relative-and-expected-frequencies/0607-core-c9.2-relative-and-expected-frequencies-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 64,
+          "numLabel": "C9.3",
+          "tag": "Subtopic",
+          "title": "C9.3 Probability of combined events",
+          "topic": "Probability",
+          "summary": "21 Core Paper 1 and Paper 3 questions on probability of combined events, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/c9-3-probability-of-combined-events/0607-core-c9.3-probability-of-combined-events-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/c9-3-probability-of-combined-events/0607-core-c9.3-probability-of-combined-events-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 65,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Probability part",
+          "topic": "Probability",
+          "summary": "21 questions from other topics that have at least one Probability part, printed in full, with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 66,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Probability in one booklet",
+          "topic": "Probability",
+          "summary": "All 80 Probability questions (C9.1 to C9.3 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/0607-core-09-probability-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-09-probability/0607-core-09-probability-past-paper-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 67,
+          "numLabel": "C10.1",
+          "tag": "Subtopic",
+          "title": "C10.1 Classifying statistical data",
+          "topic": "Statistics",
+          "summary": "4 Core Paper 1 and Paper 3 questions on classifying statistical data, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-1-classifying-statistical-data/0607-core-c10.1-classifying-statistical-data-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-1-classifying-statistical-data/0607-core-c10.1-classifying-statistical-data-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 68,
+          "numLabel": "C10.2",
+          "tag": "Subtopic",
+          "title": "C10.2 Interpreting statistical data",
+          "topic": "Statistics",
+          "summary": "8 Core Paper 1 and Paper 3 questions on interpreting statistical data, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-2-interpreting-statistical-data/0607-core-c10.2-interpreting-statistical-data-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-2-interpreting-statistical-data/0607-core-c10.2-interpreting-statistical-data-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 69,
+          "numLabel": "C10.3",
+          "tag": "Subtopic",
+          "title": "C10.3 Discrete and continuous data",
+          "topic": "Statistics",
+          "summary": "7 Core Paper 1 and Paper 3 questions on discrete and continuous data, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-3-discrete-and-continuous-data/0607-core-c10.3-discrete-and-continuous-data-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-3-discrete-and-continuous-data/0607-core-c10.3-discrete-and-continuous-data-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 70,
+          "numLabel": "C10.4",
+          "tag": "Subtopic",
+          "title": "C10.4 Averages and range",
+          "topic": "Statistics",
+          "summary": "21 Core Paper 1 and Paper 3 questions on averages and range, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-4-averages-and-range/0607-core-c10.4-averages-and-range-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-4-averages-and-range/0607-core-c10.4-averages-and-range-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 71,
+          "numLabel": "C10.5",
+          "tag": "Subtopic",
+          "title": "C10.5 Averages on a calculator",
+          "topic": "Statistics",
+          "summary": "4 Core Paper 1 and Paper 3 questions on averages on a calculator, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-5-averages-on-a-calculator/0607-core-c10.5-averages-on-a-calculator-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-5-averages-on-a-calculator/0607-core-c10.5-averages-on-a-calculator-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 72,
+          "numLabel": "C10.6",
+          "tag": "Subtopic",
+          "title": "C10.6 Statistical charts and diagrams",
+          "topic": "Statistics",
+          "summary": "42 Core Paper 1 and Paper 3 questions on statistical charts and diagrams, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-6-statistical-charts-and-diagrams/0607-core-c10.6-statistical-charts-and-diagrams-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-6-statistical-charts-and-diagrams/0607-core-c10.6-statistical-charts-and-diagrams-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 73,
+          "numLabel": "C10.7",
+          "tag": "Subtopic",
+          "title": "C10.7 Scatter diagrams",
+          "topic": "Statistics",
+          "summary": "28 Core Paper 1 and Paper 3 questions on scatter diagrams, May/June 2020 to March 2026, with worked solutions marked as in the mark scheme.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-7-scatter-diagrams/0607-core-c10.7-scatter-diagrams-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/c10-7-scatter-diagrams/0607-core-c10.7-scatter-diagrams-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 74,
+          "numLabel": "B",
+          "tag": "Mixed",
+          "title": "Mixed questions with a Statistics part",
+          "topic": "Statistics",
+          "summary": "9 questions from other topics that have at least one Statistics part, printed in full, with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/part-b-mixed-questions/0607-core-part-b-mixed-questions-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/part-b-mixed-questions/0607-core-part-b-mixed-questions-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "number": 75,
+          "numLabel": "All",
+          "tag": "Booklet",
+          "title": "All of Statistics in one booklet",
+          "topic": "Statistics",
+          "summary": "All 123 Statistics questions (C10.1 to C10.7 and the mixed questions) in one booklet, with the question index, and the full worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "video": "",
+          "updated": "2026-12-26",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/0607-core-10-statistics-past-papers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0607-igcse-international-mathematics-core-past-papers/topic-10-statistics/0607-core-10-statistics-past-paper-solutions.pdf"
+            }
+          ]
         }
       ]
     },
