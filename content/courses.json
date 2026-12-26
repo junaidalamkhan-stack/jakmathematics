@@ -8370,6 +8370,285 @@
         },
         {
           "number": 4,
+          "numLabel": "E1.4",
+          "tag": "Subtopic",
+          "title": "E1.4 Fractions, decimals and percentages",
+          "topic": "Number",
+          "summary": "41 Extended Paper 2 and Paper 4 questions on fractions, decimals and percentages (191 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-4-fractions-decimals-percentages/0580-E1.4-fractions-decimals-percentages-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-4-fractions-decimals-percentages/0580-E1.4-fractions-decimals-percentages-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-4-fractions-decimals-percentages/0580-E1.4-fractions-decimals-percentages-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 5,
+          "numLabel": "E1.5",
+          "tag": "Subtopic",
+          "title": "E1.5 Ordering",
+          "topic": "Number",
+          "summary": "7 Extended Paper 2 and Paper 4 questions on ordering (16 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-5-ordering/0580-E1.5-ordering-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-5-ordering/0580-E1.5-ordering-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-5-ordering/0580-E1.5-ordering-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 6,
+          "numLabel": "E1.6",
+          "tag": "Subtopic",
+          "title": "E1.6 The four operations",
+          "topic": "Number",
+          "summary": "69 Extended Paper 2 and Paper 4 questions on the four operations (193 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-6-four-operations/0580-E1.6-four-operations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-6-four-operations/0580-E1.6-four-operations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-6-four-operations/0580-E1.6-four-operations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 7,
+          "numLabel": "E1.7",
+          "tag": "Subtopic",
+          "title": "E1.7 Indices I",
+          "topic": "Number",
+          "summary": "37 Extended Paper 2 and Paper 4 questions on indices I (149 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-7-indices-1/0580-E1.7-indices-1-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-7-indices-1/0580-E1.7-indices-1-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-7-indices-1/0580-E1.7-indices-1-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 8,
+          "numLabel": "E1.8",
+          "tag": "Subtopic",
+          "title": "E1.8 Standard form",
+          "topic": "Number",
+          "summary": "30 Extended Paper 2 and Paper 4 questions on standard form (161 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-8-standard-form/0580-E1.8-standard-form-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-8-standard-form/0580-E1.8-standard-form-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-8-standard-form/0580-E1.8-standard-form-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 9,
+          "numLabel": "E1.9",
+          "tag": "Subtopic",
+          "title": "E1.9 Estimation",
+          "topic": "Number",
+          "summary": "29 Extended Paper 2 and Paper 4 questions on estimation (170 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-9-estimation/0580-E1.9-estimation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-9-estimation/0580-E1.9-estimation-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-9-estimation/0580-E1.9-estimation-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 10,
+          "numLabel": "E1.10",
+          "tag": "Subtopic",
+          "title": "E1.10 Limits of accuracy",
+          "topic": "Number",
+          "summary": "44 Extended Paper 2 and Paper 4 questions on limits of accuracy (321 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-10-limits-of-accuracy/0580-E1.10-limits-of-accuracy-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-10-limits-of-accuracy/0580-E1.10-limits-of-accuracy-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-10-limits-of-accuracy/0580-E1.10-limits-of-accuracy-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 11,
+          "numLabel": "E1.11",
+          "tag": "Subtopic",
+          "title": "E1.11 Ratio and proportion",
+          "topic": "Number",
+          "summary": "57 Extended Paper 2 and Paper 4 questions on ratio and proportion (519 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-11-ratio-and-proportion/0580-E1.11-ratio-and-proportion-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-11-ratio-and-proportion/0580-E1.11-ratio-and-proportion-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-11-ratio-and-proportion/0580-E1.11-ratio-and-proportion-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 12,
+          "numLabel": "E1.12",
+          "tag": "Subtopic",
+          "title": "E1.12 Rates",
+          "topic": "Number",
+          "summary": "88 Extended Paper 2 and Paper 4 questions on rates (795 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-12-rates/0580-E1.12-rates-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-12-rates/0580-E1.12-rates-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-01-number/e1-12-rates/0580-E1.12-rates-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 13,
           "numLabel": "E2.5",
           "tag": "Subtopic",
           "title": "E2.5 Equations",
@@ -8400,7 +8679,7 @@
           "updated": "2026-12-25"
         },
         {
-          "number": 5,
+          "number": 14,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -8413,7 +8692,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 6,
+          "number": 15,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -8426,7 +8705,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 7,
+          "number": 16,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -8439,7 +8718,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 8,
+          "number": 17,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -8452,7 +8731,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 9,
+          "number": 18,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -8465,7 +8744,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 10,
+          "number": 19,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -8478,7 +8757,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 11,
+          "number": 20,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
