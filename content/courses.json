@@ -9238,19 +9238,223 @@
         },
         {
           "number": 32,
-          "title": "Coordinate geometry",
+          "numLabel": "E3.1",
+          "tag": "Subtopic",
+          "title": "E3.1 Coordinates",
           "topic": "Coordinate geometry",
+          "summary": "20 Extended Paper 2 and Paper 4 questions on coordinates (158 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 3,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-1-coordinates/0580-E3.1-coordinates-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-1-coordinates/0580-E3.1-coordinates-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-1-coordinates/0580-E3.1-coordinates-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 33,
+          "numLabel": "E3.2",
+          "tag": "Subtopic",
+          "title": "E3.2 Drawing linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "6 Extended Paper 2 and Paper 4 questions on drawing linear graphs (53 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-2-drawing-linear-graphs/0580-E3.2-drawing-linear-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-2-drawing-linear-graphs/0580-E3.2-drawing-linear-graphs-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-2-drawing-linear-graphs/0580-E3.2-drawing-linear-graphs-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 34,
+          "numLabel": "E3.3",
+          "tag": "Subtopic",
+          "title": "E3.3 Gradient of linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "8 Extended Paper 2 and Paper 4 questions on gradient of linear graphs (52 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-3-gradient/0580-E3.3-gradient-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-3-gradient/0580-E3.3-gradient-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-3-gradient/0580-E3.3-gradient-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 35,
+          "numLabel": "E3.4",
+          "tag": "Subtopic",
+          "title": "E3.4 Length and midpoint",
+          "topic": "Coordinate geometry",
+          "summary": "26 Extended Paper 2 and Paper 4 questions on length and midpoint (272 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-4-length-and-midpoint/0580-E3.4-length-and-midpoint-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-4-length-and-midpoint/0580-E3.4-length-and-midpoint-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-4-length-and-midpoint/0580-E3.4-length-and-midpoint-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 36,
+          "numLabel": "E3.5",
+          "tag": "Subtopic",
+          "title": "E3.5 Equations of linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "33 Extended Paper 2 and Paper 4 questions on equations of linear graphs (304 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-5-equations-of-lines/0580-E3.5-equations-of-lines-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-5-equations-of-lines/0580-E3.5-equations-of-lines-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-5-equations-of-lines/0580-E3.5-equations-of-lines-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 37,
+          "numLabel": "E3.6",
+          "tag": "Subtopic",
+          "title": "E3.6 Parallel lines",
+          "topic": "Coordinate geometry",
+          "summary": "2 Extended Paper 2 and Paper 4 questions on parallel lines (27 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-6-parallel-lines/0580-E3.6-parallel-lines-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-6-parallel-lines/0580-E3.6-parallel-lines-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-6-parallel-lines/0580-E3.6-parallel-lines-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 38,
+          "numLabel": "E3.7",
+          "tag": "Subtopic",
+          "title": "E3.7 Perpendicular lines",
+          "topic": "Coordinate geometry",
+          "summary": "36 Extended Paper 2 and Paper 4 questions on perpendicular lines (296 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-7-perpendicular-lines/0580-E3.7-perpendicular-lines-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-7-perpendicular-lines/0580-E3.7-perpendicular-lines-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-03-coordinate-geometry/e3-7-perpendicular-lines/0580-E3.7-perpendicular-lines-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 39,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -9263,7 +9467,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 34,
+          "number": 40,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -9276,7 +9480,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 35,
+          "number": 41,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -9289,7 +9493,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 36,
+          "number": 42,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -9302,7 +9506,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 37,
+          "number": 43,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9315,7 +9519,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 38,
+          "number": 44,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
