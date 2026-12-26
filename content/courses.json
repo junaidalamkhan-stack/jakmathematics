@@ -7673,19 +7673,130 @@
         },
         {
           "number": 38,
-          "title": "Mensuration",
+          "numLabel": "C5.1",
+          "tag": "Subtopic",
+          "title": "C5.1 Units of measure",
           "topic": "Mensuration",
+          "summary": "38 Core Paper 1 and Paper 3 questions on units of measure (237 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 5,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-1-units-of-measure/0580-C5.1-units-of-measure-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-1-units-of-measure/0580-C5.1-units-of-measure-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-1-units-of-measure/0580-C5.1-units-of-measure-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 39,
+          "numLabel": "C5.2",
+          "tag": "Subtopic",
+          "title": "C5.2 Area and perimeter",
+          "topic": "Mensuration",
+          "summary": "65 Core Paper 1 and Paper 3 questions on area and perimeter (492 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-2-area-and-perimeter/0580-C5.2-area-and-perimeter-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-2-area-and-perimeter/0580-C5.2-area-and-perimeter-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-2-area-and-perimeter/0580-C5.2-area-and-perimeter-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 40,
+          "numLabel": "C5.3",
+          "tag": "Subtopic",
+          "title": "C5.3 Circles, arcs and sectors",
+          "topic": "Mensuration",
+          "summary": "41 Core Paper 1 and Paper 3 questions on circles, arcs and sectors (248 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-3-circles-arcs-and-sectors/0580-C5.3-circles-arcs-and-sectors-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-3-circles-arcs-and-sectors/0580-C5.3-circles-arcs-and-sectors-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-3-circles-arcs-and-sectors/0580-C5.3-circles-arcs-and-sectors-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 41,
+          "numLabel": "C5.4",
+          "tag": "Subtopic",
+          "title": "C5.4 Surface area and volume",
+          "topic": "Mensuration",
+          "summary": "70 Core Paper 1 and Paper 3 questions on surface area and volume (474 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-4-surface-area-and-volume/0580-C5.4-surface-area-and-volume-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-4-surface-area-and-volume/0580-C5.4-surface-area-and-volume-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-05-mensuration/c5-4-surface-area-and-volume/0580-C5.4-surface-area-and-volume-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 42,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -7698,7 +7809,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 40,
+          "number": 43,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -7711,7 +7822,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 41,
+          "number": 44,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7724,7 +7835,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 42,
+          "number": 45,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
