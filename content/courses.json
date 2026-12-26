@@ -7921,29 +7921,251 @@
         },
         {
           "number": 46,
-          "title": "Probability",
+          "numLabel": "C8.1",
+          "tag": "Subtopic",
+          "title": "C8.1 Introduction to probability",
           "topic": "Probability",
+          "summary": "62 Core Paper 1 and Paper 3 questions on introduction to probability (379 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 8,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-1-introduction-to-probability/0580-C8.1-introduction-to-probability-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-1-introduction-to-probability/0580-C8.1-introduction-to-probability-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-1-introduction-to-probability/0580-C8.1-introduction-to-probability-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 47,
-          "title": "Statistics",
+          "numLabel": "C8.2",
+          "tag": "Subtopic",
+          "title": "C8.2 Relative and expected frequencies",
+          "topic": "Probability",
+          "summary": "24 Core Paper 1 and Paper 3 questions on relative and expected frequencies (113 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-2-relative-and-expected-frequencies/0580-C8.2-relative-and-expected-frequencies-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-2-relative-and-expected-frequencies/0580-C8.2-relative-and-expected-frequencies-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-2-relative-and-expected-frequencies/0580-C8.2-relative-and-expected-frequencies-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 48,
+          "numLabel": "C8.3",
+          "tag": "Subtopic",
+          "title": "C8.3 Probability of combined events",
+          "topic": "Probability",
+          "summary": "26 Core Paper 1 and Paper 3 questions on probability of combined events (216 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-3-probability-of-combined-events/0580-C8.3-probability-of-combined-events-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-3-probability-of-combined-events/0580-C8.3-probability-of-combined-events-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-08-probability/c8-3-probability-of-combined-events/0580-C8.3-probability-of-combined-events-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 49,
+          "numLabel": "C9.1",
+          "tag": "Subtopic",
+          "title": "C9.1 Classifying statistical data",
           "topic": "Statistics",
+          "summary": "10 Core Paper 1 and Paper 3 questions on classifying statistical data (84 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 9,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-1-classifying-data/0580-C9.1-classifying-data-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-1-classifying-data/0580-C9.1-classifying-data-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-1-classifying-data/0580-C9.1-classifying-data-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on statistics, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 50,
+          "numLabel": "C9.2",
+          "tag": "Subtopic",
+          "title": "C9.2 Interpreting statistical data",
+          "topic": "Statistics",
+          "summary": "16 Core Paper 1 and Paper 3 questions on interpreting statistical data (88 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-2-interpreting-data/0580-C9.2-interpreting-data-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-2-interpreting-data/0580-C9.2-interpreting-data-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-2-interpreting-data/0580-C9.2-interpreting-data-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 51,
+          "numLabel": "C9.3",
+          "tag": "Subtopic",
+          "title": "C9.3 Averages and range",
+          "topic": "Statistics",
+          "summary": "87 Core Paper 1 and Paper 3 questions on averages and range (551 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-3-averages-and-range/0580-C9.3-averages-and-range-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-3-averages-and-range/0580-C9.3-averages-and-range-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-3-averages-and-range/0580-C9.3-averages-and-range-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 52,
+          "numLabel": "C9.4",
+          "tag": "Subtopic",
+          "title": "C9.4 Statistical charts and diagrams",
+          "topic": "Statistics",
+          "summary": "91 Core Paper 1 and Paper 3 questions on statistical charts and diagrams (609 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-4-statistical-charts/0580-C9.4-statistical-charts-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-4-statistical-charts/0580-C9.4-statistical-charts-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-4-statistical-charts/0580-C9.4-statistical-charts-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 53,
+          "numLabel": "C9.5",
+          "tag": "Subtopic",
+          "title": "C9.5 Scatter diagrams",
+          "topic": "Statistics",
+          "summary": "25 Core Paper 1 and Paper 3 questions on scatter diagrams (150 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-5-scatter-diagrams/0580-C9.5-scatter-diagrams-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-5-scatter-diagrams/0580-C9.5-scatter-diagrams-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-09-statistics/c9-5-scatter-diagrams/0580-C9.5-scatter-diagrams-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
         }
       ]
     },
