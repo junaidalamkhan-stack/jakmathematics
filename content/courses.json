@@ -9455,19 +9455,254 @@
         },
         {
           "number": 39,
-          "title": "Geometry",
+          "numLabel": "E4.1",
+          "tag": "Subtopic",
+          "title": "E4.1 Geometrical terms",
           "topic": "Geometry",
+          "summary": "9 Extended Paper 2 and Paper 4 questions on geometrical terms (33 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 4,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-1-geometrical-terms/0580-E4.1-geometrical-terms-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-1-geometrical-terms/0580-E4.1-geometrical-terms-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-1-geometrical-terms/0580-E4.1-geometrical-terms-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 40,
+          "numLabel": "E4.2",
+          "tag": "Subtopic",
+          "title": "E4.2 Geometrical constructions",
+          "topic": "Geometry",
+          "summary": "14 Extended Paper 2 and Paper 4 questions on geometrical constructions (60 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-2-geometrical-constructions/0580-E4.2-geometrical-constructions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-2-geometrical-constructions/0580-E4.2-geometrical-constructions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-2-geometrical-constructions/0580-E4.2-geometrical-constructions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 41,
+          "numLabel": "E4.3",
+          "tag": "Subtopic",
+          "title": "E4.3 Scale drawings",
+          "topic": "Geometry",
+          "summary": "41 Extended Paper 2 and Paper 4 questions on scale drawings (266 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-3-scale-drawings/0580-E4.3-scale-drawings-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-3-scale-drawings/0580-E4.3-scale-drawings-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-3-scale-drawings/0580-E4.3-scale-drawings-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 42,
+          "numLabel": "E4.4",
+          "tag": "Subtopic",
+          "title": "E4.4 Similarity",
+          "topic": "Geometry",
+          "summary": "51 Extended Paper 2 and Paper 4 questions on similarity (332 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-4-similarity/0580-E4.4-similarity-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-4-similarity/0580-E4.4-similarity-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-4-similarity/0580-E4.4-similarity-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 43,
+          "numLabel": "E4.5",
+          "tag": "Subtopic",
+          "title": "E4.5 Symmetry",
+          "topic": "Geometry",
+          "summary": "18 Extended Paper 2 and Paper 4 questions on symmetry (59 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-5-symmetry/0580-E4.5-symmetry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-5-symmetry/0580-E4.5-symmetry-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-5-symmetry/0580-E4.5-symmetry-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 44,
+          "numLabel": "E4.6",
+          "tag": "Subtopic",
+          "title": "E4.6 Angles",
+          "topic": "Geometry",
+          "summary": "69 Extended Paper 2 and Paper 4 questions on angles (302 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-6-angles/0580-E4.6-angles-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-6-angles/0580-E4.6-angles-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-6-angles/0580-E4.6-angles-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 45,
+          "numLabel": "E4.7",
+          "tag": "Subtopic",
+          "title": "E4.7 Circle theorems I",
+          "topic": "Geometry",
+          "summary": "54 Extended Paper 2 and Paper 4 questions on circle theorems I (334 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-7-circle-theorems-1/0580-E4.7-circle-theorems-1-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-7-circle-theorems-1/0580-E4.7-circle-theorems-1-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-7-circle-theorems-1/0580-E4.7-circle-theorems-1-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 46,
+          "numLabel": "E4.8",
+          "tag": "Subtopic",
+          "title": "E4.8 Circle theorems II",
+          "topic": "Geometry",
+          "summary": "8 Extended Paper 2 and Paper 4 questions on circle theorems II (47 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-8-circle-theorems-2/0580-E4.8-circle-theorems-2-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-8-circle-theorems-2/0580-E4.8-circle-theorems-2-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-04-geometry/e4-8-circle-theorems-2/0580-E4.8-circle-theorems-2-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 47,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -9480,7 +9715,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 41,
+          "number": 48,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -9493,7 +9728,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 42,
+          "number": 49,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -9506,7 +9741,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 43,
+          "number": 50,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -9519,7 +9754,7 @@
           "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 44,
+          "number": 51,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
