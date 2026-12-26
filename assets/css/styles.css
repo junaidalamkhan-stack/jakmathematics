@@ -476,7 +476,7 @@ code { font-family: var(--f-mono); font-size: .9em; }
 /* Online tutoring page (#teaching) */
 .tutor-head .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-6); align-items: center; }
 .tutor-photo { width: 13rem; height: auto; }
-.tutor-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--s-4); margin: var(--s-6) 0 0; max-width: 46rem; }
+.tutor-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: var(--s-4); margin: var(--s-6) 0 0; max-width: 46rem; }
 .tutor-stats div { border-top: 2px solid var(--accent); padding-top: .6rem; }
 .tutor-stats dt { font-family: var(--f-display); font-size: 1.6rem; line-height: 1.1; color: var(--ink); }
 .tutor-stats dd { margin: .25rem 0 0; font-size: var(--t-sm); color: var(--muted); }
@@ -491,4 +491,4 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .tutor-steps .num { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-weight: 700; }
 .tutor-steps h3 { font-size: 1.1rem; }
 .tutor-steps p { color: var(--muted); font-size: var(--t-sm); margin-top: .2rem; }
-@media (max-width: 760px) { .tutor-head .wrap { grid-template-columns: 1fr; } .tutor-photo { display: none; } }
+@media (max-width: 760px) { .tutor-head .wrap { grid-template-columns: minmax(0, 1fr); } .tutor-photo { display: none; } }
