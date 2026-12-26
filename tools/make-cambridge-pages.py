@@ -99,7 +99,7 @@ def build(p):
     }, {
         "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "JAK Mathematics", "item": f"{SITE}/"},
-            {"@type": "ListItem", "position": 2, "name": "Cambridge Board", "item": f"{SITE}/#courses-cambridge"},
+            {"@type": "ListItem", "position": 2, "name": "Cambridge Board Resources", "item": f"{SITE}/#courses-cambridge"},
             {"@type": "ListItem", "position": 3, "name": parent["title"], "item": url}]}]
     cover = parent["cover"] if multi else child["cover"]
     title = f"{p['title']} | JAK Mathematics"
@@ -113,7 +113,7 @@ def build(p):
         f'<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">'
         f'<meta property="og:image" content="{SITE}/{cover}">'
         f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{STYLE}</style></head><body>'
-        f'<nav><a href="/">JAK Mathematics</a> / <a href="/#courses-cambridge">Cambridge Board</a> / {e(parent["title"])}</nav>'
+        f'<nav><a href="/">JAK Mathematics</a> / <a href="/#courses-cambridge">Cambridge Board Resources</a> / {e(parent["title"])}</nav>'
         f"<main><header><h1>{e(p['h1'])}</h1>{intro}"
         f'<p>{e(count)} You can also browse them as topic folders on the <a href="{folder}">{e(parent["title"] if multi else child["title"])}</a> course page.</p>'
         f'<img src="/{cover}" alt="{e((parent if multi else child)["coverAlt"])}" width="1200" height="675" loading="lazy"></header>'

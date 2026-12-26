@@ -199,7 +199,13 @@
         if (ui >= 0) view = "unit-" + cu.id + "-" + (ui + 1);
       }
     }
-    var navKey = (view.indexOf("course-") === 0 || view.indexOf("unit-") === 0 || view.indexOf("courses-") === 0) ? "courses" : view;
+    var navKey = view, gm;
+    if (view === "courses") navKey = "courses-" + coursesGroup("").id;
+    else if ((gm = /^courses-(.+)$/.exec(view)) && groupOf(gm[1])) navKey = "courses-" + groupOf(gm[1]).id;
+    else if (view.indexOf("course-") === 0 || (gm = /^unit-(.+)-\d+$/.exec(view))) {
+      var nc = findCourse(view.indexOf("course-") === 0 ? view.slice(7) : gm[1]);
+      if (nc) navKey = "courses-" + courseGroup(nc);
+    }
     $$("#nav a").forEach(function (a) { if (a.getAttribute("data-route") === navKey) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     var cur = $('#nav a[aria-current="page"]'), nav = $("#nav");
     if (cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - 24);
@@ -233,7 +239,8 @@
   function pageTitle(view) {
     if (view === "home") return homeTitle;
     var n = S.name, map = { courses: "Courses", teaching: "Teaching", research: "Research", books: "Books", developer: "Developer", about: "About", cv: "CV", contact: "Contact" };
-    if (view.indexOf("courses-") === 0 && groupOf(view.slice(8))) return groupOf(view.slice(8)).label + " courses · " + n;
+    if (view === "courses") return coursesGroup("").title + " · " + n;
+    if (view.indexOf("courses-") === 0 && groupOf(view.slice(8))) return groupOf(view.slice(8)).title + " · " + n;
     if (view.indexOf("course-") === 0) { var c = findCourse(view.slice(7)); return (c ? c.title : "Course") + " · " + n; }
     var um = /^unit-(.+)-(\d+)$/.exec(view);
     if (um) { var cc = findCourse(um[1]), uu = cc && (cc.units || [])[+um[2] - 1]; return (uu ? uu.name : "Unit") + " · " + (cc ? cc.title : "") + " · " + n; }
@@ -361,28 +368,25 @@
   // Course groups: the tabs on the Courses page. A course's "group" picks its tab;
   // without one, Secondary courses go under Cambridge Board and the rest under University.
   // "school" (the old School & College tab) is an alias of "cambridge", so old #courses-school links still work.
+  // Each group is its own tab in the main menu (#courses-<id>); "title" is that tab's name and the page heading.
   var GROUPS = [
-    { id: "university", label: "University", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
-    { id: "aku-eb", label: "AKU-EB", intro: "Class 9 and 10 Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." },
-    { id: "cambridge", label: "Cambridge Board", intro: "Cambridge O Level Mathematics (4024), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." }
+    { id: "university", label: "University", title: "Undergraduate Courses", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
+    { id: "cambridge", label: "Cambridge Board", title: "Cambridge Board Resources", intro: "Cambridge O Level Mathematics (4024), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." },
+    { id: "aku-eb", label: "AKU-EB", title: "AKU-EB Resources", intro: "Class 9 and 10 Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." }
   ];
   var GROUP_ALIAS = { school: "cambridge" };
   function groupOf(id) { id = GROUP_ALIAS[id] || id; for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i].id === id) return GROUPS[i]; return null; }
   function courseGroup(c) { return groupOf(c.group) ? groupOf(c.group).id : (c.level === "Secondary" ? "cambridge" : "university"); }
+  function coursesGroup(tab) { return groupOf(tab) || groupOf(store("coursesTab")) || GROUPS[0]; }
   function pageCourses(tab) {
-    var g = groupOf(tab) || groupOf(store("coursesTab")) || GROUPS[0];
+    var g = coursesGroup(tab);
     store("coursesTab", g.id);
-    if (tab && tab !== g.id && groupOf(tab) && history.replaceState) history.replaceState(null, "", "#courses-" + g.id);
+    if (history.replaceState && location.hash !== "#courses-" + g.id) history.replaceState(null, "", "#courses-" + g.id);
     var act = active().filter(function (c) { return courseGroup(c) === g.id && topLevel(c); });
     var arch = COURSES.filter(function (c) { return c.status !== "active" && courseGroup(c) === g.id; });
-    return '<section class="page-head"><div class="wrap"><p class="eyebrow">Courses</p><h1>Course materials</h1><p>Choose a course to see its lectures, grouped by topic. Each lecture opens in the viewer and can be downloaded as a PDF.</p></div></section>' +
+    return '<section class="page-head"><div class="wrap"><h1>' + esc(g.title) + '</h1><p>' + esc(g.intro) + '</p></div></section>' +
       '<section class="section"><div class="wrap">' +
-      '<nav class="course-tabs" aria-label="Course groups">' + GROUPS.map(function (x) {
-        var n = active().filter(function (c) { return courseGroup(c) === x.id && topLevel(c); }).length;
-        return '<a class="course-tab" href="#courses-' + x.id + '"' + (x === g ? ' aria-current="page"' : '') + '>' + esc(x.label) + ' <span class="count">' + n + '</span></a>';
-      }).join("") + '</nav>' +
-      '<p class="muted course-tab-intro">' + esc(g.intro) + '</p>' +
-      (act.length ? '<div class="course-grid" id="courseGrid">' + act.map(courseCard).join("") + '</div>' : '<div class="empty">No courses here yet.</div>') + '</div></section>' +
+      (act.length ? '<div class="course-grid" id="courseGrid">' + act.map(courseCard).join("") + '</div>' : '<div class="empty">Nothing here yet.</div>') + '</div></section>' +
       (arch.length ? '<section class="section"><div class="wrap"><div class="section-head"><div><h2>Also taught</h2><p>Other courses I have taught at IBA Karachi. Materials will appear here when a course is next offered.</p></div></div>' +
       catalogList(arch) + '</div></section>' : "");
   }
@@ -431,7 +435,7 @@
   // Breadcrumb: Courses tab / folder (if any) / this course.
   function crumbs(c) {
     var p = parentOf(c);
-    return '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / ' +
+    return '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).title) + '</a> / ' +
       (p ? '<a href="#course-' + esc(p.id) + '">' + esc(p.title) + '</a> / ' + esc(shortTitle(c)) : esc(c.title)) + '</nav>';
   }
   // Folder page: banner, intro and a card for each subfolder (course.children).
@@ -540,7 +544,7 @@
       (n > 1 ? '<a class="btn btn-ghost btn-sm" href="#unit-' + esc(c.id) + '-' + (n - 1) + '">← ' + esc(c.units[n - 2].name) + '</a>' : '<span></span>') +
       (n < total ? '<a class="btn btn-ghost btn-sm" href="#unit-' + esc(c.id) + '-' + (n + 1) + '">' + esc(c.units[n].name) + ' →</a>' : '<span></span>') + '</div>';
     return '<section class="course-hero"><div class="wrap"><div>' +
-      '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).label) + ' courses</a> / <a href="#course-' + esc(c.id) + '">' + esc(c.title) + '</a> / ' + esc(u.name) + '</nav>' +
+      '<nav class="crumbs" aria-label="Breadcrumb"><a href="#courses-' + courseGroup(c) + '">' + esc(groupOf(courseGroup(c)).title) + '</a> / <a href="#course-' + esc(c.id) + '">' + esc(c.title) + '</a> / ' + esc(u.name) + '</nav>' +
       '<p class="eyebrow">' + (u.label ? esc(u.label) + ' · ' + n + ' of ' + total : esc(c.unitWord || "Unit") + ' ' + n + ' of ' + total) + '</p><h1>' + esc(u.name) + '</h1>' + (u.summary ? '<p class="lede">' + esc(u.summary) + '</p>' : "") +
       '</div>' + (u.cover ? coverImg(u, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(u.icon) + '</span>') + '</div></section>' +
       '<section class="section" style="padding-top:2rem"><div class="wrap">' + unitBar(c, u.name, true) +
@@ -788,7 +792,7 @@
   function renderFooter() {
     var lu = lastUpdated();
     $("#footer").innerHTML = '<div class="wrap"><div><strong>' + esc(S.name) + '</strong><br>' + esc(S.title) + '<br>' + esc(S.department) + ', ' + esc(S.institution) + '<br><span class="mono">' + esc(S.email) + '</span></div>' +
-      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses">Courses</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
+      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge Board Resources</a><a href="#courses-aku-eb">AKU-EB Resources</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
       '<div class="social">' + socialLinks("social-link social-sm") + '</div>' + (lu ? '<span class="mono">Materials last updated ' + esc(fmtDate(lu)) + '</span>' : "") + '</div></div>';
     $$("[data-bind]").forEach(function (el) {
       var k = el.getAttribute("data-bind");

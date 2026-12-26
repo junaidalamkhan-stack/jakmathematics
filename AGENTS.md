@@ -9,7 +9,7 @@ This is the teaching website of Dr. Junaid Alam Khan (Associate Professor of Mat
 3. Paths are relative with no leading slash: `materials/linear-algebra/LA-03-independence.pdf`.
 4. Dates are `YYYY-MM-DD`. Set `updated` to today's date whenever you add or replace a lecture's files; this drives *Latest teaching materials* and the “New” badge (14 days).
 5. After every change run `node tools/check-content.mjs` and fix anything it reports.
-6. Teaching comes first: keep Courses and Teaching ahead of Research and Developer in the navigation.
+6. Teaching comes first: keep the three course tabs and Teaching ahead of Research and Developer in the navigation.
 
 ## `content/courses.json`
 
@@ -65,7 +65,7 @@ A lecture with no `lecture`, `slides`, `notes` or `extras` shows as “Coming so
 
 **Add a brand-new course.** Append a course object with a new unique `id`, a suitable `order` and its `group`.
 
-**Courses page tabs.** The Courses page has three tabs, University (`#courses-university`), AKU-EB (`#courses-aku-eb`) and Cambridge Board (`#courses-cambridge`). Each course's `group` decides its tab: `linear-algebra` and `graph-theory` are `university`; `matric-mathematics` is `aku-eb`; the two 9709 folders and their four subfolder courses are `cambridge`. The old School & College tab is gone: `#courses-school` (and a stored "school" tab or group) now opens Cambridge Board, so old links keep working. "Also taught" (archived IBA courses) shows under University. `#courses` opens the tab the visitor last used, or University. To move a course, change its `group`.
+**Course groups in the main menu.** There is no single Courses tab. The main menu has three tabs in its place, Undergraduate Courses (`#courses-university`), Cambridge Board Resources (`#courses-cambridge`) and AKU-EB Resources (`#courses-aku-eb`), each its own page with no sub-tabs. Each course's `group` decides its tab: `linear-algebra` and `graph-theory` are `university`; `matric-mathematics` is `aku-eb`; the 9709, 4024, 0580 and 0607 folders and their subfolder courses are `cambridge`. A course page or topic page highlights its group's tab, and its breadcrumb starts with that tab's name. Old links keep working: `#courses` opens the tab the visitor last used, or Undergraduate Courses, and `#courses-school` opens Cambridge Board Resources. "Also taught" (archived IBA courses) shows under Undergraduate Courses. To move a course, change its `group`. The tab names and intros are the `GROUPS` list in `app.js`.
 
 **Update the homepage notice.** `site.json → announcement` (`show`, `text`, `link`).
 
