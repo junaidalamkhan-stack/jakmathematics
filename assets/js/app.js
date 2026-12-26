@@ -371,7 +371,7 @@
   // Each group is its own tab in the main menu (#courses-<id>); "title" is that tab's name and the page heading.
   var GROUPS = [
     { id: "university", label: "University", title: "Undergraduate Courses", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
-    { id: "cambridge", label: "Cambridge Board", title: "Cambridge Board Resources", intro: "Cambridge O Level Mathematics (4024), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." },
+    { id: "cambridge", label: "Cambridge Board", title: "Cambridge O & A Level", intro: "Cambridge O Level Mathematics (4024), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." },
     { id: "aku-eb", label: "AKU-EB", title: "AKU-EB Resources", intro: "Class 9 and 10 Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." }
   ];
   var GROUP_ALIAS = { school: "cambridge" };
@@ -792,7 +792,7 @@
   function renderFooter() {
     var lu = lastUpdated();
     $("#footer").innerHTML = '<div class="wrap"><div><strong>' + esc(S.name) + '</strong><br>' + esc(S.title) + '<br>' + esc(S.department) + ', ' + esc(S.institution) + '<br><span class="mono">' + esc(S.email) + '</span></div>' +
-      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge Board Resources</a><a href="#courses-aku-eb">AKU-EB Resources</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
+      '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge O &amp; A Level</a><a href="#courses-aku-eb">AKU-EB Resources</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
       '<div class="social">' + socialLinks("social-link social-sm") + '</div>' + (lu ? '<span class="mono">Materials last updated ' + esc(fmtDate(lu)) + '</span>' : "") + '</div></div>';
     $$("[data-bind]").forEach(function (el) {
       var k = el.getAttribute("data-bind");
