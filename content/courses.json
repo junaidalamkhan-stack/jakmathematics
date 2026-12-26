@@ -7580,6 +7580,99 @@
         },
         {
           "number": 35,
+          "numLabel": "C4.5",
+          "tag": "Subtopic",
+          "title": "C4.5 Symmetry",
+          "topic": "Geometry",
+          "summary": "43 Core Paper 1 and Paper 3 questions on symmetry (216 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-5-symmetry/0580-C4.5-symmetry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-5-symmetry/0580-C4.5-symmetry-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-5-symmetry/0580-C4.5-symmetry-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 36,
+          "numLabel": "C4.6",
+          "tag": "Subtopic",
+          "title": "C4.6 Angles",
+          "topic": "Geometry",
+          "summary": "102 Core Paper 1 and Paper 3 questions on angles (602 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-6-angles/0580-C4.6-angles-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-6-angles/0580-C4.6-angles-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-6-angles/0580-C4.6-angles-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 37,
+          "numLabel": "C4.7",
+          "tag": "Subtopic",
+          "title": "C4.7 Circle theorems",
+          "topic": "Geometry",
+          "summary": "32 Core Paper 1 and Paper 3 questions on circle theorems (262 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-7-circle-theorems/0580-C4.7-circle-theorems-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-7-circle-theorems/0580-C4.7-circle-theorems-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-04-geometry/c4-7-circle-theorems/0580-C4.7-circle-theorems-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 38,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -7592,7 +7685,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 36,
+          "number": 39,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -7605,7 +7698,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 37,
+          "number": 40,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -7618,7 +7711,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 38,
+          "number": 41,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7631,7 +7724,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 39,
+          "number": 42,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
