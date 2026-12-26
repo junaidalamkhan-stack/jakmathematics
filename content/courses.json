@@ -10168,19 +10168,130 @@
         },
         {
           "number": 62,
-          "title": "Probability",
+          "numLabel": "E8.1",
+          "tag": "Subtopic",
+          "title": "E8.1 Introduction to probability",
           "topic": "Probability",
+          "summary": "45 Extended Paper 2 and Paper 4 questions on introduction to probability (324 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 8,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-1-introduction-to-probability/0580-E8.1-introduction-to-probability-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-1-introduction-to-probability/0580-E8.1-introduction-to-probability-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-1-introduction-to-probability/0580-E8.1-introduction-to-probability-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Extended Paper 2 and Paper 4 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 63,
+          "numLabel": "E8.2",
+          "tag": "Subtopic",
+          "title": "E8.2 Relative and expected frequencies",
+          "topic": "Probability",
+          "summary": "21 Extended Paper 2 and Paper 4 questions on relative and expected frequencies (105 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-2-relative-and-expected-frequencies/0580-E8.2-relative-and-expected-frequencies-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-2-relative-and-expected-frequencies/0580-E8.2-relative-and-expected-frequencies-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-2-relative-and-expected-frequencies/0580-E8.2-relative-and-expected-frequencies-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 64,
+          "numLabel": "E8.3",
+          "tag": "Subtopic",
+          "title": "E8.3 Probability of combined events",
+          "topic": "Probability",
+          "summary": "60 Extended Paper 2 and Paper 4 questions on probability of combined events (571 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-3-probability-of-combined-events/0580-E8.3-probability-of-combined-events-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-3-probability-of-combined-events/0580-E8.3-probability-of-combined-events-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-3-probability-of-combined-events/0580-E8.3-probability-of-combined-events-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 65,
+          "numLabel": "E8.4",
+          "tag": "Subtopic",
+          "title": "E8.4 Conditional probability, and the sections follow the learning points",
+          "topic": "Probability",
+          "summary": "26 Extended Paper 2 and Paper 4 questions on conditional probability, and the sections follow the learning points (220 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-4-conditional-probability/0580-E8.4-conditional-probability-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-4-conditional-probability/0580-E8.4-conditional-probability-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-08-probability/e8-4-conditional-probability/0580-E8.4-conditional-probability-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 66,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
