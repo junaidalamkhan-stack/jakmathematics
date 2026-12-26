@@ -8049,6 +8049,37 @@
         },
         {
           "number": 46,
+          "numLabel": "C7.2",
+          "tag": "Subtopic",
+          "title": "C7.2 Vectors in two dimensions",
+          "topic": "Transformations and vectors",
+          "summary": "25 Core Paper 1 and Paper 3 questions on vectors in two dimensions (103 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/c7-2-vectors-in-two-dimensions/0580-C7.2-vectors-in-two-dimensions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/c7-2-vectors-in-two-dimensions/0580-C7.2-vectors-in-two-dimensions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-07-transformations-and-vectors/c7-2-vectors-in-two-dimensions/0580-C7.2-vectors-in-two-dimensions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 47,
           "numLabel": "C8.1",
           "tag": "Subtopic",
           "title": "C8.1 Introduction to probability",
@@ -8079,7 +8110,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 47,
+          "number": 48,
           "numLabel": "C8.2",
           "tag": "Subtopic",
           "title": "C8.2 Relative and expected frequencies",
@@ -8110,7 +8141,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 48,
+          "number": 49,
           "numLabel": "C8.3",
           "tag": "Subtopic",
           "title": "C8.3 Probability of combined events",
@@ -8141,7 +8172,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 49,
+          "number": 50,
           "numLabel": "C9.1",
           "tag": "Subtopic",
           "title": "C9.1 Classifying statistical data",
@@ -8172,7 +8203,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 50,
+          "number": 51,
           "numLabel": "C9.2",
           "tag": "Subtopic",
           "title": "C9.2 Interpreting statistical data",
@@ -8203,7 +8234,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 51,
+          "number": 52,
           "numLabel": "C9.3",
           "tag": "Subtopic",
           "title": "C9.3 Averages and range",
@@ -8234,7 +8265,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 52,
+          "number": 53,
           "numLabel": "C9.4",
           "tag": "Subtopic",
           "title": "C9.4 Statistical charts and diagrams",
@@ -8265,7 +8296,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 53,
+          "number": 54,
           "numLabel": "C9.5",
           "tag": "Subtopic",
           "title": "C9.5 Scatter diagrams",
@@ -10420,6 +10451,37 @@
         },
         {
           "number": 66,
+          "numLabel": "E9.1",
+          "tag": "Subtopic",
+          "title": "E9.1 Classifying statistical data",
+          "topic": "Statistics",
+          "summary": "10 Core and Extended Paper 1 to Paper 4 questions on classifying statistical data (84 marks), covering E9.1 and its Core equivalent C9.1, February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-1-classifying-data/0580-E9.1-classifying-data-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-1-classifying-data/0580-E9.1-classifying-data-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-past-papers/topic-09-statistics/e9-1-classifying-data/0580-E9.1-classifying-data-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 67,
           "numLabel": "E9.2",
           "tag": "Subtopic",
           "title": "E9.2 Interpreting statistical data",
@@ -10450,7 +10512,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 67,
+          "number": 68,
           "numLabel": "E9.3",
           "tag": "Subtopic",
           "title": "E9.3 Averages and measures of spread",
@@ -10481,7 +10543,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 68,
+          "number": 69,
           "numLabel": "E9.4",
           "tag": "Subtopic",
           "title": "E9.4 Statistical charts and diagrams",
@@ -10512,7 +10574,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 69,
+          "number": 70,
           "numLabel": "E9.5",
           "tag": "Subtopic",
           "title": "E9.5 Scatter diagrams",
@@ -10543,7 +10605,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 70,
+          "number": 71,
           "numLabel": "E9.6",
           "tag": "Subtopic",
           "title": "E9.6 Cumulative frequency diagrams",
@@ -10574,7 +10636,7 @@
           "updated": "2026-12-26"
         },
         {
-          "number": 71,
+          "number": 72,
           "numLabel": "E9.7",
           "tag": "Subtopic",
           "title": "E9.7 Histograms",
