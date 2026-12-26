@@ -6293,14 +6293,30 @@
           "number": 2,
           "title": "Algebra and graphs",
           "topic": "Algebra and graphs",
-          "summary": "Paper 1 and Paper 2 past-paper questions on algebra and graphs, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "277 Paper 1 and Paper 2 questions on algebra and graphs from May/June 2020 to May/June 2026, sorted by subtopic (2.1 to 2.12), and 16 more questions with an algebra part, each with an answer key and full worked solutions.",
           "unitNumber": 2,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-02-algebra-and-graphs/4024-02-algebra-and-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-02-algebra-and-graphs/4024-02-algebra-and-graphs-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-02-algebra-and-graphs/4024-02-algebra-and-graphs-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 3,
@@ -6364,14 +6380,30 @@
           "number": 5,
           "title": "Mensuration",
           "topic": "Mensuration",
-          "summary": "Paper 1 and Paper 2 past-paper questions on mensuration, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "54 Paper 1 and Paper 2 questions on mensuration from May/June 2020 to May/June 2026, sorted by subtopic (5.1 to 5.5), and 30 more questions with a mensuration part, each with an answer key and full worked solutions.",
           "unitNumber": 5,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-05-mensuration/4024-05-mensuration-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-05-mensuration/4024-05-mensuration-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-05-mensuration/4024-05-mensuration-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 6,
