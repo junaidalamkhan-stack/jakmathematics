@@ -6462,7 +6462,7 @@
           "name": "Algebra and graphs",
           "label": "Topic 2",
           "icon": "integral",
-          "summary": "Introduction to algebra, algebraic manipulation, indices, equations, inequalities, sequences, graphs in practical situations and graphs of functions.",
+          "summary": "Introduction to algebra, algebraic manipulation, indices, equations, inequalities, sequences, graphs in practical situations, graphs of functions and sketching curves.",
           "cover": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/topic-02-algebra-and-graphs-core-cover-1200.jpg",
           "coverAlt": "Topic 2: Algebra and graphs, IGCSE Mathematics 0580 Core topic-wise past papers, JAK Mathematics"
         },
@@ -7146,6 +7146,161 @@
         },
         {
           "number": 21,
+          "numLabel": "C2.6",
+          "tag": "Subtopic",
+          "title": "C2.6 Inequalities",
+          "topic": "Algebra and graphs",
+          "summary": "13 Core Paper 1 and Paper 3 questions on inequalities (44 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-6-inequalities/0580-C2.6-inequalities-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-6-inequalities/0580-C2.6-inequalities-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-6-inequalities/0580-C2.6-inequalities-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 22,
+          "numLabel": "C2.7",
+          "tag": "Subtopic",
+          "title": "C2.7 Sequences",
+          "topic": "Algebra and graphs",
+          "summary": "50 Core Paper 1 and Paper 3 questions on sequences (283 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-7-sequences/0580-C2.7-sequences-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-7-sequences/0580-C2.7-sequences-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-7-sequences/0580-C2.7-sequences-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 23,
+          "numLabel": "C2.9",
+          "tag": "Subtopic",
+          "title": "C2.9 Graphs in practical situations",
+          "topic": "Algebra and graphs",
+          "summary": "21 Core Paper 1 and Paper 3 questions on graphs in practical situations (178 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-9-graphs-in-practical-situations/0580-C2.9-graphs-in-practical-situations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-9-graphs-in-practical-situations/0580-C2.9-graphs-in-practical-situations-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-9-graphs-in-practical-situations/0580-C2.9-graphs-in-practical-situations-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 24,
+          "numLabel": "C2.10",
+          "tag": "Subtopic",
+          "title": "C2.10 Graphs of functions",
+          "topic": "Algebra and graphs",
+          "summary": "44 Core Paper 1 and Paper 3 questions on graphs of functions (439 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-10-graphs-of-functions/0580-C2.10-graphs-of-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-10-graphs-of-functions/0580-C2.10-graphs-of-functions-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-10-graphs-of-functions/0580-C2.10-graphs-of-functions-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 25,
+          "numLabel": "C2.11",
+          "tag": "Subtopic",
+          "title": "C2.11 Sketching curves",
+          "topic": "Algebra and graphs",
+          "summary": "25 Core Paper 1 and Paper 3 questions on sketching curves (278 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-11-sketching-curves/0580-C2.11-sketching-curves-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-11-sketching-curves/0580-C2.11-sketching-curves-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-02-algebra-and-graphs/c2-11-sketching-curves/0580-C2.11-sketching-curves-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 26,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
           "unitNumber": 3,
@@ -7158,7 +7313,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 22,
+          "number": 27,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -7171,7 +7326,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 23,
+          "number": 28,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -7184,7 +7339,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 24,
+          "number": 29,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -7197,7 +7352,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 25,
+          "number": 30,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -7210,7 +7365,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 26,
+          "number": 31,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7223,7 +7378,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 27,
+          "number": 32,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
