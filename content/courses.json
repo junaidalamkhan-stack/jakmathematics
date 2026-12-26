@@ -7301,19 +7301,161 @@
         },
         {
           "number": 26,
-          "title": "Coordinate geometry",
+          "numLabel": "C3.1",
+          "tag": "Subtopic",
+          "title": "C3.1 Coordinates",
           "topic": "Coordinate geometry",
+          "summary": "24 Core Paper 1 and Paper 3 questions on coordinates (182 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
           "unitNumber": 3,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-1-coordinates/0580-C3.1-coordinates-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-1-coordinates/0580-C3.1-coordinates-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-1-coordinates/0580-C3.1-coordinates-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": "",
-          "summary": "Core Paper 1 and Paper 3 past-paper questions on coordinate geometry, 2020 to 2026, with answer keys and worked solutions."
+          "updated": "2026-12-26"
         },
         {
           "number": 27,
+          "numLabel": "C3.2",
+          "tag": "Subtopic",
+          "title": "C3.2 Drawing linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "22 Core Paper 1 and Paper 3 questions on drawing linear graphs (209 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-2-drawing-linear-graphs/0580-C3.2-drawing-linear-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-2-drawing-linear-graphs/0580-C3.2-drawing-linear-graphs-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-2-drawing-linear-graphs/0580-C3.2-drawing-linear-graphs-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 28,
+          "numLabel": "C3.3",
+          "tag": "Subtopic",
+          "title": "C3.3 Gradient of linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "5 Core Paper 1 and Paper 3 questions on gradient of linear graphs (23 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-3-gradient/0580-C3.3-gradient-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-3-gradient/0580-C3.3-gradient-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-3-gradient/0580-C3.3-gradient-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 29,
+          "numLabel": "C3.5",
+          "tag": "Subtopic",
+          "title": "C3.5 Equations of linear graphs",
+          "topic": "Coordinate geometry",
+          "summary": "39 Core Paper 1 and Paper 3 questions on equations of linear graphs (259 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-5-equations-of-lines/0580-C3.5-equations-of-lines-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-5-equations-of-lines/0580-C3.5-equations-of-lines-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-5-equations-of-lines/0580-C3.5-equations-of-lines-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 30,
+          "numLabel": "C3.6",
+          "tag": "Subtopic",
+          "title": "C3.6 Parallel lines",
+          "topic": "Coordinate geometry",
+          "summary": "12 Core Paper 1 and Paper 3 questions on parallel lines (79 marks), February/March 2020 to May/June 2026, with an answer key and worked solutions marked as in the mark scheme.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-6-parallel-lines/0580-C3.6-parallel-lines-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-6-parallel-lines/0580-C3.6-parallel-lines-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/0580-igcse-mathematics-core-past-papers/topic-03-coordinate-geometry/c3-6-parallel-lines/0580-C3.6-parallel-lines-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 31,
           "title": "Geometry",
           "topic": "Geometry",
           "unitNumber": 4,
@@ -7326,7 +7468,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on geometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 28,
+          "number": 32,
           "title": "Mensuration",
           "topic": "Mensuration",
           "unitNumber": 5,
@@ -7339,7 +7481,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on mensuration, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 29,
+          "number": 33,
           "title": "Trigonometry",
           "topic": "Trigonometry",
           "unitNumber": 6,
@@ -7352,7 +7494,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on trigonometry, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 30,
+          "number": 34,
           "title": "Transformations and vectors",
           "topic": "Transformations and vectors",
           "unitNumber": 7,
@@ -7365,7 +7507,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on transformations and vectors, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 31,
+          "number": 35,
           "title": "Probability",
           "topic": "Probability",
           "unitNumber": 8,
@@ -7378,7 +7520,7 @@
           "summary": "Core Paper 1 and Paper 3 past-paper questions on probability, 2020 to 2026, with answer keys and worked solutions."
         },
         {
-          "number": 32,
+          "number": 36,
           "title": "Statistics",
           "topic": "Statistics",
           "unitNumber": 9,
