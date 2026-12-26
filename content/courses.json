@@ -6306,14 +6306,30 @@
           "number": 3,
           "title": "Coordinate geometry",
           "topic": "Coordinate geometry",
-          "summary": "Paper 1 and Paper 2 past-paper questions on coordinate geometry, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "27 Paper 1 and Paper 2 questions on coordinate geometry from May/June 2020 to May/June 2026, sorted by subtopic (3.3 to 3.7), and 12 more questions with a coordinate geometry part, each with an answer key and full worked solutions.",
           "unitNumber": 3,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-03-coordinate-geometry/4024-03-coordinate-geometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-03-coordinate-geometry/4024-03-coordinate-geometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-03-coordinate-geometry/4024-03-coordinate-geometry-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 4,
@@ -6345,14 +6361,30 @@
           "number": 6,
           "title": "Trigonometry",
           "topic": "Trigonometry",
-          "summary": "Paper 1 and Paper 2 past-paper questions on trigonometry, 2020 to 2026, with an answer key and worked solutions.",
+          "summary": "35 Paper 1 and Paper 2 questions on trigonometry from May/June 2020 to May/June 2026, sorted by subtopic (6.1 to 6.4), and 18 more questions with a trigonometry part, each with an answer key and full worked solutions.",
           "unitNumber": 6,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-06-trigonometry/4024-06-trigonometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-06-trigonometry/4024-06-trigonometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4024-o-level-mathematics-past-papers/topic-06-trigonometry/4024-06-trigonometry-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-27"
         },
         {
           "number": 7,
