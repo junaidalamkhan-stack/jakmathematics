@@ -465,3 +465,11 @@ code { font-family: var(--f-mono); font-size: .9em; }
   .course-tabs { overflow-x: auto; scrollbar-width: none; }
   .course-tab { flex: 1 1 auto; justify-content: center; padding: .7rem .35rem; gap: .3rem; white-space: nowrap; font-size: .95rem; }
 }
+/* Study guide card at the top of a course group's page */
+.guide-section { padding-bottom: 0; }
+.guide-card { display: grid; grid-template-columns: 9.5rem 1fr; gap: var(--s-4); align-items: center; padding: var(--s-4); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.guide-thumb img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow); }
+.guide-card h2 { font-size: 1.45rem; margin: .25rem 0 .5rem; }
+.guide-card p { margin: 0 0 .75rem; color: var(--muted); }
+.guide-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0; }
+@media (max-width: 560px) { .guide-card { grid-template-columns: 6rem 1fr; gap: var(--s-3, .75rem); } .guide-card h2 { font-size: 1.2rem; } }

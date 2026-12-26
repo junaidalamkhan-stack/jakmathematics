@@ -371,7 +371,7 @@
   // Each group is its own tab in the main menu (#courses-<id>); "title" is that tab's name and the page heading.
   var GROUPS = [
     { id: "university", label: "University", title: "Undergraduate Courses", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
-    { id: "cambridge", label: "Cambridge Board", title: "Cambridge O & A Level", intro: "Cambridge O Level Mathematics (4024), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers." },
+    { id: "cambridge", label: "Cambridge Board", title: "Cambridge O & A Level", intro: "Cambridge O Level Mathematics (4024), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers.", guide: { title: "Cambridge Mathematics Guidelines: O Level & IGCSE", text: "A comparative study guide for students, parents and teachers new to Cambridge Mathematics. It covers 4024, 0580 and 0607, and Additional Mathematics 4037 and 0606: choosing a course, eligibility, which papers you sit, topic comparisons, a revision planner and FAQs, for the 2025–2027 exams.", pdf: "materials/cambridge-guides/cambridge-mathematics-guidelines-o-level-igcse.pdf", cover: "materials/cambridge-guides/guide-cover-480", pages: 26 } },
     { id: "aku-eb", label: "AKU-EB", title: "AKU-EB Matric & Inter", intro: "Matric (Class 9 and 10) Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." }
   ];
   var GROUP_ALIAS = { school: "cambridge" };
@@ -385,10 +385,18 @@
     var act = active().filter(function (c) { return courseGroup(c) === g.id && topLevel(c); });
     var arch = COURSES.filter(function (c) { return c.status !== "active" && courseGroup(c) === g.id; });
     return '<section class="page-head"><div class="wrap"><h1>' + esc(g.title) + '</h1><p>' + esc(g.intro) + '</p></div></section>' +
+      (g.guide ? guideBlock(g.guide) : "") +
       '<section class="section"><div class="wrap">' +
       (act.length ? '<div class="course-grid" id="courseGrid">' + act.map(courseCard).join("") + '</div>' : '<div class="empty">Nothing here yet.</div>') + '</div></section>' +
       (arch.length ? '<section class="section"><div class="wrap"><div class="section-head"><div><h2>Also taught</h2><p>Other courses I have taught at IBA Karachi. Materials will appear here when a course is next offered.</p></div></div>' +
       catalogList(arch) + '</div></section>' : "");
+  }
+  // A study guide (PDF) shown at the top of a course group's page, with a thumbnail of its cover.
+  function guideBlock(gd) {
+    return '<section class="section guide-section"><div class="wrap"><div class="guide-card">' +
+      '<a class="guide-thumb" href="' + esc(gd.pdf) + '" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="' + esc(gd.cover) + '.webp"><img src="' + esc(gd.cover) + '.jpg" width="480" height="679" alt="Cover of ' + esc(gd.title) + '" loading="lazy" decoding="async"></picture></a>' +
+      '<div><span class="eyebrow">Study guide · PDF · ' + gd.pages + ' pages</span><h2>' + esc(gd.title) + '</h2><p>' + esc(gd.text) + '</p>' +
+      '<p class="guide-actions"><a class="btn btn-primary" href="' + esc(gd.pdf) + '" target="_blank" rel="noopener">Read the guide</a><a class="btn btn-ghost" href="' + esc(gd.pdf) + '" download>Download PDF</a></p></div></div></div></section>';
   }
   function catalogList(list) {
     var groups = {};
