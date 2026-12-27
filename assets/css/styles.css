@@ -414,6 +414,9 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .chip-video { background: color-mix(in srgb, #e0262b 12%, transparent); color: var(--ink); }
 
 .course-grid-fit { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); }
+/* A folder with one subfolder: keep its card the size of a card in a two-subfolder folder. */
+.course-grid-fit.single { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 560px) { .course-grid-fit.single { grid-template-columns: 1fr; } }
 
 .unit-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; margin: -.25rem 0 var(--s-3); padding: var(--s-3) var(--s-4); background: var(--accent-soft); border-radius: var(--radius); }
 .unit-bar p { font-size: var(--t-sm); color: var(--ink); max-width: 40rem; }

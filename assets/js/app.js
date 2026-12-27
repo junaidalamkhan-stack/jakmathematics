@@ -456,7 +456,7 @@
       relatedLinks(c) +
       '</div>' + (c.cover ? coverImg(c, "course-cover", "(min-width: 900px) 26rem, 92vw", false) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') + '</div></section>' +
       '<section class="section" style="padding-top:2rem"><div class="wrap"><h2 style="margin-bottom:1rem">In this folder</h2>' +
-      (kids.length ? '<div class="course-grid course-grid-fit">' + kids.map(courseCard).join("") + '</div>' : '<div class="empty">Nothing here yet.</div>') +
+      (kids.length ? '<div class="course-grid course-grid-fit' + (kids.length === 1 ? ' single' : '') + '">' + kids.map(courseCard).join("") + '</div>' : '<div class="empty">Nothing here yet.</div>') +
       '</div></section>';
   }
   // Textbook box: course.textbookInfo = {title, authors, publisher, isbn, url, urlLabel}; text only, no cover image.
