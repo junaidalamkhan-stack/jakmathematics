@@ -593,9 +593,19 @@
     }
   ],
   "tutoring": {
+    "tagline": "Online maths tutoring · Grade 9 to university",
     "heading": "Online maths tutoring with Dr. Junaid Alam Khan",
+    "headline": "Maths that",
+    "headlineEm": "finally makes sense",
     "intro": "Online lessons for Cambridge O Level, IGCSE and AS & A Level Mathematics, and for university mathematics courses, from an Associate Professor of Mathematics at IBA Karachi and winner of the HEC Best University Teacher Award.",
     "emailSubject": "Online maths tutoring enquiry",
+    "pills": [
+      "O Level 4024",
+      "IGCSE 0580",
+      "IGCSE 0607",
+      "AS & A Level 9709",
+      "University maths"
+    ],
     "levels": [
       {
         "title": "Cambridge O Level and IGCSE",
@@ -616,6 +626,7 @@
         "link": "#courses-university"
       }
     ],
+    "approachHeading": "Why students learn well with me",
     "approach": [
       {
         "title": "Understand first, then practise",
@@ -643,6 +654,8 @@
         "title": "Learn online",
         "text": "Lessons are online, so you can join from anywhere. Between lessons you can practise with the worked solutions and past papers on this site."
       }
-    ]
+    ],
+    "ctaHeading": "Ready to start?",
+    "ctaText": "Email me your level, your syllabus and your exam date, and we can plan your first lesson."
   }
 }

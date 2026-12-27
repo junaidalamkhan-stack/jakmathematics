@@ -628,39 +628,51 @@
     var uni = active().filter(function (c) { return courseGroup(c) === "university" && topLevel(c); });
     var posted = 0; active().forEach(function (c) { if (!isFolder(c)) posted += courseStats(c).available; });
     var teachAwards = (S.awards || []).filter(function (a) { return a.teaching; });
+    var top = teachAwards[0];
     var guide = (groupOf("cambridge") || {}).guide;
-    var syms = ["∀", "⇒", "∴"];
+    var syms = ["∀", "⇒", "∴"], bandSyms = ["x²", "∫", "λ"];
+    var floaters = ["∫", "π", "Σ", "√x", "Δ", "θ", "∞", "x²", "∂", "λ"];
     function tlist(list) {
       return '<ul class="taught">' + list.map(function (c) {
         var target = c.status === "active" ? c : (c.coveredBy ? findCourse(c.coveredBy) : null);
         return '<li>' + (target && target.status === "active" ? '<a href="#course-' + esc(target.id) + '">' + esc(cvName(c)) + '</a><span class="chip chip-accent">Materials</span>' : '<span>' + esc(cvName(c)) + '</span>') + '</li>';
       }).join("") + '</ul>';
     }
-    var cta = '<a class="btn btn-primary" href="' + esc(mail) + '">Email about tutoring</a>';
-    return '<section class="page-head tutor-head"><div class="wrap"><div><p class="eyebrow">Online tutoring</p><h1>' + esc(T.heading || "Online maths tutoring") + '</h1><p>' + esc(T.intro || "") + '</p>' +
-      '<div class="hero-cta">' + cta + '<a class="btn btn-ghost" href="#tutor-material">See my free material</a></div>' +
-      '<dl class="tutor-stats"><div><dt>' + yearsTeaching() + '+</dt><dd>years teaching university mathematics</dd></div>' +
-      (teachAwards.length ? '<div><dt>' + esc(teachAwards[0].year) + '</dt><dd>' + esc(teachAwards[0].title) + '</dd></div>' : "") +
-      '<div><dt>Ph.D.</dt><dd>in Mathematics</dd></div>' +
-      '<div><dt>' + posted + '</dt><dd>free lessons, solutions and past-paper sets on this site</dd></div></dl></div>' +
-      (S.photo ? '<img class="portrait portrait-lg tutor-photo" src="' + esc(S.photo) + '" alt="Portrait of ' + esc(S.name) + '" width="250" height="344">' : "") + '</div></section>' +
-      '<section class="section"><div class="wrap"><div class="section-head"><div><h2>What I tutor</h2><p>One-to-one online lessons, planned around your syllabus and your exam date.</p></div></div><div class="approach tutor-levels">' +
-      (T.levels || []).map(function (l) { return '<a class="panel tutor-level" href="' + esc(l.link) + '"><span class="eyebrow">' + esc(l.codes) + '</span><h3>' + esc(l.title) + '</h3><p>' + esc(l.text) + '</p><span class="go">See the material →</span></a>'; }).join("") +
+    var headline = T.headline ? esc(T.headline) + (T.headlineEm ? ' <em>' + esc(T.headlineEm) + '</em>' : "") : esc(T.heading || "Online maths tutoring");
+    return '<section class="tutor-hero"><div class="tutor-floaters" aria-hidden="true">' + floaters.map(function (s, i) { return '<span class="f' + i + '">' + esc(s) + '</span>'; }).join("") + '</div>' +
+      '<div class="wrap tutor-hero-inner"><div>' +
+      (top ? '<p class="tutor-badge"><span aria-hidden="true">★</span> ' + esc(top.title) + ' ' + esc(top.year) + '</p>' : "") +
+      '<p class="tutor-tagline">' + esc(T.tagline || "Online maths tutoring") + '</p>' +
+      '<h1>' + headline + '</h1><p class="tutor-intro">' + esc(T.intro || "") + '</p>' +
+      ((T.pills || []).length ? '<ul class="tutor-pills" aria-label="Syllabuses I tutor">' + T.pills.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' : "") +
+      '<div class="hero-cta"><a class="btn btn-sun" href="' + esc(mail) + '">Email about tutoring</a><a class="btn btn-glass" href="#tutor-material">Try my free material</a></div></div>' +
+      (S.photo ? '<div class="tutor-photo-wrap"><img class="tutor-photo" src="' + esc(S.photo) + '" alt="Portrait of ' + esc(S.name) + '" width="250" height="344">' +
+        '<span class="tutor-float tf-1"><strong>' + yearsTeaching() + '+</strong> years teaching</span><span class="tutor-float tf-2"><strong>Ph.D.</strong> in Mathematics</span></div>' : "") +
+      '</div></section>' +
+      '<div class="wrap"><dl class="tutor-stats">' +
+      '<div><dt>' + yearsTeaching() + '+</dt><dd>years teaching mathematics at IBA Karachi</dd></div>' +
+      (top ? '<div><dt>' + esc(top.year) + '</dt><dd>' + esc(top.title) + '</dd></div>' : "") +
+      '<div><dt>' + posted + '</dt><dd>free lessons, solutions and past-paper sets on this site</dd></div>' +
+      '<div><dt>1-to-1</dt><dd>online lessons planned around your exam</dd></div></dl></div>' +
+      '<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">What I tutor</p><h2>Pick your level</h2><p>One-to-one online lessons, planned around your syllabus and your exam date.</p></div></div><div class="tutor-levels">' +
+      (T.levels || []).map(function (l, i) { return '<a class="tutor-level tl-' + (i % 3) + '" href="' + esc(l.link) + '"><span class="band"><span class="codes">' + esc(l.codes) + '</span><span class="bsym" aria-hidden="true">' + bandSyms[i % 3] + '</span></span><span class="body"><h3>' + esc(l.title) + '</h3><p>' + esc(l.text) + '</p><span class="go">See the free material →</span></span></a>'; }).join("") +
       '</div></div></section>' +
-      '<section class="section" id="tutor-material"><div class="wrap"><div class="section-head"><div><h2>Try my material first</h2><p>Everything below is free. It is the same material I use with students, so you can see how I explain before you book.</p></div></div>' +
+      '<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">How I teach</p><h2>' + esc(T.approachHeading || "How I teach") + '</h2></div></div><div class="approach tutor-why">' +
+      (T.approach || []).map(function (a, i) { return '<div class="panel"><span class="sym" aria-hidden="true">' + syms[i % 3] + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.text) + '</p></div>'; }).join("") +
+      '</div></div></section>' +
+      '<section class="section" id="tutor-material"><div class="wrap"><div class="section-head"><div><p class="eyebrow"><span class="chip chip-new">Free</span> Before you book</p><h2>Try my material first</h2><p>Everything below is free. It is the same material I use with students, so you can see how I explain before you book.</p></div></div>' +
       (guide ? '<div class="guide-card" style="margin-bottom:1.5rem"><a class="guide-thumb" href="' + esc(guide.pdf) + '" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="' + esc(guide.cover) + '.webp"><img src="' + esc(guide.cover) + '.jpg" width="480" height="679" alt="Cover of ' + esc(guide.title) + '" loading="lazy" decoding="async"></picture></a><div><span class="eyebrow">New to Cambridge? · PDF · ' + guide.pages + ' pages</span><h2>' + esc(guide.title) + '</h2><p>Not sure which course or tier is right? This guide compares 4024, 0580, 0607 and Additional Mathematics, and explains which papers you sit.</p><p class="guide-actions"><a class="btn btn-ghost" href="' + esc(guide.pdf) + '" target="_blank" rel="noopener">Read the guide</a></p></div></div>' : "") +
       '<h3 class="tutor-sub">Cambridge O Level, IGCSE and AS & A Level</h3><div class="course-grid">' + camb.map(courseCard).join("") + '</div>' +
       '<h3 class="tutor-sub">University courses</h3><div class="course-grid">' + uni.map(courseCard).join("") + '</div>' +
       (L.youtube ? '<p class="tutor-yt"><a class="btn btn-ghost" href="' + esc(L.youtube) + '" target="_blank" rel="noopener">' + I.youtube + 'Video lectures on YouTube</a><a class="btn btn-ghost" href="#books">Linear Algebra lecture notes</a></p>' : "") +
       '</div></section>' +
-      '<section class="section"><div class="wrap"><h2 style="margin-bottom:1.25rem">How I teach</h2><div class="approach">' +
-      (T.approach || []).map(function (a, i) { return '<div class="panel"><span class="sym" aria-hidden="true">' + syms[i % 3] + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.text) + '</p></div>'; }).join("") +
-      '</div></div></section>' +
-      '<section class="section"><div class="wrap two-col"><div><h2>Recognition for teaching</h2><ul class="awards" style="margin-top:1rem">' + teachAwards.map(awardRow).join("") + '</ul></div>' +
+      '<section class="section"><div class="wrap two-col"><div><h2>Recognition for teaching</h2><ul class="awards tutor-awards" style="margin-top:1rem">' + teachAwards.map(awardRow).join("") + '</ul></div>' +
       '<div><h2>University courses I have taught</h2><p class="muted" style="margin-top:.35rem">At IBA Karachi since 2011. Courses marked “Materials” have lectures on this site.</p><div style="margin-top:.75rem">' + tlist(ug) + '</div></div></div></section>' +
-      '<section class="section"><div class="wrap"><div class="panel tutor-start"><h2>How to start</h2><ol class="tutor-steps">' +
+      '<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Getting started</p><h2>How to start</h2></div></div><ol class="tutor-steps">' +
       (T.steps || []).map(function (st, i) { return '<li><span class="num">' + (i + 1) + '</span><div><h3>' + esc(st.title) + '</h3><p>' + esc(st.text) + '</p></div></li>'; }).join("") +
-      '</ol><div class="contact-line" style="margin-top:1.25rem"><span class="addr">' + esc(S.email) + '</span><button class="btn btn-ghost btn-sm" type="button" data-copy="' + esc(S.email) + '">Copy</button>' + cta + '</div></div></div></section>';
+      '</ol></div></section>' +
+      '<section class="section"><div class="wrap"><div class="tutor-cta"><div><h2>' + esc(T.ctaHeading || "Ready to start?") + '</h2><p>' + esc(T.ctaText || "") + '</p></div>' +
+      '<div class="tutor-cta-actions"><a class="btn btn-sun" href="' + esc(mail) + '">Email about tutoring</a><span class="tutor-mail"><span class="addr">' + esc(S.email) + '</span><button class="btn btn-glass btn-sm" type="button" data-copy="' + esc(S.email) + '">Copy</button></span></div></div></div></section>';
   }
 
   function timeline(list, roleKey, placeKey) {
