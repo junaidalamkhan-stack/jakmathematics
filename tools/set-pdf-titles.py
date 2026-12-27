@@ -1,6 +1,7 @@
 # Set search-friendly PDF Title metadata from content/courses.json (incremental update; pages untouched).
 # Usage: python3 -I tools/set-pdf-titles.py . [--apply] [materials folder prefix ...]
 # Covers the 9709, 4024 and 0607 folders (0580 PDFs already carry good titles). Rerun with --apply after posting new PDFs there.
+import sys, json, re, glob, os
 from pypdf import PdfReader, PdfWriter
 R = sys.argv[1]; APPLY = "--apply" in sys.argv
 FILT = [a for a in sys.argv[2:] if not a.startswith("--")]
@@ -26,6 +27,8 @@ for cid, pre in [("9709-pure-mathematics-1-solutions", "9709 Pure Maths 1"), ("9
         for _, u in files_of(l):
             t = str(PdfReader(os.path.join(R, u)).metadata.get("/Title", ""))
             core = re.sub(r"\s*-\s*full worked solutions\s*$", "", t).replace("mathrm", "")
+            core = re.sub(r"^9709 Pure Maths [^,]+, ", "", core)
+            core = re.sub(r" \(worked solutions\) \| JAK Mathematics$", "", core)
             if not core: core = l["title"]
             want[u] = f"{pre}, {core} (worked solutions) | JAK Mathematics"
 
