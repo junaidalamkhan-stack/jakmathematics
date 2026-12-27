@@ -500,7 +500,7 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .tutor-badge { display: inline-flex; align-items: center; gap: .45rem; padding: .35rem .8rem; border-radius: 999px; background: rgba(246, 196, 83, .16); border: 1px solid rgba(246, 196, 83, .55); color: var(--sun); font-size: var(--t-sm); font-weight: 600; }
 .tutor-tagline { margin-top: var(--s-4); font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .75); }
 .tutor-hero h1 { margin-top: .5rem; font-size: clamp(2.3rem, 5.6vw, 4rem); letter-spacing: -.015em; color: #fff; }
-.tutor-hero h1 em { font-style: italic; color: var(--sun); background: linear-gradient(transparent 70%, rgba(246, 196, 83, .28) 70%); padding-inline: .1em; }
+.tutor-hero h1 em { font-style: italic; color: var(--sun); background: linear-gradient(transparent 70%, rgba(246, 196, 83, .28) 70%); padding-inline: .1em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .tutor-intro { margin-top: var(--s-4); max-width: 38rem; font-size: 1.0625rem; color: rgba(255, 255, 255, .86); }
 .tutor-pills { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .tutor-pills li { padding: .35rem .75rem; border-radius: 999px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .22); font-size: var(--t-sm); font-weight: 600; }
