@@ -94,6 +94,8 @@ def build_set(st):
             h1 = f"{st['course']}: {name} Past Papers with Answers and Worked Solutions"
         topic_label = u0.get("label", f"Topic {i + 1}")
         banner_unit = tiers[-1][3]
+        if len(st["tiers"]) > 1:  # the topic banners name one tier, so a page for both tiers uses the folder banner
+            banner_unit = {"cover": C[st["parent"]]["cover"], "coverAlt": C[st["parent"]].get("coverAlt", "")}
         intro = [f"{name} is {topic_label} of the {st['course']} syllabus. {tiers[-1][3]['summary']}",
                  f"This page collects my past-paper booklets for {name.lower()}: the real exam questions from {st['years']}, "
                  "sorted by subtopic, each with worked solutions written the way the mark scheme gives the marks."]
