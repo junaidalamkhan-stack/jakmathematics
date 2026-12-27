@@ -660,6 +660,11 @@
     "ctaText": "Email me your level, your syllabus and your exam date, and we can plan your first lesson.",
     "whatsappHeading": "Get new material straight to your phone",
     "whatsappText": "Follow my free WhatsApp channel to hear first when new worked solutions, topic-wise past papers and lecture notes go up on this site, along with news about online tutoring.",
-    "whatsappButton": "Follow on WhatsApp"
+    "whatsappButton": "Follow on WhatsApp",
+    "heroButtonNotes": {
+      "email": "For tutoring and guidance",
+      "material": "Cambridge O & A Level material",
+      "whatsapp": "Updates on new material and tutoring"
+    }
   }
 }
