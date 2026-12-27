@@ -848,7 +848,8 @@
       "coveredBy": "",
       "cvTitle": "",
       "related": [
-        "aku-eb-class-10-linear-inequalities"
+        "aku-eb-class-10-linear-inequalities",
+        "aku-eb-class-10-regular-polygons"
       ],
       "units": [
         {
@@ -3910,6 +3911,91 @@
           "topic": "Formula Reference and Answer Key",
           "summary": "Appendix A collects the definitions and results used in the exercises; Appendix B gives the answers to Exercises 7.1, 7.2 and 7.3.",
           "lecture": "materials/aku-eb-class-10-linear-inequalities/LI-08-formula-reference-and-answer-key.pdf",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "aku-eb-class-10-regular-polygons",
+      "cover": "materials/aku-eb-class-10-regular-polygons/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Geometrical Properties of Regular Polygons, Class 10 Mathematics Unit 13, AKU-EB and other boards, PDF lecture in 5 parts",
+      "title": "Geometrical Properties of Regular Polygons",
+      "level": "Secondary",
+      "group": "aku-eb",
+      "status": "active",
+      "featured": true,
+      "order": 5,
+      "icon": "school",
+      "term": "Class 10 \u00b7 Unit 13",
+      "summary": "The Class 10 Unit 13 lecture in 5 parts: properties of parallelograms, the midpoint theorem, rectangles and squares, and real-world problems.",
+      "description": "Class 10 Mathematics, Unit 13 (AKU-EB syllabus, Student Learning Outcomes 13.1.1 and 13.2.1): the lecture Geometrical Properties of Regular Polygons, divided into 5 PDF parts. It proves the properties of parallelograms, how to recognise a parallelogram and the midpoint theorem (13.1), and applies them to triangles, rectangles and squares in real-world problems (13.2). Each exercise has AKU-EB past-paper questions and further practice, with an answer key and a formula reference at the end.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Part",
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "matric-mathematics"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Getting Ready: Facts We Shall Use",
+          "topic": "13.1 Parallelograms and the Midpoint Theorem",
+          "summary": "The syllabus coverage map and introduction, then the facts the proofs rely on: parallel lines and a transversal, angle sums of triangles and quadrilaterals, and congruent triangles (Chapter 1).",
+          "lecture": "materials/aku-eb-class-10-regular-polygons/RP-01-getting-ready.pdf",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2,
+          "title": "Parallelograms and Their Properties",
+          "topic": "13.1 Parallelograms and the Midpoint Theorem",
+          "summary": "In a parallelogram the opposite sides are congruent, the opposite angles are congruent and the diagonals bisect each other, with worked examples and Exercise 2 (Chapter 2).",
+          "lecture": "materials/aku-eb-class-10-regular-polygons/RP-02-parallelograms-and-their-properties.pdf",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 3,
+          "title": "Recognising a Parallelogram and the Midpoint Theorem",
+          "topic": "13.1 Parallelograms and the Midpoint Theorem",
+          "summary": "A quadrilateral with one pair of sides parallel and congruent is a parallelogram (Chapter 3), and the midpoint theorem and its converse (Chapter 4), with Exercises 3 and 4.",
+          "lecture": "materials/aku-eb-class-10-regular-polygons/RP-03-recognising-a-parallelogram-and-the-midpoint-theorem.pdf",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 4,
+          "title": "Rectangles, Squares and Real-World Applications",
+          "topic": "13.2 Rectangles, Squares and Applications",
+          "summary": "Rectangles and squares as special parallelograms (Chapter 5), and real-world problems for triangles, rectangles and squares (Chapter 6), with Exercises 5 and 6.",
+          "lecture": "materials/aku-eb-class-10-regular-polygons/RP-04-rectangles-squares-and-applications.pdf",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 5,
+          "title": "Combined Problems, Answer Key and Formula Reference",
+          "topic": "Combined Problems, Answer Key and Reference",
+          "summary": "Combined problems across the unit (Chapter 7), the answers to all exercises (Appendix A), and key results, choosing the right result and seven mistakes that cost marks (Appendix B).",
+          "lecture": "materials/aku-eb-class-10-regular-polygons/RP-05-combined-problems-answers-and-reference.pdf",
           "slides": "",
           "notes": "",
           "extras": [],
