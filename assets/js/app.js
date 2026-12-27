@@ -442,12 +442,12 @@
       '<label style="display:flex;gap:.4rem;align-items:center;font-size:.875rem;color:var(--muted)"><input type="checkbox" id="availOnly"> Posted only</label>' +
       '</div><div id="lecList"></div></div></section>') + subfolderSection(c) + tutorialSection(c);
   }
-  // Subfolders listed below a course's own units or lectures (a course with both units and children).
+  // Subfolders listed below a course's own units or lectures (a course with both units and children). Plain course-grid, so the cards keep the size of the unit cards above them however few there are.
   function subfolderSection(c) {
     var kids = childrenOf(c);
     if (!kids.length) return "";
     return '<section class="section" id="subfolders" style="padding-top:1rem"><div class="wrap"><div class="section-head"><div><h2>' + esc(c.childrenHeading || "More in this folder") + '</h2>' + (c.childrenIntro ? '<p>' + esc(c.childrenIntro) + '</p>' : "") + '</div></div>' +
-      '<div class="course-grid course-grid-fit' + (kids.length === 1 ? ' single' : '') + '">' + kids.map(courseCard).join("") + '</div></div></section>';
+      '<div class="course-grid">' + kids.map(courseCard).join("") + '</div></div></section>';
   }
   // Breadcrumb: Courses tab / folder (if any) / this course.
   function crumbs(c) {
