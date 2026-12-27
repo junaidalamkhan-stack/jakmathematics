@@ -56,6 +56,7 @@
     linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>',
     whatsapp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.9A9 9 0 1 1 8 19.4L3 21z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-.8.8c-.9-.4-1.7-1.2-2.1-2.1l.8-.8-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg>',
     youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>',
     scholar: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 1.66 2.91 3 6.5 3s6.5-1.34 6.5-3v-3.4L12 16.2l-6.5-3.6z"/></svg>',
     researchgate: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><text x="12" y="16.2" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="currentColor" stroke="none">RG</text></svg>',
     ext: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
@@ -351,7 +352,7 @@
       (guide ? '<p class="hero-cta"><a href="' + esc(guide.lec.page) + '">Read ' + esc(guide.lec.title) + '</a></p>' : "") + '</div></section>' +
     '';
   }
-  var SOCIAL = [["github", "GitHub"], ["youtube", "YouTube · JAK Mathematics"], ["whatsapp", "WhatsApp Channel"], ["youtubeUrdu", "YouTube · Ms Khudaija Junaid"], ["linkedin", "LinkedIn"], ["scholar", "Google Scholar"], ["researchgate", "ResearchGate"]];
+  var SOCIAL = [["github", "GitHub"], ["youtube", "YouTube · JAK Mathematics"], ["whatsapp", "WhatsApp Channel"], ["facebook", "Facebook · JAK Mathematics"], ["youtubeUrdu", "YouTube · Ms Khudaija Junaid"], ["linkedin", "LinkedIn"], ["scholar", "Google Scholar"], ["researchgate", "ResearchGate"]];
   function researchProfiles() {
     var L = S.links || {};
     var b = [["scholar", "Google Scholar profile"], ["researchgate", "ResearchGate profile"]].filter(function (x) { return L[x[0]]; });
