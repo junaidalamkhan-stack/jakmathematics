@@ -4,7 +4,7 @@ Cambridge International AS & A Level Mathematics 9709, Paper 2 and Paper 3 past-
 (February/March 2018 to May/June 2026), grouped by the chapters of the Pure Mathematics 2 & 3 Coursebook,
 with an answer key and worked solutions marked as in the official mark scheme. Chapters 1 to 6 have
 Paper 2 and Paper 3 questions; Chapters 7 to 11 are Paper 3 only. One folder per chapter.
-Shown on the website as its own course, with the banner `cover-copper-1200.jpg` (and WebP copies), at
+Shown on the website as its own course, with the banner `cover-v2-1200.jpg` (and WebP copies), at
 https://jakmathematics.com/#course-9709-pure-mathematics-2-3-past-papers
 
 ## Posting a chapter's past papers
