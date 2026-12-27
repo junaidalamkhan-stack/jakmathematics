@@ -76,6 +76,9 @@ def build(p):
         toc.append(f'<li><a href="#{uid}">{e(name)}</a></li>')
         urows = [l for l in rows if l["topic"] == u["name"] and l.get("extras")]
         body = [f'<section id="{uid}"><h2>{e(name)}</h2><p>{e(u["summary"])}</p>']
+        tp = f"{p['parent']}-{slug(u['name'])}"
+        if (ROOT / f"{tp}.html").exists():
+            body.append(f'<p><a href="/{tp}">{e(u["name"])} topic page: every subtopic booklet{" for Core and Extended" if multi else ""} on one page →</a></p>')
         if urows:
             posted_units += 1
             for l in urows:
