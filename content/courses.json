@@ -4098,15 +4098,16 @@
       "order": 4,
       "icon": "integral",
       "term": "AS & A Level \u00b7 Paper 1",
-      "summary": "Cambridge 9709 Paper 1 in one place: worked solutions to the coursebook exercises and topic-wise past papers from 2018 to 2026.",
-      "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), in two folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 1 Coursebook, and Paper 1 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions.",
+      "summary": "Cambridge 9709 Paper 1 in one place: worked solutions to the coursebook exercises, topic-wise past papers from 2018 to 2026, and a student workbook for every topic.",
+      "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), in three folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 1 Coursebook; Paper 1 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions; and a student workbook for each syllabus topic, 1.1 to 1.8.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
         "9709-pure-mathematics-1-solutions",
-        "9709-pure-mathematics-1-past-papers"
+        "9709-pure-mathematics-1-past-papers",
+        "9709-pure-mathematics-1-workbook"
       ],
       "lectures": []
     },
@@ -5175,6 +5176,198 @@
       "unitWord": "Topic",
       "unitsHeading": "Topics",
       "unitsIntro": "Open a topic for its past-paper questions, answer key and mark-scheme solutions."
+    },
+    {
+      "id": "9709-pure-mathematics-1-workbook",
+      "parent": "9709-pure-mathematics-1",
+      "folderLabel": "Student Workbook",
+      "cover": "materials/9709-pure-mathematics-1-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 1, syllabus 9709 Paper 1, student workbook for topics 1.1 to 1.8",
+      "title": "9709 Pure Mathematics 1: Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 6,
+      "icon": "integral",
+      "term": "AS & A Level \u00b7 Paper 1",
+      "summary": "A student workbook for each Paper 1 syllabus topic, 1.1 to 1.8: worked examples, graded exercises, and checked answers with worked solutions.",
+      "description": "A student workbook for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), written by Dr. Junaid Alam Khan for the 2026\u20132027 and 2028\u20132030 syllabuses. There is one workbook for each of the eight syllabus topics, 1.1 Quadratics to 1.8 Integration, each with worked examples, graded exercises, and checked answers with worked solutions. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "topics",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "9709-pure-mathematics-1-solutions",
+        "9709-pure-mathematics-1-past-papers"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "1.1",
+          "title": "Quadratics",
+          "topic": "Quadratics",
+          "summary": "Topic 1.1 Quadratics: Completing the square, the discriminant, quadratic inequalities, simultaneous equations and the intersection of a line and a curve. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-1-quadratics/P1-1.1-quadratics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 2,
+          "numLabel": "1.2",
+          "title": "Functions",
+          "topic": "Functions",
+          "summary": "Topic 1.2 Functions: Domain and range, one-one functions, composite and inverse functions, and transformations of graphs. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-2-functions/P1-1.2-functions-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 3,
+          "numLabel": "1.3",
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Topic 1.3 Coordinate geometry: Lines, gradients, parallel and perpendicular lines, mid-points and distances, and the equation of a circle. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-3-coordinate-geometry/P1-1.3-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 4,
+          "numLabel": "1.4",
+          "title": "Circular measure",
+          "topic": "Circular measure",
+          "summary": "Topic 1.4 Circular measure: Radians, arc length and sector area, and problems on segments and composite shapes. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-4-circular-measure/P1-1.4-circular-measure-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 5,
+          "numLabel": "1.5",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topic 1.5 Trigonometry: Graphs of trigonometric functions, exact values, inverse functions, identities and solving trigonometric equations. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-5-trigonometry/P1-1.5-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 6,
+          "numLabel": "1.6",
+          "title": "Series",
+          "topic": "Series",
+          "summary": "Topic 1.6 Series: Binomial expansions, arithmetic and geometric progressions, and sums to infinity. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-6-series/P1-1.6-series-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 7,
+          "numLabel": "1.7",
+          "title": "Differentiation",
+          "topic": "Differentiation",
+          "summary": "Topic 1.7 Differentiation: Gradients, the chain rule, tangents and normals, stationary points, increasing and decreasing functions, and rates of change. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-7-differentiation/P1-1.7-differentiation-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 8,
+          "numLabel": "1.8",
+          "title": "Integration",
+          "topic": "Integration",
+          "summary": "Topic 1.8 Integration: Integration as the reverse of differentiation, definite integrals, areas under and between curves, and volumes of revolution. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/topic-1-8-integration/P1-1.8-integration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        }
+      ]
     },
     {
       "id": "9709-pure-mathematics-2-3",
