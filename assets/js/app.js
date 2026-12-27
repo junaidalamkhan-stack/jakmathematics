@@ -665,6 +665,7 @@
       '<h3 class="tutor-sub">Cambridge O Level, IGCSE and AS & A Level</h3><div class="course-grid">' + camb.map(courseCard).join("") + '</div>' +
       '<h3 class="tutor-sub">University courses</h3><div class="course-grid">' + uni.map(courseCard).join("") + '</div>' +
       (L.youtube ? '<p class="tutor-yt"><a class="btn btn-ghost" href="' + esc(L.youtube) + '" target="_blank" rel="noopener">' + I.youtube + 'Video lectures on YouTube</a><a class="btn btn-ghost" href="#books">Linear Algebra lecture notes</a></p>' : "") +
+      (L.whatsapp ? '<div class="tutor-wa"><span class="tutor-wa-icon" aria-hidden="true">' + I.whatsapp + '</span><div><span class="eyebrow">WhatsApp channel · Free</span><h3>' + esc(T.whatsappHeading || "Follow my WhatsApp channel") + '</h3><p>' + esc(T.whatsappText || "") + '</p></div><a class="btn btn-wa" href="' + esc(L.whatsapp) + '" target="_blank" rel="noopener">' + I.whatsapp + esc(T.whatsappButton || "Follow on WhatsApp") + '</a></div>' : "") +
       '</div></section>' +
       '<section class="section"><div class="wrap two-col"><div><h2>Recognition for teaching</h2><ul class="awards tutor-awards" style="margin-top:1rem">' + teachAwards.map(awardRow).join("") + '</ul></div>' +
       '<div><h2>University courses I have taught</h2><p class="muted" style="margin-top:.35rem">At IBA Karachi since 2011. Courses marked “Materials” have lectures on this site.</p><div style="margin-top:.75rem">' + tlist(ug) + '</div></div></div></section>' +

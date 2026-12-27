@@ -557,6 +557,18 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .tutor-cta p { margin-top: .4rem; max-width: 34rem; color: rgba(255, 255, 255, .85); }
 .tutor-cta-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: .7rem; }
 .tutor-mail { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; font-family: var(--f-mono); font-size: var(--t-sm); color: rgba(255, 255, 255, .9); }
+/* WhatsApp channel box on the Teaching page */
+.tutor-wa { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s-4); align-items: center; margin-top: var(--s-6); padding: var(--s-5); border-radius: 18px; border: 1px solid color-mix(in srgb, #25d366 45%, var(--line)); background: linear-gradient(135deg, color-mix(in srgb, #25d366 14%, var(--surface)), var(--surface) 70%); }
+.tutor-wa-icon { width: 3.5rem; height: 3.5rem; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: 0 0 0 6px color-mix(in srgb, #25d366 20%, transparent); }
+.tutor-wa-icon svg { width: 1.9rem; height: 1.9rem; }
+.tutor-wa .eyebrow { color: #128c4a; font-weight: 600; }
+.tutor-wa h3 { font-size: 1.35rem; margin: .2rem 0 .35rem; }
+.tutor-wa p { color: var(--muted); font-size: var(--t-sm); max-width: 40rem; }
+.btn-wa { background: #25d366; color: #0b2b17; font-size: var(--t-md); padding: .8rem 1.3rem; white-space: nowrap; }
+.btn-wa:hover { filter: brightness(1.05); }
+:root[data-theme="dark"] .tutor-wa .eyebrow { color: #4fe08a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tutor-wa .eyebrow { color: #4fe08a; } }
+@media (max-width: 700px) { .tutor-wa { grid-template-columns: auto minmax(0, 1fr); } .tutor-wa .btn-wa { grid-column: 1 / -1; } }
 @media (max-width: 900px) { .tutor-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
   .tutor-hero-inner { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); }
