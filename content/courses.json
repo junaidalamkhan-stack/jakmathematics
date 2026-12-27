@@ -847,10 +847,12 @@
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
-      "related": [
+      "children": [
         "aku-eb-class-10-linear-inequalities",
         "aku-eb-class-10-regular-polygons"
       ],
+      "childrenHeading": "Lecture PDFs",
+      "childrenIntro": "Complete Class 10 lectures as PDFs, each divided into parts.",
       "units": [
         {
           "name": "Matrices and Determinants",
@@ -3800,6 +3802,7 @@
     },
     {
       "id": "aku-eb-class-10-linear-inequalities",
+      "parent": "matric-mathematics",
       "cover": "materials/aku-eb-class-10-linear-inequalities/cover-1200.jpg",
       "coverAlt": "JAK Mathematics: Linear Inequalities, Class 10 Mathematics Unit 7, AKU-EB and other boards, PDF lecture in 8 parts",
       "title": "Linear Inequalities",
@@ -3817,9 +3820,6 @@
       "itemLabel": "Part",
       "coveredBy": "",
       "cvTitle": "",
-      "related": [
-        "matric-mathematics"
-      ],
       "lectures": [
         {
           "number": 1,
@@ -3921,6 +3921,7 @@
     },
     {
       "id": "aku-eb-class-10-regular-polygons",
+      "parent": "matric-mathematics",
       "cover": "materials/aku-eb-class-10-regular-polygons/cover-1200.jpg",
       "coverAlt": "JAK Mathematics: Geometrical Properties of Regular Polygons, Class 10 Mathematics Unit 13, AKU-EB and other boards, PDF lecture in 5 parts",
       "title": "Geometrical Properties of Regular Polygons",
@@ -3938,9 +3939,6 @@
       "itemLabel": "Part",
       "coveredBy": "",
       "cvTitle": "",
-      "related": [
-        "matric-mathematics"
-      ],
       "lectures": [
         {
           "number": 1,

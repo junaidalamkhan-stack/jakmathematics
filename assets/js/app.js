@@ -102,6 +102,8 @@
   function parentOf(c) { var p = c && c.parent ? findCourse(c.parent) : null; return p && p.status === "active" ? p : null; }
   function childrenOf(c) { return (c.children || []).map(findCourse).filter(function (x) { return x && x.status === "active"; }); }
   function topLevel(c) { return !parentOf(c); }
+  // A folder page holds only subfolders. A course with its own units or lectures may also have children: it keeps its course page and lists them in a section below (course.childrenHeading, course.childrenIntro).
+  function isFolder(c) { return (c.children || []).length > 0 && !(c.lectures || []).length && !(c.units || []).length; }
   function shortTitle(c) { var p = parentOf(c); return c.folderLabel || (p && c.title.indexOf(p.title + ":") === 0 ? c.title.slice(p.title.length + 1).trim() : c.title); }
   function filesOf(lec) {
     var f = [];
@@ -249,7 +251,7 @@
 
   /* ---------------- Shared fragments ---------------- */
   function courseCard(c) {
-    var st = courseStats(c), kids = childrenOf(c);
+    var st = courseStats(c), kids = isFolder(c) ? childrenOf(c) : [];
     var count = kids.length ? kids.length + (kids.length === 1 ? " folder" : " folders") : st.available ? st.available + " of " + st.total + " posted" : "Coming soon";
     return '<a class="course-card" href="#course-' + esc(c.id) + '">' +
       (c.cover ? coverImg(c, "card-cover", "(min-width: 700px) 22rem, 92vw", true) : '<span class="glyph" aria-hidden="true">' + glyph(c.icon) + '</span>') +
@@ -419,7 +421,7 @@
   function pageCourse(id) {
     var c = findCourse(id);
     if (!c) return pageNotFound();
-    if ((c.children || []).length) return pageFolder(c);
+    if (isFolder(c)) return pageFolder(c);
     var st = courseStats(c);
     var topics = uniq((c.lectures || []).map(function (l) { return l.topic || "Lectures"; }));
     var types = uniq([].concat.apply([], (c.lectures || []).map(function (l) { return filesOf(l).map(function (f) { return f.type; }); })));
@@ -438,7 +440,14 @@
       (types.length > 1 ? '<div class="chips" role="group" aria-label="Material type"><button class="filter-chip" type="button" data-type="all" aria-pressed="true">All</button>' + types.map(function (t) { return '<button class="filter-chip" type="button" data-type="' + esc(t) + '" aria-pressed="false">' + esc(TYPE_LABEL[t] || t) + '</button>'; }).join("") + '</div>' : "") +
       (topics.length > 1 ? '<label class="sr-only" for="topicSel">Topic</label><select class="select" id="topicSel"><option value="">All topics</option>' + topics.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join("") + '</select>' : "") +
       '<label style="display:flex;gap:.4rem;align-items:center;font-size:.875rem;color:var(--muted)"><input type="checkbox" id="availOnly"> Posted only</label>' +
-      '</div><div id="lecList"></div></div></section>') + tutorialSection(c);
+      '</div><div id="lecList"></div></div></section>') + subfolderSection(c) + tutorialSection(c);
+  }
+  // Subfolders listed below a course's own units or lectures (a course with both units and children).
+  function subfolderSection(c) {
+    var kids = childrenOf(c);
+    if (!kids.length) return "";
+    return '<section class="section" id="subfolders" style="padding-top:1rem"><div class="wrap"><div class="section-head"><div><h2>' + esc(c.childrenHeading || "More in this folder") + '</h2>' + (c.childrenIntro ? '<p>' + esc(c.childrenIntro) + '</p>' : "") + '</div></div>' +
+      '<div class="course-grid course-grid-fit' + (kids.length === 1 ? ' single' : '') + '">' + kids.map(courseCard).join("") + '</div></div></section>';
   }
   // Breadcrumb: Courses tab / folder (if any) / this course.
   function crumbs(c) {
@@ -617,7 +626,7 @@
     var ug = cvCourses("Undergraduate");
     var camb = active().filter(function (c) { return courseGroup(c) === "cambridge" && topLevel(c); });
     var uni = active().filter(function (c) { return courseGroup(c) === "university" && topLevel(c); });
-    var posted = 0; active().forEach(function (c) { if (!(c.children || []).length) posted += courseStats(c).available; });
+    var posted = 0; active().forEach(function (c) { if (!isFolder(c)) posted += courseStats(c).available; });
     var teachAwards = (S.awards || []).filter(function (a) { return a.teaching; });
     var guide = (groupOf("cambridge") || {}).guide;
     var syms = ["∀", "⇒", "∴"];
