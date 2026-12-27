@@ -646,7 +646,8 @@
       '<p class="tutor-tagline">' + esc(T.tagline || "Online maths tutoring") + '</p>' +
       '<h1>' + headline + '</h1><p class="tutor-intro">' + esc(T.intro || "") + '</p>' +
       ((T.pills || []).length ? '<ul class="tutor-pills" aria-label="Syllabuses I tutor">' + T.pills.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' : "") +
-      '<div class="hero-cta"><a class="btn btn-sun" href="' + esc(mail) + '">Email about tutoring</a><a class="btn btn-glass" href="#tutor-material">Try my free material</a></div></div>' +
+      '<div class="hero-cta"><a class="btn btn-sun tutor-email" href="' + esc(mail) + '" aria-label="Email ' + esc(S.email) + ' about tutoring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>' + esc(S.email) + '</a><a class="btn btn-glass" href="#courses-cambridge">Try my material for free</a>' +
+      (L.whatsapp ? '<a class="btn btn-wa" href="' + esc(L.whatsapp) + '" target="_blank" rel="noopener">' + I.whatsapp + 'WhatsApp channel</a>' : "") + '</div></div>' +
       (S.photo ? '<div class="tutor-photo-wrap"><img class="tutor-photo" src="' + esc(S.photo) + '" alt="Portrait of ' + esc(S.name) + '" width="250" height="344">' +
         '<span class="tutor-float tf-1"><strong>' + yearsTeaching() + '+</strong> years teaching</span><span class="tutor-float tf-2"><strong>Ph.D.</strong> in Mathematics</span></div>' : "") +
       '</div></section>' +
