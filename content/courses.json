@@ -5191,8 +5191,8 @@
       "order": 6,
       "icon": "integral",
       "term": "AS & A Level \u00b7 Paper 1",
-      "summary": "A student workbook for each Paper 1 syllabus topic, 1.1 to 1.8: worked examples, graded exercises, and checked answers with worked solutions.",
-      "description": "A student workbook for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), written by Dr. Junaid Alam Khan for the 2026\u20132027 and 2028\u20132030 syllabuses. There is one workbook for each of the eight syllabus topics, 1.1 Quadratics to 1.8 Integration, each with worked examples, graded exercises, and checked answers with worked solutions. Everything is posted as PDFs.",
+      "summary": "A student workbook for each Paper 1 syllabus topic, 1.1 to 1.8, and the complete workbook in one book: worked examples, graded exercises, and checked answers with worked solutions.",
+      "description": "A student workbook for Cambridge International AS & A Level Mathematics 9709, Paper 1 (Pure Mathematics 1), written by Dr. Junaid Alam Khan for the 2026\u20132027 and 2028\u20132030 syllabuses. There is one workbook for each of the eight syllabus topics, 1.1 Quadratics to 1.8 Integration, each with worked examples, graded exercises, and checked answers with worked solutions. The complete workbook, with all eight topics in one book, is first in the list. Everything is posted as PDFs.",
       "prerequisites": "",
       "textbook": "",
       "itemLabel": "Topic",
@@ -5207,6 +5207,28 @@
         "9709-pure-mathematics-1-past-papers"
       ],
       "lectures": [
+        {
+          "number": 0,
+          "numLabel": "1.1\u20131.8",
+          "title": "Complete workbook",
+          "topic": "Complete workbook",
+          "summary": "All eight Paper 1 topics, 1.1 Quadratics to 1.8 Integration, in one 284-page book: worked examples, graded exercises, and checked answers with worked solutions.",
+          "cover": "materials/9709-pure-mathematics-1-workbook/complete-workbook/complete-workbook-cover-1200.jpg",
+          "coverAlt": "9709 Pure Mathematics 1 complete student workbook, topics 1.1 to 1.8, JAK Mathematics",
+          "unitNumber": 0,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Complete workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-1-workbook/complete-workbook/P1-complete-workbook-topics-1.1-to-1.8.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
         {
           "number": 1,
           "numLabel": "1.1",
