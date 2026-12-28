@@ -589,4 +589,9 @@ code { font-family: var(--f-mono); font-size: .9em; }
 }
 @media (max-width: 480px) { .tutor-stats dt { font-size: 1.6rem; } .tutor-stats div { padding: .8rem; } }
 @media (prefers-reduced-motion: reduce) { .tutor-floaters span { animation: none; } .tutor-level, .tutor-why .panel, .btn-sun { transition: none; } .tutor-level:hover, .tutor-why .panel:hover { transform: none; } }
-.guide-list { display: grid; gap: var(--s-4); }
+.guide-list { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); }
+.guide-list .guide-card { grid-template-columns: 5.5rem 1fr; gap: var(--s-3, .75rem); align-items: start; padding: var(--s-3, .75rem) var(--s-4); }
+.guide-list .guide-card h3 { font-size: 1.1rem; line-height: 1.3; margin: .2rem 0 .35rem; }
+.guide-list .guide-card p { font-size: .9rem; line-height: 1.45; margin-bottom: .6rem; }
+.guide-list .guide-card .eyebrow { font-size: .68rem; }
+.guide-list .guide-actions .btn { padding: .4rem .8rem; font-size: .85rem; min-height: 0; }
