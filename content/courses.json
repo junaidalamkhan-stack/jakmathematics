@@ -7083,7 +7083,7 @@
       "icon": "integral",
       "term": "O Level \u00b7 Papers 1 & 2",
       "summary": "Cambridge O Level Additional Mathematics 4037 Paper 1 and Paper 2 past-paper questions from 2020 to 2026, sorted by syllabus topic, with answer keys and worked solutions.",
-      "description": "Cambridge O Level Additional Mathematics 4037 past-paper questions from all Paper 1 and Paper 2 question papers, all variants, from May/June 2020 to May/June 2026, sorted by the fourteen topics of the 2025\u20132027 syllabus. From 2025 Paper 1 is a non-calculator paper; a calculator is allowed in Paper 2. Each topic has the questions, a short answer key and full worked solutions. Everything is posted as PDFs.",
+      "description": "Cambridge O Level Additional Mathematics 4037 past-paper questions from all Paper 1 and Paper 2 question papers, all variants, from May/June 2020 to May/June 2026, sorted by the fourteen topics of the 2025\u20132027 syllabus, with Topic 0 for the indices and surds that the syllabus assumes and Topic 14 in three parts: differentiation, integration and kinematics. From 2025 Paper 1 is a non-calculator paper; a calculator is allowed in Paper 2. Each topic has the questions, a short answer key and full worked solutions. Everything is posted as PDFs.",
       "prerequisites": "",
       "textbook": "",
       "itemLabel": "Topic",
@@ -7100,6 +7100,14 @@
       "unitsHeading": "Topics",
       "unitsIntro": "Open a topic for its past-paper questions, answer key and worked solutions.",
       "units": [
+        {
+          "name": "Indices and surds",
+          "label": "Topic 0",
+          "icon": "integral",
+          "summary": "Assumed knowledge for 4037: the laws of indices, simplifying surds and rationalising the denominator.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-00-indices-and-surds/topic-00-indices-and-surds-cover-1200.jpg",
+          "coverAlt": "Topic 0: Indices and surds, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
         {
           "name": "Functions",
           "label": "Topic 1",
@@ -7208,12 +7216,42 @@
           "name": "Differentiation and integration",
           "label": "Topic 14",
           "icon": "integral",
-          "summary": "Differentiation and integration, with applications to gradients, stationary points, kinematics and areas.",
+          "summary": "Differentiation, integration and kinematics, in three booklets: stationary points, tangents, rates of change, areas, and displacement, velocity and acceleration.",
           "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/topic-14-differentiation-and-integration-cover-1200.jpg",
           "coverAlt": "Topic 14: Differentiation and integration, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
         }
       ],
       "lectures": [
+        {
+          "number": 0,
+          "numLabel": "0",
+          "title": "Indices and surds",
+          "topic": "Indices and surds",
+          "summary": "19 Paper 1 and Paper 2 questions (114 marks) on indices and surds (assumed knowledge) from May/June 2020 to May/June 2026, sorted by subtopic: Indices, surds. Also 6 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 0,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-00-indices-and-surds/4037-00-indices-and-surds-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-00-indices-and-surds/4037-00-indices-and-surds-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-00-indices-and-surds/4037-00-indices-and-surds-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
         {
           "number": 1,
           "title": "Functions",
@@ -7566,27 +7604,120 @@
           "number": 13,
           "title": "Vectors in two dimensions",
           "topic": "Vectors in two dimensions",
-          "summary": "",
+          "summary": "31 Paper 1 and Paper 2 questions (247 marks) on vectors in two dimensions from May/June 2020 to May/June 2026, sorted by subtopic: Vectors and unit vectors, vector geometry, velocity. Also 1 mixed question from other topics that uses it. Each with an answer key and full worked solutions.",
           "unitNumber": 13,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-13-vectors-in-two-dimensions/4037-13-vectors-in-two-dimensions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-13-vectors-in-two-dimensions/4037-13-vectors-in-two-dimensions-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-13-vectors-in-two-dimensions/4037-13-vectors-in-two-dimensions-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-28"
         },
         {
           "number": 14,
-          "title": "Differentiation and integration",
+          "numLabel": "14A",
+          "title": "Differentiation",
           "topic": "Differentiation and integration",
-          "summary": "",
+          "summary": "77 Paper 1 and Paper 2 questions (552 marks) on differentiation from May/June 2020 to May/June 2026, sorted by subtopic: Differentiation and stationary points, tangents and normals, rates of change and small increments, practical maxima and minima, differentiation with integration. Also 24 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
           "unitNumber": 14,
           "lecture": "",
           "slides": "",
           "notes": "",
-          "extras": [],
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14a-differentiation-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14a-differentiation-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14a-differentiation-past-paper-solutions.pdf"
+            }
+          ],
           "video": "",
-          "updated": ""
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 15,
+          "numLabel": "14B",
+          "title": "Integration",
+          "topic": "Differentiation and integration",
+          "summary": "60 Paper 1 and Paper 2 questions (467 marks) on integration from May/June 2020 to May/June 2026, sorted by subtopic: Integrals, finding a curve, integration using a derivative, areas. Also 3 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14b-integration-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14b-integration-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14b-integration-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 16,
+          "numLabel": "14C",
+          "title": "Kinematics",
+          "topic": "Differentiation and integration",
+          "summary": "24 Paper 1 and Paper 2 questions (199 marks) on kinematics from May/June 2020 to May/June 2026, sorted by subtopic: Displacement, velocity and acceleration, motion graphs, calculus and motion graphs. Each with an answer key and full worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14c-kinematics-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14c-kinematics-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/4037-14c-kinematics-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
         }
       ]
     },
