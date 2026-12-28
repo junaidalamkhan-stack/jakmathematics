@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build one plain, Google-visible page per topic for the 4024, 0580 and 0607 past-paper folders,
+"""Build one plain, Google-visible page per topic for the 4024, 4037, 0580 and 0607 past-paper folders,
 from content/courses.json. Usage: python3 tools/make-cambridge-topic-pages.py .
 Pages: /<folder-id>-<topic-slug>, e.g. /0580-igcse-mathematics-algebra-and-graphs.
 Rerun after posting new 4024, 0580 or 0607 PDFs, then run tools/make-cambridge-pages.py and
@@ -18,6 +18,10 @@ SETS = [
      "course": "Cambridge O Level Mathematics 4024", "short": "O Level Maths 4024",
      "years": "May/June 2020 to May/June 2026",
      "tiers": [("4024-o-level-mathematics-past-papers", "", "Papers 1 and 2")]},
+    {"parent": "4037-o-level-additional-mathematics", "code": "4037", "level": "Cambridge O Level",
+     "course": "Cambridge O Level Additional Mathematics 4037", "short": "O Level Additional Maths 4037",
+     "years": "May/June 2020 to May/June 2026",
+     "tiers": [("4037-o-level-additional-mathematics-past-papers", "", "Papers 1 and 2")]},
     {"parent": "0580-igcse-mathematics", "code": "0580", "level": "Cambridge IGCSE",
      "course": "Cambridge IGCSE Mathematics 0580", "short": "IGCSE Maths 0580",
      "years": "February/March 2020 to May/June 2026",

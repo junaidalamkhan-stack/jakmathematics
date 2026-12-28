@@ -7047,6 +7047,550 @@
       ]
     },
     {
+      "id": "4037-o-level-additional-mathematics",
+      "cover": "materials/4037-o-level-additional-mathematics/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge O Level Additional Mathematics, Syllabus 4037 Papers 1 and 2, topic-wise past papers",
+      "title": "4037 O Level Additional Mathematics",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 9,
+      "icon": "integral",
+      "term": "O Level \u00b7 Papers 1 & 2",
+      "summary": "Cambridge O Level Additional Mathematics 4037 in one place: topic-wise past papers from 2020 to 2026, with answer keys and worked solutions.",
+      "description": "Everything for Cambridge O Level Additional Mathematics 4037, Papers 1 and 2: past-paper questions from May/June 2020 to May/June 2026, sorted by the fourteen topics of the 2025\u20132027 syllabus, each with an answer key and worked solutions.",
+      "prerequisites": "",
+      "textbook": "",
+      "coveredBy": "",
+      "cvTitle": "",
+      "children": [
+        "4037-o-level-additional-mathematics-past-papers"
+      ]
+    },
+    {
+      "id": "4037-o-level-additional-mathematics-past-papers",
+      "parent": "4037-o-level-additional-mathematics",
+      "folderLabel": "Topic-wise Past Papers",
+      "cover": "materials/4037-o-level-additional-mathematics-past-papers/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge O Level Additional Mathematics 4037, topic-wise past papers with answer keys and worked solutions",
+      "title": "4037 O Level Additional Mathematics: Topic-wise Past Papers",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 9,
+      "icon": "integral",
+      "term": "O Level \u00b7 Papers 1 & 2",
+      "summary": "Cambridge O Level Additional Mathematics 4037 Paper 1 and Paper 2 past-paper questions from 2020 to 2026, sorted by syllabus topic, with answer keys and worked solutions.",
+      "description": "Cambridge O Level Additional Mathematics 4037 past-paper questions from all Paper 1 and Paper 2 question papers, all variants, from May/June 2020 to May/June 2026, sorted by the fourteen topics of the 2025\u20132027 syllabus. From 2025 Paper 1 is a non-calculator paper; a calculator is allowed in Paper 2. Each topic has the questions, a short answer key and full worked solutions. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "topics",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "4024-o-level-mathematics-past-papers"
+      ],
+      "unitWord": "Topic",
+      "unitsHeading": "Topics",
+      "unitsIntro": "Open a topic for its past-paper questions, answer key and worked solutions.",
+      "units": [
+        {
+          "name": "Functions",
+          "label": "Topic 1",
+          "icon": "integral",
+          "summary": "Domain and range, composite and inverse functions, and graphs of modulus functions.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-01-functions/topic-01-functions-cover-1200.jpg",
+          "coverAlt": "Topic 1: Functions, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Quadratic functions",
+          "label": "Topic 2",
+          "icon": "integral",
+          "summary": "Completing the square, the discriminant, quadratic inequalities, and where a line meets a curve.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-02-quadratic-functions/topic-02-quadratic-functions-cover-1200.jpg",
+          "coverAlt": "Topic 2: Quadratic functions, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Factors of polynomials",
+          "label": "Topic 3",
+          "icon": "integral",
+          "summary": "The remainder and factor theorems, and factorising and solving cubic equations.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-03-factors-of-polynomials/topic-03-factors-of-polynomials-cover-1200.jpg",
+          "coverAlt": "Topic 3: Factors of polynomials, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Equations, inequalities and graphs",
+          "label": "Topic 4",
+          "icon": "integral",
+          "summary": "Modulus equations and inequalities, equations solved by substitution, and graphs of cubics and inequalities.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-04-equations-inequalities-and-graphs/topic-04-equations-inequalities-and-graphs-cover-1200.jpg",
+          "coverAlt": "Topic 4: Equations, inequalities and graphs, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Simultaneous equations",
+          "label": "Topic 5",
+          "icon": "integral",
+          "summary": "Simultaneous equations in two unknowns, one linear and one non-linear.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-05-simultaneous-equations/topic-05-simultaneous-equations-cover-1200.jpg",
+          "coverAlt": "Topic 5: Simultaneous equations, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Logarithmic and exponential functions",
+          "label": "Topic 6",
+          "icon": "integral",
+          "summary": "Laws of logarithms, exponential and logarithmic equations, and graphs of e\u02e3 and ln x.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-06-logarithmic-and-exponential-functions/topic-06-logarithmic-and-exponential-functions-cover-1200.jpg",
+          "coverAlt": "Topic 6: Logarithmic and exponential functions, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Straight-line graphs",
+          "label": "Topic 7",
+          "icon": "integral",
+          "summary": "Gradients, midpoints and perpendicular bisectors, and reducing a relationship to straight-line form.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-07-straight-line-graphs/topic-07-straight-line-graphs-cover-1200.jpg",
+          "coverAlt": "Topic 7: Straight-line graphs, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Coordinate geometry of the circle",
+          "label": "Topic 8",
+          "icon": "integral",
+          "summary": "The equation of a circle, tangents and intersections of lines and circles.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-08-coordinate-geometry-of-the-circle/topic-08-coordinate-geometry-of-the-circle-cover-1200.jpg",
+          "coverAlt": "Topic 8: Coordinate geometry of the circle, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Circular measure",
+          "label": "Topic 9",
+          "icon": "integral",
+          "summary": "Radians, arc length and sector area, and compound shapes.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-09-circular-measure/topic-09-circular-measure-cover-1200.jpg",
+          "coverAlt": "Topic 9: Circular measure, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Trigonometry",
+          "label": "Topic 10",
+          "icon": "integral",
+          "summary": "Graphs of trigonometric functions, identities, proofs and trigonometric equations.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-10-trigonometry/topic-10-trigonometry-cover-1200.jpg",
+          "coverAlt": "Topic 10: Trigonometry, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Permutations and combinations",
+          "label": "Topic 11",
+          "icon": "integral",
+          "summary": "Arrangements and selections: permutations and combinations.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-11-permutations-and-combinations/topic-11-permutations-and-combinations-cover-1200.jpg",
+          "coverAlt": "Topic 11: Permutations and combinations, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Series",
+          "label": "Topic 12",
+          "icon": "integral",
+          "summary": "The binomial expansion, and arithmetic and geometric progressions.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-12-series/topic-12-series-cover-1200.jpg",
+          "coverAlt": "Topic 12: Series, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Vectors in two dimensions",
+          "label": "Topic 13",
+          "icon": "integral",
+          "summary": "Vectors in two dimensions: magnitude, position vectors and problems with vectors.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-13-vectors-in-two-dimensions/topic-13-vectors-in-two-dimensions-cover-1200.jpg",
+          "coverAlt": "Topic 13: Vectors in two dimensions, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        },
+        {
+          "name": "Differentiation and integration",
+          "label": "Topic 14",
+          "icon": "integral",
+          "summary": "Differentiation and integration, with applications to gradients, stationary points, kinematics and areas.",
+          "cover": "materials/4037-o-level-additional-mathematics-past-papers/topic-14-differentiation-and-integration/topic-14-differentiation-and-integration-cover-1200.jpg",
+          "coverAlt": "Topic 14: Differentiation and integration, O Level Additional Mathematics 4037 topic-wise past papers, JAK Mathematics"
+        }
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "title": "Functions",
+          "topic": "Functions",
+          "summary": "26 Paper 1 and Paper 2 questions (222 marks) on functions from May/June 2020 to May/June 2026, sorted by subtopic: Domain, range and inverse functions, composite functions, graphs of a function and its inverse, modulus graphs of linear functions, modulus graphs and range of quadratic functions, modulus graphs of cubic functions. Also 18 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-01-functions/4037-01-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-01-functions/4037-01-functions-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-01-functions/4037-01-functions-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 2,
+          "title": "Quadratic functions",
+          "topic": "Quadratic functions",
+          "summary": "32 Paper 1 and Paper 2 questions (171 marks) on quadratic functions from May/June 2020 to May/June 2026, sorted by subtopic: Completing the square and graphs, discriminant and roots, lines and curves, quadratic inequalities, solving quadratic equations. Also 4 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-02-quadratic-functions/4037-02-quadratic-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-02-quadratic-functions/4037-02-quadratic-functions-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-02-quadratic-functions/4037-02-quadratic-functions-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 3,
+          "title": "Factors of polynomials",
+          "topic": "Factors of polynomials",
+          "summary": "28 Paper 1 and Paper 2 questions (202 marks) on factors of polynomials from May/June 2020 to May/June 2026, sorted by subtopic: Remainder and factor theorems, factorising and cubic equations. Also 3 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-03-factors-of-polynomials/4037-03-factors-of-polynomials-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-03-factors-of-polynomials/4037-03-factors-of-polynomials-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-03-factors-of-polynomials/4037-03-factors-of-polynomials-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 4,
+          "title": "Equations, inequalities and graphs",
+          "topic": "Equations, inequalities and graphs",
+          "summary": "40 Paper 1 and Paper 2 questions (205 marks) on equations, inequalities and graphs from May/June 2020 to May/June 2026, sorted by subtopic: Modulus equations, modulus inequalities, equations solved by substitution, cubic graphs and inequalities. Also 7 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-04-equations-inequalities-and-graphs/4037-04-equations-inequalities-and-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-04-equations-inequalities-and-graphs/4037-04-equations-inequalities-and-graphs-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-04-equations-inequalities-and-graphs/4037-04-equations-inequalities-and-graphs-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 5,
+          "title": "Simultaneous equations",
+          "topic": "Simultaneous equations",
+          "summary": "6 Paper 1 and Paper 2 questions (33 marks) on simultaneous equations from May/June 2020 to May/June 2026, sorted by subtopic: Solving simultaneous equations, with logarithms and exponentials, with coordinate geometry, calculus and surds. Also 13 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-05-simultaneous-equations/4037-05-simultaneous-equations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-05-simultaneous-equations/4037-05-simultaneous-equations-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-05-simultaneous-equations/4037-05-simultaneous-equations-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 6,
+          "title": "Logarithmic and exponential functions",
+          "topic": "Logarithmic and exponential functions",
+          "summary": "37 Paper 1 and Paper 2 questions (271 marks) on logarithmic and exponential functions from May/June 2020 to May/June 2026, sorted by subtopic: Graphs of logarithmic and exponential functions, logarithmic equations and laws, exponential equations, simultaneous logarithmic and exponential equations, logarithms and exponentials together. Also 5 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-06-logarithmic-and-exponential-functions/4037-06-logarithmic-and-exponential-functions-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-06-logarithmic-and-exponential-functions/4037-06-logarithmic-and-exponential-functions-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-06-logarithmic-and-exponential-functions/4037-06-logarithmic-and-exponential-functions-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 7,
+          "title": "Straight-line graphs",
+          "topic": "Straight-line graphs",
+          "summary": "35 Paper 1 and Paper 2 questions (267 marks) on straight-line graphs from May/June 2020 to May/June 2026, sorted by subtopic: Lines and perpendicular bisectors, lines meeting curves, straight-line form. Also 2 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-07-straight-line-graphs/4037-07-straight-line-graphs-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-07-straight-line-graphs/4037-07-straight-line-graphs-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-07-straight-line-graphs/4037-07-straight-line-graphs-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 8,
+          "title": "Coordinate geometry of the circle",
+          "topic": "Coordinate geometry of the circle",
+          "summary": "8 Paper 1 and Paper 2 questions (54 marks) on coordinate geometry of the circle from May/June 2020 to May/June 2026, sorted by subtopic: Circles, lines and tangents, two circles. Also 1 mixed question from other topics that uses it. Each with an answer key and full worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-08-coordinate-geometry-of-the-circle/4037-08-coordinate-geometry-of-the-circle-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-08-coordinate-geometry-of-the-circle/4037-08-coordinate-geometry-of-the-circle-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-08-coordinate-geometry-of-the-circle/4037-08-coordinate-geometry-of-the-circle-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 9,
+          "title": "Circular measure",
+          "topic": "Circular measure",
+          "summary": "23 Paper 1 and Paper 2 questions (189 marks) on circular measure from May/June 2020 to May/June 2026, sorted by subtopic: Arcs and sectors, compound shapes, circular measure with calculus. Also 3 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-09-circular-measure/4037-09-circular-measure-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-09-circular-measure/4037-09-circular-measure-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-09-circular-measure/4037-09-circular-measure-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 10,
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "63 Paper 1 and Paper 2 questions (398 marks) on trigonometry from May/June 2020 to May/June 2026, sorted by subtopic: Graphs, amplitude and period, trigonometric equations, identities and proofs, other trigonometric relationships. Also 12 mixed questions from other topics that use it. Each with an answer key and full worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-10-trigonometry/4037-10-trigonometry-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-10-trigonometry/4037-10-trigonometry-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-10-trigonometry/4037-10-trigonometry-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 11,
+          "title": "Permutations and combinations",
+          "topic": "Permutations and combinations",
+          "summary": "34 Paper 1 and Paper 2 questions (217 marks) on permutations and combinations from May/June 2020 to May/June 2026, sorted by subtopic: Arrangements, selections, arrangements and selections, algebra with permutations and combinations, arrangements, selections and algebra. Each with an answer key and full worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-11-permutations-and-combinations/4037-11-permutations-and-combinations-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-11-permutations-and-combinations/4037-11-permutations-and-combinations-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-11-permutations-and-combinations/4037-11-permutations-and-combinations-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 12,
+          "title": "Series",
+          "topic": "Series",
+          "summary": "64 Paper 1 and Paper 2 questions (512 marks) on series from May/June 2020 to May/June 2026, sorted by subtopic: Binomial expansion, arithmetic progressions, geometric progressions, arithmetic and geometric progressions. Each with an answer key and full worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Past-paper questions",
+              "type": "problems",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-12-series/4037-12-series-past-papers.pdf"
+            },
+            {
+              "label": "Answer key",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-12-series/4037-12-series-past-paper-answers.pdf"
+            },
+            {
+              "label": "Worked solutions",
+              "type": "solutions",
+              "url": "materials/4037-o-level-additional-mathematics-past-papers/topic-12-series/4037-12-series-past-paper-solutions.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 13,
+          "title": "Vectors in two dimensions",
+          "topic": "Vectors in two dimensions",
+          "summary": "",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        },
+        {
+          "number": 14,
+          "title": "Differentiation and integration",
+          "topic": "Differentiation and integration",
+          "summary": "",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [],
+          "video": "",
+          "updated": ""
+        }
+      ]
+    },
+    {
       "id": "0580-igcse-mathematics",
       "cover": "materials/0580-igcse-mathematics/cover-1200.jpg",
       "coverAlt": "JAK Mathematics: Cambridge IGCSE Mathematics 0580, Core and Extended, topic-wise past papers",

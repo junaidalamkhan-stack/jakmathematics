@@ -36,6 +36,7 @@ KEY_PAGES = [
     ("/9709-pure-mathematics-1", "9709 Pure Mathematics 1"),
     ("/9709-pure-mathematics-2-3", "9709 Pure Mathematics 2 & 3"),
     ("/4024-o-level-mathematics", "O Level Mathematics 4024"),
+    ("/4037-o-level-additional-mathematics", "O Level Additional Mathematics 4037"),
     ("/0580-igcse-mathematics", "IGCSE Mathematics 0580"),
     ("/0607-igcse-international-mathematics", "IGCSE International Mathematics 0607"),
     ("/9th-10th-mathematics-aku-eb", "AKU-EB 9th & 10th Mathematics"),
@@ -150,6 +151,7 @@ def tutoring_page():
             "courses with Dr. Junaid Alam Khan, Associate Professor of Mathematics at IBA Karachi.")
     static_links = {
         "#courses-cambridge": [("/4024-o-level-mathematics", "O Level 4024 past papers by topic"),
+                               ("/4037-o-level-additional-mathematics", "O Level Additional Maths 4037 past papers by topic"),
                                ("/0580-igcse-mathematics", "IGCSE 0580 past papers by topic"),
                                ("/0607-igcse-international-mathematics", "IGCSE 0607 past papers by topic")],
         "#course-9709-pure-mathematics-1": [("/9709-pure-mathematics-1", "9709 Pure Mathematics 1"),
