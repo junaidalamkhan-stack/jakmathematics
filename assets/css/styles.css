@@ -589,3 +589,4 @@ code { font-family: var(--f-mono); font-size: .9em; }
 }
 @media (max-width: 480px) { .tutor-stats dt { font-size: 1.6rem; } .tutor-stats div { padding: .8rem; } }
 @media (prefers-reduced-motion: reduce) { .tutor-floaters span { animation: none; } .tutor-level, .tutor-why .panel, .btn-sun { transition: none; } .tutor-level:hover, .tutor-why .panel:hover { transform: none; } }
+.guide-list { display: grid; gap: var(--s-4); }
