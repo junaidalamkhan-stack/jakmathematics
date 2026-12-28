@@ -595,3 +595,6 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .guide-list .guide-card p { font-size: .9rem; line-height: 1.45; margin-bottom: .6rem; }
 .guide-list .guide-card .eyebrow { font-size: .68rem; }
 .guide-list .guide-actions .btn { padding: .4rem .8rem; font-size: .85rem; min-height: 0; }
+.grid-row-head { font-size: 1.2rem; margin: 0 0 var(--s-3, .75rem); }
+.course-grid-row { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
+.course-grid-row + .grid-row-head { margin-top: var(--s-6, 2.5rem); }

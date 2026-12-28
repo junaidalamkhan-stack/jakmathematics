@@ -374,7 +374,7 @@
   // Each group is its own tab in the main menu (#courses-<id>); "title" is that tab's name and the page heading.
   var GROUPS = [
     { id: "university", label: "University", title: "Undergraduate Courses", intro: "Undergraduate and graduate courses I teach at IBA Karachi." },
-    { id: "cambridge", label: "Cambridge Board", title: "Cambridge O & A Level", intro: "Cambridge O Level Mathematics (4024), O Level Additional Mathematics (4037), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers.", guides: [{ title: "Cambridge Mathematics Guidelines: O Level & IGCSE", text: "For 4024, 0580, 0607 and Additional Mathematics 4037 and 0606: choosing a course, which papers you sit, topic comparisons, a revision planner and FAQs. 2025–2027 exams.", pdf: "materials/cambridge-guides/cambridge-mathematics-guidelines-o-level-igcse.pdf", cover: "materials/cambridge-guides/guide-cover-480", pages: 26 }, { title: "Cambridge AS & A Level Mathematics Guidelines", text: "For 9709 Mathematics and 9231 Further Mathematics: choosing a course, paper routes, topic checklists, readiness, study planning and FAQs. 2026–2027 exams.", pdf: "materials/cambridge-guides/cambridge-as-a-level-mathematics-guidelines.pdf", cover: "materials/cambridge-guides/guide-as-a-level-cover-480", pages: 29, coverH: 679 }] },
+    { id: "cambridge", label: "Cambridge Board", rows: [{ title: "O Level & IGCSE", match: /^(4024|4037|0580|0607|0606)/ }, { title: "AS & A Level", match: /^(9709|9231)/ }], title: "Cambridge O & A Level", intro: "Cambridge O Level Mathematics (4024), O Level Additional Mathematics (4037), IGCSE Mathematics (0580), IGCSE International Mathematics (0607) and International AS & A Level Mathematics (9709): coursebook solutions and topic-wise past papers.", guides: [{ title: "Cambridge Mathematics Guidelines: O Level & IGCSE", text: "For 4024, 0580, 0607 and Additional Mathematics 4037 and 0606: choosing a course, which papers you sit, topic comparisons, a revision planner and FAQs. 2025–2027 exams.", pdf: "materials/cambridge-guides/cambridge-mathematics-guidelines-o-level-igcse.pdf", cover: "materials/cambridge-guides/guide-cover-480", pages: 26 }, { title: "Cambridge AS & A Level Mathematics Guidelines", text: "For 9709 Mathematics and 9231 Further Mathematics: choosing a course, paper routes, topic checklists, readiness, study planning and FAQs. 2026–2027 exams.", pdf: "materials/cambridge-guides/cambridge-as-a-level-mathematics-guidelines.pdf", cover: "materials/cambridge-guides/guide-as-a-level-cover-480", pages: 29, coverH: 679 }] },
     { id: "aku-eb", label: "AKU-EB", title: "AKU-EB Matric & Inter", intro: "Matric (Class 9 and 10) Mathematics for AKU-EB and other boards: unit booklets, notes and video lectures." }
   ];
   var GROUP_ALIAS = { school: "cambridge" };
@@ -390,7 +390,10 @@
     return '<section class="page-head"><div class="wrap"><h1>' + esc(g.title) + '</h1><p>' + esc(g.intro) + '</p></div></section>' +
       ((g.guides || []).length ? guideBlock(g.guides) : "") +
       '<section class="section"><div class="wrap">' +
-      (act.length ? '<div class="course-grid" id="courseGrid">' + act.map(courseCard).join("") + '</div>' : '<div class="empty">Nothing here yet.</div>') + '</div></section>' +
+      (act.length ? (g.rows ? g.rows.map(function (r) {
+        var list = act.filter(function (c) { return r.match.test(c.id); });
+        return list.length ? '<h2 class="grid-row-head">' + esc(r.title) + '</h2><div class="course-grid course-grid-row">' + list.map(courseCard).join("") + '</div>' : "";
+      }).join("") : '<div class="course-grid" id="courseGrid">' + act.map(courseCard).join("") + '</div>') : '<div class="empty">Nothing here yet.</div>') + '</div></section>' +
       (arch.length ? '<section class="section"><div class="wrap"><div class="section-head"><div><h2>Also taught</h2><p>Other courses I have taught at IBA Karachi. Materials will appear here when a course is next offered.</p></div></div>' +
       catalogList(arch) + '</div></section>' : "");
   }
