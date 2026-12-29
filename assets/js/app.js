@@ -849,7 +849,7 @@
       contactForm() +
       '</div></section>';
   }
-  // Query form: posts to FormSubmit, which emails each message to S.email (one-time activation by the site owner).
+  // Query form: posts to Formspree when S.formEndpoint is set (site.json formEndpoint), otherwise to FormSubmit; each message is emailed to the site owner.
   function contactForm() {
     return '<form class="panel contact-form" id="contactForm" novalidate>' +
       '<h2>Send a message</h2><p class="muted">Your message comes straight to my email, and I reply to the address you give.</p>' +
@@ -870,11 +870,18 @@
       if (d._honey) return;
       if (!d.name || !d.message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { st.textContent = "Please give your name, a valid email and a message."; st.className = "cf-status err"; return; }
       btn.disabled = true; st.textContent = "Sending…"; st.className = "cf-status";
-      fetch("https://formsubmit.co/ajax/" + S.email, {
-        method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ name: d.name, email: d.email, topic: d.topic, message: d.message,
-          _subject: "jakmathematics.com: " + d.topic + " (from " + d.name + ")", _replyto: d.email, _template: "table", _captcha: "false" })
-      }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && String(j.success) === "true"; }); })
+      var subj = "jakmathematics.com: " + d.topic + " (from " + d.name + ")", req;
+      if (S.formEndpoint) {   // Formspree: POST form data to https://formspree.io/f/<id>; "email" becomes the reply-to address
+        var fd = new FormData();
+        fd.append("name", d.name); fd.append("email", d.email); fd.append("topic", d.topic); fd.append("message", d.message); fd.append("_subject", subj);
+        req = fetch(S.formEndpoint, { method: "POST", headers: { "Accept": "application/json" }, body: fd }).then(function (r) { return r.ok; });
+      } else {
+        req = fetch("https://formsubmit.co/ajax/" + S.email, {
+          method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ name: d.name, email: d.email, topic: d.topic, message: d.message, _subject: subj, _replyto: d.email, _template: "table", _captcha: "false" })
+        }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && String(j.success) === "true"; }); });
+      }
+      req
         .then(function (ok) {
           if (ok) { f.reset(); st.textContent = "Thank you, your message has been sent. I will reply by email."; st.className = "cf-status ok"; }
           else throw new Error("not sent");
