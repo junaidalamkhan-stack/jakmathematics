@@ -888,7 +888,7 @@
         }).catch(function () {
           var mt = "mailto:" + S.email + "?subject=" + encodeURIComponent("jakmathematics.com: " + d.topic + " (from " + d.name + ")") +
             "&body=" + encodeURIComponent(d.message + "\n\n" + d.name + "\n" + d.email);
-          st.innerHTML = 'The form could not send just now. <a class="btn btn-ghost" href="' + esc(mt) + '">Send it from your email app</a> Your message is already filled in, or write to ' + esc(S.email) + '.'; st.className = "cf-status err";
+          st.innerHTML = '<span>The form could not send just now. Your message is already filled in below, or write to ' + esc(S.email) + '.</span><a class="btn btn-ghost" href="' + esc(mt) + '">Send it from your email app</a>'; st.className = "cf-status err";
         }).then(function () { btn.disabled = false; });
     });
   }
