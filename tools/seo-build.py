@@ -42,6 +42,7 @@ KEY_PAGES = [
     ("/9th-10th-mathematics-aku-eb", "AKU-EB 9th & 10th Mathematics"),
     ("/linear-algebra", "Linear Algebra"),
     ("/graph-theory", "Graph Theory"),
+    ("/group-theory", "Group Theory"),
     ("/online-maths-tutoring", "Online maths tutoring"),
 ]
 
@@ -156,7 +157,7 @@ def tutoring_page():
                                ("/0607-igcse-international-mathematics", "IGCSE 0607 past papers by topic")],
         "#course-9709-pure-mathematics-1": [("/9709-pure-mathematics-1", "9709 Pure Mathematics 1"),
                                             ("/9709-pure-mathematics-2-3", "9709 Pure Mathematics 2 & 3")],
-        "#courses-university": [("/linear-algebra", "Linear Algebra lectures"), ("/graph-theory", "Graph Theory lectures")],
+        "#courses-university": [("/linear-algebra", "Linear Algebra lectures"), ("/graph-theory", "Graph Theory lectures"), ("/group-theory", "Group Theory lectures")],
     }
     subject = t.get("emailSubject", "Online maths tutoring enquiry")
     mail = f'mailto:{S["email"]}?subject={subject.replace(" ", "%20")}'
@@ -200,6 +201,14 @@ PAGES = {
         "Graph Theory: Lecture Notes and Videos",
         [C["graph-theory"]["description"]],
         "Taught by Dr. Junaid Alam Khan, Associate Professor of Mathematics, IBA Karachi, as MTS-457."),
+    "group-theory.html": lambda: course_page(
+        "group-theory", "/group-theory",
+        "Group Theory Lecture Notes",
+        "Free undergraduate group theory course: 28 lectures with compact notes, from symmetries and subgroups to "
+        "Lagrange's theorem, quotient groups, group actions and the Fundamental Theorem of Finite Abelian Groups.",
+        "Group Theory: Lecture Notes",
+        [C["group-theory"]["description"]],
+        "Taught by Dr. Junaid Alam Khan, Associate Professor of Mathematics, IBA Karachi."),
     "online-maths-tutoring.html": tutoring_page,
 }
 
