@@ -5419,15 +5419,16 @@
       "order": 6,
       "icon": "integral",
       "term": "AS & A Level \u00b7 Papers 2 & 3",
-      "summary": "Cambridge 9709 Papers 2 and 3 in one place: worked solutions to the coursebook exercises and topic-wise past papers from 2018 to 2026.",
-      "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 2 and Paper 3 (Pure Mathematics 2 & 3), in two folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 2 & 3 Coursebook, and Paper 2 and Paper 3 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions.",
+      "summary": "Cambridge 9709 Papers 2 and 3 in one place: worked solutions to the coursebook exercises, topic-wise past papers from 2018 to 2026, and a student workbook for every topic.",
+      "description": "Everything for Cambridge International AS & A Level Mathematics 9709, Paper 2 and Paper 3 (Pure Mathematics 2 & 3), in three folders: chapter-by-chapter worked solutions to the exercises of the Pure Mathematics 2 & 3 Coursebook; Paper 2 and Paper 3 past-paper questions from 2018 to 2026 sorted by chapter, each with an answer key and mark-scheme solutions; and a student workbook for each Paper 2 and Paper 3 syllabus topic, 2.1 to 3.9.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
         "9709-pure-mathematics-2-3-solutions",
-        "9709-pure-mathematics-2-3-past-papers"
+        "9709-pure-mathematics-2-3-past-papers",
+        "9709-pure-mathematics-2-3-workbook"
       ],
       "lectures": []
     },
@@ -6656,6 +6657,236 @@
       "unitWord": "Topic",
       "unitsHeading": "Topics",
       "unitsIntro": "Open a topic for its past-paper questions, answer key and mark-scheme solutions."
+    },
+    {
+      "id": "9709-pure-mathematics-2-3-workbook",
+      "parent": "9709-pure-mathematics-2-3",
+      "folderLabel": "Student Workbook",
+      "cover": "materials/9709-pure-mathematics-2-3-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge International AS & A Level Mathematics, Pure Mathematics 2 & 3, syllabus 9709 Papers 2 and 3, student workbook for topics 2.1 to 3.9",
+      "title": "9709 Pure Mathematics 2 & 3: Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 7,
+      "icon": "integral",
+      "term": "AS & A Level \u00b7 Papers 2 & 3",
+      "summary": "A student workbook for each Paper 2 and Paper 3 syllabus topic, 2.1 to 3.9: worked examples, graded exercises, and checked answers with worked solutions.",
+      "description": "A student workbook for Cambridge International AS & A Level Mathematics 9709, Papers 2 and 3 (Pure Mathematics 2 & 3), written by Dr. Junaid Alam Khan for the 2026\u20132027 and 2028\u20132030 syllabuses. The first six workbooks each cover a Paper 2 topic and its Paper 3 partner together (2.1 and 3.1 Algebra to 2.6 and 3.6 Numerical solution of equations), with the Paper 2 only and Paper 3 only sections marked. The last three, 3.7 Vectors, 3.8 Differential equations and 3.9 Complex numbers, are for Paper 3 only. Each has worked examples, graded exercises, and checked answers with worked solutions. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topic",
+      "countLabel": "topics",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "9709-pure-mathematics-2-3-solutions",
+        "9709-pure-mathematics-2-3-past-papers"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "2.1 / 3.1",
+          "title": "Algebra",
+          "topic": "Algebra",
+          "summary": "Topics 2.1 and 3.1 Algebra: the modulus function, modulus equations and inequalities, polynomial division, and the factor and remainder theorems. Paper 3 sections add partial fractions and the binomial expansion for any rational power. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-2-1-3-1-algebra/P23-2.1-3.1-algebra-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-2-1-3-1-algebra/topic-2-1-3-1-algebra-cover-1200.jpg",
+          "coverAlt": "Topic 2.1 and 3.1: Algebra, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "2.2 / 3.2",
+          "title": "Logarithms and exponentials",
+          "topic": "Logarithms and exponentials",
+          "summary": "Topics 2.2 and 3.2 Logarithmic and exponential functions: the laws of logarithms, e and ln, exponential equations and inequalities, and straight-line graphs from y = kx^n and y = ka^x. The same for Paper 2 and Paper 3. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-2-2-3-2-logarithms-exponentials/P23-2.2-3.2-logarithms-exponentials-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-2-2-3-2-logarithms-exponentials/topic-2-2-3-2-logarithms-exponentials-cover-1200.jpg",
+          "coverAlt": "Topic 2.2 and 3.2: Logarithms and exponentials, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "2.3 / 3.3",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topics 2.3 and 3.3 Trigonometry: sec, cosec and cot, compound and double angle formulae, the R cos(\u03b8 \u00b1 \u03b1) form, and proving identities and solving equations. The same for Paper 2 and Paper 3. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-2-3-3-3-trigonometry/P23-2.3-3.3-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-2-3-3-3-trigonometry/topic-2-3-3-3-trigonometry-cover-1200.jpg",
+          "coverAlt": "Topic 2.3 and 3.3: Trigonometry, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "2.4 / 3.4",
+          "title": "Differentiation",
+          "topic": "Differentiation",
+          "summary": "Topics 2.4 and 3.4 Differentiation: derivatives of e^x, ln x and the trigonometric functions, the product and quotient rules, and parametric and implicit differentiation. A Paper 3 section adds tan\u207b\u00b9 x. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-2-4-3-4-differentiation/P23-2.4-3.4-differentiation-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-2-4-3-4-differentiation/topic-2-4-3-4-differentiation-cover-1200.jpg",
+          "coverAlt": "Topic 2.4 and 3.4: Differentiation, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "2.5 / 3.5",
+          "title": "Integration",
+          "topic": "Integration",
+          "summary": "Topics 2.5 and 3.5 Integration: integrating exponential, reciprocal and trigonometric functions. A Paper 2 section covers the trapezium rule; Paper 3 sections add partial fractions, integration by parts and integration by substitution. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-2-5-3-5-integration/P23-2.5-3.5-integration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-2-5-3-5-integration/topic-2-5-3-5-integration-cover-1200.jpg",
+          "coverAlt": "Topic 2.5 and 3.5: Integration, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "2.6 / 3.6",
+          "title": "Numerical solution of equations",
+          "topic": "Numerical solution of equations",
+          "summary": "Topics 2.6 and 3.6 Numerical solution of equations: locating a root with a graph or a change of sign, then finding it to the accuracy asked for with an iterative formula. A Paper 3 section uses equations from Paper 3 calculus. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-2-6-3-6-numerical-solution/P23-2.6-3.6-numerical-solution-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-2-6-3-6-numerical-solution/topic-2-6-3-6-numerical-solution-cover-1200.jpg",
+          "coverAlt": "Topic 2.6 and 3.6: Numerical solution of equations, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "3.7",
+          "title": "Vectors",
+          "topic": "Vectors",
+          "summary": "Topic 3.7 Vectors, Paper 3 only: vector notation, magnitudes and unit vectors, the scalar product, the vector equation of a line, pairs of lines and the angle between them, the foot of a perpendicular, and problems in cuboids and pyramids. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-3-7-vectors/P3-3.7-vectors-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-3-7-vectors/topic-3-7-vectors-cover-1200.jpg",
+          "coverAlt": "Topic 3.7: Vectors, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "3.8",
+          "title": "Differential equations",
+          "topic": "Differential equations",
+          "summary": "Topic 3.8 Differential equations, Paper 3 only: first order equations solved by separating the variables, general and particular solutions, and models of growth, decay, cooling and tanks that fill or empty. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-3-8-differential-equations/P3-3.8-differential-equations-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-3-8-differential-equations/topic-3-8-differential-equations-cover-1200.jpg",
+          "coverAlt": "Topic 3.8: Differential equations, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "3.9",
+          "title": "Complex numbers",
+          "topic": "Complex numbers",
+          "summary": "Topic 3.9 Complex numbers, Paper 3 only: from the meaning of i to modulus and argument, polar and exponential forms, roots of polynomial equations, and loci and regions in an Argand diagram. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/9709-pure-mathematics-2-3-workbook/topic-3-9-complex-numbers/P3-3.9-complex-numbers-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/9709-pure-mathematics-2-3-workbook/topic-3-9-complex-numbers/topic-3-9-complex-numbers-cover-1200.jpg",
+          "coverAlt": "Topic 3.9: Complex numbers, 9709 Pure Mathematics 2 & 3 student workbook, JAK Mathematics"
+        }
+      ]
     },
     {
       "id": "4024-o-level-mathematics",
