@@ -879,7 +879,9 @@
           if (ok) { f.reset(); st.textContent = "Thank you, your message has been sent. I will reply by email."; st.className = "cf-status ok"; }
           else throw new Error("not sent");
         }).catch(function () {
-          st.innerHTML = 'Sorry, the message could not be sent. Please email <a href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a> instead.'; st.className = "cf-status err";
+          var mt = "mailto:" + S.email + "?subject=" + encodeURIComponent("jakmathematics.com: " + d.topic + " (from " + d.name + ")") +
+            "&body=" + encodeURIComponent(d.message + "\n\n" + d.name + "\n" + d.email);
+          st.innerHTML = 'The form could not send just now. <a class="btn btn-ghost" href="' + esc(mt) + '">Send it from your email app</a> Your message is already filled in, or write to ' + esc(S.email) + '.'; st.className = "cf-status err";
         }).then(function () { btn.disabled = false; });
     });
   }
