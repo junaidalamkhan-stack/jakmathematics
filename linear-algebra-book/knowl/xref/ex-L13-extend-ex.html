@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.6.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Extending two vectors to a basis of <span class="process-math">\(\mathbb{R}^3\)</span> (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">The vectors</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{u}_1 = \begin{bmatrix} 1\\ 1\\ 0\end{bmatrix}, \qquad \mathbf{u}_2 = \begin{bmatrix} 0\\ 1\\ 1\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">are linearly independent in <span class="process-math">\(\mathbb{R}^3\)</span> (neither is a multiple of the other). Extend <span class="process-math">\(\{\mathbf{u}_1, \mathbf{u}_2\}\)</span> to a basis of <span class="process-math">\(\mathbb{R}^3\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L13-extend-ex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: append the standard basis.</em> Form the matrix with columns <span class="process-math">\(\mathbf{u}_1, \mathbf{u}_2, \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccccc@{\,}}1&amp;0&amp;1&amp;0&amp;0\\ 1&amp;1&amp;0&amp;1&amp;0\\ 0&amp;1&amp;0&amp;0&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">The columns certainly span <span class="process-math">\(\mathbb{R}^3\text{,}\)</span> since the last three alone already do.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L13-extend-ex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 2: row-reduce.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_2 - R_1 = (1{-}1,\; 1{-}0,\; 0{-}1,\; 1{-}0,\; 0{-}0) = (0,1,-1,1,0),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - R_1}\;}\; \left[\begin{array}{@{\,}ccccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;1&amp;0&amp;0\\ 0&amp;1&amp;-1&amp;1&amp;0\\ 0&amp;1&amp;0&amp;0&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - R_2 = (0,\; 1{-}1,\; 0{+}1,\; 0{-}1,\; 1{-}0) = (0,0,1,-1,1),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \left[\begin{array}{@{\,}ccccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;1&amp;0&amp;0\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;-1&amp;1&amp;0\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;-1&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L13-extend-ex-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: read off.</em> Pivots lie in columns <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{1}}\text{,}\)</span> <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{2}}\text{,}\)</span> <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{3}}\text{.}\)</span> Columns 1 and 2 are <span class="process-math">\(\mathbf{u}_1\)</span> and <span class="process-math">\(\mathbf{u}_2\)</span> — as promised, both survive. Column 3 is <span class="process-math">\(\mathbf{e}_1\text{.}\)</span> So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left\{ \begin{bmatrix} 1\\ 1\\ 0\end{bmatrix}, \begin{bmatrix} 0\\ 1\\ 1\end{bmatrix}, \begin{bmatrix} 1\\ 0\\ 0\end{bmatrix} \right\}
+\end{equation*}
+</div>
+<div class="para">is a basis of <span class="process-math">\(\mathbb{R}^3\)</span> containing the two given vectors.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L13-extend-ex-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Verification.</em> Independence, by determinant:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \operatorname{det}\begin{bmatrix} 1&amp;0&amp;1\\ 1&amp;1&amp;0\\ 0&amp;1&amp;0\end{bmatrix} &amp;= 1\begin{vmatrix} 1&amp;0\\ 1&amp;0\end{vmatrix} - 0\begin{vmatrix} 1&amp;0\\ 0&amp;0\end{vmatrix} + 1\begin{vmatrix} 1&amp;1\\ 0&amp;1\end{vmatrix}\\ &amp;= 1\bigl[(1)(0) - (1)(0)\bigr] - 0 + 1\bigl[(1)(1) - (0)(1)\bigr]\\ &amp;= 0 + 1 = 1 \neq 0 . \quad\checkmark \end{aligned}
+\end{equation*}
+</div>
+<div class="para">And three pivots in three rows means the columns span <span class="process-math">\(\mathbb{R}^3\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L13-extend-ex-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Remark.</em> The choice is not unique — had we appended <span class="process-math">\(\mathbf{e}_3, \mathbf{e}_2, \mathbf{e}_1\)</span> instead, a different third vector would have been selected. Any of several vectors completes the job; the algorithm simply picks one. [<em class="emphasis">Clarification added in this edition:</em> with columns <span class="process-math">\(\mathbf{u}_1,\mathbf{u}_2,\mathbf{e}_3,\mathbf{e}_2,\mathbf{e}_1\)</span> the same two row operations give pivots in columns <span class="process-math">\(1,2,3\text{,}\)</span> so <span class="process-math">\(\mathbf{e}_3\)</span> is selected. Both <span class="process-math">\(\mathbf{e}_1\)</span> and <span class="process-math">\(\mathbf{e}_3\)</span> lie off the plane <span class="process-math">\(\operatorname{Span}(\mathbf{u}_1,\mathbf{u}_2)\text{,}\)</span> whose equation is <span class="process-math">\(x_1-x_2+x_3=0\text{.}\)</span>]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L13-extend-ex-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.6.12: Extending two vectors to a basis of \mathbb{R}^3 (supplementary)"><a tabindex="-1" href="#ex-L13-extend-ex" title="Copy heading and permalink for Example 3.6.12: Extending two vectors to a basis of \mathbb{R}^3 (supplementary)" aria-label="Copy heading and permalink for Example 3.6.12: Extending two vectors to a basis of \mathbb{R}^3 (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L13-session.html#ex-L13-extend-ex">In Context</a></span>
+</body>
+</html>

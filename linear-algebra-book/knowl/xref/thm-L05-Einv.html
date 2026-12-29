@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Elementary matrices are invertible (Notes, Thm. 2.37).</span>
+</h2>
+<div class="para">If <span class="process-math">\(E\)</span> is an elementary matrix, then <span class="process-math">\(E\)</span> is invertible, and <span class="process-math">\(E^{-1}\)</span> is an elementary matrix of the same type.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 1.5.7: Elementary matrices are invertible (Notes, Thm. 2.37)"><a tabindex="-1" href="#thm-L05-Einv" title="Copy heading and permalink for Theorem 1.5.7: Elementary matrices are invertible (Notes, Thm. 2.37)" aria-label="Copy heading and permalink for Theorem 1.5.7: Elementary matrices are invertible (Notes, Thm. 2.37)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">The assertion follows from Theorem <a href="L05-session.html#thm-L05-Eaction" class="xref" data-knowl="./knowl/xref/thm-L05-Eaction.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.5.5: Row operations are left-multiplications (Notes, Thm. 2.36)">1.5.5</a> together with the observation — made when we discussed reversibility in Lecture 1 — that every elementary row operation can be reversed by an elementary row operation of the same type:</div>
+<ul class="disc" id="thm-L05-Einv-3-1-2">
+<li>
+<div class="para">if two rows of a matrix are interchanged, then interchanging them again restores the original matrix;<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-3-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-L05-Einv-3-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">if a row is multiplied by <span class="process-math">\(\alpha \neq 0\text{,}\)</span> then multiplying the same row by <span class="process-math">\(1/\alpha\)</span> restores the original matrix (and <span class="process-math">\(1/\alpha\)</span> exists precisely because <span class="process-math">\(\alpha \neq 0\)</span>);<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-3-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-L05-Einv-3-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">if <span class="process-math">\(\alpha\)</span> times row <span class="process-math">\(q\)</span> has been added to row <span class="process-math">\(r\text{,}\)</span> then adding <span class="process-math">\(-\alpha\)</span> times row <span class="process-math">\(q\)</span> to row <span class="process-math">\(r\)</span> restores the original matrix.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-3-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-L05-Einv-3-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Now suppose <span class="process-math">\(E\)</span> was obtained from <span class="process-math">\(I\)</span> by a certain row operation <span class="process-math">\(\rho\text{.}\)</span> By the list above there is a reverse operation <span class="process-math">\(\rho'\text{,}\)</span> of the same type, that changes <span class="process-math">\(E\)</span> back into <span class="process-math">\(I\text{.}\)</span> Let <span class="process-math">\(F\)</span> be the elementary matrix obtained by applying <span class="process-math">\(\rho'\)</span> to <span class="process-math">\(I\text{;}\)</span> then <span class="process-math">\(F\)</span> is elementary of the same type as <span class="process-math">\(E\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">By Theorem <a href="L05-session.html#thm-L05-Eaction" class="xref" data-knowl="./knowl/xref/thm-L05-Eaction.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.5.5: Row operations are left-multiplications (Notes, Thm. 2.36)">1.5.5</a>, left-multiplying by <span class="process-math">\(F\)</span> performs <span class="process-math">\(\rho'\text{.}\)</span> Applying this to the matrix <span class="process-math">\(E\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L05-Eaction.html">
+\begin{equation*}
+FE = \rho'(E) = I ,
+\end{equation*}
+</div>
+<div class="para">since <span class="process-math">\(\rho'\)</span> was chosen to undo <span class="process-math">\(\rho\text{.}\)</span> Symmetrically, <span class="process-math">\(\rho\)</span> undoes <span class="process-math">\(\rho'\)</span> — the two operations in each bullet above are mutually inverse — so left-multiplying by <span class="process-math">\(E\)</span> performs <span class="process-math">\(\rho\text{,}\)</span> and applying this to <span class="process-math">\(F\)</span> gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L05-Eaction.html">
+\begin{equation*}
+EF = \rho(F) = I .
+\end{equation*}
+</div>
+<div class="para">Both equations hold, so by the definition of invertibility (Lecture 3), <span class="process-math">\(E\)</span> is invertible with <span class="process-math">\(E^{-1} = F\text{,}\)</span> an elementary matrix of the same type.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-Einv-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.5.7.1"><a tabindex="-1" href="#thm-L05-Einv-3" title="Copy heading and permalink for Proof 1.5.7.1" aria-label="Copy heading and permalink for Proof 1.5.7.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L05-session.html#thm-L05-Einv">In Context</a></span>
+</body>
+</html>

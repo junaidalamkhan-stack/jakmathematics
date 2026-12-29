@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.7.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A basis of <span class="process-math">\(\mathcal{P}_2\text{,}\)</span> checked once (supplementary).</span>
+</h2>
+<div class="para">Is <span class="process-math">\(\bigl\{\, 1+t,\ t+t^2,\ 1+t^2 \,\bigr\}\)</span> a basis of <span class="process-math">\(\mathcal{P}_2\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-quickpoly-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> We have <span class="process-math">\(3\)</span> polynomials, and <span class="process-math">\(\operatorname{dim}\mathcal{P}_2 = 2+1 = 3\)</span> by Example <a href="L14-session.html#ex-L14-standard" class="xref" data-knowl="./knowl/xref/ex-L14-standard.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.7.7: The standard spaces (Notes, Ex. 4.47)">3.7.7</a>. The counts match, so one condition suffices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-quickpoly-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Pass to coordinates with respect to the standard basis <span class="process-math">\((1, t, t^2)\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L14-shortcut.html">
+\begin{equation*}
+1+t \leftrightarrow \begin{bmatrix} 1\\ 1\\ 0\end{bmatrix}, \qquad t+t^2 \leftrightarrow \begin{bmatrix} 0\\ 1\\ 1\end{bmatrix}, \qquad 1+t^2 \leftrightarrow \begin{bmatrix} 1\\ 0\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Compute the determinant of the matrix of columns, expanding along the first row:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L14-shortcut.html">
+\begin{equation*}
+\begin{aligned} \operatorname{det}\begin{bmatrix} 1&amp;0&amp;1\\ 1&amp;1&amp;0\\ 0&amp;1&amp;1\end{bmatrix} &amp;= 1\begin{vmatrix} 1&amp;0\\ 1&amp;1\end{vmatrix} - 0\begin{vmatrix} 1&amp;0\\ 0&amp;1\end{vmatrix} + 1\begin{vmatrix} 1&amp;1\\ 0&amp;1\end{vmatrix}\\ &amp;= 1\bigl[(1)(1) - (1)(0)\bigr] - 0 + 1\bigl[(1)(1) - (0)(1)\bigr]\\ &amp;= 1 + 1 = 2 \neq 0 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So the coordinate vectors are independent, hence so are the polynomials. With <span class="process-math">\(3\)</span> of them in a <span class="process-math">\(3\)</span>-dimensional space, Theorem <a href="L14-session.html#thm-L14-shortcut" class="xref" data-knowl="./knowl/xref/thm-L14-shortcut.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.7.13: One condition suffices (Notes, Thm. 4.50)">3.7.13</a>(a) gives spanning for free. So this is a <em class="alert">basis</em> of <span class="process-math">\(\mathcal{P}_2\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-quickpoly-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.7.16: A basis of \mathcal{P}_2 checked once (supplementary)"><a tabindex="-1" href="#ex-L14-quickpoly" title="Copy heading and permalink for Example 3.7.16: A basis of \mathcal{P}_2 checked once (supplementary)" aria-label="Copy heading and permalink for Example 3.7.16: A basis of \mathcal{P}_2 checked once (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14-session.html#ex-L14-quickpoly">In Context</a></span>
+</body>
+</html>

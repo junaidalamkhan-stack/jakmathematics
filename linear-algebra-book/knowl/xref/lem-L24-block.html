@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="lemma theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Peeling off a diagonal block.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(M\)</span> be an <span class="process-math">\(n\times n\)</span> matrix whose first <span class="process-math">\(g\)</span> columns are <span class="process-math">\(\mu\mathbf{e}_1, \ldots, \mu\mathbf{e}_g\text{,}\)</span> i.e. <span class="process-math">\(M\)</span> has the block form</div>
+<div class="displaymath process-math">
+\begin{equation*}
+M = \left[\begin{array}{c|c} \mu I_g &amp; B\\ \hline 0 &amp; C \end{array}\right],
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(I_g\)</span> is the <span class="process-math">\(g\times g\)</span> identity, <span class="process-math">\(0\)</span> is a zero block, and <span class="process-math">\(C\)</span> is square of size <span class="process-math">\(n - g\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(M - tI_n) = (\mu - t)^{g}\,\operatorname{det}(C - tI_{n-g}).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L24-block-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 5.4.9: Peeling off a diagonal block"><a tabindex="-1" href="#lem-L24-block" title="Copy heading and permalink for Lemma 5.4.9: Peeling off a diagonal block" aria-label="Copy heading and permalink for Lemma 5.4.9: Peeling off a diagonal block">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">Subtracting <span class="process-math">\(tI_n\)</span> only changes the diagonal, so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+M - tI_n = \left[\begin{array}{c|c} (\mu - t) I_g &amp; B\\ \hline 0 &amp; C - tI_{n-g} \end{array}\right].
+\end{equation*}
+</div>
+<div class="para">Its first column is <span class="process-math">\((\mu - t, 0, 0, \ldots, 0)^{\mathsf{T}}\text{.}\)</span> Expanding the determinant along the first column (Lecture 6) leaves a single term:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(M - tI_n) = (\mu - t)\cdot\operatorname{det}(M'),
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(M'\)</span> is obtained by deleting row <span class="process-math">\(1\)</span> and column <span class="process-math">\(1\text{.}\)</span> But <span class="process-math">\(M'\)</span> has exactly the same shape with <span class="process-math">\(g - 1\)</span> in place of <span class="process-math">\(g\text{:}\)</span> its first <span class="process-math">\(g - 1\)</span> columns are <span class="process-math">\((\mu - t)\)</span> times standard basis vectors, and its lower-right block is still <span class="process-math">\(C - tI\text{.}\)</span> Repeating the expansion <span class="process-math">\(g\)</span> times in total (formally, induction on <span class="process-math">\(g\)</span>) gives <span class="process-math">\(\operatorname{det}(M - tI_n) = (\mu - t)^g\,\operatorname{det}(C - tI_{n-g})\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L24-block-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.4.9.1"><a tabindex="-1" href="#lem-L24-block-3" title="Copy heading and permalink for Proof 5.4.9.1" aria-label="Copy heading and permalink for Proof 5.4.9.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L24-session.html#lem-L24-block">In Context</a></span>
+</body>
+</html>

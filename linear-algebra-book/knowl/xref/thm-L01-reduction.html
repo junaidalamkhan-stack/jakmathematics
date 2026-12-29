@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1.23</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Reduction to row echelon form (Notes, Thm. 1.14(a)).</span>
+</h2>
+<div class="para">Every matrix can be brought to row echelon form by a finite series of elementary row operations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 1.1.23: Reduction to row echelon form (Notes, Thm. 1.14(a))"><a tabindex="-1" href="#thm-L01-reduction" title="Copy heading and permalink for Theorem 1.1.23: Reduction to row echelon form (Notes, Thm. 1.14(a))" aria-label="Copy heading and permalink for Theorem 1.1.23: Reduction to row echelon form (Notes, Thm. 1.14(a))">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Apply the Gaussian algorithm. To see that this genuinely proves the theorem, we must check two things: that the algorithm <em class="emphasis">stops</em>, and that what it produces really satisfies Definition <a href="L01-session.html#def-L01-ref" class="xref" data-knowl="./knowl/xref/def-L01-ref.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.14: Row echelon form (Notes, Def. 1.8)">1.1.14</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Termination.</em> Each pass through Steps 2–4 finishes one row: after the pass, that row is never altered again, and all subsequent operations are performed only on the rows strictly below it. A matrix has finitely many rows, say <span class="process-math">\(m\text{,}\)</span> so there can be at most <span class="process-math">\(m\)</span> passes. The algorithm therefore halts after finitely many operations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Condition (ii) holds.</em> Step 3 multiplies the current row by <span class="process-math">\(1/a\text{,}\)</span> where <span class="process-math">\(a\)</span> is its first non-zero entry. This makes that entry <span class="process-math">\(\tfrac{1}{a}\cdot a = 1\text{,}\)</span> and it is the first non-zero entry of the row, hence a leading <span class="process-math">\(1\text{.}\)</span> Since Step 2 guarantees <span class="process-math">\(a \neq 0\text{,}\)</span> the scalar <span class="process-math">\(1/a\)</span> exists and is non-zero, so this is a legitimate Type II operation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Condition (iii) holds.</em> Consider two consecutive leading <span class="process-math">\(1\)</span>’s, in rows <span class="process-math">\(r\)</span> and <span class="process-math">\(r+1\text{,}\)</span> and suppose the one in row <span class="process-math">\(r\)</span> lies in column <span class="process-math">\(c\text{.}\)</span> Step 4 ensures every entry <em class="emphasis">below</em> that leading <span class="process-math">\(1\)</span> — in particular the entry of row <span class="process-math">\(r+1\)</span> in column <span class="process-math">\(c\)</span> — is zero. Moreover Step 2 chose column <span class="process-math">\(c\)</span> as the <em class="emphasis">leftmost</em> column containing a non-zero entry among the rows then under consideration, so all columns to the left of <span class="process-math">\(c\)</span> are entirely zero in those rows. Hence in row <span class="process-math">\(r+1\text{,}\)</span> every entry in columns <span class="process-math">\(1, 2, \ldots, c\)</span> is zero, and so its leading <span class="process-math">\(1\)</span> must occur in a column strictly greater than <span class="process-math">\(c\text{.}\)</span> Applying this to each consecutive pair, the leading <span class="process-math">\(1\)</span>’s step strictly rightwards as required.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Condition (i) holds.</em> The algorithm stops (Step 1 or the final clause of Step 5) precisely when the remaining rows are all zero. Those rows are, by construction, the ones beneath every row that has been assigned a leading <span class="process-math">\(1\)</span> — that is, they sit at the bottom. Any row that is not entirely zero receives a leading <span class="process-math">\(1\)</span> during some pass, so no non-zero row is left below a zero row.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">All three conditions of Definition <a href="L01-session.html#def-L01-ref" class="xref" data-knowl="./knowl/xref/def-L01-ref.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.1.14: Row echelon form (Notes, Def. 1.8)">1.1.14</a> are satisfied, and every step performed was one of the three elementary row operations. Hence every matrix can be brought to row echelon form by elementary row operations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L01-reduction-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.1.23.1"><a tabindex="-1" href="#thm-L01-reduction-3" title="Copy heading and permalink for Proof 1.1.23.1" aria-label="Copy heading and permalink for Proof 1.1.23.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L01-session.html#thm-L01-reduction">In Context</a></span>
+</body>
+</html>

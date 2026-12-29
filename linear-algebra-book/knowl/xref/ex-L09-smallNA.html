@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A small null space (supplementary).</span>
+</h2>
+<div class="para">Determine <span class="process-math">\(N(A)\)</span> for <span class="process-math">\(A = \begin{bmatrix} 1 &amp; 2 &amp; -1\\ 2 &amp; 4 &amp; -2\end{bmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="emphasis">Step 1: reduce.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; 2 &amp; -1\\ 2 &amp; 4 &amp; -2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 2R_1}\;}\; \begin{bmatrix} 1 &amp; 2 &amp; -1\\ 0 &amp; 0 &amp; 0\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(R_2 - 2R_1 = (2-2,\; 4-4,\; -2+2) = (0,0,0)\text{.}\)</span> This is already in reduced row echelon form.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 2: variables.</em> The only pivot is in column 1, so <span class="process-math">\(x_1\)</span> is leading and <span class="process-math">\(x_2, x_3\)</span> are free.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 3: solve.</em> The single surviving equation is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1 + 2x_2 - x_3 = 0 \quad\Longrightarrow\quad x_1 = -2x_2 + x_3 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 4: parametrise.</em> Set <span class="process-math">\(x_2 = \alpha\)</span> and <span class="process-math">\(x_3 = \beta\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{x} = \begin{bmatrix} x_1\\ x_2\\ x_3\end{bmatrix} = \begin{bmatrix} -2\alpha + \beta\\ \alpha\\ \beta\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="emphasis">Step 5: split.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} -2\alpha + \beta\\ \alpha\\ \beta\end{bmatrix} = \begin{bmatrix} -2\alpha\\ \alpha\\ 0\end{bmatrix} + \begin{bmatrix} \beta\\ 0\\ \beta\end{bmatrix} = \alpha\begin{bmatrix} -2\\ 1\\ 0\end{bmatrix} + \beta\begin{bmatrix} 1\\ 0\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Therefore</div>
+<div class="displaymath process-math">
+\begin{equation*}
+N(A) = \left\{ \alpha\begin{bmatrix} -2\\ 1\\ 0\end{bmatrix} + \beta\begin{bmatrix} 1\\ 0\\ 1\end{bmatrix} \;\middle|\; \alpha, \beta \in \mathbb{R} \right\},
+\end{equation*}
+</div>
+<div class="para">a <em class="alert">plane through the origin</em> in <span class="process-math">\(\mathbb{R}^3\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Check.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+A\begin{bmatrix} -2\\ 1\\ 0\end{bmatrix} = \begin{bmatrix} 1(-2)+2(1)-1(0)\\ 2(-2)+4(1)-2(0)\end{bmatrix} = \begin{bmatrix} -2+2\\ -4+4\end{bmatrix} = \begin{bmatrix} 0\\ 0\end{bmatrix}, \;\checkmark
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A\begin{bmatrix} 1\\ 0\\ 1\end{bmatrix} = \begin{bmatrix} 1(1)+2(0)-1(1)\\ 2(1)+4(0)-2(1)\end{bmatrix} = \begin{bmatrix} 1-1\\ 2-2\end{bmatrix} = \begin{bmatrix} 0\\ 0\end{bmatrix}. \;\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-smallNA-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.9: A small null space (supplementary)"><a tabindex="-1" href="#ex-L09-smallNA" title="Copy heading and permalink for Example 3.2.9: A small null space (supplementary)" aria-label="Copy heading and permalink for Example 3.2.9: A small null space (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L09-session.html#ex-L09-smallNA">In Context</a></span>
+</body>
+</html>

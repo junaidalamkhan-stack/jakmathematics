@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two vectors in <span class="process-math">\(\mathbb{R}^3\)</span>.</span>
+</h2>
+<div class="para">Are <span class="process-math">\(\mathbf{v}_1 = (1,-2,3)^{\mathsf{T}}\)</span> and <span class="process-math">\(\mathbf{v}_2 = (2,1,-1)^{\mathsf{T}}\)</span> linearly independent?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-r3pair-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Suppose <span class="process-math">\(c_1\mathbf{v}_1 + c_2\mathbf{v}_2 = \mathbf{0}\text{.}\)</span> Writing this out,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1\begin{bmatrix} 1\\ -2\\ 3\end{bmatrix} + c_2\begin{bmatrix} 2\\ 1\\ -1\end{bmatrix} = \begin{bmatrix} c_1 + 2c_2\\ -2c_1 + c_2\\ 3c_1 - c_2\end{bmatrix} = \begin{bmatrix} 0\\ 0\\ 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Comparing entries gives the homogeneous system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcr} c_1 &amp; + &amp; 2c_2 &amp; = &amp; 0\\ -2c_1 &amp; + &amp;  c_2 &amp; = &amp; 0\\ 3c_1 &amp; - &amp;  c_2 &amp; = &amp; 0 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-r3pair-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">From the first equation, <span class="process-math">\(c_1 = -2c_2\text{.}\)</span> Substituting into the second:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-2(-2c_2) + c_2 = 4c_2 + c_2 = 5c_2 = 0 \quad\Longrightarrow\quad c_2 = 0 ,
+\end{equation*}
+</div>
+<div class="para">and then <span class="process-math">\(c_1 = -2(0) = 0\text{.}\)</span> (The third equation is then satisfied automatically: <span class="process-math">\(3(0) - 0 = 0\text{.}\)</span> ✓)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-r3pair-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The only solution is <span class="process-math">\(c_1 = c_2 = 0\text{,}\)</span> so the vectors are <em class="alert">independent</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-r3pair-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Shortcut check.</em> With only two vectors we could have used Theorem 4.2(c) of Lecture 11: is one a multiple of the other? If <span class="process-math">\(\mathbf{v}_2 = \lambda\mathbf{v}_1\)</span> then comparing first entries gives <span class="process-math">\(\lambda = 2\text{,}\)</span> but then the second entry would be <span class="process-math">\(-4 \neq 1\text{.}\)</span> So no — independent, as found.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-r3pair-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">[<em class="emphasis">Correction in this edition:</em> the original cited “Theorem 4.3 of Lecture 11”; the two-vector criterion is Theorem 4.2(c) of Lecture 11.]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-r3pair-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.2: Two vectors in \mathbb{R}^3"><a tabindex="-1" href="#ex-L12-r3pair" title="Copy heading and permalink for Example 3.5.2: Two vectors in \mathbb{R}^3" aria-label="Copy heading and permalink for Example 3.5.2: Two vectors in \mathbb{R}^3">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-r3pair">In Context</a></span>
+</body>
+</html>

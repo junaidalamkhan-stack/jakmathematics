@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.4.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The payoff: a basis that diagonalises (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Return to the matrix from the opening of this lecture. Let <span class="process-math">\(L : \mathbb{R}^2 \to \mathbb{R}^2\)</span> have standard matrix</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[L\right]_{\mathcal{E}} = A = \begin{bmatrix} 1 &amp; 2\\ 2 &amp; 1\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">and consider the basis</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathcal{B}' = \left(\begin{bmatrix} 1\\ 1\end{bmatrix}, \begin{bmatrix} 1\\ -1\end{bmatrix}\right).
+\end{equation*}
+</div>
+<div class="para">Compute <span class="process-math">\(\left[L\right]_{\mathcal{B}'}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-diag-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: transition matrices.</em> As <span class="process-math">\(\mathcal{E}\)</span> is standard,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_{\mathcal{B}',\mathcal{E}} = \begin{bmatrix} 1 &amp; 1\\ 1 &amp; -1\end{bmatrix}, \qquad \operatorname{det} = (1)(-1) - (1)(1) = -2 ,
+\end{equation*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_{\mathcal{B}',\mathcal{E}}^{-1} = \frac{1}{-2}\begin{bmatrix} -1 &amp; -1\\ -1 &amp; 1\end{bmatrix} = \begin{bmatrix} 1/2 &amp; 1/2\\ 1/2 &amp; -1/2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-diag-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: conjugate.</em> First,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} P_{\mathcal{B}',\mathcal{E}}^{-1} A &amp;= \begin{bmatrix} 1/2 &amp; 1/2\\ 1/2 &amp; -1/2\end{bmatrix} \begin{bmatrix} 1 &amp; 2\\ 2 &amp; 1\end{bmatrix}\\[2pt] &amp;= \begin{bmatrix} (1/2)(1)+(1/2)(2) &amp; (1/2)(2)+(1/2)(1)\\ (1/2)(1)-(1/2)(2) &amp; (1/2)(2)-(1/2)(1) \end{bmatrix} = \begin{bmatrix} 3/2 &amp; 3/2\\ -1/2 &amp; 1/2\end{bmatrix}. \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Then,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \left[L\right]_{\mathcal{B}'} &amp;= \begin{bmatrix} 3/2 &amp; 3/2\\ -1/2 &amp; 1/2\end{bmatrix} \begin{bmatrix} 1 &amp; 1\\ 1 &amp; -1\end{bmatrix}\\[2pt] &amp;= \begin{bmatrix} (3/2)(1)+(3/2)(1) &amp; (3/2)(1)+(3/2)(-1)\\ (-1/2)(1)+(1/2)(1) &amp; (-1/2)(1)+(1/2)(-1) \end{bmatrix} = \begin{bmatrix} 3 &amp; 0\\ 0 &amp; -1\end{bmatrix}. \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-diag-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Diagonal!</em> In the basis <span class="process-math">\(\mathcal{B}'\)</span> the operator is completely transparent: it stretches the direction <span class="process-math">\((1,1)^{\mathsf{T}}\)</span> by a factor of <span class="process-math">\(3\text{,}\)</span> and flips the direction <span class="process-math">\((1,-1)^{\mathsf{T}}\text{.}\)</span> Verify directly:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A\begin{bmatrix} 1\\ 1\end{bmatrix} = \begin{bmatrix} 1+2\\ 2+1\end{bmatrix} = \begin{bmatrix} 3\\ 3\end{bmatrix} = 3\begin{bmatrix} 1\\ 1\end{bmatrix}, \qquad A\begin{bmatrix} 1\\ -1\end{bmatrix} = \begin{bmatrix} 1-2\\ 2-1\end{bmatrix} = \begin{bmatrix} -1\\ 1\end{bmatrix} = -1\begin{bmatrix} 1\\ -1\end{bmatrix}. \;\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-diag-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Check the invariants.</em> <span class="process-math">\(\operatorname{det}(A) = 1 - 4 = -3\)</span> and <span class="process-math">\(\operatorname{det}\left[L\right]_{\mathcal{B}'} = (3)(-1) = -3\text{;}\)</span>   <span class="process-math">\(\operatorname{tr}(A) = 1+1 = 2\)</span> and <span class="process-math">\(\operatorname{tr}\left[L\right]_{\mathcal{B}'} = 3 + (-1) = 2\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-diag-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">And the promised payoff.</em> Since <span class="process-math">\(A = P\left[L\right]_{\mathcal{B}'}P^{-1}\)</span> with <span class="process-math">\(P = P_{\mathcal{B}',\mathcal{E}}\text{,}\)</span> we get</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A^{20} = P\,\left[L\right]_{\mathcal{B}'}^{20}\,P^{-1} = P\begin{bmatrix} 3^{20} &amp; 0\\ 0 &amp; 1\end{bmatrix}P^{-1} ,
+\end{equation*}
+</div>
+<div class="para">because the middle factors telescope: <span class="process-math">\((P D P^{-1})^{20} = P D (P^{-1} P) D (P^{-1} P)\cdots D P^{-1} = P D^{20}P^{-1}\text{.}\)</span> Raising a diagonal matrix to a power just raises its entries, and <span class="process-math">\((-1)^{20} = 1\text{.}\)</span> Twenty matrix multiplications have become one.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-diag-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.4.15: The payoff: a basis that diagonalises (supplementary)"><a tabindex="-1" href="#ex-L20-diag" title="Copy heading and permalink for Example 4.4.15: The payoff: a basis that diagonalises (supplementary)" aria-label="Copy heading and permalink for Example 4.4.15: The payoff: a basis that diagonalises (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20-session.html#ex-L20-diag">In Context</a></span>
+</body>
+</html>

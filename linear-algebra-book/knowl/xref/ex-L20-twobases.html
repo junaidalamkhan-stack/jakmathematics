@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.4.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Between two non-standard bases (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathcal{B} = \left(\begin{bmatrix} 2\\ 1\end{bmatrix}, \begin{bmatrix} -1\\ 1\end{bmatrix}\right), \qquad \mathcal{D} = \left(\begin{bmatrix} 1\\ 0\end{bmatrix}, \begin{bmatrix} 1\\ 2\end{bmatrix}\right),
+\end{equation*}
+</div>
+<div class="para">both bases of <span class="process-math">\(\mathbb{R}^2\text{.}\)</span> A vector <span class="process-math">\(\mathbf{x}\)</span> has <span class="process-math">\(\mathcal{D}\)</span>-coordinates <span class="process-math">\(\left[\mathbf{x}\right]_{\mathcal{D}} = (-3,2)^{\mathsf{T}}\text{.}\)</span> Find <span class="process-math">\(\left[\mathbf{x}\right]_{\mathcal{B}}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Strategy.</em> Neither basis is standard, so we route through the standard basis <span class="process-math">\(\mathcal{E}\text{,}\)</span> where everything is easy. By Lemma <a href="L20-session.html#lem-L20-props" class="xref" data-knowl="./knowl/xref/lem-L20-props.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 4.4.5: Transition matrices behave themselves (Notes, Lem. 5.50)">4.4.5</a>(2),</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-L20-props.html">
+\begin{equation*}
+P_{\mathcal{D},\mathcal{B}} = P_{\mathcal{E},\mathcal{B}}\,P_{\mathcal{D},\mathcal{E}} = P_{\mathcal{B},\mathcal{E}}^{-1}\,P_{\mathcal{D},\mathcal{E}} ,
+\end{equation*}
+</div>
+<div class="para">using part 3 at the second step.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: the two easy matrices.</em> Columns are the basis vectors:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_{\mathcal{B},\mathcal{E}} = \begin{bmatrix} 2 &amp; -1\\ 1 &amp; 1\end{bmatrix}, \qquad P_{\mathcal{D},\mathcal{E}} = \begin{bmatrix} 1 &amp; 1\\ 0 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: invert the first.</em> Here <span class="process-math">\(\operatorname{det}(P_{\mathcal{B},\mathcal{E}}) = (2)(1) - (-1)(1) = 2 + 1 = 3\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_{\mathcal{B},\mathcal{E}}^{-1} = \frac{1}{3}\begin{bmatrix} 1 &amp; 1\\ -1 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: multiply.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} P_{\mathcal{D},\mathcal{B}} &amp;= \frac{1}{3}\begin{bmatrix} 1 &amp; 1\\ -1 &amp; 2\end{bmatrix} \begin{bmatrix} 1 &amp; 1\\ 0 &amp; 2\end{bmatrix}\\[2pt] &amp;= \frac{1}{3}\begin{bmatrix} (1)(1)+(1)(0) &amp; (1)(1)+(1)(2)\\ (-1)(1)+(2)(0) &amp; (-1)(1)+(2)(2) \end{bmatrix} = \frac{1}{3}\begin{bmatrix} 1 &amp; 3\\ -1 &amp; 3\end{bmatrix}. \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 4: convert.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\mathbf{x}\right]_{\mathcal{B}} = P_{\mathcal{D},\mathcal{B}}\left[\mathbf{x}\right]_{\mathcal{D}} = \frac{1}{3}\begin{bmatrix} 1 &amp; 3\\ -1 &amp; 3\end{bmatrix} \begin{bmatrix} -3\\ 2\end{bmatrix} = \frac{1}{3}\begin{bmatrix} -3 + 6\\ 3 + 6\end{bmatrix} = \frac{1}{3}\begin{bmatrix} 3\\ 9\end{bmatrix} = \begin{bmatrix} 1\\ 3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Check.</em> First recover <span class="process-math">\(\mathbf{x}\)</span> from its <span class="process-math">\(\mathcal{D}\)</span>-coordinates:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{x} = -3\begin{bmatrix} 1\\ 0\end{bmatrix} + 2\begin{bmatrix} 1\\ 2\end{bmatrix} = \begin{bmatrix} -3+2\\ 0+4\end{bmatrix} = \begin{bmatrix} -1\\ 4\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Now test the answer: is <span class="process-math">\(\mathbf{x} = 1\mathbf{b}_1 + 3\mathbf{b}_2\text{?}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 2\\ 1\end{bmatrix} + 3\begin{bmatrix} -1\\ 1\end{bmatrix} = \begin{bmatrix} 2-3\\ 1+3\end{bmatrix} = \begin{bmatrix} -1\\ 4\end{bmatrix} = \mathbf{x} . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So the single vector <span class="process-math">\(\mathbf{x} = (-1,4)^{\mathsf{T}}\)</span> carries three addresses: <span class="process-math">\((-1,4)^{\mathsf{T}}\)</span> in <span class="process-math">\(\mathcal{E}\text{,}\)</span> <span class="process-math">\((1,3)^{\mathsf{T}}\)</span> in <span class="process-math">\(\mathcal{B}\text{,}\)</span> and <span class="process-math">\((-3,2)^{\mathsf{T}}\)</span> in <span class="process-math">\(\mathcal{D}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-twobases-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.4.6: Between two non-standard bases (supplementary)"><a tabindex="-1" href="#ex-L20-twobases" title="Copy heading and permalink for Example 4.4.6: Between two non-standard bases (supplementary)" aria-label="Copy heading and permalink for Example 4.4.6: Between two non-standard bases (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20-session.html#ex-L20-twobases">In Context</a></span>
+</body>
+</html>

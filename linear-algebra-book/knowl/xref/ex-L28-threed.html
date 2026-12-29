@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.4.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Three vectors in <span class="process-math">\(\mathbb{R}^3\)</span>.</span>
+</h2>
+<div class="para logical">
+<div class="para">Apply Gram–Schmidt to</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{x}_1 = \begin{bmatrix}1\\1\\0\end{bmatrix},\qquad \mathbf{x}_2 = \begin{bmatrix}1\\0\\1\end{bmatrix},\qquad \mathbf{x}_3 = \begin{bmatrix}0\\1\\1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Step 1.</em> <span class="process-math">\(\mathbf{v}_1 = \mathbf{x}_1 = (1, 1, 0)^{\mathsf{T}}\text{,}\)</span> with <span class="process-math">\(\mathbf{v}_1\cdot\mathbf{v}_1 = 2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-threed-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2.</em> <span class="process-math">\(\mathbf{x}_2\cdot\mathbf{v}_1 = 1 + 0 + 0 = 1\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{v}_2 = \begin{bmatrix}1\\0\\1\end{bmatrix} - \frac12\begin{bmatrix}1\\1\\0\end{bmatrix} = \begin{bmatrix}1/2\\ -1/2\\ 1\end{bmatrix} \quad\leadsto\quad \mathbf{v}_2 = \begin{bmatrix}1\\-1\\2\end{bmatrix}\ \ (\text{times } 2),
+\end{equation*}
+</div>
+<div class="para">with <span class="process-math">\(\mathbf{v}_2\cdot\mathbf{v}_2 = 1 + 1 + 4 = 6\text{.}\)</span> <em class="alert">Check:</em> <span class="process-math">\(\mathbf{v}_1\cdot\mathbf{v}_2 = 1 - 1 + 0 = 0\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-threed-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3.</em> <span class="process-math">\(\mathbf{x}_3\cdot\mathbf{v}_1 = 0 + 1 + 0 = 1\)</span> and <span class="process-math">\(\mathbf{x}_3\cdot\mathbf{v}_2 = 0 - 1 + 2 = 1\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{v}_3 = \begin{bmatrix}0\\1\\1\end{bmatrix} - \frac12\begin{bmatrix}1\\1\\0\end{bmatrix} - \frac16\begin{bmatrix}1\\-1\\2\end{bmatrix} = \begin{bmatrix}0 - \frac12 - \frac16\\[2pt] 1 - \frac12 + \frac16\\[2pt] 1 - 0 - \frac13\end{bmatrix} = \begin{bmatrix}-2/3\\ 2/3\\ 2/3\end{bmatrix} \quad\leadsto\quad \mathbf{v}_3 = \begin{bmatrix}-1\\1\\1\end{bmatrix}\ \ (\text{times } \tfrac32).
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Check:</em> <span class="process-math">\(\mathbf{v}_3\cdot\mathbf{v}_1 = -1 + 1 + 0 = 0\)</span> and <span class="process-math">\(\mathbf{v}_3\cdot\mathbf{v}_2 = -1 - 1 + 2 = 0\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-threed-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: normalise.</em> <span class="process-math">\(\lVert \mathbf{v}_1\rVert = \sqrt2\text{,}\)</span> <span class="process-math">\(\lVert \mathbf{v}_2\rVert = \sqrt6\text{,}\)</span> <span class="process-math">\(\lVert \mathbf{v}_3\rVert = \sqrt3\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{q}_1 = \frac{1}{\sqrt2}\begin{bmatrix}1\\1\\0\end{bmatrix},\qquad \mathbf{q}_2 = \frac{1}{\sqrt6}\begin{bmatrix}1\\-1\\2\end{bmatrix},\qquad \mathbf{q}_3 = \frac{1}{\sqrt3}\begin{bmatrix}-1\\1\\1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">An orthonormal basis of <span class="process-math">\(\mathbb{R}^3\text{,}\)</span> with <span class="process-math">\(\operatorname{Span}(\mathbf{q}_1) = \operatorname{Span}(\mathbf{x}_1)\)</span> and <span class="process-math">\(\operatorname{Span}(\mathbf{q}_1, \mathbf{q}_2) = \operatorname{Span}(\mathbf{x}_1, \mathbf{x}_2)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-threed-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.4.11: Three vectors in \mathbb{R}^3"><a tabindex="-1" href="#ex-L28-threed" title="Copy heading and permalink for Example 6.4.11: Three vectors in \mathbb{R}^3" aria-label="Copy heading and permalink for Example 6.4.11: Three vectors in \mathbb{R}^3">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L28-session.html#ex-L28-threed">In Context</a></span>
+</body>
+</html>

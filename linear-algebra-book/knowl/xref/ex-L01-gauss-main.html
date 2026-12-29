@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1.20</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Gaussian elimination in full (Notes, Ex. 1.12).</span>
+</h2>
+<div class="para logical">
+<div class="para">Solve the system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} &amp;   &amp;  x_2 &amp; + &amp;  6x_3 &amp; = &amp; 4\\ 3x_1 &amp; - &amp; 3x_2 &amp; + &amp;  9x_3 &amp; = &amp; -3\\ 2x_1 &amp; + &amp; 2x_2 &amp; + &amp; 18x_3 &amp; = &amp; 8 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 0 — write the augmented matrix.</em> Note the <span class="process-math">\(0\)</span> recording the absent <span class="process-math">\(x_1\)</span> in the first equation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccc|c@{\,}}0&amp;1&amp;6&amp;4\\ 3&amp;-3&amp;9&amp;-3\\ 2&amp;2&amp;18&amp;8\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2 — get a non-zero entry to the top of column 1.</em> Column 1 contains non-zero entries, but the top one is <span class="process-math">\(0\text{,}\)</span> so we must swap. Exchanging rows 1 and 2 (Type I):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 \leftrightarrow R_2}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{3}}}}}&amp;-3&amp;9&amp;-3\\ 0&amp;1&amp;6&amp;4\\ 2&amp;2&amp;18&amp;8\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3 — create the first leading 1.</em> Here <span class="process-math">\(a = 3\text{,}\)</span> so multiply row 1 by <span class="process-math">\(\tfrac13\)</span> (Type II). Every entry of that row is divided by <span class="process-math">\(3\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \tfrac{1}{3}R_1}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;-1&amp;3&amp;-1\\ 0&amp;1&amp;6&amp;4\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{2}}}&amp;2&amp;18&amp;8\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">since <span class="process-math">\(\tfrac13(3) = 1\text{,}\)</span> <span class="process-math">\(\tfrac13(-3) = -1\text{,}\)</span> <span class="process-math">\(\tfrac13(9) = 3\)</span> and <span class="process-math">\(\tfrac13(-3) = -1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4 — clear the entries below the leading 1.</em> Row 2 already begins with <span class="process-math">\(0\text{,}\)</span> so only row 3 needs attention. Its leading entry is <span class="process-math">\(2\text{,}\)</span> so we subtract <span class="process-math">\(2\)</span> times row 1 (Type III). Computing entry by entry:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - 2R_1 = \bigl(2 - 2(1),\; 2 - 2(-1),\; 18 - 2(3) \;\bigm|\; 8 - 2(-1)\bigr) = (0,\; 4,\; 12 \mid 10).
+\end{equation*}
+</div>
+<div class="para">So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - 2R_1}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;-1&amp;3&amp;-1\\ {\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;6&amp;4\\ {\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{4}}}&amp;12&amp;10\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Row 1 is now finished; all further work happens in rows 2 and 3.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Steps 2–3 on the remaining rows.</em> Among rows 2 and 3, the first column with a non-zero entry is column 2, and row 2 already has a <span class="process-math">\(1\)</span> there — no swap and no scaling needed. This is our second leading <span class="process-math">\(1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4 again — clear below it.</em> Row 3 has <span class="process-math">\(4\)</span> in column 2, so subtract <span class="process-math">\(4\)</span> times row 2:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - 4R_2 = \bigl(0 - 4(0),\; 4 - 4(1),\; 12 - 4(6) \;\bigm|\; 10 - 4(4)\bigr) = (0,\; 0,\; -12 \mid -6).
+\end{equation*}
+</div>
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - 4R_2}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;-1&amp;3&amp;-1\\ {\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;6&amp;4\\ {\color[RGB]{154,160,166}0}&amp;{\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{-12}}}}}&amp;-6\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3 on the last row — create the third leading 1.</em> The entry is <span class="process-math">\(-12\text{,}\)</span> so multiply row 3 by <span class="process-math">\(-\tfrac{1}{12}\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\tfrac{1}{12}R_3}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;-1&amp;3&amp;-1\\ {\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;6&amp;4\\ {\color[RGB]{154,160,166}0}&amp;{\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;\tfrac12\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">since <span class="process-math">\(-\tfrac{1}{12}(-12) = 1\)</span> and <span class="process-math">\(-\tfrac{1}{12}(-6) = \tfrac{6}{12} = \tfrac12\text{.}\)</span> No rows remain, so the algorithm terminates. <em class="alert">This matrix is in row echelon form.</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Back-substitution.</em> Translating back into equations:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} x_1 &amp; - &amp; x_2 &amp; + &amp; 3x_3 &amp; = &amp; -1\\ &amp;   &amp; x_2 &amp; + &amp; 6x_3 &amp; = &amp; 4\\ &amp;   &amp;     &amp;   &amp;  x_3 &amp; = &amp; \tfrac12 \end{array}
+\end{equation*}
+</div>
+<div class="para">All three variables are leading variables and there are no free variables. Work upwards from the bottom:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_3 = \tfrac12,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_2 = 4 - 6x_3 = 4 - 6\left(\tfrac12\right) = 4 - 3 = 1,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1 = -1 + x_2 - 3x_3 = -1 + 1 - 3\left(\tfrac12\right) = 0 - \tfrac32 = -\tfrac32 .
+\end{equation*}
+</div>
+<div class="para">So the solution set is <span class="process-math">\(\left\{\left(-\tfrac32,\, 1,\, \tfrac12\right)\right\}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Verification</em> (always worth thirty seconds — substitute into the <em class="emphasis">original</em> system):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \text{eq 1:}\quad &amp; 1 + 6\left(\tfrac12\right) = 1 + 3 = 4 \;\checkmark\\ \text{eq 2:}\quad &amp; 3\left(-\tfrac32\right) - 3(1) + 9\left(\tfrac12\right) = -\tfrac92 - 3 + \tfrac92 = -3 \;\checkmark\\ \text{eq 3:}\quad &amp; 2\left(-\tfrac32\right) + 2(1) + 18\left(\tfrac12\right) = -3 + 2 + 9 = 8 \;\checkmark \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-main-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.1.20: Gaussian elimination in full (Notes, Ex. 1.12)"><a tabindex="-1" href="#ex-L01-gauss-main" title="Copy heading and permalink for Example 1.1.20: Gaussian elimination in full (Notes, Ex. 1.12)" aria-label="Copy heading and permalink for Example 1.1.20: Gaussian elimination in full (Notes, Ex. 1.12)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L01-session.html#ex-L01-gauss-main">In Context</a></span>
+</body>
+</html>

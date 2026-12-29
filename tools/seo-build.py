@@ -116,7 +116,9 @@ def course_page(cid, path, title, desc, h1, intro, taught):
     if book:
         sub = f': {e(book["subtitle"])}' if book.get("subtitle") else ""
         parts.append(f'<section><h2>Course book</h2><p><a href="{e(book["pdf"])}">{e(book["title"])}{sub}</a>, '
-                     f'lecture notes by Junaid Alam Khan (free PDF).</p></section>')
+                     f'lecture notes by Junaid Alam Khan (free PDF).'
+                     + (f' <a href="/{e(book["web"])}">Read the web edition</a>, with every session as a web page.' if book.get("web") else "")
+                     + '</p></section>')
     facts = []
     if c.get("prerequisites"):
         facts.append(f'<li>Prerequisites: {e(c["prerequisites"])}</li>')
@@ -266,6 +268,11 @@ def lastmod(f):
 def sitemap():
     order = {u: i for i, (u, _) in enumerate(KEY_PAGES)}
     pages = sorted(static_pages(), key=lambda f: (order.get(url_of(f), 99), url_of(f)))
+    # web editions of the books (PreTeXt HTML): their section pages, without knowls
+    for b in S.get("books", []):
+        if b.get("web"):
+            d = ROOT / b["web"]
+            pages += sorted(f for f in d.glob("*.html") if f.name != "index.html")
     rows = "".join(f"  <url><loc>{SITE}{url_of(f)}</loc><lastmod>{lastmod(f)}</lastmod></url>\n" for f in pages)
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "</urlset>\n")

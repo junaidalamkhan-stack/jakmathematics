@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A spanning set for <span class="process-math">\(\mathcal{P}_2\)</span> (Notes, Ex. 4.23).</span>
+</h2>
+<div class="para logical">
+<div class="para">Show that <span class="process-math">\(\{p_1, p_2, p_3\}\)</span> is a spanning set for <span class="process-math">\(\mathcal{P}_2\text{,}\)</span> where</div>
+<div class="displaymath process-math">
+\begin{equation*}
+p_1(x) = 2 + 3x + x^2 , \qquad p_2(x) = 4 - x , \qquad p_3(x) = -1 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Let <span class="process-math">\(p\)</span> be an arbitrary polynomial in <span class="process-math">\(\mathcal{P}_2\text{,}\)</span> say <span class="process-math">\(p(x) = a + bx + cx^2\)</span> with <span class="process-math">\(a,b,c \in \mathbb{R}\)</span> arbitrary. We must show that weights <span class="process-math">\(\alpha_1, \alpha_2, \alpha_3\)</span> can always be found with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha_1 p_1 + \alpha_2 p_2 + \alpha_3 p_3 = p ,
+\end{equation*}
+</div>
+<div class="para">that is,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha_1(2 + 3x + x^2) + \alpha_2(4 - x) + \alpha_3(-1) = a + bx + cx^2 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="emphasis">Expand the left-hand side and group by powers of <span class="process-math">\(x\text{.}\)</span></em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \text{LHS} &amp;= 2\alpha_1 + 3\alpha_1 x + \alpha_1 x^2 + 4\alpha_2 - \alpha_2 x - \alpha_3\\ &amp;= \underbrace{\bigl(2\alpha_1 + 4\alpha_2 - \alpha_3\bigr)}_{\text{constant}} + \underbrace{\bigl(3\alpha_1 - \alpha_2\bigr)}_{\text{coefficient of } x}x + \underbrace{\bigl(\alpha_1\bigr)}_{\text{coefficient of } x^2}x^2 . \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Compare coefficients.</em> Two polynomials are equal exactly when their corresponding coefficients agree, so the weights must satisfy</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} 2\alpha_1 &amp; + &amp; 4\alpha_2 &amp; - &amp; \alpha_3 &amp; = &amp; a\\ 3\alpha_1 &amp; - &amp;  \alpha_2 &amp;   &amp;          &amp; = &amp; b\\ \alpha_1 &amp;   &amp;           &amp;   &amp;          &amp; = &amp; c \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Solve.</em> The coefficient matrix is <span class="process-math">\(\begin{bsmallmatrix} 2&amp;4&amp;-1\\ 3&amp;-1&amp;0\\ 1&amp;0&amp;0\end{bsmallmatrix}\text{.}\)</span> Expanding along the third row (only the first entry is non-zero, sign <span class="process-math">\(+\)</span>):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\det\begin{bmatrix} 2&amp;4&amp;-1\\ 3&amp;-1&amp;0\\ 1&amp;0&amp;0\end{bmatrix} = 1 \cdot \det\begin{bmatrix} 4&amp;-1\\ -1&amp;0\end{bmatrix} = (4)(0) - (-1)(-1) = -1 .
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(-1 \neq 0\)</span> the matrix is nonsingular, so the system has a unique solution for every choice of <span class="process-math">\(a, b, c\text{.}\)</span> Back-substituting from the bottom:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha_1 = c,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+3\alpha_1 - \alpha_2 = b \;\Longrightarrow\; 3c - \alpha_2 = b \;\Longrightarrow\; \alpha_2 = 3c - b ,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} 2\alpha_1 + 4\alpha_2 - \alpha_3 = a &amp;\;\Longrightarrow\; 2c + 4(3c - b) - \alpha_3 = a\\ &amp;\;\Longrightarrow\; 2c + 12c - 4b - \alpha_3 = a\\ &amp;\;\Longrightarrow\; \alpha_3 = 14c - 4b - a . \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Since weights exist for every <span class="process-math">\(a, b, c\text{,}\)</span> the set <span class="process-math">\(\{p_1,p_2,p_3\}\)</span> <em class="alert">is</em> a spanning set for <span class="process-math">\(\mathcal{P}_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Sanity check.</em> Take <span class="process-math">\(p(x) = x\text{,}\)</span> so <span class="process-math">\(a = 0\text{,}\)</span> <span class="process-math">\(b = 1\text{,}\)</span> <span class="process-math">\(c = 0\text{.}\)</span> The formulas give <span class="process-math">\(\alpha_1 = 0\text{,}\)</span> <span class="process-math">\(\alpha_2 = -1\text{,}\)</span> <span class="process-math">\(\alpha_3 = -4\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+0\,p_1 - 1\,p_2 - 4\,p_3 = -(4 - x) - 4(-1) = -4 + x + 4 = x . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-polyspan-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.3.12: A spanning set for \mathcal{P}_2 (Notes, Ex. 4.23)"><a tabindex="-1" href="#ex-L10-polyspan" title="Copy heading and permalink for Example 3.3.12: A spanning set for \mathcal{P}_2 (Notes, Ex. 4.23)" aria-label="Copy heading and permalink for Example 3.3.12: A spanning set for \mathcal{P}_2 (Notes, Ex. 4.23)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10-session.html#ex-L10-polyspan">In Context</a></span>
+</body>
+</html>

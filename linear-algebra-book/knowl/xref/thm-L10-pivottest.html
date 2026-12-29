@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The pivot test for spanning <span class="process-math">\(\mathbb{R}^m\)</span> (supplementary) [3,4].</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathbf{v}_1, \ldots, \mathbf{v}_n \in \mathbb{R}^m\text{,}\)</span> and let <span class="process-math">\(A\)</span> be the <span class="process-math">\(m \times n\)</span> matrix whose <em class="emphasis">columns</em> are <span class="process-math">\(\mathbf{v}_1, \ldots, \mathbf{v}_n\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\;\operatorname{Span}(\mathbf{v}_1,\ldots,\mathbf{v}_n) = \mathbb{R}^m \quad\Longleftrightarrow\quad \text{an echelon form of } A \text{ has a pivot in }\textit{every row}\text{.}\;}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L10-pivottest-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 3.3.10: The pivot test for spanning \mathbb{R}^m (supplementary) [3,4]"><a tabindex="-1" href="#thm-L10-pivottest" title="Copy heading and permalink for Theorem 3.3.10: The pivot test for spanning \mathbb{R}^m (supplementary) [3,4]" aria-label="Copy heading and permalink for Theorem 3.3.10: The pivot test for spanning \mathbb{R}^m (supplementary) [3,4]">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">By the Consistency Theorem of Lecture 4, a vector <span class="process-math">\(\mathbf{b} \in \mathbb{R}^m\)</span> lies in <span class="process-math">\(\operatorname{Span}(\mathbf{v}_1,\ldots,\mathbf{v}_n)\)</span> exactly when the system <span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span> is consistent. So the span equals <span class="process-math">\(\mathbb{R}^m\)</span> precisely when <span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span> is consistent for <em class="emphasis">every</em> <span class="process-math">\(\mathbf{b} \in \mathbb{R}^m\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L10-pivottest-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Leftarrow\)</span>)</em> Suppose an echelon form <span class="process-math">\(U\)</span> of <span class="process-math">\(A\)</span> has a pivot in every row. Then no row of <span class="process-math">\(U\)</span> is a zero row, so when we reduce the augmented matrix <span class="process-math">\([\,A \mid \mathbf{b}\,]\)</span> the result <span class="process-math">\([\,U \mid \mathbf{c}\,]\)</span> can never contain a row of the form <span class="process-math">\([\,0\ \cdots\ 0 \mid c\,]\)</span> with <span class="process-math">\(c \neq 0\)</span> — every row already has a pivot to the left of the bar. By the Existence and Uniqueness Theorem of Lecture 2 the system is consistent, whatever <span class="process-math">\(\mathbf{b}\)</span> was.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L10-pivottest-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Rightarrow\)</span>)</em> Contrapositive. Suppose some row of the echelon form <span class="process-math">\(U\)</span> has no pivot; being in echelon form, that must be a zero row, sitting at the bottom. Reduce <span class="process-math">\([\,A \mid \mathbf{b}\,]\)</span> using the same operations, giving <span class="process-math">\([\,U \mid \mathbf{c}\,]\text{.}\)</span> Now choose <span class="process-math">\(\mathbf{b}\)</span> so that the last entry of <span class="process-math">\(\mathbf{c}\)</span> is non-zero. (This is always possible: the row operations are reversible by Lecture 1, so run them backwards on the vector <span class="process-math">\(\mathbf{c} = (0,\ldots,0,1)^{\mathsf{T}}\)</span> to obtain a suitable <span class="process-math">\(\mathbf{b}\text{.}\)</span>) The final row then reads <span class="process-math">\([\,0\ \cdots\ 0 \mid 1\,]\text{,}\)</span> so the system is inconsistent and <span class="process-math">\(\mathbf{b} \notin \operatorname{Span}(\mathbf{v}_1,\ldots,\mathbf{v}_n)\text{.}\)</span> Hence the span is not all of <span class="process-math">\(\mathbb{R}^m\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L10-pivottest-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 3.3.10.1"><a tabindex="-1" href="#thm-L10-pivottest-3" title="Copy heading and permalink for Proof 3.3.10.1" aria-label="Copy heading and permalink for Proof 3.3.10.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10-session.html#thm-L10-pivottest">In Context</a></span>
+</body>
+</html>

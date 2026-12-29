@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.3.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The projection matrix of a plane.</span>
+</h2>
+<div class="para logical">
+<div class="para">Normalise the orthogonal basis of Example <a href="L27-session.html#ex-L27-plane" class="xref" data-knowl="./knowl/xref/ex-L27-plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 6.3.8: Projection onto a plane in \mathbb{R}^3">6.3.8</a>: <span class="process-math">\(\mathbf{u}_1 = \frac{1}{\sqrt2}(1, 0, 1)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\(\mathbf{u}_2 = \frac{1}{\sqrt6}(1, 2, -1)^{\mathsf{T}}\text{.}\)</span> Then <span class="process-math">\(P = UU^{\mathsf{T}} = \mathbf{u}_1\mathbf{u}_1^{\mathsf{T}} + \mathbf{u}_2\mathbf{u}_2^{\mathsf{T}}\)</span> (column times row, summed):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L27-plane.html ./knowl/xref/ex-L27-plane.html">
+\begin{equation*}
+\mathbf{u}_1\mathbf{u}_1^{\mathsf{T}} = \frac12\begin{bmatrix}1 &amp; 0 &amp; 1\\ 0 &amp; 0 &amp; 0\\ 1 &amp; 0 &amp; 1\end{bmatrix},\qquad \mathbf{u}_2\mathbf{u}_2^{\mathsf{T}} = \frac16\begin{bmatrix}1 &amp; 2 &amp; -1\\ 2 &amp; 4 &amp; -2\\ -1 &amp; -2 &amp; 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Over the common denominator <span class="process-math">\(6\text{,}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L27-plane.html ./knowl/xref/ex-L27-plane.html">
+\begin{equation*}
+P = \frac16\begin{bmatrix}3 + 1 &amp; 0 + 2 &amp; 3 - 1\\ 0 + 2 &amp; 0 + 4 &amp; 0 - 2\\ 3 - 1 &amp; 0 - 2 &amp; 3 + 1\end{bmatrix} = \frac16\begin{bmatrix}4 &amp; 2 &amp; 2\\ 2 &amp; 4 &amp; -2\\ 2 &amp; -2 &amp; 4\end{bmatrix} = \frac13\begin{bmatrix}2 &amp; 1 &amp; 1\\ 1 &amp; 2 &amp; -1\\ 1 &amp; -1 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Check against Example <a href="L27-session.html#ex-L27-plane" class="xref" data-knowl="./knowl/xref/ex-L27-plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 6.3.8: Projection onto a plane in \mathbb{R}^3">6.3.8</a>:</em> <span class="process-math">\(P(3,4,1)^{\mathsf{T}} = \frac13(6 + 4 + 1,\ 3 + 8 - 1,\ 3 - 4 + 2)^{\mathsf{T}} = \frac13(11, 10, 1)^{\mathsf{T}}\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L27-pex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Check with the normal route:</em> with <span class="process-math">\(\mathbf{n} = (1,-1,-1)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\(\operatorname{proj}_{H^{\perp}}\)</span> has matrix <span class="process-math">\(\frac{1}{3}\mathbf{n}\mathbf{n}^{\mathsf{T}}\text{,}\)</span> and by <a href="L27-session.html#eq-L27-complement" class="xref" data-knowl="./knowl/xref/eq-L27-complement.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.3.5">(6.3.5)</a> <span class="process-math">\(P = I - \frac13\mathbf{n}\mathbf{n}^{\mathsf{T}} = I - \frac13\begin{bmatrix}1 &amp; -1 &amp; -1\\ -1 &amp; 1 &amp; 1\\ -1 &amp; 1 &amp; 1\end{bmatrix} = \frac13\begin{bmatrix}2 &amp; 1 &amp; 1\\ 1 &amp; 2 &amp; -1\\ 1 &amp; -1 &amp; 2\end{bmatrix}\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L27-pex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.3.15: The projection matrix of a plane"><a tabindex="-1" href="#ex-L27-pex" title="Copy heading and permalink for Example 6.3.15: The projection matrix of a plane" aria-label="Copy heading and permalink for Example 6.3.15: The projection matrix of a plane">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L27-session.html#ex-L27-pex">In Context</a></span>
+</body>
+</html>

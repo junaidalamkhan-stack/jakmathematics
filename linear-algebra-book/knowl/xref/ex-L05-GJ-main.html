@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing a <span class="process-math">\(3\times3\)</span> inverse (Notes, Ex. 2.43).</span>
+</h2>
+<div class="para logical">
+<div class="para">Show that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1&amp;2&amp;0\\ 2&amp;5&amp;3\\ 0&amp;3&amp;8\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">is invertible, and compute <span class="process-math">\(A^{-1}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> Form <span class="process-math">\([\,A \mid I_3\,]\)</span> and reduce. We show every operation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Start.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccc|ccc@{\,}}1&amp;2&amp;0&amp;1&amp;0&amp;0\\ 2&amp;5&amp;3&amp;0&amp;1&amp;0\\ 0&amp;3&amp;8&amp;0&amp;0&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<span class="process-math">\(\bbox[1px,background-color:#B06A00;border-radius:3px]{\scriptsize{\color[RGB]{255,255,255}{{\downarrow}\;\textbf{PHASE I — GAUSSIAN}}}}\)</span> <em class="alert">Clear column 1.</em> The <span class="process-math">\((1,1)\)</span> entry is already <span class="process-math">\(1\text{.}\)</span> Row 3 begins with <span class="process-math">\(0\text{,}\)</span> so only row 2 needs work. Computing <span class="process-math">\(R_2 - 2R_1\)</span> entry by entry across all six columns:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(2{-}2,\; 5{-}4,\; 3{-}0 \;\bigm|\; 0{-}2,\; 1{-}0,\; 0{-}0\bigr) = (0,\,1,\,3 \mid -2,\,1,\,0).
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 2R_1}\;}\; \left[\begin{array}{@{\,}ccc|ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;0&amp;1&amp;0&amp;0\\ 0&amp;1&amp;3&amp;-2&amp;1&amp;0\\ 0&amp;3&amp;8&amp;0&amp;0&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<span class="process-math">\(\bbox[1px,background-color:#B06A00;border-radius:3px]{\scriptsize{\color[RGB]{255,255,255}{{\downarrow}\;\textbf{PHASE I — GAUSSIAN}}}}\)</span> <em class="alert">Clear below the second leading 1.</em> The <span class="process-math">\((2,2)\)</span> entry is already <span class="process-math">\(1\text{.}\)</span> Compute <span class="process-math">\(R_3 - 3R_2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(0{-}0,\; 3{-}3,\; 8{-}9 \;\bigm|\; 0{-}(-6),\; 0{-}3,\; 1{-}0\bigr) = (0,\,0,\,-1 \mid 6,\,-3,\,1).
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - 3R_2}\;}\; \left[\begin{array}{@{\,}ccc|ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;0&amp;1&amp;0&amp;0\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;3&amp;-2&amp;1&amp;0\\ 0&amp;0&amp;-1&amp;6&amp;-3&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<span class="process-math">\(\bbox[1px,background-color:#B06A00;border-radius:3px]{\scriptsize{\color[RGB]{255,255,255}{{\downarrow}\;\textbf{PHASE I — GAUSSIAN}}}}\)</span> <em class="alert">Create the third leading 1.</em> Multiply row 3 by <span class="process-math">\(-1\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L05-IMT.html">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle (-1)R_3}\;}\; \left[\begin{array}{@{\,}ccc|ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;0&amp;1&amp;0&amp;0\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;3&amp;-2&amp;1&amp;0\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;-6&amp;3&amp;-1\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">The left block is now in row echelon form. <em class="alert">Since it is upper triangular with <span class="process-math">\(1\)</span>’s on the diagonal, <span class="process-math">\(A\)</span> is row equivalent to <span class="process-math">\(I\text{,}\)</span> so by Theorem <a href="L05-session.html#thm-L05-IMT" class="xref" data-knowl="./knowl/xref/thm-L05-IMT.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.5.11: Invertible Matrix Theorem (Notes, Thm. 2.41)">1.5.11</a> we already know <span class="process-math">\(A\)</span> is invertible.</em> We continue in order to find the inverse.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<span class="process-math">\(\bbox[1px,background-color:#0F766E;border-radius:3px]{\scriptsize{\color[RGB]{255,255,255}{{\uparrow}\;\textbf{PHASE II — JORDAN}}}}\)</span> <em class="alert">Jordan phase — clear column 3 upwards.</em> Row 1 has a <span class="process-math">\(0\)</span> in column 3, so only row 2 needs work. Compute <span class="process-math">\(R_2 - 3R_3\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(0,\; 1,\; 3{-}3 \;\bigm|\; -2{-}3(-6),\; 1{-}3(3),\; 0{-}3(-1)\bigr) = (0,\,1,\,0 \mid -2{+}18,\; 1{-}9,\; 3)
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= (0,\,1,\,0 \mid 16,\,-8,\,3).
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 3R_3}\;}\; \left[\begin{array}{@{\,}ccc|ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;0&amp;1&amp;0&amp;0\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;16&amp;-8&amp;3\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;-6&amp;3&amp;-1\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<span class="process-math">\(\bbox[1px,background-color:#0F766E;border-radius:3px]{\scriptsize{\color[RGB]{255,255,255}{{\uparrow}\;\textbf{PHASE II — JORDAN}}}}\)</span> <em class="alert">Clear column 2 upwards.</em> Compute <span class="process-math">\(R_1 - 2R_2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(1,\; 2{-}2,\; 0 \;\bigm|\; 1{-}2(16),\; 0{-}2(-8),\; 0{-}2(3)\bigr) = (1,\,0,\,0 \mid 1{-}32,\; 16,\; -6)
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= (1,\,0,\,0 \mid -31,\,16,\,-6).
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 - 2R_2}\;}\; \left[\begin{array}{@{\,}ccc|ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;0&amp;-31&amp;16&amp;-6\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;16&amp;-8&amp;3\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;-6&amp;3&amp;-1\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The left block is <span class="process-math">\(I_3\text{,}\)</span> so <span class="process-math">\(A\)</span> is invertible (confirming what we noted above) and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A^{-1} = \begin{bmatrix} -31&amp;16&amp;-6\\ 16&amp;-8&amp;3\\ -6&amp;3&amp;-1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Verification.</em> By Corollary <a href="L05-session.html#cor-L05-onesided" class="xref" data-knowl="./knowl/xref/cor-L05-onesided.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 1.5.13: One equation is enough (Notes, Cor. 2.42)">1.5.13</a> it suffices to check <em class="emphasis">one</em> product. We compute <span class="process-math">\(AA^{-1}\)</span> row by row.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Row 1 of <span class="process-math">\(A\)</span> is <span class="process-math">\((1,2,0)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (1,2,0)\cdot(-31,16,-6) &amp;= -31 + 32 + 0 = 1,\\ (1,2,0)\cdot(16,-8,3)   &amp;= 16 - 16 + 0 = 0,\\ (1,2,0)\cdot(-6,3,-1)   &amp;= -6 + 6 + 0 = 0. \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Row 2 of <span class="process-math">\(A\)</span> is <span class="process-math">\((2,5,3)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (2,5,3)\cdot(-31,16,-6) &amp;= -62 + 80 - 18 = 0,\\ (2,5,3)\cdot(16,-8,3)   &amp;= 32 - 40 + 9 = 1,\\ (2,5,3)\cdot(-6,3,-1)   &amp;= -12 + 15 - 3 = 0. \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Row 3 of <span class="process-math">\(A\)</span> is <span class="process-math">\((0,3,8)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (0,3,8)\cdot(-31,16,-6) &amp;= 0 + 48 - 48 = 0,\\ (0,3,8)\cdot(16,-8,3)   &amp;= 0 - 24 + 24 = 0,\\ (0,3,8)\cdot(-6,3,-1)   &amp;= 0 + 9 - 8 = 1. \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(AA^{-1} = I_3\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-GJ-main-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.5.15: Computing a 3\times3 inverse (Notes, Ex. 2.43)"><a tabindex="-1" href="#ex-L05-GJ-main" title="Copy heading and permalink for Example 1.5.15: Computing a 3\times3 inverse (Notes, Ex. 2.43)" aria-label="Copy heading and permalink for Example 1.5.15: Computing a 3\times3 inverse (Notes, Ex. 2.43)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L05-session.html#ex-L05-GJ-main">In Context</a></span>
+</body>
+</html>

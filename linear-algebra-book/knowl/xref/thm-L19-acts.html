@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Coordinates turn <span class="process-math">\(L\)</span> into matrix multiplication (Notes, Prop. 5.40).</span>
+</h2>
+<div class="para logical">
+<div class="para">With the notation of Definition <a href="L19-session.html#def-L19-repmat" class="xref" data-knowl="./knowl/xref/def-L19-repmat.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 4.3.9: The matrix of a linear map (Notes, Def. 5.38)">4.3.9</a>, for every <span class="process-math">\(\mathbf{u} \in U\text{,}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L19-repmat.html">
+\begin{equation*}
+\boxed{\left[L(\mathbf{u})\right]_{\mathcal{C}} = \left[L\right]_{\mathcal{C}}^{\mathcal{B}}\;\left[\mathbf{u}\right]_{\mathcal{B}}} ,
+\end{equation*}
+</div>
+<div class="para">where the operation on the right is matrix multiplication.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L19-acts-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.3.10: Coordinates turn L into matrix multiplication (Notes, Prop. 5.40)"><a tabindex="-1" href="#thm-L19-acts" title="Copy heading and permalink for Theorem 4.3.10: Coordinates turn L into matrix multiplication (Notes, Prop. 5.40)" aria-label="Copy heading and permalink for Theorem 4.3.10: Coordinates turn L into matrix multiplication (Notes, Prop. 5.40)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">Write <span class="process-math">\(\mathbf{u} = \sum_{i=1}^{n}\alpha_i\mathbf{b}_i\text{,}\)</span> so that <span class="process-math">\(\left[\mathbf{u}\right]_{\mathcal{B}} = (\alpha_1, \ldots, \alpha_n)^{\mathsf{T}}\)</span> by Definition 2.1 of Lecture 15. Applying <span class="process-math">\(L\)</span> and using linearity (Theorem 4.1(c) of Lecture 17),</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L19-repmat.html">
+\begin{equation*}
+L(\mathbf{u}) = L\Bigl(\sum_{i=1}^{n}\alpha_i\mathbf{b}_i\Bigr) = \sum_{i=1}^{n}\alpha_i L(\mathbf{b}_i) .
+\end{equation*}
+</div>
+<div class="para">Now take coordinates of both sides with respect to <span class="process-math">\(\mathcal{C}\text{.}\)</span> By Theorem 5.1 of Lecture 15 the coordinate map is <em class="emphasis">linear</em>, so it passes through the sum and the scalars:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L19-repmat.html">
+\begin{equation*}
+\left[L(\mathbf{u})\right]_{\mathcal{C}} = \Bigl[\sum_{i=1}^{n}\alpha_i L(\mathbf{b}_i)\Bigr]_{\mathcal{C}} = \sum_{i=1}^{n}\alpha_i\,\left[L(\mathbf{b}_i)\right]_{\mathcal{C}} .
+\end{equation*}
+</div>
+<div class="para">Finally, the vectors <span class="process-math">\(\left[L(\mathbf{b}_i)\right]_{\mathcal{C}}\)</span> are by Definition <a href="L19-session.html#def-L19-repmat" class="xref" data-knowl="./knowl/xref/def-L19-repmat.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 4.3.9: The matrix of a linear map (Notes, Def. 5.38)">4.3.9</a> exactly the columns of <span class="process-math">\(\left[L\right]_{\mathcal{C}}^{\mathcal{B}}\text{,}\)</span> so by the column expansion of Lecture 4 the last sum equals</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L19-repmat.html">
+\begin{equation*}
+\left[L\right]_{\mathcal{C}}^{\mathcal{B}}\begin{bmatrix} \alpha_1\\ \vdots\\ \alpha_n\end{bmatrix} = \left[L\right]_{\mathcal{C}}^{\mathcal{B}}\left[\mathbf{u}\right]_{\mathcal{B}} . \qquad
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L19-acts-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.3.10.1"><a tabindex="-1" href="#thm-L19-acts-3" title="Copy heading and permalink for Proof 4.3.10.1" aria-label="Copy heading and permalink for Proof 4.3.10.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L19-session.html#thm-L19-acts">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.4.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two vectors in <span class="process-math">\(\mathbb{R}^2\)</span>.</span>
+</h2>
+<div class="para">Apply Gram–Schmidt to <span class="process-math">\(\mathbf{x}_1 = (3, 1)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\(\mathbf{x}_2 = (2, 2)^{\mathsf{T}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-twod-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1.</em> <span class="process-math">\(\mathbf{v}_1 = \mathbf{x}_1 = (3, 1)^{\mathsf{T}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-twod-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2.</em> <span class="process-math">\(\mathbf{x}_2\cdot\mathbf{v}_1 = 6 + 2 = 8\)</span> and <span class="process-math">\(\mathbf{v}_1\cdot\mathbf{v}_1 = 9 + 1 = 10\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{v}_2 = \begin{bmatrix}2\\2\end{bmatrix} - \frac{8}{10}\begin{bmatrix}3\\1\end{bmatrix} = \begin{bmatrix}2 - 2.4\\ 2 - 0.8\end{bmatrix} = \begin{bmatrix}-0.4\\ 1.2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Clearing decimals (multiply by <span class="process-math">\(2.5\)</span>): <span class="process-math">\(\mathbf{v}_2 = (-1, 3)^{\mathsf{T}}\text{.}\)</span> <em class="alert">Check:</em> <span class="process-math">\(\mathbf{v}_1\cdot\mathbf{v}_2 = -3 + 3 = 0\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-twod-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: normalise.</em> <span class="process-math">\(\lVert \mathbf{v}_1\rVert = \sqrt{10}\)</span> and <span class="process-math">\(\lVert \mathbf{v}_2\rVert = \sqrt{1 + 9} = \sqrt{10}\text{,}\)</span> so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-L28-compare.html ./knowl/xref/f-L28-pipeline.html">
+\begin{equation*}
+\mathbf{q}_1 = \frac{1}{\sqrt{10}}\begin{bmatrix}3\\1\end{bmatrix},\qquad \mathbf{q}_2 = \frac{1}{\sqrt{10}}\begin{bmatrix}-1\\3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">These are the vectors of the right-hand grid in Illustration <a href="L28-session.html#fig-L28-compare" class="xref" data-knowl="./knowl/xref/fig-L28-compare.html" data-reveal-label="Reveal" data-close-label="Close" title="Illustration 6.4.3: An arbitrary basis versus an orthonormal basis of the plane">6.4.3</a>[<em class="emphasis">Clarified in this edition:</em> “Figure” in the original]; the steps are drawn in Figure <a href="L28-session.html#f-L28-pipeline" class="xref" data-knowl="./knowl/xref/f-L28-pipeline.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 6.4.1">6.4.1</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-twod-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.4.10: Two vectors in \mathbb{R}^2"><a tabindex="-1" href="#ex-L28-twod" title="Copy heading and permalink for Example 6.4.10: Two vectors in \mathbb{R}^2" aria-label="Copy heading and permalink for Example 6.4.10: Two vectors in \mathbb{R}^2">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L28-session.html#ex-L28-twod">In Context</a></span>
+</body>
+</html>

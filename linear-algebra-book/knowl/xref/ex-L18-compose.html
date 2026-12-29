@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.2.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Composing two geometric maps (supplementary).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(R : \mathbb{R}^2 \to \mathbb{R}^2\)</span> be rotation by <span class="process-math">\(90^\circ\)</span> anticlockwise and let <span class="process-math">\(P : \mathbb{R}^2 \to \mathbb{R}^2\)</span> be projection onto the <span class="process-math">\(x_1\)</span>-axis. Compute the matrices of <span class="process-math">\(P \circ R\)</span> and <span class="process-math">\(R \circ P\text{,}\)</span> and compare.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-compose-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The individual matrices.</em> From Lecture 17,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R(\mathbf{e}_1) = \begin{bmatrix} 0\\ 1\end{bmatrix}, \quad R(\mathbf{e}_2) = \begin{bmatrix} -1\\ 0\end{bmatrix} \;\Longrightarrow\; A_R = \begin{bmatrix} 0 &amp; -1\\ 1 &amp; 0\end{bmatrix},
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P(\mathbf{e}_1) = \begin{bmatrix} 1\\ 0\end{bmatrix}, \quad P(\mathbf{e}_2) = \begin{bmatrix} 0\\ 0\end{bmatrix} \;\Longrightarrow\; A_P = \begin{bmatrix} 1 &amp; 0\\ 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-compose-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Rotate first, then project.</em> By Theorem <a href="L18-session.html#thm-L18-matops" class="xref" data-knowl="./knowl/xref/thm-L18-matops.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.2.15: Operations on maps versus operations on matrices (Notes, Ex. 5.18)">4.2.15</a>(3), the matrix of <span class="process-math">\(P \circ R\)</span> is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L18-matops.html">
+\begin{equation*}
+A_P A_R = \begin{bmatrix} 1 &amp; 0\\ 0 &amp; 0\end{bmatrix} \begin{bmatrix} 0 &amp; -1\\ 1 &amp; 0\end{bmatrix} = \begin{bmatrix} (1)(0)+(0)(1) &amp; (1)(-1)+(0)(0)\\ (0)(0)+(0)(1) &amp; (0)(-1)+(0)(0)\end{bmatrix} = \boxed{\begin{bmatrix} 0 &amp; -1\\ 0 &amp; 0\end{bmatrix}}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-compose-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Project first, then rotate.</em> The matrix of <span class="process-math">\(R \circ P\)</span> is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A_R A_P = \begin{bmatrix} 0 &amp; -1\\ 1 &amp; 0\end{bmatrix} \begin{bmatrix} 1 &amp; 0\\ 0 &amp; 0\end{bmatrix} = \begin{bmatrix} (0)(1)+(-1)(0) &amp; (0)(0)+(-1)(0)\\ (1)(1)+(0)(0) &amp; (1)(0)+(0)(0)\end{bmatrix} = \boxed{\begin{bmatrix} 0 &amp; 0\\ 1 &amp; 0\end{bmatrix}}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-compose-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Comparison.</em> The two matrices differ, so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{P \circ R \;\neq\; R \circ P} .
+\end{equation*}
+</div>
+<div class="para">Geometrically this is obvious: rotating <span class="process-math">\(\mathbf{e}_2\)</span> to <span class="process-math">\(-\mathbf{e}_1\)</span> and then projecting leaves <span class="process-math">\(-\mathbf{e}_1\text{,}\)</span> whereas projecting <span class="process-math">\(\mathbf{e}_2\)</span> to <span class="process-math">\(\mathbf{0}\)</span> first and then rotating leaves <span class="process-math">\(\mathbf{0}\text{.}\)</span> <em class="alert">Order matters — which is exactly why matrix multiplication is not commutative.</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-compose-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.2.16: Composing two geometric maps (supplementary)"><a tabindex="-1" href="#ex-L18-compose" title="Copy heading and permalink for Example 4.2.16: Composing two geometric maps (supplementary)" aria-label="Copy heading and permalink for Example 4.2.16: Composing two geometric maps (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L18-session.html#ex-L18-compose">In Context</a></span>
+</body>
+</html>

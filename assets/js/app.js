@@ -496,6 +496,7 @@
     if (!b) return "";
     return '<p class="unit-actions" style="margin-top:1.25rem">' +
       '<a class="btn btn-primary btn-sm" href="#books">Course book: ' + esc(b.title) + ' ' + I.arrow + '</a>' +
+      (b.web ? '<a class="btn btn-ghost btn-sm" href="' + esc(b.web) + '">' + I.eye + 'Read the web edition</a>' : "") +
       (b.pdf ? '<button type="button" class="btn btn-ghost btn-sm" data-view="' + esc(b.pdf) + '" data-title="' + esc(b.title) + '" data-sub="' + esc(b.subtitle || "") + '">' + I.eye + 'Read the book</button>' +
         '<a class="btn btn-ghost btn-sm" href="' + esc(dlUrl(b.pdf)) + '" download target="_blank" rel="noopener">' + I.down + 'Download PDF</a>' : "") + '</p>';
   }
@@ -750,6 +751,7 @@
     return '<section class="page-head"><div class="wrap"><p class="eyebrow">Books</p><h1>Books</h1><p>Lecture-note books written for my courses at IBA Karachi. Read them online or download the PDF, free of charge.</p></div></section>' +
       '<section class="section"><div class="wrap"><div style="display:grid;gap:2rem">' + bs.map(function (b) {
         var acts = "";
+        if (b.web) acts += '<a class="btn btn-primary btn-sm" href="' + esc(b.web) + '">' + I.eye + 'Read the web edition</a>';
         if (b.pdf) {
           acts += '<button type="button" class="btn btn-primary btn-sm" data-view="' + esc(b.pdf) + '" data-title="' + esc(b.title) + '" data-sub="' + esc(b.subtitle || "") + '">' + I.eye + 'View book</button>' +
             '<a class="btn btn-ghost btn-sm" href="' + esc(dlUrl(b.pdf)) + '" download target="_blank" rel="noopener">' + I.down + 'Download PDF</a>' +

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Left-multiplication in action (Notes, Ex. 2.35).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(A = (a_{ij})_{3\times 3}\)</span> and let <span class="process-math">\(E_1, E_2, E_3\)</span> be as above. We compute each product in full.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-E-action-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Type I.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_1 A = \begin{bmatrix} 0&amp;1&amp;0\\ 1&amp;0&amp;0\\ 0&amp;0&amp;1\end{bmatrix} \begin{bmatrix} a_{11}&amp;a_{12}&amp;a_{13}\\ a_{21}&amp;a_{22}&amp;a_{23}\\ a_{31}&amp;a_{32}&amp;a_{33}\end{bmatrix} = \begin{bmatrix} a_{21}&amp;a_{22}&amp;a_{23}\\ a_{11}&amp;a_{12}&amp;a_{13}\\ a_{31}&amp;a_{32}&amp;a_{33}\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">Take row 1 of the answer, entry by entry: row 1 of <span class="process-math">\(E_1\)</span> is <span class="process-math">\((0,1,0)\text{,}\)</span> so against column 1 of <span class="process-math">\(A\)</span> we get <span class="process-math">\(0\cdot a_{11} + 1\cdot a_{21} + 0\cdot a_{31} = a_{21}\text{;}\)</span> against column 2, <span class="process-math">\(0\cdot a_{12} + 1\cdot a_{22} + 0\cdot a_{32} = a_{22}\text{;}\)</span> and similarly <span class="process-math">\(a_{23}\text{.}\)</span> So row 1 of <span class="process-math">\(E_1A\)</span> is row 2 of <span class="process-math">\(A\text{.}\)</span> <em class="alert">Rows 1 and 2 have been swapped.</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-E-action-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Type II.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_2 A = \begin{bmatrix} 1&amp;0&amp;0\\ 0&amp;1&amp;0\\ 0&amp;0&amp;4\end{bmatrix} \begin{bmatrix} a_{11}&amp;a_{12}&amp;a_{13}\\ a_{21}&amp;a_{22}&amp;a_{23}\\ a_{31}&amp;a_{32}&amp;a_{33}\end{bmatrix} = \begin{bmatrix} a_{11}&amp;a_{12}&amp;a_{13}\\ a_{21}&amp;a_{22}&amp;a_{23}\\ 4a_{31}&amp;4a_{32}&amp;4a_{33}\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">Row 3 of <span class="process-math">\(E_2\)</span> is <span class="process-math">\((0,0,4)\text{,}\)</span> so against column <span class="process-math">\(j\)</span> of <span class="process-math">\(A\)</span> it gives <span class="process-math">\(0\cdot a_{1j} + 0 \cdot a_{2j} + 4 a_{3j} = 4a_{3j}\text{.}\)</span> <em class="alert">Row 3 has been multiplied by 4.</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-E-action-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Type III.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_3 A = \begin{bmatrix} 1&amp;0&amp;2\\ 0&amp;1&amp;0\\ 0&amp;0&amp;1\end{bmatrix} \begin{bmatrix} a_{11}&amp;a_{12}&amp;a_{13}\\ a_{21}&amp;a_{22}&amp;a_{23}\\ a_{31}&amp;a_{32}&amp;a_{33}\end{bmatrix} = \begin{bmatrix} a_{11}{+}2a_{31} &amp; a_{12}{+}2a_{32} &amp; a_{13}{+}2a_{33}\\ a_{21} &amp; a_{22} &amp; a_{23}\\ a_{31} &amp; a_{32} &amp; a_{33}\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">Row 1 of <span class="process-math">\(E_3\)</span> is <span class="process-math">\((1,0,2)\text{,}\)</span> so against column <span class="process-math">\(j\)</span> it gives <span class="process-math">\(1\cdot a_{1j} + 0\cdot a_{2j} + 2a_{3j} = a_{1j} + 2a_{3j}\text{.}\)</span> <em class="alert">Twice row 3 has been added to row 1.</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-E-action-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Pause and appreciate this. In each case, multiplying <span class="process-math">\(A\)</span> on the left by <span class="process-math">\(E\)</span> performed on <span class="process-math">\(A\)</span> <em class="emphasis">precisely the operation that had been used to build <span class="process-math">\(E\)</span> from <span class="process-math">\(I\)</span></em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L05-E-action-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.5.4: Left-multiplication in action (Notes, Ex. 2.35)"><a tabindex="-1" href="#ex-L05-E-action" title="Copy heading and permalink for Example 1.5.4: Left-multiplication in action (Notes, Ex. 2.35)" aria-label="Copy heading and permalink for Example 1.5.4: Left-multiplication in action (Notes, Ex. 2.35)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L05-session.html#ex-L05-E-action">In Context</a></span>
+</body>
+</html>

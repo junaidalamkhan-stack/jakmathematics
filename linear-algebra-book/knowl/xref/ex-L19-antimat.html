@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The matrix of <span class="process-math">\(A \mapsto A - A^{\mathsf{T}}\)</span> (Notes, Ex. 5.47).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(L : \mathbb{R}^{2\times2} \to \mathbb{R}^{2\times2}\)</span> be <span class="process-math">\(L(A) = A - A^{\mathsf{T}}\text{,}\)</span> and let <span class="process-math">\(\mathcal{B}\)</span> be the standard basis <span class="process-math">\((E_{11}, E_{12}, E_{21}, E_{22})\text{.}\)</span> Find <span class="process-math">\(\left[L\right]_{\mathcal{B}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antimat-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1.</em> The four images were computed in Example <a href="L19-session.html#ex-L19-antisym" class="xref" data-knowl="./knowl/xref/ex-L19-antisym.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 4.3.8: An operator on \mathbb{R}^{2\times2} (Notes, Ex. 5.37)">4.3.8</a>:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L19-antisym.html">
+\begin{equation*}
+L(E_{11}) = O, \quad L(E_{12}) = \begin{bmatrix} 0&amp;1\\ -1&amp;0\end{bmatrix}, \quad L(E_{21}) = \begin{bmatrix} 0&amp;-1\\ 1&amp;0\end{bmatrix}, \quad L(E_{22}) = O .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antimat-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: coordinates.</em> Relative to <span class="process-math">\(\mathcal{B}\text{,}\)</span> the matrix <span class="process-math">\(\begin{bsmallmatrix} a&amp;b\\ c&amp;d\end{bsmallmatrix}\)</span> has coordinate vector <span class="process-math">\((a,b,c,d)^{\mathsf{T}}\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[O\right]_{\mathcal{B}} = \begin{bmatrix} 0\\0\\0\\0\end{bmatrix}, \quad \left[\begin{smallmatrix} 0&amp;1\\ -1&amp;0\end{smallmatrix}\right]_{\mathcal{B}} = \begin{bmatrix} 0\\ 1\\ -1\\ 0\end{bmatrix}, \quad \left[\begin{smallmatrix} 0&amp;-1\\ 1&amp;0\end{smallmatrix}\right]_{\mathcal{B}} = \begin{bmatrix} 0\\ -1\\ 1\\ 0\end{bmatrix}, \quad \left[O\right]_{\mathcal{B}} = \begin{bmatrix} 0\\0\\0\\0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antimat-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: assemble.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\left[L\right]_{\mathcal{B}} = \begin{bmatrix} 0 &amp; 0 &amp; 0 &amp; 0\\ 0 &amp; 1 &amp; -1 &amp; 0\\ 0 &amp; -1 &amp; 1 &amp; 0\\ 0 &amp; 0 &amp; 0 &amp; 0 \end{bmatrix}}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antimat-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Consistency check.</em> Column <span class="process-math">\(3\)</span> is <span class="process-math">\(-1\)</span> times column <span class="process-math">\(2\text{,}\)</span> and columns <span class="process-math">\(1\)</span> and <span class="process-math">\(4\)</span> are zero, so the column space is one-dimensional: <span class="process-math">\(\operatorname{rank} = 1\text{.}\)</span> By Rank–Nullity, <span class="process-math">\(\operatorname{nul} = 4 - 1 = 3\text{.}\)</span> Both agree with Example <a href="L19-session.html#ex-L19-antisym" class="xref" data-knowl="./knowl/xref/ex-L19-antisym.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 4.3.8: An operator on \mathbb{R}^{2\times2} (Notes, Ex. 5.37)">4.3.8</a>. ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antimat-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.13: The matrix of A \mapsto A - A^{\mathsf{T}} (Notes, Ex. 5.47)"><a tabindex="-1" href="#ex-L19-antimat" title="Copy heading and permalink for Example 4.3.13: The matrix of A \mapsto A - A^{\mathsf{T}} (Notes, Ex. 5.47)" aria-label="Copy heading and permalink for Example 4.3.13: The matrix of A \mapsto A - A^{\mathsf{T}} (Notes, Ex. 5.47)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L19-session.html#ex-L19-antimat">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.4.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">QR factorisation of a <span class="process-math">\(3\times 3\)</span> matrix.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(A = [\,\mathbf{x}_1\ \mathbf{x}_2\ \mathbf{x}_3\,] = \begin{bmatrix}1 &amp; 1 &amp; 0\\ 1 &amp; 0 &amp; 1\\ 0 &amp; 1 &amp; 1\end{bmatrix}\text{,}\)</span> the vectors of Example <a href="L28-session.html#ex-L28-threed" class="xref" data-knowl="./knowl/xref/ex-L28-threed.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 6.4.11: Three vectors in \mathbb{R}^3">6.4.11</a>. From there,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L28-threed.html">
+\begin{equation*}
+Q = \begin{bmatrix}1/\sqrt2 &amp; 1/\sqrt6 &amp; -1/\sqrt3\\ 1/\sqrt2 &amp; -1/\sqrt6 &amp; 1/\sqrt3\\ 0 &amp; 2/\sqrt6 &amp; 1/\sqrt3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">The entries of <span class="process-math">\(R\)</span> are <span class="process-math">\(r_{ik} = \mathbf{q}_i\cdot\mathbf{x}_k\)</span> for <span class="process-math">\(i \le k\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L28-threed.html">
+\begin{align*}
+r_{11} &amp;= \mathbf{q}_1\cdot\mathbf{x}_1 = \tfrac{1 + 1 + 0}{\sqrt2} = \sqrt2, &amp; r_{12} &amp;= \mathbf{q}_1\cdot\mathbf{x}_2 = \tfrac{1}{\sqrt2}, &amp; r_{13} &amp;= \mathbf{q}_1\cdot\mathbf{x}_3 = \tfrac{1}{\sqrt2},\\
+r_{22} &amp;= \mathbf{q}_2\cdot\mathbf{x}_2 = \tfrac{1 + 0 + 2}{\sqrt6} = \tfrac{3}{\sqrt6}, &amp; r_{23} &amp;= \mathbf{q}_2\cdot\mathbf{x}_3 = \tfrac{0 - 1 + 2}{\sqrt6} = \tfrac{1}{\sqrt6}, &amp; r_{33} &amp;= \mathbf{q}_3\cdot\mathbf{x}_3 = \tfrac{0 + 1 + 1}{\sqrt3} = \tfrac{2}{\sqrt3},
+\end{align*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L28-threed.html">
+\begin{equation*}
+R = \begin{bmatrix}\sqrt2 &amp; 1/\sqrt2 &amp; 1/\sqrt2\\ 0 &amp; 3/\sqrt6 &amp; 1/\sqrt6\\ 0 &amp; 0 &amp; 2/\sqrt3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">The diagonal agrees with <span class="process-math">\(\lVert \mathbf{v}_1\rVert = \sqrt2\text{,}\)</span> and with <span class="process-math">\(\lVert \tfrac12(1,-1,2)^{\mathsf{T}}\rVert = \tfrac{\sqrt6}{2} = \tfrac{3}{\sqrt6}\)</span> and <span class="process-math">\(\lVert \tfrac23(-1,1,1)^{\mathsf{T}}\rVert = \tfrac{2\sqrt3}{3} = \tfrac{2}{\sqrt3}\)</span> (the <em class="emphasis">unscaled</em> <span class="process-math">\(\mathbf{v}_2, \mathbf{v}_3\)</span>).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-qrex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Check column 3 of <span class="process-math">\(QR\text{:}\)</span></em> <span class="process-math">\(\tfrac{1}{\sqrt2}\mathbf{q}_1 + \tfrac{1}{\sqrt6}\mathbf{q}_2 + \tfrac{2}{\sqrt3}\mathbf{q}_3 = \tfrac12(1,1,0)^{\mathsf{T}} + \tfrac16(1,-1,2)^{\mathsf{T}} + \tfrac23(-1,1,1)^{\mathsf{T}}\text{,}\)</span> whose entries are <span class="process-math">\(\tfrac{3 + 1 - 4}{6} = 0\text{,}\)</span>  <span class="process-math">\(\tfrac{3 - 1 + 4}{6} = 1\text{,}\)</span>  <span class="process-math">\(\tfrac{0 + 2 + 4}{6} = 1\text{.}\)</span> That is <span class="process-math">\(\mathbf{x}_3 = (0,1,1)^{\mathsf{T}}\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-qrex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.4.17: QR factorisation of a 3\times 3 matrix"><a tabindex="-1" href="#ex-L28-qrex" title="Copy heading and permalink for Example 6.4.17: QR factorisation of a 3\times 3 matrix" aria-label="Copy heading and permalink for Example 6.4.17: QR factorisation of a 3\times 3 matrix">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L28-session.html#ex-L28-qrex">In Context</a></span>
+</body>
+</html>

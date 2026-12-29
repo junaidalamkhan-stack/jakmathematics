@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.7.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The dimension of a null space (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Find <span class="process-math">\(\operatorname{dim} N(A)\)</span> for</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1 &amp; 2 &amp; -1 &amp; 3\\ 2 &amp; 4 &amp; -1 &amp; 8\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-nullspace-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Row-reduce <span class="process-math">\(A\)</span> (the augmented zero column stays zero):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_2 - 2R_1 = (2{-}2,\; 4{-}4,\; -1{+}2,\; 8{-}6) = (0,0,1,2),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; 2 &amp; -1 &amp; 3\\ 2 &amp; 4 &amp; -1 &amp; 8\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 2R_1}\;}\; \begin{bmatrix} 1 &amp; 2 &amp; -1 &amp; 3\\ 0 &amp; 0 &amp; 1 &amp; 2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 + R_2}\;}\; \begin{bmatrix} 1 &amp; 2 &amp; 0 &amp; 5\\ 0 &amp; 0 &amp; 1 &amp; 2\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(R_1 + R_2 = (1,\, 2,\, -1{+}1,\, 3{+}2) = (1,2,0,5)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-nullspace-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Pivots lie in columns <span class="process-math">\(1\)</span> and <span class="process-math">\(3\text{,}\)</span> so <span class="process-math">\(x_1, x_3\)</span> are leading and <span class="process-math">\(x_2, x_4\)</span> are free. Setting <span class="process-math">\(x_2 = \alpha\text{,}\)</span> <span class="process-math">\(x_4 = \beta\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_3 = -2\beta , \qquad x_1 = -2\alpha - 5\beta ,
+\end{equation*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{x} = \alpha\begin{bmatrix} -2\\ 1\\ 0\\ 0\end{bmatrix} + \beta\begin{bmatrix} -5\\ 0\\ -2\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">These two vectors span <span class="process-math">\(N(A)\text{,}\)</span> and they are independent: looking at entries <span class="process-math">\(2\)</span> and <span class="process-math">\(4\text{,}\)</span> the first has <span class="process-math">\((1,0)\)</span> there and the second has <span class="process-math">\((0,1)\text{,}\)</span> so a combination <span class="process-math">\(\alpha\mathbf{w}_1 + \beta\mathbf{w}_2 = \mathbf{0}\)</span> forces <span class="process-math">\(\alpha = 0\)</span> and <span class="process-math">\(\beta = 0\)</span> immediately. Hence they form a basis and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{dim} N(A) = 2 .}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-nullspace-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The general pattern.</em> <span class="process-math">\(\operatorname{dim} N(A)\)</span> equals the <em class="alert">number of free variables</em>. This number has a name — the <em class="emphasis">nullity</em> of <span class="process-math">\(A\)</span> — and the relation</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\underbrace{\text{rank}}_{\text{pivot columns}} + \underbrace{\text{nullity}}_{\text{free variables}} = n
+\end{equation*}
+</div>
+<div class="para">is the Rank–Nullity Theorem, which you will meet in Unit 4. Here <span class="process-math">\(2 + 2 = 4\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-nullspace-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.7.10: The dimension of a null space (supplementary)"><a tabindex="-1" href="#ex-L14-nullspace" title="Copy heading and permalink for Example 3.7.10: The dimension of a null space (supplementary)" aria-label="Copy heading and permalink for Example 3.7.10: The dimension of a null space (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14-session.html#ex-L14-nullspace">In Context</a></span>
+</body>
+</html>

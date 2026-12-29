@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A dependent set, and its relation.</span>
+</h2>
+<div class="para">Are <span class="process-math">\(\mathbf{u}_1 = (1,2)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\(\mathbf{u}_2 = (3,1)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\(\mathbf{u}_3 = (5,5)^{\mathsf{T}}\)</span> linearly independent in <span class="process-math">\(\mathbb{R}^2\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-first-dep-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Suppose <span class="process-math">\(c_1\mathbf{u}_1 + c_2\mathbf{u}_2 + c_3\mathbf{u}_3 = \mathbf{0}\text{.}\)</span> Comparing entries,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} c_1 &amp; + &amp; 3c_2 &amp; + &amp; 5c_3 &amp; = &amp; 0\\ 2c_1 &amp; + &amp;  c_2 &amp; + &amp; 5c_3 &amp; = &amp; 0 \end{array}
+\end{equation*}
+</div>
+<div class="para">Two equations, three unknowns — an <em class="emphasis">underdetermined</em> homogeneous system. By Lecture 2 it must have infinitely many solutions, so we already know the answer is <em class="alert">dependent</em>. But let us find an explicit relation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-first-dep-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Subtract twice the first equation from the second:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(2c_1 + c_2 + 5c_3) - 2(c_1 + 3c_2 + 5c_3) = 0 \;\Longrightarrow\; -5c_2 - 5c_3 = 0 \;\Longrightarrow\; c_2 = -c_3 .
+\end{equation*}
+</div>
+<div class="para">Substituting into the first equation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1 + 3(-c_3) + 5c_3 = 0 \;\Longrightarrow\; c_1 + 2c_3 = 0 \;\Longrightarrow\; c_1 = -2c_3 .
+\end{equation*}
+</div>
+<div class="para">Taking <span class="process-math">\(c_3 = 1\)</span> gives <span class="process-math">\(c_1 = -2\text{,}\)</span> <span class="process-math">\(c_2 = -1\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{-2\mathbf{u}_1 - \mathbf{u}_2 + \mathbf{u}_3 = \mathbf{0} ,} \qquad\text{equivalently}\qquad \boxed{\mathbf{u}_3 = 2\mathbf{u}_1 + \mathbf{u}_2 .}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-first-dep-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Check:</em> <span class="process-math">\(2(1,2)^{\mathsf{T}} + (3,1)^{\mathsf{T}} = (2+3,\; 4+1)^{\mathsf{T}} = (5,5)^{\mathsf{T}} = \mathbf{u}_3\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-first-dep-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.5: A dependent set, and its relation"><a tabindex="-1" href="#ex-L12-first-dep" title="Copy heading and permalink for Example 3.5.5: A dependent set, and its relation" aria-label="Copy heading and permalink for Example 3.5.5: A dependent set, and its relation">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-first-dep">In Context</a></span>
+</body>
+</html>

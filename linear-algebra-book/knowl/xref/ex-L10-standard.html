@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The span of standard vectors in <span class="process-math">\(\mathbb{R}^3\)</span> (Notes, Ex. 4.18).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3 \in \mathbb{R}^3\)</span> be given by</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{e}_1 = \begin{bmatrix} 1\\ 0\\ 0\end{bmatrix}, \qquad \mathbf{e}_2 = \begin{bmatrix} 0\\ 1\\ 0\end{bmatrix}, \qquad \mathbf{e}_3 = \begin{bmatrix} 0\\ 0\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Determine <span class="process-math">\(\operatorname{Span}(\mathbf{e}_1, \mathbf{e}_2)\)</span> and <span class="process-math">\(\operatorname{Span}(\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-standard-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> We compute a general linear combination in each case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-standard-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Two vectors.</em> For any scalars <span class="process-math">\(\alpha_1, \alpha_2\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha_1\mathbf{e}_1 + \alpha_2\mathbf{e}_2 = \alpha_1\begin{bmatrix} 1\\ 0\\ 0\end{bmatrix} + \alpha_2\begin{bmatrix} 0\\ 1\\ 0\end{bmatrix} = \begin{bmatrix} \alpha_1\\ 0\\ 0\end{bmatrix} + \begin{bmatrix} 0\\ \alpha_2\\ 0\end{bmatrix} = \begin{bmatrix} \alpha_1\\ \alpha_2\\ 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">As <span class="process-math">\(\alpha_1\)</span> and <span class="process-math">\(\alpha_2\)</span> range over all of <span class="process-math">\(\mathbb{R}\text{,}\)</span> the first two entries take every possible pair of values — but the third entry is <em class="emphasis">always</em> zero. Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{Span}(\mathbf{e}_1, \mathbf{e}_2) = \left\{ \begin{bmatrix} x_1\\ x_2\\ x_3\end{bmatrix} \in \mathbb{R}^3 \;\middle|\; x_3 = 0 \right\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-standard-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Three vectors.</em> Similarly,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha_1\mathbf{e}_1 + \alpha_2\mathbf{e}_2 + \alpha_3\mathbf{e}_3 = \begin{bmatrix} \alpha_1\\ \alpha_2\\ \alpha_3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Now all three entries are free to be anything, so <em class="emphasis">every</em> vector of <span class="process-math">\(\mathbb{R}^3\)</span> arises. Given any <span class="process-math">\((x_1,x_2,x_3)^{\mathsf{T}} \in \mathbb{R}^3\text{,}\)</span> simply take <span class="process-math">\(\alpha_1 = x_1\text{,}\)</span> <span class="process-math">\(\alpha_2 = x_2\text{,}\)</span> <span class="process-math">\(\alpha_3 = x_3\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{Span}(\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3) = \mathbb{R}^3 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-standard-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Geometrically, <span class="process-math">\(\operatorname{Span}(\mathbf{e}_1,\mathbf{e}_2)\)</span> is the <span class="process-math">\(x_1x_2\)</span>-plane — the plane containing the <span class="process-math">\(x_1\)</span>- and <span class="process-math">\(x_2\)</span>-axes. Adding <span class="process-math">\(\mathbf{e}_3\)</span> supplies the missing third direction and fills out all of space.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-standard-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.3.2: The span of standard vectors in \mathbb{R}^3 (Notes, Ex. 4.18)"><a tabindex="-1" href="#ex-L10-standard" title="Copy heading and permalink for Example 3.3.2: The span of standard vectors in \mathbb{R}^3 (Notes, Ex. 4.18)" aria-label="Copy heading and permalink for Example 3.3.2: The span of standard vectors in \mathbb{R}^3 (Notes, Ex. 4.18)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10-session.html#ex-L10-standard">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.9.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A basis for the column space (Notes, Ex. 4.71).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1 &amp; -1 &amp; 3 &amp; 2 &amp; 1\\ 1 &amp; 0 &amp; 1 &amp; 4 &amp; 1\\ 2 &amp; -1 &amp; 4 &amp; 7 &amp; 4\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-colbasis-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: reduce.</em> Clear column 1:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} R_2 - R_1 &amp;= (0,\; 0{+}1,\; 1{-}3,\; 4{-}2,\; 1{-}1) = (0,1,-2,2,0),\\ R_3 - 2R_1 &amp;= (0,\; -1{+}2,\; 4{-}6,\; 7{-}4,\; 4{-}2) = (0,1,-2,3,2), \end{aligned}
+\end{equation*}
+</div>
+<div class="para">giving</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - R_1\\ R_3 - 2R_1}}\;}\; \begin{bmatrix} {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; -1 &amp; 3 &amp; 2 &amp; 1\\ 0 &amp; 1 &amp; -2 &amp; 2 &amp; 0\\ 0 &amp; 1 &amp; -2 &amp; 3 &amp; 2\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">Now clear below the second pivot:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - R_2 = (0,\; 0,\; 0,\; 3{-}2,\; 2{-}0) = (0,0,0,1,2),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \begin{bmatrix} {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; -1 &amp; 3 &amp; 2 &amp; 1\\ 0 &amp; {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; -2 &amp; 2 &amp; 0\\ 0 &amp; 0 &amp; 0 &amp; {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; 2\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">which is the row echelon form quoted in the notes.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-colbasis-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: locate the pivots.</em> The leading variables are in columns <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{1}}\text{,}\)</span> <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{2}}\)</span> and <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{4}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-colbasis-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: take those columns <em class="emphasis">from <span class="process-math">\(A\)</span></em>.</em> A basis for <span class="process-math">\(\operatorname{col}(A)\)</span> is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\left\{ \begin{bmatrix} 1\\ 1\\ 2\end{bmatrix}, \begin{bmatrix} -1\\ 0\\ -1\end{bmatrix}, \begin{bmatrix} 2\\ 4\\ 7\end{bmatrix} \right\}},
+\end{equation*}
+</div>
+<div class="para">and consequently <span class="process-math">\(\boxed{\operatorname{rank} A = 3}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-colbasis-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Checking Step 4 of the Rank Theorem proof.</em> The theorem predicts that the two non-pivot columns of <span class="process-math">\(A\)</span> are combinations of these three. Continuing the reduction to <em class="emphasis">reduced</em> echelon form:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} R_2 - 2R_3 &amp;= (0,\,1,\,-2,\,0,\,-4),\\ R_1 - 2R_3 &amp;= (1,\,-1,\,3,\,0,\,-3), \end{aligned} \qquad\text{then}\qquad R_1 + R_2 = (1,\,0,\,1,\,0,\,-7),
+\end{equation*}
+</div>
+<div class="para">so the reduced form is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; 0 &amp; 1 &amp; 0 &amp; -7\\ 0 &amp; 1 &amp; -2 &amp; 0 &amp; -4\\ 0 &amp; 0 &amp; 0 &amp; 1 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Reading column 3 against the pivot columns gives the prediction <span class="process-math">\(\mathbf{a}_3 = 1\mathbf{a}_1 - 2\mathbf{a}_2 + 0\mathbf{a}_4\text{.}\)</span> Verifying in <span class="process-math">\(A\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1\\ 1\\ 2\end{bmatrix} - 2\begin{bmatrix} -1\\ 0\\ -1\end{bmatrix} = \begin{bmatrix} 1+2\\ 1-0\\ 2+2\end{bmatrix} = \begin{bmatrix} 3\\ 1\\ 4\end{bmatrix} = \mathbf{a}_3 . \quad\checkmark
+\end{equation*}
+</div>
+<div class="para">Similarly column 5 predicts <span class="process-math">\(\mathbf{a}_5 = -7\mathbf{a}_1 - 4\mathbf{a}_2 + 2\mathbf{a}_4\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-7\begin{bmatrix} 1\\ 1\\ 2\end{bmatrix} - 4\begin{bmatrix} -1\\ 0\\ -1\end{bmatrix} + 2\begin{bmatrix} 2\\ 4\\ 7\end{bmatrix} = \begin{bmatrix} -7+4+4\\ -7-0+8\\ -14+4+14\end{bmatrix} = \begin{bmatrix} 1\\ 1\\ 4\end{bmatrix} = \mathbf{a}_5 . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-colbasis-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.9.9: A basis for the column space (Notes, Ex. 4.71)"><a tabindex="-1" href="#ex-L16-colbasis" title="Copy heading and permalink for Example 3.9.9: A basis for the column space (Notes, Ex. 4.71)" aria-label="Copy heading and permalink for Example 3.9.9: A basis for the column space (Notes, Ex. 4.71)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L16-session.html#ex-L16-colbasis">In Context</a></span>
+</body>
+</html>

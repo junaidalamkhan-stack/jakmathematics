@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Elimination with a mid-way row swap (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Solve</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcrcr} x_1 &amp; + &amp; 2x_2 &amp; - &amp;  x_3 &amp; + &amp;  x_4 &amp; = &amp; 1\\ 2x_1 &amp; + &amp; 4x_2 &amp; - &amp; 2x_3 &amp; + &amp; 3x_4 &amp; = &amp; 4\\ -x_1 &amp; - &amp; 2x_2 &amp; + &amp; 2x_3 &amp; + &amp;  x_4 &amp; = &amp; 1 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-free-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Augmented matrix and first elimination.</em> The <span class="process-math">\((1,1)\)</span> entry is already <span class="process-math">\(1\text{,}\)</span> so it is our first leading <span class="process-math">\(1\text{;}\)</span> clear beneath it.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}cccc|c@{\,}}{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2&amp;-1&amp;1&amp;1\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{2}}}&amp;4&amp;-2&amp;3&amp;4\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{-1}}}&amp;-2&amp;2&amp;1&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Computing the two Type III operations entry by entry:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_2 - 2R_1 = \bigl(2{-}2,\; 4{-}4,\; -2{+}2,\; 3{-}2 \mid 4{-}2\bigr) = (0,0,0,1 \mid 2),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 + R_1 = \bigl(-1{+}1,\; -2{+}2,\; 2{-}1,\; 1{+}1 \mid 1{+}1\bigr) = (0,0,1,2 \mid 2).
+\end{equation*}
+</div>
+<div class="para">So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;\substack{{\color[RGB]{154,83,0}\scriptstyle R_2 - 2R_1}\\[1pt]{\color[RGB]{154,83,0}\scriptstyle R_3 + R_1}}\;}\; \left[\begin{array}{@{\,}cccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2&amp;-1&amp;1&amp;1\\ {\color[RGB]{154,160,166}0}&amp;0&amp;0&amp;1&amp;2\\ {\color[RGB]{154,160,166}0}&amp;0&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2&amp;2\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-free-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A swap is now forced.</em> Working with rows 2 and 3, column 2 is entirely zero, so we move to column 3. There row 2 has a <span class="process-math">\(0\)</span> but row 3 has a <span class="process-math">\(1\text{.}\)</span> Step 2 of the algorithm instructs us to bring a non-zero entry to the top of the block — so we swap:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 \leftrightarrow R_3}\;}\; \left[\begin{array}{@{\,}cccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2&amp;-1&amp;1&amp;1\\ {\color[RGB]{154,160,166}0}&amp;{\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2&amp;2\\ {\color[RGB]{154,160,166}0}&amp;{\color[RGB]{154,160,166}0}&amp;{\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">This matrix is already in row echelon form: leading <span class="process-math">\(1\)</span>’s in columns <span class="process-math">\(1\text{,}\)</span> <span class="process-math">\(3\)</span> and <span class="process-math">\(4\text{,}\)</span> stepping strictly rightwards, and no zero rows out of place.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-free-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Identify the variables.</em> Leading: <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{x_1}}, {\color[RGB]{193,39,45}\boldsymbol{x_3}}, {\color[RGB]{193,39,45}\boldsymbol{x_4}}\text{.}\)</span> Free: <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_2}}\)</span> (column 2 has no leading <span class="process-math">\(1\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-free-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Back-substitution.</em> Set <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_2}} = \alpha\)</span> with <span class="process-math">\(\alpha \in \mathbb{R}\)</span> arbitrary. The equations are</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcrcr} x_1 &amp; + &amp; 2x_2 &amp; - &amp; x_3 &amp; + &amp;  x_4 &amp; = &amp; 1\\ &amp;   &amp;      &amp;   &amp; x_3 &amp; + &amp; 2x_4 &amp; = &amp; 2\\ &amp;   &amp;      &amp;   &amp;     &amp;   &amp;  x_4 &amp; = &amp; 2 \end{array}
+\end{equation*}
+</div>
+<div class="para">From the bottom equation,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_4 = 2 .
+\end{equation*}
+</div>
+<div class="para">Substituting into the middle equation,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_3 + 2(2) = 2 \;\Longrightarrow\; x_3 = 2 - 4 = -2 .
+\end{equation*}
+</div>
+<div class="para">Substituting both into the top equation,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1 + 2\alpha - (-2) + 2 = 1 \;\Longrightarrow\; x_1 + 2\alpha + 4 = 1 \;\Longrightarrow\; x_1 = -3 - 2\alpha .
+\end{equation*}
+</div>
+<div class="para">Hence the solution set is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl\{\, (-3 - 2\alpha,\; \alpha,\; -2,\; 2) \;\bigm|\; \alpha \in \mathbb{R} \,\bigr\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-free-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Verification</em> with <span class="process-math">\(\alpha = 1\text{,}\)</span> giving <span class="process-math">\((-5, 1, -2, 2)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \text{eq 1:}\quad &amp; -5 + 2(1) - (-2) + 2 = -5 + 2 + 2 + 2 = 1 \;\checkmark\\ \text{eq 2:}\quad &amp; 2(-5) + 4(1) - 2(-2) + 3(2) = -10 + 4 + 4 + 6 = 4 \;\checkmark\\ \text{eq 3:}\quad &amp; -(-5) - 2(1) + 2(-2) + 2 = 5 - 2 - 4 + 2 = 1 \;\checkmark \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-gauss-free-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.1.21: Elimination with a mid-way row swap (supplementary)"><a tabindex="-1" href="#ex-L01-gauss-free" title="Copy heading and permalink for Example 1.1.21: Elimination with a mid-way row swap (supplementary)" aria-label="Copy heading and permalink for Example 1.1.21: Elimination with a mid-way row swap (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L01-session.html#ex-L01-gauss-free">In Context</a></span>
+</body>
+</html>

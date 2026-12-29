@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.8.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A <span class="process-math">\(3\times3\)</span> example, by solving (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathcal{B} = (\mathbf{b}_1, \mathbf{b}_2, \mathbf{b}_3)\)</span> be the basis of <span class="process-math">\(\mathbb{R}^3\)</span> from Lecture 13, where</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{b}_1 = \begin{bmatrix} 1\\ 0\\ 0\end{bmatrix}, \quad \mathbf{b}_2 = \begin{bmatrix} 1\\ 1\\ 0\end{bmatrix}, \quad \mathbf{b}_3 = \begin{bmatrix} 1\\ 1\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Find <span class="process-math">\(\left[\mathbf{x}\right]_{\mathcal{B}}\)</span> for <span class="process-math">\(\mathbf{x} = (2, -1, 4)^{\mathsf{T}}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Here inverting a <span class="process-math">\(3\times3\)</span> matrix would be wasteful; we solve directly. We seek <span class="process-math">\(c_1, c_2, c_3\)</span> with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1\begin{bmatrix} 1\\ 0\\ 0\end{bmatrix} + c_2\begin{bmatrix} 1\\ 1\\ 0\end{bmatrix} + c_3\begin{bmatrix} 1\\ 1\\ 1\end{bmatrix} = \begin{bmatrix} 2\\ -1\\ 4\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Comparing entries gives the system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} c_1 &amp; + &amp; c_2 &amp; + &amp; c_3 &amp; = &amp; 2\\ &amp;   &amp; c_2 &amp; + &amp; c_3 &amp; = &amp; -1\\ &amp;   &amp;     &amp;   &amp; c_3 &amp; = &amp; 4 \end{array}
+\end{equation*}
+</div>
+<div class="para">This is already upper triangular, so back-substitute from the bottom.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Third equation:</em> <span class="process-math">\(c_3 = 4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Second equation:</em> <span class="process-math">\(c_2 + c_3 = -1\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_2 = -1 - c_3 = -1 - 4 = -5 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">First equation:</em> <span class="process-math">\(c_1 + c_2 + c_3 = 2\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1 = 2 - c_2 - c_3 = 2 - (-5) - 4 = 2 + 5 - 4 = 3 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\left[\mathbf{x}\right]_{\mathcal{B}} = \begin{bmatrix} 3\\ -5\\ 4\end{bmatrix}.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Check.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+3\begin{bmatrix} 1\\ 0\\ 0\end{bmatrix} - 5\begin{bmatrix} 1\\ 1\\ 0\end{bmatrix} + 4\begin{bmatrix} 1\\ 1\\ 1\end{bmatrix} = \begin{bmatrix} 3 - 5 + 4\\ 0 - 5 + 4\\ 0 - 0 + 4\end{bmatrix} = \begin{bmatrix} 2\\ -1\\ 4\end{bmatrix} = \mathbf{x} . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-three-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.8.8: A 3\times3 example, by solving (supplementary)"><a tabindex="-1" href="#ex-L15-three" title="Copy heading and permalink for Example 3.8.8: A 3\times3 example, by solving (supplementary)" aria-label="Copy heading and permalink for Example 3.8.8: A 3\times3 example, by solving (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15-session.html#ex-L15-three">In Context</a></span>
+</body>
+</html>

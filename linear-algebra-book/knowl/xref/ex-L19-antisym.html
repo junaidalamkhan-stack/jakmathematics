@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An operator on <span class="process-math">\(\mathbb{R}^{2\times2}\)</span> (Notes, Ex. 5.37).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(L : \mathbb{R}^{2\times2} \to \mathbb{R}^{2\times2}\)</span> be the linear operator <span class="process-math">\(\boxed{L(A) = A - A^{\mathsf{T}}}\text{.}\)</span> Find <span class="process-math">\(\ker(L)\text{,}\)</span> <span class="process-math">\(\operatorname{im}(L)\text{,}\)</span> and verify Rank–Nullity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antisym-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The kernel.</em> We have <span class="process-math">\(L(A) = O\)</span> exactly when <span class="process-math">\(A = A^{\mathsf{T}}\text{,}\)</span> i.e. exactly when <span class="process-math">\(A\)</span> is <em class="emphasis">symmetric</em>:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\ker(L) = \{\, A : A = A^{\mathsf{T}} \,\} = \left\{ \begin{bmatrix} a &amp; b\\ b &amp; c\end{bmatrix} : a,b,c \in \mathbb{R} \right\} = \operatorname{Span}\left( \begin{bmatrix} 1&amp;0\\ 0&amp;0\end{bmatrix}, \begin{bmatrix} 0&amp;1\\ 1&amp;0\end{bmatrix}, \begin{bmatrix} 0&amp;0\\ 0&amp;1\end{bmatrix} \right).
+\end{equation*}
+</div>
+<div class="para">These three matrices are independent (Lecture 14), so they form a basis and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{nul}(L) = 3} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antisym-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The image.</em> Fix the standard basis <span class="process-math">\((E_{11}, E_{12}, E_{21}, E_{22})\)</span> of <span class="process-math">\(\mathbb{R}^{2\times2}\text{.}\)</span> Then <span class="process-math">\(\operatorname{im}(L)\)</span> is spanned by the images of these four. Computing each:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+L(E_{11}) = \begin{bmatrix} 1&amp;0\\ 0&amp;0\end{bmatrix} - \begin{bmatrix} 1&amp;0\\ 0&amp;0\end{bmatrix} = O, \qquad L(E_{22}) = \begin{bmatrix} 0&amp;0\\ 0&amp;1\end{bmatrix} - \begin{bmatrix} 0&amp;0\\ 0&amp;1\end{bmatrix} = O,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+L(E_{12}) = \begin{bmatrix} 0&amp;1\\ 0&amp;0\end{bmatrix} - \begin{bmatrix} 0&amp;0\\ 1&amp;0\end{bmatrix} = \begin{bmatrix} 0&amp;1\\ -1&amp;0\end{bmatrix}, \qquad L(E_{21}) = \begin{bmatrix} 0&amp;0\\ 1&amp;0\end{bmatrix} - \begin{bmatrix} 0&amp;1\\ 0&amp;0\end{bmatrix} = \begin{bmatrix} 0&amp;-1\\ 1&amp;0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">The last two are negatives of one another, so they span the same line. Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{im}(L) = \operatorname{Span}\left(\begin{bmatrix} 0&amp;1\\ -1&amp;0\end{bmatrix}\right)},
+\end{equation*}
+</div>
+<div class="para">the set of <em class="emphasis">antisymmetric</em> <span class="process-math">\(2\times2\)</span> matrices, and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{rank}(L) = 1} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antisym-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Verification.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{rank}(L) + \operatorname{nul}(L) = 1 + 3 = 4 = \operatorname{dim}(\mathbb{R}^{2\times2})} . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-antisym-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.8: An operator on \mathbb{R}^{2\times2} (Notes, Ex. 5.37)"><a tabindex="-1" href="#ex-L19-antisym" title="Copy heading and permalink for Example 4.3.8: An operator on \mathbb{R}^{2\times2} (Notes, Ex. 5.37)" aria-label="Copy heading and permalink for Example 4.3.8: An operator on \mathbb{R}^{2\times2} (Notes, Ex. 5.37)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L19-session.html#ex-L19-antisym">In Context</a></span>
+</body>
+</html>

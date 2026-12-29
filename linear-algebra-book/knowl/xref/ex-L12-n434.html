@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Three vectors in <span class="process-math">\(\mathbb{R}^3\)</span> (Notes, Ex. 4.34).</span>
+</h2>
+<div class="para logical">
+<div class="para">Determine whether the following three vectors in <span class="process-math">\(\mathbb{R}^3\)</span> are linearly independent:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} -1\\ 3\\ 1\end{bmatrix}, \qquad \begin{bmatrix} 5\\ 2\\ 5\end{bmatrix}, \qquad \begin{bmatrix} 4\\ 5\\ 6\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> Three vectors in <span class="process-math">\(\mathbb{R}^3\text{:}\)</span> the matrix is square, so Theorem <a href="L12-session.html#thm-L12-dettest" class="xref" data-knowl="./knowl/xref/thm-L12-dettest.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.5.11: The determinant test (Notes, Thm. 4.33)">3.5.11</a> applies. Form <span class="process-math">\(X\)</span> with the vectors as columns and compute <span class="process-math">\(\operatorname{det}(X)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The notes evaluate it slickly. First, <span class="process-math">\(\operatorname{det}(X) = \operatorname{det}(X^{\mathsf{T}})\)</span> by Theorem 4.1 of Lecture 7, so we may work with the <em class="emphasis">rows</em> <span class="process-math">\((-1,3,1)\text{,}\)</span> <span class="process-math">\((5,2,5)\text{,}\)</span> <span class="process-math">\((4,5,6)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(X) = \begin{vmatrix} -1&amp;3&amp;1\\ 5&amp;2&amp;5\\ 4&amp;5&amp;6\end{vmatrix}
+\end{equation*}
+</div>
+<div class="para">Now add row 1 to row 2 (<span class="process-math">\(R_2 \leftarrow R_2 + R_1\)</span>), which by Theorem 2.1(c) of Lecture 7 leaves the determinant unchanged:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_2 + R_1 = (5{+}(-1),\; 2{+}3,\; 5{+}1) = (4,5,6) ,
+\end{equation*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{vmatrix} -1&amp;3&amp;1\\ 5&amp;2&amp;5\\ 4&amp;5&amp;6\end{vmatrix} = \begin{vmatrix} -1&amp;3&amp;1\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{4}}}&amp;{\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{5}}}&amp;{\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{6}}}\\ 4&amp;5&amp;6\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="para">Rows 2 and 3 are now identical, so by Corollary 2.1(b) of Lecture 7 the determinant is <span class="process-math">\(0\text{.}\)</span> Hence <span class="process-math">\(\operatorname{det}(X) = 0\)</span> and the vectors are <em class="alert">dependent</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">[<em class="emphasis">Correction in this edition:</em> the original text said “add row 1 to row 2” but displayed the sum in row 1 and concluded that “rows 1 and 3” were identical. Adding row 1 to row 2 changes row 2, giving the matrix shown, whose rows 2 and 3 coincide. (Replacing row 1 by <span class="process-math">\(R_1+R_2\)</span> would also preserve the determinant, but that is a different operation from the one described.) The value <span class="process-math">\(\operatorname{det}(X)=0\)</span> is unaffected.]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Confirming directly.</em> Expanding along the first row of the original matrix:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \operatorname{det}(X) &amp;= \begin{vmatrix} -1&amp;5&amp;4\\ 3&amp;2&amp;5\\ 1&amp;5&amp;6\end{vmatrix}\\ &amp;= -1\begin{vmatrix} 2&amp;5\\ 5&amp;6\end{vmatrix} - 5\begin{vmatrix} 3&amp;5\\ 1&amp;6\end{vmatrix} + 4\begin{vmatrix} 3&amp;2\\ 1&amp;5\end{vmatrix}\\ &amp;= -1\bigl[(2)(6) - (5)(5)\bigr] - 5\bigl[(3)(6) - (1)(5)\bigr] + 4\bigl[(3)(5) - (1)(2)\bigr]\\ &amp;= -1(12 - 25) - 5(18 - 5) + 4(15 - 2)\\ &amp;= -1(-13) - 5(13) + 4(13)\\ &amp;= 13 - 65 + 52 = 0 . \quad\checkmark \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Finding the relation.</em> The determinant tells us <em class="emphasis">that</em> the vectors are dependent but not <em class="emphasis">how</em>. For that we solve <span class="process-math">\(X\mathbf{c} = \mathbf{0}\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} -c_1 &amp; + &amp; 5c_2 &amp; + &amp; 4c_3 &amp; = &amp; 0\\ 3c_1 &amp; + &amp; 2c_2 &amp; + &amp; 5c_3 &amp; = &amp; 0\\ c_1 &amp; + &amp; 5c_2 &amp; + &amp; 6c_3 &amp; = &amp; 0 \end{array}
+\end{equation*}
+</div>
+<div class="para">Adding the first and third equations eliminates <span class="process-math">\(c_1\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(-c_1 + 5c_2 + 4c_3) + (c_1 + 5c_2 + 6c_3) = 10c_2 + 10c_3 = 0 \;\Longrightarrow\; c_2 = -c_3 .
+\end{equation*}
+</div>
+<div class="para">Substituting into the third equation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1 + 5(-c_3) + 6c_3 = 0 \;\Longrightarrow\; c_1 + c_3 = 0 \;\Longrightarrow\; c_1 = -c_3 .
+\end{equation*}
+</div>
+<div class="para">Taking <span class="process-math">\(c_3 = 1\)</span> gives <span class="process-math">\(c_1 = c_2 = -1\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{-\mathbf{x}_1 - \mathbf{x}_2 + \mathbf{x}_3 = \mathbf{0} ,} \qquad\text{that is}\qquad \boxed{\mathbf{x}_3 = \mathbf{x}_1 + \mathbf{x}_2 .}
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Check:</em> <span class="process-math">\((-1,3,1)^{\mathsf{T}} + (5,2,5)^{\mathsf{T}} = (4,5,6)^{\mathsf{T}}\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(We should verify the second equation too: <span class="process-math">\(3(-1) + 2(-1) + 5(1) = -3 - 2 + 5 = 0\text{.}\)</span> ✓)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n434-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.13: Three vectors in \mathbb{R}^3 (Notes, Ex. 4.34)"><a tabindex="-1" href="#ex-L12-n434" title="Copy heading and permalink for Example 3.5.13: Three vectors in \mathbb{R}^3 (Notes, Ex. 4.34)" aria-label="Copy heading and permalink for Example 3.5.13: Three vectors in \mathbb{R}^3 (Notes, Ex. 4.34)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-n434">In Context</a></span>
+</body>
+</html>

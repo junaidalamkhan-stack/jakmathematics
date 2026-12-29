@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Back Matter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends decimal; prefix: '['; suffix: '] '; }
+@counter-style ptx-marker-4 { system: extends decimal; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-5 { system: extends lower-roman; prefix: '('; suffix: 'v) '; }
+</style>
+<link rel="stylesheet" type="text/css" href="external/la-book.css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Linear Algebra">
+<meta property="og:title" content="Linear Algebra">
+<meta property="book:title" content="Linear Algebra">
+<meta name="twitter:description" content="From Linear Systems to Orthogonality">
+<meta property="og:description" content="From Linear Systems to Orthogonality">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="linear-algebra.html"><span class="title">Linear Algebra</span> <span class="subtitle">From Linear Systems to Orthogonality</span></a></div>
+<p class="byline">Junaid Alam Khan</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="book-index.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="L28-session.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="linear-algebra.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="book-index.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{mathtools}\require{bbox}\require{unicode}\require{color}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth3 focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="frontmatter-3.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface.html" class="internal"><span class="title">Preface</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="unit-1.html" class="internal"><span class="codenumber">1</span> <span class="title">Linear Systems and Matrix Algebra</span></a></div>
+<ul id="ptx-toc-group-unit-1" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L01-session.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Linear Systems and Gaussian Elimination</span></a></div>
+<ul id="ptx-toc-group-L01-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01-session.html#L01-d1" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Why Start Here?</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L01-session.html#L01-d2" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Basic Terminology</span></a></div>
+<ul id="ptx-toc-group-L01-d2" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d3" class="internal"><span class="codenumber">1.1.2.1</span> <span class="title">What makes an equation <em class="emphasis">linear</em>?</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d4" class="internal"><span class="codenumber">1.1.2.2</span> <span class="title">Systems, solutions, and the two possible fates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d5" class="internal"><span class="codenumber">1.1.2.3</span> <span class="title">The geometric picture</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01-session.html#L01-d6" class="internal"><span class="codenumber">1.1.3</span> <span class="title">Equivalent Systems: the Key Idea</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L01-session.html#L01-d7" class="internal"><span class="codenumber">1.1.4</span> <span class="title">The Three Legal Moves — and Why They Are Legal</span></a></div>
+<ul id="ptx-toc-group-L01-d7" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d9" class="internal"><span class="codenumber">1.1.4.1</span> <span class="title">The deeper reason: reversibility</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L01-session.html#L01-d10" class="internal"><span class="codenumber">1.1.5</span> <span class="title">Bookkeeping: the Augmented Matrix</span></a></div>
+<ul id="ptx-toc-group-L01-d10" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d11" class="internal"><span class="codenumber">1.1.5.1</span> <span class="title">The operations, in matrix language</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L01-session.html#L01-d12" class="internal"><span class="codenumber">1.1.6</span> <span class="title">Row Echelon Form: the Destination</span></a></div>
+<ul id="ptx-toc-group-L01-d12" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d13" class="internal"><span class="codenumber">1.1.6.1</span> <span class="title">Leading variables and free variables</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d14" class="internal"><span class="codenumber">1.1.6.2</span> <span class="title">Reading the answer off an echelon matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L01-session.html#L01-d15" class="internal"><span class="codenumber">1.1.7</span> <span class="title">The Gaussian Algorithm</span></a></div>
+<ul id="ptx-toc-group-L01-d15" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d16" class="internal"><span class="codenumber">1.1.7.1</span> <span class="title">A first worked example, every step shown</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d17" class="internal"><span class="codenumber">1.1.7.2</span> <span class="title">A second example: a swap, a free variable, a parametrised answer</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d18" class="internal"><span class="codenumber">1.1.7.3</span> <span class="title">A third example: elimination detects inconsistency</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d19" class="internal"><span class="codenumber">1.1.7.4</span> <span class="title">The algorithm always works</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L01-session.html#L01-d20" class="internal"><span class="codenumber">1.1.8</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L01-d20" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L01-session.html#L01-d21" class="internal"><span class="codenumber">1.1.8.1</span> <span class="title">Looking ahead to Lecture 2</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L01-session.html#L01-d22" class="internal"><span class="codenumber">1.1.9</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01-session.html#L01-d23" class="internal"><span class="codenumber">1.1.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01-session.html#app-L01-quickref" class="internal"><span class="codenumber">1.1.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01-session.html#app-L01-answers" class="internal"><span class="codenumber">1.1.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L02-session.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Gauss–Jordan and Special Classes of Systems</span></a></div>
+<ul id="ptx-toc-group-L02-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L02-session.html#L02-d1" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Where We Are: A Two-Minute Recap</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d2" class="internal"><span class="codenumber">1.2.2</span> <span class="title">From REF to RREF: Finishing the Job</span></a></div>
+<ul id="ptx-toc-group-L02-d2" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d3" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">The two shapes, side by side</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d4" class="internal"><span class="codenumber">1.2.2.2</span> <span class="title">Leading variables and free variables</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d5" class="internal"><span class="codenumber">1.2.2.3</span> <span class="title">Reading the solution set straight off an echelon matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d6" class="internal"><span class="codenumber">1.2.3</span> <span class="title">The Gauss–Jordan Algorithm</span></a></div>
+<ul id="ptx-toc-group-L02-d6" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d7" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Worked example: the full algorithm, every step</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d8" class="internal"><span class="codenumber">1.2.3.2</span> <span class="title">A second worked example: a unique solution</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d9" class="internal"><span class="codenumber">1.2.3.3</span> <span class="title">Every matrix can be reduced</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d10" class="internal"><span class="codenumber">1.2.4</span> <span class="title">Pivot Positions and Pivot Analysis</span></a></div>
+<ul id="ptx-toc-group-L02-d10" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d11" class="internal"><span class="codenumber">1.2.4.1</span> <span class="title">The pivot-counting principle</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d12" class="internal"><span class="codenumber">1.2.5</span> <span class="title">Classifying Systems Using Pivot Structure</span></a></div>
+<ul id="ptx-toc-group-L02-d12" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d13" class="internal"><span class="codenumber">1.2.5.1</span> <span class="title">When is a system inconsistent?</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d14" class="internal"><span class="codenumber">1.2.5.2</span> <span class="title">The decision procedure, as a flowchart</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d15" class="internal"><span class="codenumber">1.2.5.3</span> <span class="title">The geometry behind the trichotomy</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d16" class="internal"><span class="codenumber">1.2.6</span> <span class="title">Overdetermined and Underdetermined Systems</span></a></div>
+<ul id="ptx-toc-group-L02-d16" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d17" class="internal"><span class="codenumber">1.2.6.1</span> <span class="title">The key theorem on underdetermined systems</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d18" class="internal"><span class="codenumber">1.2.7</span> <span class="title">Homogeneous Systems</span></a></div>
+<ul id="ptx-toc-group-L02-d18" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d19" class="internal"><span class="codenumber">1.2.7.1</span> <span class="title">Every homogeneous system is consistent</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d20" class="internal"><span class="codenumber">1.2.7.2</span> <span class="title">Underdetermined homogeneous systems</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d21" class="internal"><span class="codenumber">1.2.7.3</span> <span class="title">Square systems: linking a system to its homogeneous partner</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L02-session.html#L02-d22" class="internal"><span class="codenumber">1.2.8</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L02-d22" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L02-session.html#L02-d23" class="internal"><span class="codenumber">1.2.8.1</span> <span class="title">Looking ahead to Lecture 3</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L02-session.html#L02-d24" class="internal"><span class="codenumber">1.2.9</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L02-session.html#app-L02-quickref" class="internal"><span class="codenumber">1.2.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L02-session.html#app-L02-answers" class="internal"><span class="codenumber">1.2.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L02-session.html#app-L02-proof" class="internal"><span class="codenumber">1.2.12</span> <span class="title">Appendix C. Optional: a Proof that the RREF Is Unique</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L03-session.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Matrix Operations and the Transpose</span></a></div>
+<ul id="ptx-toc-group-L03-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L03-session.html#L03-d1" class="internal"><span class="codenumber">1.3.1</span> <span class="title">A Change of Viewpoint</span></a></div>
+<ul id="ptx-toc-group-L03-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d2" class="internal"><span class="codenumber">1.3.1.1</span> <span class="title">Notation and the anatomy of a matrix</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L03-session.html#L03-d3" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Equality, Scaling and Addition</span></a></div>
+<ul id="ptx-toc-group-L03-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d4" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Equality</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d5" class="internal"><span class="codenumber">1.3.2.2</span> <span class="title">Scalar multiplication and addition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d6" class="internal"><span class="codenumber">1.3.2.3</span> <span class="title">The algebraic laws — and why they are free</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L03-session.html#L03-d7" class="internal"><span class="codenumber">1.3.3</span> <span class="title">Matrix Multiplication</span></a></div>
+<ul id="ptx-toc-group-L03-d7" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d8" class="internal"><span class="codenumber">1.3.3.1</span> <span class="title">Where the definition comes from</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d9" class="internal"><span class="codenumber">1.3.3.2</span> <span class="title">Sizes: when is a product even defined?</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d10" class="internal"><span class="codenumber">1.3.3.3</span> <span class="title">The mechanics, one entry at a time</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d11" class="internal"><span class="codenumber">1.3.3.4</span> <span class="title">The laws that do hold</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d12" class="internal"><span class="codenumber">1.3.3.5</span> <span class="title">The law that fails: <span class="process-math">\(AB \neq BA\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L03-session.html#sec-L03-identity" class="internal"><span class="codenumber">1.3.4</span> <span class="title">The Identity Matrix</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L03-session.html#sec-L03-inverses" class="internal"><span class="codenumber">1.3.5</span> <span class="title">Inverses</span></a></div>
+<ul id="ptx-toc-group-sec-L03-inverses" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d15" class="internal"><span class="codenumber">1.3.5.1</span> <span class="title">Not every matrix has an inverse</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d16" class="internal"><span class="codenumber">1.3.5.2</span> <span class="title">An inverse, if it exists, is unique</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d17" class="internal"><span class="codenumber">1.3.5.3</span> <span class="title">The inverse of a product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d18" class="internal"><span class="codenumber">1.3.5.4</span> <span class="title">A preview: inverting a <span class="process-math">\(2\times 2\)</span> matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L03-session.html#sec-L03-transpose" class="internal"><span class="codenumber">1.3.6</span> <span class="title">The Transpose</span></a></div>
+<ul id="ptx-toc-group-sec-L03-transpose" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d20" class="internal"><span class="codenumber">1.3.6.1</span> <span class="title">The transpose laws</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d21" class="internal"><span class="codenumber">1.3.6.2</span> <span class="title">Transpose meets inverse</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L03-session.html#L03-d22" class="internal"><span class="codenumber">1.3.7</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L03-d22" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L03-session.html#L03-d23" class="internal"><span class="codenumber">1.3.7.1</span> <span class="title">Looking ahead to Lecture 4</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L03-session.html#L03-d24" class="internal"><span class="codenumber">1.3.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L03-session.html#L03-d25" class="internal"><span class="codenumber">1.3.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L03-session.html#app-L03-quickref" class="internal"><span class="codenumber">1.3.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L03-session.html#app-L03-answers" class="internal"><span class="codenumber">1.3.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L04-session.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Special Matrices and the Matrix Form of a System</span></a></div>
+<ul id="ptx-toc-group-L04-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L04-session.html#L04-d1" class="internal"><span class="codenumber">1.4.1</span> <span class="title">Introduction: Structure and Meaning</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L04-session.html#L04-d2" class="internal"><span class="codenumber">1.4.2</span> <span class="title">Special Types of Square Matrices</span></a></div>
+<ul id="ptx-toc-group-L04-d2" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d3" class="internal"><span class="codenumber">1.4.2.1</span> <span class="title">Symmetric matrices</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d5" class="internal"><span class="codenumber">1.4.2.2</span> <span class="title">Triangular and diagonal matrices</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L04-session.html#L04-d8" class="internal"><span class="codenumber">1.4.3</span> <span class="title">Linear Systems in Matrix Notation</span></a></div>
+<ul id="ptx-toc-group-L04-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d9" class="internal"><span class="codenumber">1.4.3.1</span> <span class="title">Vectors in <span class="process-math">\(\mathbb{R}^n\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d10" class="internal"><span class="codenumber">1.4.3.2</span> <span class="title">First reformulation: <span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d11" class="internal"><span class="codenumber">1.4.3.3</span> <span class="title">Second reformulation: the column view</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L04-session.html#L04-d12" class="internal"><span class="codenumber">1.4.4</span> <span class="title">The Geometry of Linear Combinations</span></a></div>
+<ul id="ptx-toc-group-L04-d12" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d13" class="internal"><span class="codenumber">1.4.4.1</span> <span class="title">Building one vector out of others</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d14" class="internal"><span class="codenumber">1.4.4.2</span> <span class="title">Span: everything you can reach</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L04-session.html#L04-d15" class="internal"><span class="codenumber">1.4.5</span> <span class="title">The Consistency Theorem</span></a></div>
+<ul id="ptx-toc-group-L04-d15" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d16" class="internal"><span class="codenumber">1.4.5.1</span> <span class="title">Worked examples: reaching, and failing to reach</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d17" class="internal"><span class="codenumber">1.4.5.2</span> <span class="title">Reconciling the two consistency tests</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L04-session.html#L04-d18" class="internal"><span class="codenumber">1.4.6</span> <span class="title">Summary and Connections</span></a></div>
+<ul id="ptx-toc-group-L04-d18" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L04-session.html#L04-d19" class="internal"><span class="codenumber">1.4.6.1</span> <span class="title">Where this leads</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L04-session.html#L04-d20" class="internal"><span class="codenumber">1.4.7</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L04-session.html#L04-d21" class="internal"><span class="codenumber">1.4.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L04-session.html#app-L04-quickref" class="internal"><span class="codenumber">1.4.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L04-session.html#app-L04-answers" class="internal"><span class="codenumber">1.4.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L05-session.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Invertibility: Elementary Matrices to Gauss–Jordan Inversion</span></a></div>
+<ul id="ptx-toc-group-L05-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L05-session.html#L05-d1" class="internal"><span class="codenumber">1.5.1</span> <span class="title">The Idea: Row Operations Are Matrices Too</span></a></div>
+<ul id="ptx-toc-group-L05-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d2" class="internal"><span class="codenumber">1.5.1.1</span> <span class="title">A first step: multiplying a system by an invertible matrix</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L05-session.html#L05-d3" class="internal"><span class="codenumber">1.5.2</span> <span class="title">Elementary Matrices</span></a></div>
+<ul id="ptx-toc-group-L05-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d4" class="internal"><span class="codenumber">1.5.2.1</span> <span class="title">Watching them work</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d5" class="internal"><span class="codenumber">1.5.2.2</span> <span class="title">The theorem, and its proof</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05-session.html#sec-L05-Einvsec" class="internal"><span class="codenumber">1.5.3</span> <span class="title">Elementary Matrices Are Invertible</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05-session.html#sec-L05-roweq" class="internal"><span class="codenumber">1.5.4</span> <span class="title">Row Equivalence</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L05-session.html#L05-d8" class="internal"><span class="codenumber">1.5.5</span> <span class="title">The Invertible Matrix Theorem</span></a></div>
+<ul id="ptx-toc-group-L05-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d9" class="internal"><span class="codenumber">1.5.5.1</span> <span class="title">The proof strategy: a cycle</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d10" class="internal"><span class="codenumber">1.5.5.2</span> <span class="title">The proof</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d11" class="internal"><span class="codenumber">1.5.5.3</span> <span class="title">Extending the list</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d12" class="internal"><span class="codenumber">1.5.5.4</span> <span class="title">A surprising consequence: one-sided inverses</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L05-session.html#L05-d13" class="internal"><span class="codenumber">1.5.6</span> <span class="title">Gauss–Jordan Inversion</span></a></div>
+<ul id="ptx-toc-group-L05-d13" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d14" class="internal"><span class="codenumber">1.5.6.1</span> <span class="title">Deriving the algorithm</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d15" class="internal"><span class="codenumber">1.5.6.2</span> <span class="title">The main worked example</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d16" class="internal"><span class="codenumber">1.5.6.3</span> <span class="title">When the matrix has no inverse</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d17" class="internal"><span class="codenumber">1.5.6.4</span> <span class="title">Factorising a matrix into elementary matrices</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L05-session.html#L05-d18" class="internal"><span class="codenumber">1.5.7</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L05-d18" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L05-session.html#L05-d19" class="internal"><span class="codenumber">1.5.7.1</span> <span class="title">Where this leads</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L05-session.html#L05-d20" class="internal"><span class="codenumber">1.5.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05-session.html#L05-d21" class="internal"><span class="codenumber">1.5.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05-session.html#app-L05-quickref" class="internal"><span class="codenumber">1.5.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05-session.html#app-L05-answers" class="internal"><span class="codenumber">1.5.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="unit-2.html" class="internal"><span class="codenumber">2</span> <span class="title">Determinants</span></a></div>
+<ul id="ptx-toc-group-unit-2" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L06-session.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Defining the Determinant</span></a></div>
+<ul id="ptx-toc-group-L06-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L06-session.html#L06-d1" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Why Determinants?</span></a></div>
+<ul id="ptx-toc-group-L06-d1" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d2" class="internal"><span class="codenumber">2.1.1.1</span> <span class="title">A picture: the determinant measures area</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d3" class="internal"><span class="codenumber">2.1.1.2</span> <span class="title">From <span class="process-math">\(2\times2\)</span> to <span class="process-math">\(3\times3\text{:}\)</span> spotting the pattern</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L06-session.html#L06-d4" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Submatrices, Minors and Cofactors</span></a></div>
+<ul id="ptx-toc-group-L06-d4" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d5" class="internal"><span class="codenumber">2.1.2.1</span> <span class="title">The checkerboard sign pattern</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L06-session.html#L06-d6" class="internal"><span class="codenumber">2.1.3</span> <span class="title">The Definition of the Determinant</span></a></div>
+<ul id="ptx-toc-group-L06-d6" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d7" class="internal"><span class="codenumber">2.1.3.1</span> <span class="title">Worked examples using the definition</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L06-session.html#L06-d8" class="internal"><span class="codenumber">2.1.4</span> <span class="title">The Cofactor Expansion Theorem</span></a></div>
+<ul id="ptx-toc-group-L06-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d9" class="internal"><span class="codenumber">2.1.4.1</span> <span class="title">Verifying the theorem for <span class="process-math">\(3\times3\)</span> matrices</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d10" class="internal"><span class="codenumber">2.1.4.2</span> <span class="title">Choosing a good row or column</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06-session.html#L06-d11" class="internal"><span class="codenumber">2.1.5</span> <span class="title">Determinants of Triangular Matrices</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L06-session.html#L06-d12" class="internal"><span class="codenumber">2.1.6</span> <span class="title">Looking Ahead: Row Operations and Invertibility</span></a></div>
+<ul id="ptx-toc-group-L06-d12" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d13" class="internal"><span class="codenumber">2.1.6.1</span> <span class="title">How row operations change a determinant</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L06-session.html#L06-d14" class="internal"><span class="codenumber">2.1.6.2</span> <span class="title">The invertibility criterion</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06-session.html#L06-d15" class="internal"><span class="codenumber">2.1.7</span> <span class="title">Summary</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L06-session.html#L06-d16" class="internal"><span class="codenumber">2.1.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06-session.html#L06-d17" class="internal"><span class="codenumber">2.1.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06-session.html#app-L06-general" class="internal"><span class="codenumber">2.1.10</span> <span class="title">Appendix A. Optional: a Proof of the Cofactor Expansion Theorem for Every <span class="process-math">\(n\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06-session.html#app-L06-quickref" class="internal"><span class="codenumber">2.1.11</span> <span class="title">Appendix B. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06-session.html#app-L06-answers" class="internal"><span class="codenumber">2.1.12</span> <span class="title">Appendix C. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L07-session.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Determinant Properties and Formulas</span></a></div>
+<ul id="ptx-toc-group-L07-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07-session.html#L07-d1" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Where We Are</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L07-session.html#L07-d2" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Row Operations and Determinants</span></a></div>
+<ul id="ptx-toc-group-L07-d2" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d3" class="internal"><span class="codenumber">2.2.2.1</span> <span class="title">Two immediate consequences</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#sec-L07-rowred" class="internal"><span class="codenumber">2.2.2.2</span> <span class="title">Computing determinants by row reduction</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07-session.html#L07-d5" class="internal"><span class="codenumber">2.2.3</span> <span class="title">The Invertibility Criterion</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L07-session.html#sec-L07-transpose" class="internal"><span class="codenumber">2.2.4</span> <span class="title">Transposes, and Column Operations</span></a></div>
+<ul id="ptx-toc-group-sec-L07-transpose" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d7" class="internal"><span class="codenumber">2.2.4.1</span> <span class="title">Everything works for columns too</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L07-session.html#sec-L07-multiplicative" class="internal"><span class="codenumber">2.2.5</span> <span class="title">The Multiplicative Property</span></a></div>
+<ul id="ptx-toc-group-sec-L07-multiplicative" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d9" class="internal"><span class="codenumber">2.2.5.1</span> <span class="title">The key lemma: multiplying by an elementary matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d10" class="internal"><span class="codenumber">2.2.5.2</span> <span class="title">The multiplicative property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#sec-L07-corollaries" class="internal"><span class="codenumber">2.2.5.3</span> <span class="title">Corollaries worth knowing</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L07-session.html#L07-d12" class="internal"><span class="codenumber">2.2.6</span> <span class="title">Cramer’s Rule</span></a></div>
+<ul id="ptx-toc-group-L07-d12" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d13" class="internal"><span class="codenumber">2.2.6.1</span> <span class="title">Notation: replacing a column</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L07-session.html#L07-d14" class="internal"><span class="codenumber">2.2.7</span> <span class="title">The Adjugate and the Inverse Formula</span></a></div>
+<ul id="ptx-toc-group-L07-d14" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d15" class="internal"><span class="codenumber">2.2.7.1</span> <span class="title">Deriving the formula</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d16" class="internal"><span class="codenumber">2.2.7.2</span> <span class="title">The <span class="process-math">\(2\times2\)</span> case: an old friend returns</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d17" class="internal"><span class="codenumber">2.2.7.3</span> <span class="title">A <span class="process-math">\(3\times3\)</span> example in full</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L07-session.html#L07-d18" class="internal"><span class="codenumber">2.2.8</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L07-d18" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L07-session.html#L07-d19" class="internal"><span class="codenumber">2.2.8.1</span> <span class="title">Where this leads</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L07-session.html#L07-d20" class="internal"><span class="codenumber">2.2.9</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07-session.html#L07-d21" class="internal"><span class="codenumber">2.2.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07-session.html#app-L07-quickref" class="internal"><span class="codenumber">2.2.11</span> <span class="title">Appendix A. Formula Reference</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07-session.html#app-L07-answers" class="internal"><span class="codenumber">2.2.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="unit-3.html" class="internal"><span class="codenumber">3</span> <span class="title">Vector Spaces</span></a></div>
+<ul id="ptx-toc-group-unit-3" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L08-session.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Vector Spaces — Axioms and Examples</span></a></div>
+<ul id="ptx-toc-group-L08-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L08-session.html#L08-d1" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Turning the Process on Its Head</span></a></div>
+<ul id="ptx-toc-group-L08-d1" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d2" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">What abstraction buys you</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d3" class="internal"><span class="codenumber">3.1.1.2</span> <span class="title">The starting point: <span class="process-math">\(\mathbb{R}^n\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L08-session.html#L08-d4" class="internal"><span class="codenumber">3.1.2</span> <span class="title">The Definition</span></a></div>
+<ul id="ptx-toc-group-L08-d4" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d5" class="internal"><span class="codenumber">3.1.2.1</span> <span class="title">Reading the axioms</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L08-session.html#sec-L08-examples" class="internal"><span class="codenumber">3.1.3</span> <span class="title">The Three Key Examples</span></a></div>
+<ul id="ptx-toc-group-sec-L08-examples" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d7" class="internal"><span class="codenumber">3.1.3.1</span> <span class="title">Matrices</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d8" class="internal"><span class="codenumber">3.1.3.2</span> <span class="title">Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d9" class="internal"><span class="codenumber">3.1.3.3</span> <span class="title">Continuous functions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08-session.html#sec-L08-nonex" class="internal"><span class="codenumber">3.1.4</span> <span class="title">Non-Examples: Where Things Go Wrong</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L08-session.html#L08-d11" class="internal"><span class="codenumber">3.1.5</span> <span class="title">Elementary Consequences of the Axioms</span></a></div>
+<ul id="ptx-toc-group-L08-d11" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d12" class="internal"><span class="codenumber">3.1.5.1</span> <span class="title">Part (a): <span class="process-math">\(0\mathbf{u}=\mathbf{0}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d13" class="internal"><span class="codenumber">3.1.5.2</span> <span class="title">Part (b): additive inverses are unique</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d14" class="internal"><span class="codenumber">3.1.5.3</span> <span class="title">Part (c): <span class="process-math">\((-1)\mathbf{u}=-\mathbf{u}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d15" class="internal"><span class="codenumber">3.1.5.4</span> <span class="title">Three more consequences</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L08-session.html#L08-d16" class="internal"><span class="codenumber">3.1.6</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L08-d16" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L08-session.html#L08-d17" class="internal"><span class="codenumber">3.1.6.1</span> <span class="title">Looking ahead to Lecture 9</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L08-session.html#L08-d18" class="internal"><span class="codenumber">3.1.7</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08-session.html#L08-d19" class="internal"><span class="codenumber">3.1.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08-session.html#app-L08-quickref" class="internal"><span class="codenumber">3.1.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08-session.html#app-L08-answers" class="internal"><span class="codenumber">3.1.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L09-session.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Subspaces and the Null Space</span></a></div>
+<ul id="ptx-toc-group-L09-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#L09-d1" class="internal"><span class="codenumber">3.2.1</span> <span class="title">The Problem With Ten Axioms</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L09-session.html#L09-d2" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Subspaces</span></a></div>
+<ul id="ptx-toc-group-L09-d2" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L09-session.html#L09-d3" class="internal"><span class="codenumber">3.2.2.1</span> <span class="title">The subspace test in practice</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#L09-d4" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Why Two Conditions Suffice</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L09-session.html#L09-d5" class="internal"><span class="codenumber">3.2.4</span> <span class="title">Subspaces of <span class="process-math">\(\mathbb{R}^3\text{:}\)</span> Lines and Planes</span></a></div>
+<ul id="ptx-toc-group-L09-d5" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L09-session.html#L09-d6" class="internal"><span class="codenumber">3.2.4.1</span> <span class="title">The geometry</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#L09-d7" class="internal"><span class="codenumber">3.2.5</span> <span class="title">When a Subset Fails</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L09-session.html#L09-d8" class="internal"><span class="codenumber">3.2.6</span> <span class="title">The Null Space</span></a></div>
+<ul id="ptx-toc-group-L09-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L09-session.html#L09-d9" class="internal"><span class="codenumber">3.2.6.1</span> <span class="title">The null space is a subspace</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L09-session.html#L09-d10" class="internal"><span class="codenumber">3.2.6.2</span> <span class="title">Recognising old friends</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#L09-d11" class="internal"><span class="codenumber">3.2.7</span> <span class="title">Computing the Null Space</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L09-session.html#L09-d12" class="internal"><span class="codenumber">3.2.8</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L09-d12" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L09-session.html#L09-d13" class="internal"><span class="codenumber">3.2.8.1</span> <span class="title">Looking ahead to Lecture 10</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="L09-session.html#L09-d14" class="internal"><span class="codenumber">3.2.9</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#L09-d15" class="internal"><span class="codenumber">3.2.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#app-L09-quickref" class="internal"><span class="codenumber">3.2.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09-session.html#app-L09-answers" class="internal"><span class="codenumber">3.2.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L10-session.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Span and Spanning Sets</span></a></div>
+<ul id="ptx-toc-group-L10-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L10-session.html#L10-d1" class="internal"><span class="codenumber">3.3.1</span> <span class="title">From Testing to Building</span></a></div>
+<ul id="ptx-toc-group-L10-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d2" class="internal"><span class="codenumber">3.3.1.1</span> <span class="title">A concept you have already been using</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L10-session.html#L10-d3" class="internal"><span class="codenumber">3.3.2</span> <span class="title">The Span of a Set of Vectors</span></a></div>
+<ul id="ptx-toc-group-L10-d3" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d4" class="internal"><span class="codenumber">3.3.2.1</span> <span class="title">The geometry of a span</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L10-session.html#L10-d5" class="internal"><span class="codenumber">3.3.3</span> <span class="title">Span Is Always a Subspace</span></a></div>
+<ul id="ptx-toc-group-L10-d5" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d6" class="internal"><span class="codenumber">3.3.3.1</span> <span class="title">Warming up: the case of two vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d7" class="internal"><span class="codenumber">3.3.3.2</span> <span class="title">The general theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d8" class="internal"><span class="codenumber">3.3.3.3</span> <span class="title">The span is the <em class="emphasis">smallest</em> such subspace</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L10-session.html#L10-d9" class="internal"><span class="codenumber">3.3.4</span> <span class="title">Spanning Sets</span></a></div>
+<ul id="ptx-toc-group-L10-d9" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d10" class="internal"><span class="codenumber">3.3.4.1</span> <span class="title">Testing whether a set spans <span class="process-math">\(\mathbb{R}^3\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d11" class="internal"><span class="codenumber">3.3.4.2</span> <span class="title">A faster test: count the pivots</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d12" class="internal"><span class="codenumber">3.3.4.3</span> <span class="title">Spanning sets beyond <span class="process-math">\(\mathbb{R}^n\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L10-session.html#L10-d13" class="internal"><span class="codenumber">3.3.5</span> <span class="title">Spanning Sets for the Null Space</span></a></div>
+<ul id="ptx-toc-group-L10-d13" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d14" class="internal"><span class="codenumber">3.3.5.1</span> <span class="title">Connecting back to Lecture 4</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L10-session.html#L10-d15" class="internal"><span class="codenumber">3.3.6</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L10-d15" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L10-session.html#L10-d16" class="internal"><span class="codenumber">3.3.6.1</span> <span class="title">Looking ahead to Lecture 11</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L10-session.html#L10-d17" class="internal"><span class="codenumber">3.3.7</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L10-session.html#L10-d18" class="internal"><span class="codenumber">3.3.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L10-session.html#app-L10-quickref" class="internal"><span class="codenumber">3.3.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L10-session.html#app-L10-answers" class="internal"><span class="codenumber">3.3.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L11-session.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Linear Independence and Dependence</span></a></div>
+<ul id="ptx-toc-group-L11-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L11-session.html#L11-d1" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Motivation: Getting Rid of Waste</span></a></div>
+<ul id="ptx-toc-group-L11-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L11-session.html#L11-d2" class="internal"><span class="codenumber">3.4.1.1</span> <span class="title">Three vectors, two directions</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L11-session.html#L11-d3" class="internal"><span class="codenumber">3.4.2</span> <span class="title">The Definitions</span></a></div>
+<ul id="ptx-toc-group-L11-d3" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L11-session.html#L11-d4" class="internal"><span class="codenumber">3.4.2.1</span> <span class="title">The geometric picture</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#L11-d5" class="internal"><span class="codenumber">3.4.3</span> <span class="title">Proving Independence from the Definition</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L11-session.html#L11-d6" class="internal"><span class="codenumber">3.4.4</span> <span class="title">Dependence Means Redundancy</span></a></div>
+<ul id="ptx-toc-group-L11-d6" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L11-session.html#L11-d7" class="internal"><span class="codenumber">3.4.4.1</span> <span class="title">Three special cases worth memorising</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#L11-d8" class="internal"><span class="codenumber">3.4.5</span> <span class="title">Independence Is a Uniqueness Condition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#L11-d9" class="internal"><span class="codenumber">3.4.6</span> <span class="title">Looking Ahead</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#L11-d10" class="internal"><span class="codenumber">3.4.7</span> <span class="title">Summary</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#L11-d11" class="internal"><span class="codenumber">3.4.8</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#L11-d12" class="internal"><span class="codenumber">3.4.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#app-L11-quickref" class="internal"><span class="codenumber">3.4.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11-session.html#app-L11-answers" class="internal"><span class="codenumber">3.4.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L12-session.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Testing Linear Independence</span></a></div>
+<ul id="ptx-toc-group-L12-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L12-session.html#L12-d1" class="internal"><span class="codenumber">3.5.1</span> <span class="title">From Definition to Procedure</span></a></div>
+<ul id="ptx-toc-group-L12-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L12-session.html#L12-d2" class="internal"><span class="codenumber">3.5.1.1</span> <span class="title">The one idea behind all three tests</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12-session.html#L12-d3" class="internal"><span class="codenumber">3.5.2</span> <span class="title">Test 1: The Homogeneous System</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L12-session.html#L12-d4" class="internal"><span class="codenumber">3.5.3</span> <span class="title">Test 2: Row Reduction</span></a></div>
+<ul id="ptx-toc-group-L12-d4" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L12-session.html#L12-d5" class="internal"><span class="codenumber">3.5.3.1</span> <span class="title">Worked examples</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L12-session.html#L12-d6" class="internal"><span class="codenumber">3.5.4</span> <span class="title">Test 3: The Determinant</span></a></div>
+<ul id="ptx-toc-group-L12-d6" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L12-session.html#L12-d7" class="internal"><span class="codenumber">3.5.4.1</span> <span class="title">Worked examples</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12-session.html#L12-d8" class="internal"><span class="codenumber">3.5.5</span> <span class="title">Abstract Spaces: Pass to Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L12-session.html#L12-d9" class="internal"><span class="codenumber">3.5.6</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L12-d9" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L12-session.html#L12-d10" class="internal"><span class="codenumber">3.5.6.1</span> <span class="title">Looking ahead to Lecture 13</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12-session.html#L12-d11" class="internal"><span class="codenumber">3.5.7</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12-session.html#L12-d12" class="internal"><span class="codenumber">3.5.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12-session.html#app-L12-quickref" class="internal"><span class="codenumber">3.5.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12-session.html#app-L12-answers" class="internal"><span class="codenumber">3.5.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L13-session.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Bases and Basis Construction</span></a></div>
+<ul id="ptx-toc-group-L13-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L13-session.html#L13-d1" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Two Halves of One Idea</span></a></div>
+<ul id="ptx-toc-group-L13-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d2" class="internal"><span class="codenumber">3.6.1.1</span> <span class="title">Why we want this</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L13-session.html#L13-d3" class="internal"><span class="codenumber">3.6.2</span> <span class="title">The Definition</span></a></div>
+<ul id="ptx-toc-group-L13-d3" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d4" class="internal"><span class="codenumber">3.6.2.1</span> <span class="title">First examples</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13-session.html#L13-d5" class="internal"><span class="codenumber">3.6.3</span> <span class="title">Too Few, Too Many, Just Right</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L13-session.html#sec-L13-shrink" class="internal"><span class="codenumber">3.6.4</span> <span class="title">Shrinking: Removing Redundant Spanning Vectors</span></a></div>
+<ul id="ptx-toc-group-sec-L13-shrink" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d7" class="internal"><span class="codenumber">3.6.4.1</span> <span class="title">The lemma that makes it work</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d8" class="internal"><span class="codenumber">3.6.4.2</span> <span class="title">The shrinking theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d9" class="internal"><span class="codenumber">3.6.4.3</span> <span class="title">Doing it in practice: pivot columns</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L13-session.html#sec-L13-extend" class="internal"><span class="codenumber">3.6.5</span> <span class="title">Extending: Growing an Independent Set to a Basis</span></a></div>
+<ul id="ptx-toc-group-sec-L13-extend" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d11" class="internal"><span class="codenumber">3.6.5.1</span> <span class="title">Doing it in practice</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L13-session.html#L13-d12" class="internal"><span class="codenumber">3.6.6</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L13-d12" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L13-session.html#L13-d13" class="internal"><span class="codenumber">3.6.6.1</span> <span class="title">Looking ahead to Lecture 14</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13-session.html#L13-d14" class="internal"><span class="codenumber">3.6.7</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13-session.html#L13-d15" class="internal"><span class="codenumber">3.6.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13-session.html#app-L13-quickref" class="internal"><span class="codenumber">3.6.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13-session.html#app-L13-answers" class="internal"><span class="codenumber">3.6.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L14-session.html" class="internal"><span class="codenumber">3.7</span> <span class="title">Dimension and the Exchange Lemma</span></a></div>
+<ul id="ptx-toc-group-L14-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L14-session.html#L14-d1" class="internal"><span class="codenumber">3.7.1</span> <span class="title">The Question We Have Been Avoiding</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L14-session.html#L14-d2" class="internal"><span class="codenumber">3.7.2</span> <span class="title">The Exchange Idea</span></a></div>
+<ul id="ptx-toc-group-L14-d2" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d3" class="internal"><span class="codenumber">3.7.2.1</span> <span class="title">One exchange, illustrated</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L14-session.html#sec-L14-steinitz" class="internal"><span class="codenumber">3.7.3</span> <span class="title">The Steinitz Exchange Lemma</span></a></div>
+<ul id="ptx-toc-group-sec-L14-steinitz" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d5" class="internal"><span class="codenumber">3.7.3.1</span> <span class="title">The proof</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L14-session.html#L14-d6" class="internal"><span class="codenumber">3.7.4</span> <span class="title">Dimension Is Well Defined</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L14-session.html#L14-d7" class="internal"><span class="codenumber">3.7.5</span> <span class="title">Computing Dimensions</span></a></div>
+<ul id="ptx-toc-group-L14-d7" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d8" class="internal"><span class="codenumber">3.7.5.1</span> <span class="title">Dimension as geometry</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L14-session.html#L14-d9" class="internal"><span class="codenumber">3.7.6</span> <span class="title">Consequences for Finite-Dimensional Spaces</span></a></div>
+<ul id="ptx-toc-group-L14-d9" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d10" class="internal"><span class="codenumber">3.7.6.1</span> <span class="title">Subspaces cannot be bigger</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d11" class="internal"><span class="codenumber">3.7.6.2</span> <span class="title">The counting shortcut</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d12" class="internal"><span class="codenumber">3.7.6.3</span> <span class="title">The shortcut in action</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L14-session.html#L14-d13" class="internal"><span class="codenumber">3.7.7</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L14-d13" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L14-session.html#L14-d14" class="internal"><span class="codenumber">3.7.7.1</span> <span class="title">Looking ahead</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L14-session.html#L14-d15" class="internal"><span class="codenumber">3.7.8</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L14-session.html#L14-d16" class="internal"><span class="codenumber">3.7.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L14-session.html#app-L14-quickref" class="internal"><span class="codenumber">3.7.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L14-session.html#app-L14-answers" class="internal"><span class="codenumber">3.7.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L15-session.html" class="internal"><span class="codenumber">3.8</span> <span class="title">Coordinates Relative to a Basis</span></a></div>
+<ul id="ptx-toc-group-L15-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L15-session.html#L15-d1" class="internal"><span class="codenumber">3.8.1</span> <span class="title">Addresses in a Vector Space</span></a></div>
+<ul id="ptx-toc-group-L15-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L15-session.html#L15-d2" class="internal"><span class="codenumber">3.8.1.1</span> <span class="title">Why we may do this at all</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L15-session.html#L15-d3" class="internal"><span class="codenumber">3.8.2</span> <span class="title">The Coordinate Vector</span></a></div>
+<ul id="ptx-toc-group-L15-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L15-session.html#L15-d4" class="internal"><span class="codenumber">3.8.2.1</span> <span class="title">Recovering a vector from its coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L15-session.html#L15-d5" class="internal"><span class="codenumber">3.8.2.2</span> <span class="title">The geometry: a skewed grid</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L15-session.html#L15-d6" class="internal"><span class="codenumber">3.8.3</span> <span class="title">Computing Coordinates: The Transition Matrix</span></a></div>
+<ul id="ptx-toc-group-L15-d6" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L15-session.html#L15-d7" class="internal"><span class="codenumber">3.8.3.1</span> <span class="title">Worked examples</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L15-session.html#L15-d8" class="internal"><span class="codenumber">3.8.4</span> <span class="title">Coordinates in Abstract Spaces</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L15-session.html#L15-d9" class="internal"><span class="codenumber">3.8.5</span> <span class="title">The Coordinate Map: Why <span class="process-math">\(V\)</span> Behaves Like <span class="process-math">\(\mathbb{R}^n\)</span></span></a></div>
+<ul id="ptx-toc-group-L15-d9" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L15-session.html#L15-d10" class="internal"><span class="codenumber">3.8.5.1</span> <span class="title">The payoff: independence can be tested in coordinates</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L15-session.html#L15-d11" class="internal"><span class="codenumber">3.8.6</span> <span class="title">Changing Between Two Bases</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L15-session.html#L15-d12" class="internal"><span class="codenumber">3.8.7</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L15-d12" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L15-session.html#L15-d13" class="internal"><span class="codenumber">3.8.7.1</span> <span class="title">Looking ahead</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L15-session.html#L15-d14" class="internal"><span class="codenumber">3.8.8</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L15-session.html#L15-d15" class="internal"><span class="codenumber">3.8.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L15-session.html#app-L15-quickref" class="internal"><span class="codenumber">3.8.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L15-session.html#app-L15-answers" class="internal"><span class="codenumber">3.8.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L16-session.html" class="internal"><span class="codenumber">3.9</span> <span class="title">Row Space, Column Space and Rank</span></a></div>
+<ul id="ptx-toc-group-L16-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L16-session.html#L16-d1" class="internal"><span class="codenumber">3.9.1</span> <span class="title">Three Subspaces From One Matrix</span></a></div>
+<ul id="ptx-toc-group-L16-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L16-session.html#L16-d2" class="internal"><span class="codenumber">3.9.1.1</span> <span class="title">Why bother?</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#L16-d3" class="internal"><span class="codenumber">3.9.2</span> <span class="title">The Row Space and the Column Space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#L16-d4" class="internal"><span class="codenumber">3.9.3</span> <span class="title">Rank, and a Basis for the Row Space</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L16-session.html#L16-d5" class="internal"><span class="codenumber">3.9.4</span> <span class="title">The Rank Theorem</span></a></div>
+<ul id="ptx-toc-group-L16-d5" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L16-session.html#L16-d6" class="internal"><span class="codenumber">3.9.4.1</span> <span class="title">The key lemma: row operations preserve column relations</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L16-session.html#L16-d7" class="internal"><span class="codenumber">3.9.4.2</span> <span class="title">Proof of the Rank Theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#L16-d8" class="internal"><span class="codenumber">3.9.5</span> <span class="title">The Rank–Nullity Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#L16-d9" class="internal"><span class="codenumber">3.9.6</span> <span class="title">What Rank Tells You</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L16-session.html#L16-d10" class="internal"><span class="codenumber">3.9.7</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L16-d10" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L16-session.html#L16-d11" class="internal"><span class="codenumber">3.9.7.1</span> <span class="title">Closing remarks, and where this leads</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#L16-d12" class="internal"><span class="codenumber">3.9.8</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#L16-d13" class="internal"><span class="codenumber">3.9.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#app-L16-quickref" class="internal"><span class="codenumber">3.9.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L16-session.html#app-L16-answers" class="internal"><span class="codenumber">3.9.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="unit-4.html" class="internal"><span class="codenumber">4</span> <span class="title">Linear Transformations</span></a></div>
+<ul id="ptx-toc-group-unit-4" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L17-session.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Linear Transformations — Definition and Properties</span></a></div>
+<ul id="ptx-toc-group-L17-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d1" class="internal"><span class="codenumber">4.1.1</span> <span class="title">From Spaces to Maps Between Spaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d2" class="internal"><span class="codenumber">4.1.2</span> <span class="title">The Definition</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L17-session.html#L17-d3" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Examples: Verifying Linearity</span></a></div>
+<ul id="ptx-toc-group-L17-d3" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L17-session.html#L17-d4" class="internal"><span class="codenumber">4.1.3.1</span> <span class="title">Maps that are <em class="emphasis">not</em> linear</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d5" class="internal"><span class="codenumber">4.1.4</span> <span class="title">Basic Properties</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L17-session.html#L17-d6" class="internal"><span class="codenumber">4.1.5</span> <span class="title">Linear Maps Between Standard Spaces Are Matrices</span></a></div>
+<ul id="ptx-toc-group-L17-d6" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L17-session.html#L17-d7" class="internal"><span class="codenumber">4.1.5.1</span> <span class="title">Every matrix gives a linear map</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L17-session.html#L17-d8" class="internal"><span class="codenumber">4.1.5.2</span> <span class="title">Every linear map is a matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d9" class="internal"><span class="codenumber">4.1.6</span> <span class="title">Linear Maps on Abstract Spaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d10" class="internal"><span class="codenumber">4.1.7</span> <span class="title">Kernel and Image</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L17-session.html#L17-d11" class="internal"><span class="codenumber">4.1.8</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L17-d11" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L17-session.html#L17-d12" class="internal"><span class="codenumber">4.1.8.1</span> <span class="title">Looking ahead</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d13" class="internal"><span class="codenumber">4.1.9</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#L17-d14" class="internal"><span class="codenumber">4.1.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#app-L17-quickref" class="internal"><span class="codenumber">4.1.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L17-session.html#app-L17-answers" class="internal"><span class="codenumber">4.1.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L18-session.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Transformations on Standard and General Spaces</span></a></div>
+<ul id="ptx-toc-group-L18-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#L18-d1" class="internal"><span class="codenumber">4.2.1</span> <span class="title">Where We Are</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#L18-d2" class="internal"><span class="codenumber">4.2.2</span> <span class="title">Maps Between Standard Spaces Are Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#L18-d3" class="internal"><span class="codenumber">4.2.3</span> <span class="title">Linear Maps on General Vector Spaces</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L18-session.html#L18-d4" class="internal"><span class="codenumber">4.2.4</span> <span class="title">A Linear Map Is Determined by a Basis</span></a></div>
+<ul id="ptx-toc-group-L18-d4" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L18-session.html#L18-d5" class="internal"><span class="codenumber">4.2.4.1</span> <span class="title">Using the theorem</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L18-session.html#L18-d6" class="internal"><span class="codenumber">4.2.5</span> <span class="title">Building New Maps From Old</span></a></div>
+<ul id="ptx-toc-group-L18-d6" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L18-session.html#L18-d7" class="internal"><span class="codenumber">4.2.5.1</span> <span class="title">What this means for matrices</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L18-session.html#L18-d8" class="internal"><span class="codenumber">4.2.6</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L18-d8" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L18-session.html#L18-d9" class="internal"><span class="codenumber">4.2.6.1</span> <span class="title">Looking ahead</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#L18-d10" class="internal"><span class="codenumber">4.2.7</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#L18-d11" class="internal"><span class="codenumber">4.2.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#app-L18-quickref" class="internal"><span class="codenumber">4.2.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18-session.html#app-L18-answers" class="internal"><span class="codenumber">4.2.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L19-session.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Image, Kernel and Representing Matrices</span></a></div>
+<ul id="ptx-toc-group-L19-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19-session.html#L19-d1" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Two Questions About Any Map</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L19-session.html#L19-d2" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Image and Kernel</span></a></div>
+<ul id="ptx-toc-group-L19-d2" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L19-session.html#L19-d3" class="internal"><span class="codenumber">4.3.2.1</span> <span class="title">They really are subspaces</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L19-session.html#L19-d4" class="internal"><span class="codenumber">4.3.3</span> <span class="title">The Rank–Nullity Theorem</span></a></div>
+<ul id="ptx-toc-group-L19-d4" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L19-session.html#L19-d5" class="internal"><span class="codenumber">4.3.3.1</span> <span class="title">Worked examples</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L19-session.html#L19-d6" class="internal"><span class="codenumber">4.3.4</span> <span class="title">Representing Matrices</span></a></div>
+<ul id="ptx-toc-group-L19-d6" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L19-session.html#L19-d7" class="internal"><span class="codenumber">4.3.4.1</span> <span class="title">The matrix does what <span class="process-math">\(L\)</span> does</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L19-session.html#L19-d8" class="internal"><span class="codenumber">4.3.4.2</span> <span class="title">Worked examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19-session.html#L19-d9" class="internal"><span class="codenumber">4.3.5</span> <span class="title">Composites Become Products</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L19-session.html#L19-d10" class="internal"><span class="codenumber">4.3.6</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L19-d10" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L19-session.html#L19-d11" class="internal"><span class="codenumber">4.3.6.1</span> <span class="title">Looking ahead</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19-session.html#L19-d12" class="internal"><span class="codenumber">4.3.7</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19-session.html#L19-d13" class="internal"><span class="codenumber">4.3.8</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19-session.html#app-L19-quickref" class="internal"><span class="codenumber">4.3.9</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19-session.html#app-L19-answers" class="internal"><span class="codenumber">4.3.10</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L20-session.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Change of Basis</span></a></div>
+<ul id="ptx-toc-group-L20-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L20-session.html#L20-d1" class="internal"><span class="codenumber">4.4.1</span> <span class="title">Why Would You Change Basis?</span></a></div>
+<ul id="ptx-toc-group-L20-d1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L20-session.html#L20-d2" class="internal"><span class="codenumber">4.4.1.1</span> <span class="title">What you already know</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L20-session.html#L20-d3" class="internal"><span class="codenumber">4.4.2</span> <span class="title">The Transition Matrix</span></a></div>
+<ul id="ptx-toc-group-L20-d3" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L20-session.html#L20-d4" class="internal"><span class="codenumber">4.4.2.1</span> <span class="title">A worked conversion</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L20-session.html#L20-d5" class="internal"><span class="codenumber">4.4.3</span> <span class="title">Properties of Transition Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L20-session.html#L20-d6" class="internal"><span class="codenumber">4.4.4</span> <span class="title">The Change of Basis Formula</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L20-session.html#sec-L20-similar" class="internal"><span class="codenumber">4.4.5</span> <span class="title">One Space, One Operator: Similarity</span></a></div>
+<ul id="ptx-toc-group-sec-L20-similar" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L20-session.html#L20-d8" class="internal"><span class="codenumber">4.4.5.1</span> <span class="title">Similarity is an equivalence relation</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L20-session.html#L20-d9" class="internal"><span class="codenumber">4.4.5.2</span> <span class="title">What similar matrices share</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L20-session.html#sec-L20-examples" class="internal"><span class="codenumber">4.4.6</span> <span class="title">Worked Examples</span></a></div>
+<ul id="ptx-toc-group-sec-L20-examples" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L20-session.html#L20-d11" class="internal"><span class="codenumber">4.4.6.1</span> <span class="title">A general computational procedure (supplementary)</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L20-session.html#L20-d12" class="internal"><span class="codenumber">4.4.7</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L20-d12" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L20-session.html#L20-d13" class="internal"><span class="codenumber">4.4.7.1</span> <span class="title">Looking ahead to Unit 5</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L20-session.html#L20-d14" class="internal"><span class="codenumber">4.4.8</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L20-session.html#L20-d15" class="internal"><span class="codenumber">4.4.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L20-session.html#app-L20-quickref" class="internal"><span class="codenumber">4.4.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L20-session.html#app-L20-answers" class="internal"><span class="codenumber">4.4.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="unit-5.html" class="internal"><span class="codenumber">5</span> <span class="title">Eigenvalues and Eigenvectors</span></a></div>
+<ul id="ptx-toc-group-unit-5" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L21-session.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Eigenvalues and the Characteristic Equation</span></a></div>
+<ul id="ptx-toc-group-L21-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21-session.html#L21-d1" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Directions a Matrix Does Not Turn</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L21-session.html#L21-d2" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Eigenvectors and Eigenvalues</span></a></div>
+<ul id="ptx-toc-group-L21-d2" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d3" class="internal"><span class="codenumber">5.1.2.1</span> <span class="title">Checking a claimed eigenvector</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L21-session.html#sec-L21-chareq" class="internal"><span class="codenumber">5.1.3</span> <span class="title">The Characteristic Equation</span></a></div>
+<ul id="ptx-toc-group-sec-L21-chareq" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d5" class="internal"><span class="codenumber">5.1.3.1</span> <span class="title">Rewriting the eigenvalue equation</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d6" class="internal"><span class="codenumber">5.1.3.2</span> <span class="title">The central theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d7" class="internal"><span class="codenumber">5.1.3.3</span> <span class="title">The characteristic polynomial</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d8" class="internal"><span class="codenumber">5.1.3.4</span> <span class="title">The <span class="process-math">\(2\times2\)</span> shortcut</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L21-session.html#sec-L21-finding" class="internal"><span class="codenumber">5.1.4</span> <span class="title">Finding Eigenvalues and Eigenvectors</span></a></div>
+<ul id="ptx-toc-group-sec-L21-finding" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d10" class="internal"><span class="codenumber">5.1.4.1</span> <span class="title">A <span class="process-math">\(3\times3\)</span> example</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L21-session.html#L21-d11" class="internal"><span class="codenumber">5.1.5</span> <span class="title">Triangular Matrices, and Some Consequences</span></a></div>
+<ul id="ptx-toc-group-L21-d11" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d12" class="internal"><span class="codenumber">5.1.5.1</span> <span class="title">When is <span class="process-math">\(0\)</span> an eigenvalue?</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L21-session.html#L21-d13" class="internal"><span class="codenumber">5.1.6</span> <span class="title">Geometry, and a Matrix With No Real Eigenvalues</span></a></div>
+<ul id="ptx-toc-group-L21-d13" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d14" class="internal"><span class="codenumber">5.1.6.1</span> <span class="title">Seeing the roots</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21-session.html#sec-L21-app" class="internal"><span class="codenumber">5.1.7</span> <span class="title">An Application: Where Does a Population Settle?</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L21-session.html#L21-d16" class="internal"><span class="codenumber">5.1.8</span> <span class="title">Summary</span></a></div>
+<ul id="ptx-toc-group-L21-d16" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L21-session.html#L21-d17" class="internal"><span class="codenumber">5.1.8.1</span> <span class="title">Looking ahead to Lecture 22</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21-session.html#L21-d18" class="internal"><span class="codenumber">5.1.9</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21-session.html#L21-d19" class="internal"><span class="codenumber">5.1.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21-session.html#app-L21-quickref" class="internal"><span class="codenumber">5.1.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21-session.html#app-L21-answers" class="internal"><span class="codenumber">5.1.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L22-session.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Eigenvectors, Eigenspaces and Similarity</span></a></div>
+<ul id="ptx-toc-group-L22-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#L22-d1" class="internal"><span class="codenumber">5.2.1</span> <span class="title">From Eigenvalues to Eigenspaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#L22-d2" class="internal"><span class="codenumber">5.2.2</span> <span class="title">Eigenspaces Are Null Spaces</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L22-session.html#L22-d3" class="internal"><span class="codenumber">5.2.3</span> <span class="title">Finding a Basis for an Eigenspace</span></a></div>
+<ul id="ptx-toc-group-L22-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L22-session.html#L22-d4" class="internal"><span class="codenumber">5.2.3.1</span> <span class="title">How big is an eigenspace?</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L22-session.html#L22-d5" class="internal"><span class="codenumber">5.2.3.2</span> <span class="title">Worked examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#sec-L22-same" class="internal"><span class="codenumber">5.2.4</span> <span class="title">Same Eigenvalues, Different Eigenspaces</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L22-session.html#L22-d7" class="internal"><span class="codenumber">5.2.5</span> <span class="title">Similarity Preserves the Characteristic Polynomial</span></a></div>
+<ul id="ptx-toc-group-L22-d7" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L22-session.html#L22-d8" class="internal"><span class="codenumber">5.2.5.1</span> <span class="title">The characteristic polynomial is invariant</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L22-session.html#L22-d9" class="internal"><span class="codenumber">5.2.5.2</span> <span class="title">What happens to the eigenvectors?</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L22-session.html#L22-d10" class="internal"><span class="codenumber">5.2.5.3</span> <span class="title">Worked examples</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L22-session.html#L22-d11" class="internal"><span class="codenumber">5.2.5.4</span> <span class="title">The converse is false</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#L22-d12" class="internal"><span class="codenumber">5.2.6</span> <span class="title">Why Eigenspaces Matter: A Look Ahead</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#L22-d13" class="internal"><span class="codenumber">5.2.7</span> <span class="title">Summary</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#L22-d14" class="internal"><span class="codenumber">5.2.8</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#L22-d15" class="internal"><span class="codenumber">5.2.9</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#app-L22-quickref" class="internal"><span class="codenumber">5.2.10</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22-session.html#app-L22-answers" class="internal"><span class="codenumber">5.2.11</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L23-session.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Diagonalisation Theorem</span></a></div>
+<ul id="ptx-toc-group-L23-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d1" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Why Diagonalise?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d2" class="internal"><span class="codenumber">5.3.2</span> <span class="title">What We Already Know</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L23-session.html#L23-d3" class="internal"><span class="codenumber">5.3.3</span> <span class="title">The Diagonalisation Theorem</span></a></div>
+<ul id="ptx-toc-group-L23-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d4" class="internal"><span class="codenumber">5.3.3.1</span> <span class="title">The key observation: <span class="process-math">\(AP = PD\text{,}\)</span> one column at a time</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d5" class="internal"><span class="codenumber">5.3.3.2</span> <span class="title">The theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d6" class="internal"><span class="codenumber">5.3.3.3</span> <span class="title">Proof of the Diagonalisation Theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d7" class="internal"><span class="codenumber">5.3.3.4</span> <span class="title">What the theorem means geometrically</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L23-session.html#L23-d8" class="internal"><span class="codenumber">5.3.4</span> <span class="title">When Are There Enough Eigenvectors?</span></a></div>
+<ul id="ptx-toc-group-L23-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d9" class="internal"><span class="codenumber">5.3.4.1</span> <span class="title">Eigenvectors for distinct eigenvalues are independent</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d10" class="internal"><span class="codenumber">5.3.4.2</span> <span class="title">A sufficient condition: <span class="process-math">\(n\)</span> distinct eigenvalues</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d11" class="internal"><span class="codenumber">5.3.4.3</span> <span class="title">The exact criterion: add up the eigenspace dimensions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L23-session.html#L23-d12" class="internal"><span class="codenumber">5.3.5</span> <span class="title">Worked Examples</span></a></div>
+<ul id="ptx-toc-group-L23-d12" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d13" class="internal"><span class="codenumber">5.3.5.1</span> <span class="title">Two successes with distinct eigenvalues</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#L23-d14" class="internal"><span class="codenumber">5.3.5.2</span> <span class="title">Same characteristic polynomial, opposite outcomes</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L23-session.html#sec-L23-edge" class="internal"><span class="codenumber">5.3.5.3</span> <span class="title">Edge cases</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d16" class="internal"><span class="codenumber">5.3.6</span> <span class="title">The Practical Algorithm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d17" class="internal"><span class="codenumber">5.3.7</span> <span class="title">Common Pitfalls and Diagnostic Tips</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d18" class="internal"><span class="codenumber">5.3.8</span> <span class="title">Applications and Next Steps</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d19" class="internal"><span class="codenumber">5.3.9</span> <span class="title">Summary at a Glance</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d20" class="internal"><span class="codenumber">5.3.10</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#L23-d21" class="internal"><span class="codenumber">5.3.11</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#app-L23-quickref" class="internal"><span class="codenumber">5.3.12</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23-session.html#app-L23-answers" class="internal"><span class="codenumber">5.3.13</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L24-session.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Multiplicity and Diagonalisation Diagnostics</span></a></div>
+<ul id="ptx-toc-group-L24-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d1" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Where We Are, and the Question for Today</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L24-session.html#L24-d2" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Two Ways to Count an Eigenvalue</span></a></div>
+<ul id="ptx-toc-group-L24-d2" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d3" class="internal"><span class="codenumber">5.4.2.1</span> <span class="title">Algebraic multiplicity: counting roots</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d4" class="internal"><span class="codenumber">5.4.2.2</span> <span class="title">Geometric multiplicity: counting eigenvectors</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L24-session.html#L24-d5" class="internal"><span class="codenumber">5.4.3</span> <span class="title">The Fundamental Inequality</span></a></div>
+<ul id="ptx-toc-group-L24-d5" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d6" class="internal"><span class="codenumber">5.4.3.1</span> <span class="title">A determinant lemma</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#sec-L24-proof" class="internal"><span class="codenumber">5.4.3.2</span> <span class="title">Proof of the inequality</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L24-session.html#L24-d8" class="internal"><span class="codenumber">5.4.4</span> <span class="title">The Multiplicity Criterion</span></a></div>
+<ul id="ptx-toc-group-L24-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d9" class="internal"><span class="codenumber">5.4.4.1</span> <span class="title">Statement and proof</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d10" class="internal"><span class="codenumber">5.4.4.2</span> <span class="title">Special cases worth remembering</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L24-session.html#sec-L24-diag" class="internal"><span class="codenumber">5.4.5</span> <span class="title">Worked Diagnoses</span></a></div>
+<ul id="ptx-toc-group-sec-L24-diag" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d12" class="internal"><span class="codenumber">5.4.5.1</span> <span class="title">A full <span class="process-math">\(3\times3\)</span> diagnosis that succeeds</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d13" class="internal"><span class="codenumber">5.4.5.2</span> <span class="title">Same polynomial, different fate</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L24-session.html#L24-d14" class="internal"><span class="codenumber">5.4.5.3</span> <span class="title">Short diagnoses</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d15" class="internal"><span class="codenumber">5.4.6</span> <span class="title">Another Perspective: Eigenvectors That Collide</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d16" class="internal"><span class="codenumber">5.4.7</span> <span class="title">The Diagnostic Toolkit</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d17" class="internal"><span class="codenumber">5.4.8</span> <span class="title">Common Pitfalls</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d18" class="internal"><span class="codenumber">5.4.9</span> <span class="title">Summary at a Glance</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d19" class="internal"><span class="codenumber">5.4.10</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#L24-d20" class="internal"><span class="codenumber">5.4.11</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#app-L24-quickref" class="internal"><span class="codenumber">5.4.12</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L24-session.html#app-L24-answers" class="internal"><span class="codenumber">5.4.13</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="unit-6.html" class="internal"><span class="codenumber">6</span> <span class="title">Orthogonality</span></a></div>
+<ul id="ptx-toc-group-unit-6" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L25-session.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Scalar Product, Norm and Orthogonal Complements</span></a></div>
+<ul id="ptx-toc-group-L25-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#L25-d1" class="internal"><span class="codenumber">6.1.1</span> <span class="title">A New Ingredient: Geometry</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L25-session.html#L25-d2" class="internal"><span class="codenumber">6.1.2</span> <span class="title">The Scalar Product</span></a></div>
+<ul id="ptx-toc-group-L25-d2" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d3" class="internal"><span class="codenumber">6.1.2.1</span> <span class="title">Definition and first examples</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d4" class="internal"><span class="codenumber">6.1.2.2</span> <span class="title">Algebraic properties</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L25-session.html#L25-d5" class="internal"><span class="codenumber">6.1.3</span> <span class="title">Length, Distance and Angle</span></a></div>
+<ul id="ptx-toc-group-L25-d5" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d6" class="internal"><span class="codenumber">6.1.3.1</span> <span class="title">Norm and unit vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d7" class="internal"><span class="codenumber">6.1.3.2</span> <span class="title">Distance</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d8" class="internal"><span class="codenumber">6.1.3.3</span> <span class="title">Angles (supplementary)</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#sec-L25-cs" class="internal"><span class="codenumber">6.1.3.4</span> <span class="title">The Cauchy–Schwarz and triangle inequalities (supplementary)</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#L25-d10" class="internal"><span class="codenumber">6.1.4</span> <span class="title">Orthogonality and the Pythagorean Theorem</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L25-session.html#L25-d11" class="internal"><span class="codenumber">6.1.5</span> <span class="title">Orthogonal Complements</span></a></div>
+<ul id="ptx-toc-group-L25-d11" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d12" class="internal"><span class="codenumber">6.1.5.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d13" class="internal"><span class="codenumber">6.1.5.2</span> <span class="title">Basic properties</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#sec-L25-compute" class="internal"><span class="codenumber">6.1.5.3</span> <span class="title">How to compute <span class="process-math">\(Y^{\perp}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#sec-L25-dim" class="internal"><span class="codenumber">6.1.5.4</span> <span class="title">Dimension and the double complement (supplementary)</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L25-session.html#L25-d16" class="internal"><span class="codenumber">6.1.6</span> <span class="title">The Fundamental Subspace Theorem</span></a></div>
+<ul id="ptx-toc-group-L25-d16" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d17" class="internal"><span class="codenumber">6.1.6.1</span> <span class="title">Four subspaces of one matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d18" class="internal"><span class="codenumber">6.1.6.2</span> <span class="title">The theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L25-session.html#L25-d19" class="internal"><span class="codenumber">6.1.6.3</span> <span class="title">Worked examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#L25-d20" class="internal"><span class="codenumber">6.1.7</span> <span class="title">Common Pitfalls</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#L25-d21" class="internal"><span class="codenumber">6.1.8</span> <span class="title">Summary at a Glance</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#L25-d22" class="internal"><span class="codenumber">6.1.9</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#L25-d23" class="internal"><span class="codenumber">6.1.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#app-L25-quickref" class="internal"><span class="codenumber">6.1.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L25-session.html#app-L25-answers" class="internal"><span class="codenumber">6.1.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L26-session.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Orthogonal and Orthonormal Sets</span></a></div>
+<ul id="ptx-toc-group-L26-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#L26-d1" class="internal"><span class="codenumber">6.2.1</span> <span class="title">Why Orthogonal Bases?</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L26-session.html#L26-d2" class="internal"><span class="codenumber">6.2.2</span> <span class="title">Orthogonal Sets</span></a></div>
+<ul id="ptx-toc-group-L26-d2" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d3" class="internal"><span class="codenumber">6.2.2.1</span> <span class="title">Orthogonal sets are independent</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L26-session.html#sec-L26-expand" class="internal"><span class="codenumber">6.2.3</span> <span class="title">The Expansion Formula</span></a></div>
+<ul id="ptx-toc-group-sec-L26-expand" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d5" class="internal"><span class="codenumber">6.2.3.1</span> <span class="title">Coordinates by scalar products</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d6" class="internal"><span class="codenumber">6.2.3.2</span> <span class="title">Seeing the formula</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d7" class="internal"><span class="codenumber">6.2.3.3</span> <span class="title">Expansion in a subspace — and a glimpse of projection</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L26-session.html#sec-L26-on" class="internal"><span class="codenumber">6.2.4</span> <span class="title">Orthonormal Sets</span></a></div>
+<ul id="ptx-toc-group-sec-L26-on" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d9" class="internal"><span class="codenumber">6.2.4.1</span> <span class="title">Definition and normalising</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d10" class="internal"><span class="codenumber">6.2.4.2</span> <span class="title">Coordinates in an orthonormal basis</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L26-session.html#sec-L26-cols" class="internal"><span class="codenumber">6.2.5</span> <span class="title">Matrices with Orthonormal Columns</span></a></div>
+<ul id="ptx-toc-group-sec-L26-cols" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d12" class="internal"><span class="codenumber">6.2.5.1</span> <span class="title">The test <span class="process-math">\(U^{\mathsf{T}} U = I\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d13" class="internal"><span class="codenumber">6.2.5.2</span> <span class="title">Orthonormal columns preserve lengths and angles</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L26-session.html#sec-L26-qmat" class="internal"><span class="codenumber">6.2.6</span> <span class="title">Orthogonal Matrices</span></a></div>
+<ul id="ptx-toc-group-sec-L26-qmat" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#L26-d15" class="internal"><span class="codenumber">6.2.6.1</span> <span class="title">Definition and first properties</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L26-session.html#sec-L26-q2" class="internal"><span class="codenumber">6.2.6.2</span> <span class="title">The <span class="process-math">\(2\times 2\)</span> orthogonal matrices: rotations and reflections</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#sec-L26-pitfalls" class="internal"><span class="codenumber">6.2.7</span> <span class="title">Common Pitfalls</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#sec-L26-summary" class="internal"><span class="codenumber">6.2.8</span> <span class="title">Summary at a Glance</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#L26-d19" class="internal"><span class="codenumber">6.2.9</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#L26-d20" class="internal"><span class="codenumber">6.2.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#app-L26-quickref" class="internal"><span class="codenumber">6.2.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L26-session.html#app-L26-answers" class="internal"><span class="codenumber">6.2.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L27-session.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Orthogonal Projection</span></a></div>
+<ul id="ptx-toc-group-L27-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#L27-d1" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Introduction: The Closest-Point Problem</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L27-session.html#sec-L27-line" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Projection onto a Single Vector</span></a></div>
+<ul id="ptx-toc-group-sec-L27-line" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d3" class="internal"><span class="codenumber">6.3.2.1</span> <span class="title">Deriving the formula</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d4" class="internal"><span class="codenumber">6.3.2.2</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L27-session.html#sec-L27-sub" class="internal"><span class="codenumber">6.3.3</span> <span class="title">Projection onto a Subspace</span></a></div>
+<ul id="ptx-toc-group-sec-L27-sub" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d6" class="internal"><span class="codenumber">6.3.3.1</span> <span class="title">The Orthogonal Decomposition Theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d7" class="internal"><span class="codenumber">6.3.3.2</span> <span class="title">Worked examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L27-session.html#sec-L27-pmat" class="internal"><span class="codenumber">6.3.4</span> <span class="title">Orthonormal Bases and Projection Matrices</span></a></div>
+<ul id="ptx-toc-group-sec-L27-pmat" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d9" class="internal"><span class="codenumber">6.3.4.1</span> <span class="title">The formula <span class="process-math">\(UU^{\mathsf{T}}\mathbf{y}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d10" class="internal"><span class="codenumber">6.3.4.2</span> <span class="title">Properties of projection matrices (supplementary)</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L27-session.html#sec-L27-best" class="internal"><span class="codenumber">6.3.5</span> <span class="title">The Closest Point: Best Approximation</span></a></div>
+<ul id="ptx-toc-group-sec-L27-best" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L27-session.html#L27-d12" class="internal"><span class="codenumber">6.3.5.1</span> <span class="title">The theorem</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#sec-L27-lsq" class="internal"><span class="codenumber">6.3.6</span> <span class="title">Application: A Preview of Least Squares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#sec-L27-pitfalls" class="internal"><span class="codenumber">6.3.7</span> <span class="title">Common Pitfalls</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#sec-L27-summary" class="internal"><span class="codenumber">6.3.8</span> <span class="title">Summary and Learning Outcomes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#L27-d16" class="internal"><span class="codenumber">6.3.9</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#L27-d17" class="internal"><span class="codenumber">6.3.10</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#app-L27-quickref" class="internal"><span class="codenumber">6.3.11</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L27-session.html#app-L27-answers" class="internal"><span class="codenumber">6.3.12</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L28-session.html" class="internal"><span class="codenumber">6.4</span> <span class="title">The Gram–Schmidt Process</span></a></div>
+<ul id="ptx-toc-group-L28-session" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#L28-d1" class="internal"><span class="codenumber">6.4.1</span> <span class="title">Motivation: Where Do Orthogonal Bases Come From?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#sec-L28-review" class="internal"><span class="codenumber">6.4.2</span> <span class="title">Review: Orthogonal and Orthonormal Bases</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L28-session.html#sec-L28-idea" class="internal"><span class="codenumber">6.4.3</span> <span class="title">The Idea, One Step at a Time</span></a></div>
+<ul id="ptx-toc-group-sec-L28-idea" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L28-session.html#L28-d4" class="internal"><span class="codenumber">6.4.3.1</span> <span class="title">Two vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L28-session.html#L28-d5" class="internal"><span class="codenumber">6.4.3.2</span> <span class="title">Three vectors and beyond</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L28-session.html#sec-L28-gs" class="internal"><span class="codenumber">6.4.4</span> <span class="title">The Gram–Schmidt Process</span></a></div>
+<ul id="ptx-toc-group-sec-L28-gs" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L28-session.html#L28-d7" class="internal"><span class="codenumber">6.4.4.1</span> <span class="title">Statement</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L28-session.html#L28-d8" class="internal"><span class="codenumber">6.4.4.2</span> <span class="title">Proof</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L28-session.html#L28-d9" class="internal"><span class="codenumber">6.4.4.3</span> <span class="title">The algorithm at a glance</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#sec-L28-examples" class="internal"><span class="codenumber">6.4.5</span> <span class="title">Worked Examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#sec-L28-proj" class="internal"><span class="codenumber">6.4.6</span> <span class="title">Gram–Schmidt and Projections</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="L28-session.html#sec-L28-qr" class="internal"><span class="codenumber">6.4.7</span> <span class="title">Extension: The QR Factorisation (supplementary)</span></a></div>
+<ul id="ptx-toc-group-sec-L28-qr" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="L28-session.html#L28-d13" class="internal"><span class="codenumber">6.4.7.1</span> <span class="title">Recording Gram–Schmidt in a matrix</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#sec-L28-num" class="internal"><span class="codenumber">6.4.8</span> <span class="title">Numerical Considerations (supplementary)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#sec-L28-pitfalls" class="internal"><span class="codenumber">6.4.9</span> <span class="title">Common Pitfalls</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#sec-L28-summary" class="internal"><span class="codenumber">6.4.10</span> <span class="title">Summary at a Glance</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#L28-d17" class="internal"><span class="codenumber">6.4.11</span> <span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#L28-d18" class="internal"><span class="codenumber">6.4.12</span> <span class="title">Sources and Further Reading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#app-L28-quickref" class="internal"><span class="codenumber">6.4.13</span> <span class="title">Appendix A. Quick-Reference Sheet</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28-session.html#app-L28-answers" class="internal"><span class="codenumber">6.4.14</span> <span class="title">Appendix B. Answers to the <em class="emphasis">Your Turn</em> Questions</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter contains-active">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-backmatter"><li class="toc-item toc-index"><div class="toc-title-box"><a href="book-index.html" class="internal"><span class="title">Index</span></a></div></li></ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="backmatter" id="backmatter"><h1 class="heading ptx-backmatter-heading">Back Matter</h1>
+<nav class="summary-links"><ul><li><a href="book-index.html" class="internal"><span class="title">Index</span></a></li></ul></nav><div class="autopermalink" aria-hidden="true" data-description="Back Matter: Back Matter"><a tabindex="-1" href="#backmatter" title="Copy heading and permalink for Back Matter: Back Matter" aria-label="Copy heading and permalink for Back Matter: Back Matter">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="L28-session.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="book-index.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

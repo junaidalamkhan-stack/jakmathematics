@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A <span class="process-math">\(4\times4\)</span> determinant by row reduction (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Compute <span class="process-math">\(\operatorname{det}(A)\)</span> for</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1&amp;2&amp;-1&amp;3\\ 2&amp;5&amp;0&amp;4\\ -1&amp;0&amp;3&amp;2\\ 3&amp;7&amp;-2&amp;8\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: clear column 1.</em> The <span class="process-math">\((1,1)\)</span> entry is <span class="process-math">\(1\text{,}\)</span> which is convenient. All three operations below are Type III, so by <a href="L07-session.html#eq-L07-rowIII" class="xref" data-knowl="./knowl/xref/eq-L07-rowIII.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.2.3">(2.2.3)</a> the determinant is <em class="emphasis">unchanged</em>.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L07-rowIII.html">
+\begin{equation*}
+\begin{aligned} R_2 - 2R_1 &amp;= (2{-}2,\; 5{-}4,\; 0{+}2,\; 4{-}6) = (0,\,1,\,2,\,-2),\\ R_3 + R_1  &amp;= (-1{+}1,\; 0{+}2,\; 3{-}1,\; 2{+}3) = (0,\,2,\,2,\,5),\\ R_4 - 3R_1 &amp;= (3{-}3,\; 7{-}6,\; -2{+}3,\; 8{-}9) = (0,\,1,\,1,\,-1). \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L07-rowIII.html">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}1&amp;2&amp;-1&amp;3\\ 0&amp;1&amp;2&amp;-2\\ 0&amp;2&amp;2&amp;5\\ 0&amp;1&amp;1&amp;-1\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: clear column 2.</em> Again Type III only:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} R_3 - 2R_2 &amp;= (0,\; 2{-}2,\; 2{-}4,\; 5{+}4) = (0,\,0,\,-2,\,9),\\ R_4 - R_2  &amp;= (0,\; 1{-}1,\; 1{-}2,\; -1{+}2) = (0,\,0,\,-1,\,1). \end{aligned}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}1&amp;2&amp;-1&amp;3\\ 0&amp;1&amp;2&amp;-2\\ 0&amp;0&amp;-2&amp;9\\ 0&amp;0&amp;-1&amp;1\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: clear column 3, avoiding fractions.</em> Subtracting <span class="process-math">\(\tfrac12 R_3\)</span> from <span class="process-math">\(R_4\)</span> would work but introduces fractions. Instead use <span class="process-math">\(R_3 - 2R_4\text{,}\)</span> still a Type III operation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - 2R_4 = (0,\; 0,\; -2{+}2,\; 9{-}2) = (0,\,0,\,0,\,7).
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}1&amp;2&amp;-1&amp;3\\ 0&amp;1&amp;2&amp;-2\\ 0&amp;0&amp;0&amp;7\\ 0&amp;0&amp;-1&amp;1\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: one swap to reach triangular form.</em> Interchanging rows 3 and 4 gives an upper triangular matrix, and by <a href="L07-session.html#eq-L07-rowI" class="xref" data-knowl="./knowl/xref/eq-L07-rowI.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.2.1">(2.2.1)</a> this <em class="alert">flips the sign</em>:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L07-rowI.html">
+\begin{equation*}
+\operatorname{det}(A) = -\begin{vmatrix}1&amp;2&amp;-1&amp;3\\ 0&amp;1&amp;2&amp;-2\\ 0&amp;0&amp;-1&amp;1\\ 0&amp;0&amp;0&amp;7\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 5: multiply the diagonal.</em> By the triangular rule of Lecture 6,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A) = -\bigl[(1)(1)(-1)(7)\bigr] = -(-7) = 7 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Note that we used exactly one Type I operation and no Type II operations, so the only correction needed was a single minus sign.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-rowred4-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.2.5: A 4\times4 determinant by row reduction (supplementary)"><a tabindex="-1" href="#ex-L07-rowred4" title="Copy heading and permalink for Example 2.2.5: A 4\times4 determinant by row reduction (supplementary)" aria-label="Copy heading and permalink for Example 2.2.5: A 4\times4 determinant by row reduction (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07-session.html#ex-L07-rowred4">In Context</a></span>
+</body>
+</html>

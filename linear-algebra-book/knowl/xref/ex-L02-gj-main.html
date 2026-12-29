@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Gauss–Jordan on a <span class="process-math">\(3\times 5\)</span> system (Notes, Ex. 1.13).</span>
+</h2>
+<div class="para logical">
+<div class="para">Solve the system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcrcrcr} x_1 &amp; + &amp; x_2 &amp; + &amp; x_3 &amp; + &amp;  x_4 &amp; + &amp;  x_5 &amp; = &amp; 4\\ x_1 &amp; + &amp; x_2 &amp; + &amp; x_3 &amp; + &amp; 2x_4 &amp; + &amp; 2x_5 &amp; = &amp; 5\\ x_1 &amp; + &amp; x_2 &amp; + &amp; x_3 &amp; + &amp; 2x_4 &amp; + &amp; 3x_5 &amp; = &amp; 7 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert"><span class="process-math">\(\downarrow\)</span> Phase 1 — Gaussian elimination (down to REF).</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The <span class="process-math">\((1,1)\)</span> entry is already a <span class="process-math">\(1\text{,}\)</span> so it becomes our first leading <span class="process-math">\(1\text{.}\)</span> Clear the column below it:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccccc|c@{\,}}{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;1&amp;1&amp;1&amp;4\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{1}}}&amp;1&amp;1&amp;2&amp;2&amp;5\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{1}}}&amp;1&amp;1&amp;2&amp;3&amp;7\end{array}\right] \;\xrightarrow{\;\substack{{\color[RGB]{154,83,0}\scriptstyle R_2 - R_1}\\[1pt]{\color[RGB]{154,83,0}\scriptstyle R_3 - R_1}}\;}\; \left[\begin{array}{@{\,}ccccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;1&amp;1&amp;1&amp;4\\ {\color[RGB]{154,160,166}0}&amp;0&amp;0&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;1\\ {\color[RGB]{154,160,166}0}&amp;0&amp;0&amp;{\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{1}}}&amp;2&amp;3\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Explicitly, row 2 becomes <span class="process-math">\((1{-}1,\,1{-}1,\,1{-}1,\,2{-}1,\,2{-}1 \mid 5{-}4) = (0,0,0,1,1\mid 1)\text{,}\)</span> and row 3 becomes <span class="process-math">\((1{-}1,\,1{-}1,\,1{-}1,\,2{-}1,\,3{-}1 \mid 7{-}4) = (0,0,0,1,2\mid 3)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Columns 2 and 3 are entirely zero below row 1, so the algorithm moves on to column 4, where row 2 already has a leading <span class="process-math">\(1\text{.}\)</span> Clear below it:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \left[\begin{array}{@{\,}ccccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;1&amp;1&amp;{\bbox[2px,border:1px dotted #0F766E;background-color:#E9F6F4]{{1}}}&amp;4\\ {\color[RGB]{154,160,166}0}&amp;0&amp;0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;{\bbox[2px,border:1px dotted #0F766E;background-color:#E9F6F4]{{1}}}&amp;1\\ {\color[RGB]{154,160,166}0}&amp;0&amp;0&amp;{\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Row 3 becomes <span class="process-math">\((0,0,0,\,1{-}1,\,2{-}1 \mid 3{-}1) = (0,0,0,0,1 \mid 2)\text{.}\)</span> The matrix is now in <em class="alert">row echelon form</em>, with leading <span class="process-math">\(1\)</span>’s in columns <span class="process-math">\(1\text{,}\)</span> <span class="process-math">\(4\)</span> and <span class="process-math">\(5\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert"><span class="process-math">\(\uparrow\)</span> Phase 2 — the Jordan sweep (up to RREF).</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Start at the <em class="emphasis">rightmost</em> leading <span class="process-math">\(1\text{,}\)</span> which is the <span class="process-math">\((3,5)\)</span> entry, and clear column 5 above it:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;\substack{{\color[RGB]{154,83,0}\scriptstyle R_1 - R_3}\\[1pt]{\color[RGB]{154,83,0}\scriptstyle R_2 - R_3}}\;}\; \left[\begin{array}{@{\,}ccccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;1&amp;{\bbox[2px,border:1px dotted #0F766E;background-color:#E9F6F4]{{1}}}&amp;{\color[RGB]{15,118,110}\boldsymbol{0}}&amp;2\\ 0&amp;0&amp;0&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;{\color[RGB]{15,118,110}\boldsymbol{0}}&amp;-1\\ 0&amp;0&amp;0&amp;0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Row 1 becomes <span class="process-math">\((1,1,1,1,\,1{-}1 \mid 4{-}2) = (1,1,1,1,0 \mid 2)\text{;}\)</span> row 2 becomes <span class="process-math">\((0,0,0,1,\,1{-}1 \mid 1{-}2) = (0,0,0,1,0 \mid -1)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now move left to the next leading <span class="process-math">\(1\text{,}\)</span> the <span class="process-math">\((2,4)\)</span> entry, and clear column 4 above it:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 - R_2}\;}\; \underbrace{\left[\begin{array}{@{\,}ccccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;1&amp;{\color[RGB]{15,118,110}\boldsymbol{0}}&amp;{\color[RGB]{15,118,110}\boldsymbol{0}}&amp;3\\ 0&amp;0&amp;0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;{\color[RGB]{15,118,110}\boldsymbol{0}}&amp;-1\\ 0&amp;0&amp;0&amp;0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2\end{array}\right]}_{\text{RREF}}
+\end{equation*}
+</div>
+<div class="para">Row 1 becomes <span class="process-math">\((1,1,1,\,1{-}1,\,0{-}0 \mid 2{-}(-1)) = (1,1,1,0,0 \mid 3)\text{.}\)</span> No rows sit above row 1, so the algorithm terminates. This last matrix is in <em class="alert">reduced row echelon form</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Reading off the answer.</em> The system now reads</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcrcrcr} x_1 &amp; + &amp; x_2 &amp; + &amp; x_3 &amp; &amp; &amp; &amp; &amp; = &amp; 3\\ &amp;   &amp;     &amp;   &amp;     &amp; &amp; x_4 &amp; &amp; &amp; = &amp; -1\\ &amp;   &amp;     &amp;   &amp;     &amp; &amp;     &amp; &amp; x_5 &amp; = &amp; 2 \end{array}
+\end{equation*}
+</div>
+<div class="para">Leading variables: <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{x_1}}, {\color[RGB]{193,39,45}\boldsymbol{x_4}}, {\color[RGB]{193,39,45}\boldsymbol{x_5}}\text{.}\)</span> Free variables: <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_2}}, {\color[RGB]{31,111,178}\mathbf{x_3}}\text{.}\)</span> Set <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_2}} = \alpha\)</span> and <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_3}} = \beta\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_5 = 2, \qquad x_4 = -1, \qquad x_1 = 3 - x_2 - x_3 = 3 - \alpha - \beta .
+\end{equation*}
+</div>
+<div class="para">Notice that <span class="process-math">\(x_4\)</span> and <span class="process-math">\(x_5\)</span> required <em class="emphasis">no</em> back-substitution whatsoever — they were simply sitting there. The solution set is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl\{\, (3 - \alpha - \beta,\; \alpha,\; \beta,\; -1,\; 2) \;\bigm|\; \alpha, \beta \in \mathbb{R} \,\bigr\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-gj-main-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.8: Gauss–Jordan on a 3\times 5 system (Notes, Ex. 1.13)"><a tabindex="-1" href="#ex-L02-gj-main" title="Copy heading and permalink for Example 1.2.8: Gauss–Jordan on a 3\times 5 system (Notes, Ex. 1.13)" aria-label="Copy heading and permalink for Example 1.2.8: Gauss–Jordan on a 3\times 5 system (Notes, Ex. 1.13)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L02-session.html#ex-L02-gj-main">In Context</a></span>
+</body>
+</html>

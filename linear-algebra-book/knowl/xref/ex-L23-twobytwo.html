@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.3.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A complete <span class="process-math">\(2\times2\)</span> diagonalisation.</span>
+</h2>
+<div class="para">Diagonalise <span class="process-math">\(A = \begin{bmatrix}4 &amp; 1\\ 2 &amp; 3\end{bmatrix}\)</span> and find a formula for <span class="process-math">\(A^k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L23-twobytwo-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 1: eigenvalues.</em></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-distinct.html">
+\begin{equation*}
+p(\lambda) = \operatorname{det}\begin{bmatrix}4-\lambda &amp; 1\\ 2 &amp; 3-\lambda\end{bmatrix} = (4-\lambda)(3-\lambda) - 1\cdot 2
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-distinct.html">
+\begin{equation*}
+p(\lambda) = \lambda^2 - 7\lambda + 12 - 2 = \lambda^2 - 7\lambda + 10 = (\lambda - 5)(\lambda - 2).
+\end{equation*}
+</div>
+<div class="para">The eigenvalues are <span class="process-math">\(\lambda_1 = 5\)</span> and <span class="process-math">\(\lambda_2 = 2\text{.}\)</span> They are distinct, so by Theorem <a href="L23-session.html#thm-L23-distinct" class="xref" data-knowl="./knowl/xref/thm-L23-distinct.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.3.9: Distinct eigenvalues (Notes, Thm 6.18)">5.3.9</a> <span class="process-math">\(A\)</span> <em class="emphasis">is</em> diagonalisable. We now build <span class="process-math">\(P\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L23-twobytwo-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: eigenvectors.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L23-twobytwo-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<span class="process-math">\(\lambda = 5\text{:}\)</span>  <span class="process-math">\(A - 5I = \begin{bmatrix}-1 &amp; 1\\ 2 &amp; -2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 + 2R_1,\ -R_1}\;}\; \begin{bmatrix}1 &amp; -1\\ 0 &amp; 0\end{bmatrix}\text{,}\)</span> so <span class="process-math">\(x_1 = x_2\text{.}\)</span> With <span class="process-math">\(x_2 = 1\text{:}\)</span>  <span class="process-math">\(\mathbf{v}_1 = \begin{bmatrix}1\\1\end{bmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L23-twobytwo-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<span class="process-math">\(\lambda = 2\text{:}\)</span>  <span class="process-math">\(A - 2I = \begin{bmatrix}2 &amp; 1\\ 2 &amp; 1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - R_1,\ \frac12 R_1}\;}\; \begin{bmatrix}1 &amp; \frac12\\ 0 &amp; 0\end{bmatrix}\text{,}\)</span> so <span class="process-math">\(x_1 = -\tfrac12 x_2\text{.}\)</span> With <span class="process-math">\(x_2 = -2\text{:}\)</span>  <span class="process-math">\(\mathbf{v}_2 = \begin{bmatrix}1\\-2\end{bmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L23-twobytwo-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: assemble <span class="process-math">\(P\)</span> and <span class="process-math">\(D\)</span> in matching order.</em></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-powers.html">
+\begin{equation*}
+P = \bigl[\,\mathbf{v}_1\ \ \mathbf{v}_2\,\bigr] = \begin{bmatrix}1 &amp; 1\\ 1 &amp; -2\end{bmatrix}, \qquad D = \begin{bmatrix}5 &amp; 0\\ 0 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Step 4: the inverse.</em> <span class="process-math">\(\operatorname{det} P = (1)(-2) - (1)(1) = -3 \ne 0\text{,}\)</span> and by the <span class="process-math">\(2\times2\)</span> formula</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-powers.html">
+\begin{equation*}
+P^{-1} = \frac{1}{-3}\begin{bmatrix}-2 &amp; -1\\ -1 &amp; 1\end{bmatrix} = \frac13\begin{bmatrix}2 &amp; 1\\ 1 &amp; -1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para"><em class="alert">Step 5: check <span class="process-math">\(PDP^{-1} = A\text{.}\)</span></em></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-powers.html">
+\begin{equation*}
+PD = \begin{bmatrix}1 &amp; 1\\ 1 &amp; -2\end{bmatrix}\begin{bmatrix}5 &amp; 0\\ 0 &amp; 2\end{bmatrix} = \begin{bmatrix}5 &amp; 2\\ 5 &amp; -4\end{bmatrix},
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-powers.html">
+\begin{equation*}
+PDP^{-1} = \frac13\begin{bmatrix}5 &amp; 2\\ 5 &amp; -4\end{bmatrix}\begin{bmatrix}2 &amp; 1\\ 1 &amp; -1\end{bmatrix} = \frac13\begin{bmatrix}10 + 2 &amp; 5 - 2\\ 10 - 4 &amp; 5 + 4\end{bmatrix} = \frac13\begin{bmatrix}12 &amp; 3\\ 6 &amp; 9\end{bmatrix} = \begin{bmatrix}4 &amp; 1\\ 2 &amp; 3\end{bmatrix}. \ \checkmark
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Step 6: powers.</em> By Theorem <a href="L23-session.html#thm-L23-powers" class="xref" data-knowl="./knowl/xref/thm-L23-powers.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.3.3: Powers of a diagonalisable matrix">5.3.3</a>,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-powers.html">
+\begin{equation*}
+A^k = P D^k P^{-1} = \frac13\begin{bmatrix}1 &amp; 1\\ 1 &amp; -2\end{bmatrix}\begin{bmatrix}5^k &amp; 0\\ 0 &amp; 2^k\end{bmatrix}\begin{bmatrix}2 &amp; 1\\ 1 &amp; -1\end{bmatrix} = \frac13\begin{bmatrix}5^k &amp; 2^k\\ 5^k &amp; -2\cdot 2^k\end{bmatrix}\begin{bmatrix}2 &amp; 1\\ 1 &amp; -1\end{bmatrix},
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L23-powers.html">
+\begin{equation*}
+A^k = \frac13\begin{bmatrix}2\cdot 5^k + 2^k &amp; 5^k - 2^k\\[2pt] 2\cdot 5^k - 2\cdot 2^k &amp; 5^k + 2\cdot 2^k\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Sanity check with <span class="process-math">\(k=2\text{.}\)</span></em> Directly, <span class="process-math">\(A^2 = \begin{bmatrix}16+2 &amp; 4+3\\ 8+6 &amp; 2+9\end{bmatrix} = \begin{bmatrix}18 &amp; 7\\ 14 &amp; 11\end{bmatrix}\text{.}\)</span> The formula gives <span class="process-math">\(\frac13\begin{bmatrix}50+4 &amp; 25-4\\ 50-8 &amp; 25+8\end{bmatrix} = \frac13\begin{bmatrix}54 &amp; 21\\ 42 &amp; 33\end{bmatrix} = \begin{bmatrix}18 &amp; 7\\ 14 &amp; 11\end{bmatrix}\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L23-twobytwo-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.3.13: A complete 2\times2 diagonalisation"><a tabindex="-1" href="#ex-L23-twobytwo" title="Copy heading and permalink for Example 5.3.13: A complete 2\times2 diagonalisation" aria-label="Copy heading and permalink for Example 5.3.13: A complete 2\times2 diagonalisation">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L23-session.html#ex-L23-twobytwo">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1.19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Solution sets from echelon matrices (Notes, Ex. 1.11).</span>
+</h2>
+<div class="para logical">
+<div class="para">Determine the solution sets of the systems with augmented matrices</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{(a)}\;\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;3&amp;0&amp;2\\ 0&amp;0&amp;0&amp;{\bbox[2px,background-color:#B3261E]{{\color[RGB]{255,255,255}{\boldsymbol{1}}}}}\end{array}\right], \qquad \text{(b)}\;\; \left[\begin{array}{@{\,}cccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;-2&amp;0&amp;1&amp;2\\ 0&amp;0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;-2&amp;1\\ 0&amp;0&amp;0&amp;0&amp;0\end{array}\right].
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-readoff-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution (a).</em> Translate back into equations:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} x_1 &amp; + &amp; 3x_2 &amp;   &amp;     &amp; = &amp; 2\\ &amp;   &amp;      &amp;   &amp;   0 &amp; = &amp; 1 \end{array}
+\end{equation*}
+</div>
+<div class="para">The second row says <span class="process-math">\(0x_1 + 0x_2 + 0x_3 = 1\text{,}\)</span> that is <span class="process-math">\(0 = 1\text{,}\)</span> which is false for every choice of <span class="process-math">\(x_1, x_2, x_3\text{.}\)</span> The system is therefore <em class="alert">inconsistent</em> and its solution set is <span class="process-math">\(\varnothing\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-readoff-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution (b).</em> Translate back:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcrcr} x_1 &amp; - &amp; 2x_2 &amp;   &amp;     &amp; + &amp;  x_4 &amp; = &amp; 2\\ &amp;   &amp;      &amp;   &amp; x_3 &amp; - &amp; 2x_4 &amp; = &amp; 1\\ &amp;   &amp;      &amp;   &amp;     &amp;   &amp;   0  &amp; = &amp; 0 \end{array}
+\end{equation*}
+</div>
+<div class="para">The third row says <span class="process-math">\(0 = 0\text{,}\)</span> which is true but conveys no information; we discard it. The leading variables are <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{x_1}}\)</span> and <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{x_3}}\text{;}\)</span> the free variables are <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_2}}\)</span> and <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_4}}\text{.}\)</span> Assign the free variables arbitrary values:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{\color[RGB]{31,111,178}\mathbf{x_2}} = \alpha, \qquad {\color[RGB]{31,111,178}\mathbf{x_4}} = \beta, \qquad \alpha, \beta \in \mathbb{R} .
+\end{equation*}
+</div>
+<div class="para">Now work from the bottom equation upwards. The second equation gives</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_3 - 2x_4 = 1 \;\Longrightarrow\; x_3 = 1 + 2x_4 = 1 + 2\beta .
+\end{equation*}
+</div>
+<div class="para">The first equation gives</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1 - 2x_2 + x_4 = 2 \;\Longrightarrow\; x_1 = 2 + 2x_2 - x_4 = 2 + 2\alpha - \beta .
+\end{equation*}
+</div>
+<div class="para">Hence the solution set is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl\{\, (2 + 2\alpha - \beta,\; \alpha,\; 1 + 2\beta,\; \beta) \;\bigm|\; \alpha, \beta \in \mathbb{R} \,\bigr\},
+\end{equation*}
+</div>
+<div class="para">which is infinite, since <span class="process-math">\(\alpha\)</span> and <span class="process-math">\(\beta\)</span> range over all of <span class="process-math">\(\mathbb{R}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L01-readoff-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.1.19: Solution sets from echelon matrices (Notes, Ex. 1.11)"><a tabindex="-1" href="#ex-L01-readoff" title="Copy heading and permalink for Example 1.1.19: Solution sets from echelon matrices (Notes, Ex. 1.11)" aria-label="Copy heading and permalink for Example 1.1.19: Solution sets from echelon matrices (Notes, Ex. 1.11)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L01-session.html#ex-L01-readoff">In Context</a></span>
+</body>
+</html>

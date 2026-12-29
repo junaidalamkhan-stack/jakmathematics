@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A spanning set for <span class="process-math">\(N(A)\)</span> (Notes, Ex. 4.24).</span>
+</h2>
+<div class="para logical">
+<div class="para">Find a spanning set for <span class="process-math">\(N(A)\text{,}\)</span> where</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} -3 &amp; 6 &amp; -1 &amp; 1 &amp; -7\\ 1 &amp; -2 &amp; 2 &amp; 3 &amp; -1\\ 2 &amp; -4 &amp; 5 &amp; 8 &amp; -4\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-nullspan-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> We computed <span class="process-math">\(N(A)\)</span> for this matrix in Lecture 9. Recall the route briefly: reducing <span class="process-math">\(A\)</span> to reduced row echelon form gives</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; -2 &amp; 0 &amp; -1 &amp; 3\\ 0 &amp; 0 &amp; 1 &amp; 2 &amp; -2\\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">with pivots in columns 1 and 3, so <span class="process-math">\(x_1, x_3\)</span> are leading and <span class="process-math">\(x_2, x_4, x_5\)</span> are free. Setting <span class="process-math">\(x_2 = \alpha\text{,}\)</span> <span class="process-math">\(x_4 = \beta\text{,}\)</span> <span class="process-math">\(x_5 = \gamma\)</span> and solving gives <span class="process-math">\(x_1 = 2\alpha + \beta - 3\gamma\)</span> and <span class="process-math">\(x_3 = -2\beta + 2\gamma\text{,}\)</span> so that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+N(A) = \left\{ \alpha\begin{bmatrix} 2\\ 1\\ 0\\ 0\\ 0\end{bmatrix} + \beta\begin{bmatrix} 1\\ 0\\ -2\\ 1\\ 0\end{bmatrix} + \gamma\begin{bmatrix} -3\\ 0\\ 2\\ 0\\ 1\end{bmatrix} \;\middle|\; \alpha, \beta, \gamma \in \mathbb{R} \right\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-nullspan-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Now read that with today’s eyes.</em> The right-hand side is precisely the set of <em class="emphasis">all linear combinations</em> of three fixed vectors — which by Definition <a href="L10-session.html#def-L10-span" class="xref" data-knowl="./knowl/xref/def-L10-span.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 3.3.1: Span (Notes, Def. 4.17)">3.3.1</a> is their span. Hence</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L10-span.html">
+\begin{equation*}
+\boxed{\;N(A) = \operatorname{Span}\!\left( \begin{bmatrix} 2\\ 1\\ 0\\ 0\\ 0\end{bmatrix}, \begin{bmatrix} 1\\ 0\\ -2\\ 1\\ 0\end{bmatrix}, \begin{bmatrix} -3\\ 0\\ 2\\ 0\\ 1\end{bmatrix}\right),\;}
+\end{equation*}
+</div>
+<div class="para">and therefore</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L10-span.html">
+\begin{equation*}
+\left\{\, (2,1,0,0,0)^{\mathsf{T}},\; (1,0,-2,1,0)^{\mathsf{T}},\; (-3,0,2,0,1)^{\mathsf{T}} \,\right\}
+\end{equation*}
+</div>
+<div class="para">is a spanning set for <span class="process-math">\(N(A)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-nullspan-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.3.13: A spanning set for N(A) (Notes, Ex. 4.24)"><a tabindex="-1" href="#ex-L10-nullspan" title="Copy heading and permalink for Example 3.3.13: A spanning set for N(A) (Notes, Ex. 4.24)" aria-label="Copy heading and permalink for Example 3.3.13: A spanning set for N(A) (Notes, Ex. 4.24)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10-session.html#ex-L10-nullspan">In Context</a></span>
+</body>
+</html>

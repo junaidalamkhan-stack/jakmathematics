@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.4.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Re-expressing an operator (Notes, Ex. 5.53).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathcal{B}\)</span> be the standard basis of <span class="process-math">\(\mathbb{R}^2\)</span> and let</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathcal{B}' = \left(\begin{bmatrix} -1\\ 1\end{bmatrix}, \begin{bmatrix} 0\\ 2\end{bmatrix}\right),
+\end{equation*}
+</div>
+<div class="para">another basis of <span class="process-math">\(\mathbb{R}^2\text{.}\)</span> Suppose <span class="process-math">\(L : \mathbb{R}^2 \to \mathbb{R}^2\)</span> has matrix</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[L\right]_{\mathcal{B}} = \begin{bmatrix} 1 &amp; -1\\ 2 &amp; 3\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">with respect to <span class="process-math">\(\mathcal{B}\text{.}\)</span> What is <span class="process-math">\(\left[L\right]_{\mathcal{B}'}\text{?}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-notes-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: the easy transition matrix.</em> Since <span class="process-math">\(\mathcal{B}\)</span> is standard, the matrix <span class="process-math">\(P_{\mathcal{B}',\mathcal{B}}\)</span> has as its columns simply the vectors of <span class="process-math">\(\mathcal{B}'\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_{\mathcal{B}',\mathcal{B}} = \begin{bmatrix} -1 &amp; 0\\ 1 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-notes-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: invert it.</em> We have <span class="process-math">\(\operatorname{det}(P_{\mathcal{B}',\mathcal{B}}) = (-1)(2) - (0)(1) = -2\text{,}\)</span> so by the <span class="process-math">\(2\times2\)</span> formula</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_{\mathcal{B}',\mathcal{B}}^{-1} = \frac{1}{-2}\begin{bmatrix} 2 &amp; 0\\ -1 &amp; -1\end{bmatrix} = \begin{bmatrix} -1 &amp; 0\\ 1/2 &amp; 1/2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-notes-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: apply the formula.</em> By Corollary <a href="L20-session.html#cor-L20-opcob" class="xref" data-knowl="./knowl/xref/cor-L20-opcob.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 4.4.9: Change of basis for an operator (Notes, Cor. 5.52)">4.4.9</a> together with Lemma <a href="L20-session.html#lem-L20-props" class="xref" data-knowl="./knowl/xref/lem-L20-props.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 4.4.5: Transition matrices behave themselves (Notes, Lem. 5.50)">4.4.5</a>(3),</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-L20-opcob.html ./knowl/xref/lem-L20-props.html">
+\begin{equation*}
+\left[L\right]_{\mathcal{B}'} = P_{\mathcal{B},\mathcal{B}'}\,\left[L\right]_{\mathcal{B}}\,P_{\mathcal{B},\mathcal{B}'}^{-1} = P_{\mathcal{B}',\mathcal{B}}^{-1}\,\left[L\right]_{\mathcal{B}}\,P_{\mathcal{B}',\mathcal{B}} .
+\end{equation*}
+</div>
+<div class="para">Work right to left in two multiplications. First,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-L20-opcob.html ./knowl/xref/lem-L20-props.html">
+\begin{equation*}
+\begin{aligned} P_{\mathcal{B}',\mathcal{B}}^{-1}\,\left[L\right]_{\mathcal{B}} &amp;= \begin{bmatrix} -1 &amp; 0\\ 1/2 &amp; 1/2\end{bmatrix} \begin{bmatrix} 1 &amp; -1\\ 2 &amp; 3\end{bmatrix}\\[2pt] &amp;= \begin{bmatrix} (-1)(1)+(0)(2) &amp; (-1)(-1)+(0)(3)\\ (1/2)(1)+(1/2)(2) &amp; (1/2)(-1)+(1/2)(3) \end{bmatrix} = \begin{bmatrix} -1 &amp; 1\\ 3/2 &amp; 1\end{bmatrix}. \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Then,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-L20-opcob.html ./knowl/xref/lem-L20-props.html">
+\begin{equation*}
+\begin{aligned} \left[L\right]_{\mathcal{B}'} &amp;= \begin{bmatrix} -1 &amp; 1\\ 3/2 &amp; 1\end{bmatrix} \begin{bmatrix} -1 &amp; 0\\ 1 &amp; 2\end{bmatrix}\\[2pt] &amp;= \begin{bmatrix} (-1)(-1)+(1)(1) &amp; (-1)(0)+(1)(2)\\ (3/2)(-1)+(1)(1) &amp; (3/2)(0)+(1)(2) \end{bmatrix} = \begin{bmatrix} 2 &amp; 2\\ -1/2 &amp; 2\end{bmatrix}. \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-notes-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Sanity check via invariants.</em> By Theorem <a href="L20-session.html#thm-L20-invar" class="xref" data-knowl="./knowl/xref/thm-L20-invar.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.4.13: Invariants of similarity (supplementary)">4.4.13</a> the two matrices must share determinant and trace:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L20-invar.html">
+\begin{equation*}
+\operatorname{det}\left[L\right]_{\mathcal{B}} = (1)(3) - (-1)(2) = 3 + 2 = 5, \qquad \operatorname{det}\left[L\right]_{\mathcal{B}'} = (2)(2) - (2)(-\tfrac12) = 4 + 1 = 5 ; \;\checkmark
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L20-invar.html">
+\begin{equation*}
+\operatorname{tr}\left[L\right]_{\mathcal{B}} = 1 + 3 = 4, \qquad \operatorname{tr}\left[L\right]_{\mathcal{B}'} = 2 + 2 = 4 . \;\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L20-notes-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.4.14: Re-expressing an operator (Notes, Ex. 5.53)"><a tabindex="-1" href="#ex-L20-notes" title="Copy heading and permalink for Example 4.4.14: Re-expressing an operator (Notes, Ex. 5.53)" aria-label="Copy heading and permalink for Example 4.4.14: Re-expressing an operator (Notes, Ex. 5.53)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20-session.html#ex-L20-notes">In Context</a></span>
+</body>
+</html>

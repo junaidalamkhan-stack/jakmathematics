@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A <span class="process-math">\(3\times3\)</span> determinant, every step (supplementary).</span>
+</h2>
+<div class="para">Compute <span class="process-math">\(\operatorname{det}(A)\)</span> for <span class="process-math">\(A=\begin{bmatrix}2&amp;-1&amp;3\\0&amp;4&amp;1\\5&amp;0&amp;-2\end{bmatrix}\)</span> using Definition <a href="L06-session.html#def-L06-det" class="xref" data-knowl="./knowl/xref/def-L06-det.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.1.7: The determinant (Notes, Def. 3.4)">2.1.7</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L06-threedef-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> The first column is <span class="process-math">\((2,0,5)\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A)=a_{11}\operatorname{det}(A_{11})-a_{21}\operatorname{det}(A_{21})+a_{31}\operatorname{det}(A_{31}) =2\operatorname{det}(A_{11})-0\operatorname{det}(A_{21})+5\operatorname{det}(A_{31}).
+\end{equation*}
+</div>
+<div class="para">The middle term vanishes because <span class="process-math">\(a_{21}=0\text{,}\)</span> so we need only two submatrices.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L06-threedef-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">First submatrix.</em> Delete row 1, column 1:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A_{11}=\begin{bmatrix}4&amp;1\\0&amp;-2\end{bmatrix},\qquad\operatorname{det}(A_{11})=(4)(-2)-(0)(1)=-8-0=-8.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Third submatrix.</em> Delete row 3, column 1:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A_{31}=\begin{bmatrix}-1&amp;3\\4&amp;1\end{bmatrix},\qquad\operatorname{det}(A_{31})=(-1)(1)-(4)(3)=-1-12=-13.
+\end{equation*}
+</div>
+<div class="para"><em class="alert">Combine.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A)=2(-8)-0+5(-13)=-16+(-65)=-81.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L06-threedef-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.1.9: A 3\times3 determinant, every step (supplementary)"><a tabindex="-1" href="#ex-L06-threedef" title="Copy heading and permalink for Example 2.1.9: A 3\times3 determinant, every step (supplementary)" aria-label="Copy heading and permalink for Example 2.1.9: A 3\times3 determinant, every step (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L06-session.html#ex-L06-threedef">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.2.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Derivation and integration on <span class="process-math">\(\mathcal{P}_n\)</span> (Notes, Ex. 5.13).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathcal{P}_n\)</span> denote the space of polynomials of degree at most <span class="process-math">\(n\text{.}\)</span>
+</div>
+<ul class="disc" id="ex-L18-pn-2-3">
+<li>
+<div class="para logical">
+<div class="para">The <dfn class="terminology">derivation operator</dfn> <span class="process-math">\(D : \mathcal{P}_n \to \mathcal{P}_{n-1}\text{,}\)</span> <span class="process-math">\(D(p) = p'\text{,}\)</span> has the explicit formula</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{D\Bigl(\sum_{i=0}^{n}\alpha_i t^i\Bigr) = \sum_{i=1}^{n} i\,\alpha_i t^{i-1}} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-pn-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-L18-pn-2-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">The <dfn class="terminology">integration operator</dfn> <span class="process-math">\(I : \mathcal{P}_n \to \mathcal{P}_{n+1}\text{,}\)</span> <span class="process-math">\(\bigl(I(p)\bigr)(t) = \int_0^t p(x)\,dx\text{,}\)</span> has the explicit formula</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{I\Bigl(\sum_{i=0}^{n}\alpha_i t^i\Bigr) = \sum_{i=0}^{n}\frac{\alpha_i}{i+1}\,t^{i+1}} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-pn-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-L18-pn-2-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-pn-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Deriving the formula for <span class="process-math">\(I\text{.}\)</span></em> Integrating term by term,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int_0^t x^i\,dx = \left[\frac{x^{i+1}}{i+1}\right]_0^t = \frac{t^{i+1}}{i+1} - 0 = \frac{t^{i+1}}{i+1} ,
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(I(\sum \alpha_i t^i) = \sum \alpha_i \cdot \tfrac{t^{i+1}}{i+1}\text{,}\)</span> as stated. Note the degree rises by one, which is why the codomain is <span class="process-math">\(\mathcal{P}_{n+1}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-pn-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Verifying linearity of <span class="process-math">\(D\)</span> from the explicit formula.</em> The source invites the reader to check this; here it is. Let <span class="process-math">\(p = \sum_{i=0}^{n}\alpha_i t^i\)</span> and <span class="process-math">\(q = \sum_{i=0}^{n}\beta_i t^i\text{,}\)</span> and let <span class="process-math">\(\lambda \in \mathbb{R}\text{.}\)</span> Since <span class="process-math">\(p + q = \sum_{i=0}^{n}(\alpha_i + \beta_i)t^i\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} D(p+q) &amp;= \sum_{i=1}^{n} i(\alpha_i + \beta_i)t^{i-1}\\ &amp;= \sum_{i=1}^{n} i\alpha_i t^{i-1} + \sum_{i=1}^{n} i\beta_i t^{i-1} = D(p) + D(q) . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Similarly <span class="process-math">\(\lambda p = \sum_{i=0}^{n}(\lambda\alpha_i)t^i\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+D(\lambda p) = \sum_{i=1}^{n} i(\lambda\alpha_i)t^{i-1} = \lambda\sum_{i=1}^{n} i\alpha_i t^{i-1} = \lambda D(p) .
+\end{equation*}
+</div>
+<div class="para">The argument for <span class="process-math">\(I\)</span> is identical, with <span class="process-math">\(i\alpha_i\)</span> replaced by <span class="process-math">\(\alpha_i/(i+1)\)</span> throughout.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-pn-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A concrete instance.</em> With <span class="process-math">\(p(t) = 3 - 2t + 5t^2 \in \mathcal{P}_2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{D(p) = -2 + 10t \in \mathcal{P}_1} , \qquad \boxed{I(p) = 3t - t^2 + \tfrac{5}{3}t^3 \in \mathcal{P}_3} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-pn-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.2.7: Derivation and integration on \mathcal{P}_n (Notes, Ex. 5.13)"><a tabindex="-1" href="#ex-L18-pn" title="Copy heading and permalink for Example 4.2.7: Derivation and integration on \mathcal{P}_n (Notes, Ex. 5.13)" aria-label="Copy heading and permalink for Example 4.2.7: Derivation and integration on \mathcal{P}_n (Notes, Ex. 5.13)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L18-session.html#ex-L18-pn">In Context</a></span>
+</body>
+</html>

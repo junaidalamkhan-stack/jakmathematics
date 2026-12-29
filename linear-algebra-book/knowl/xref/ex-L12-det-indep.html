@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An independent triple in <span class="process-math">\(\mathbb{R}^3\)</span> (supplementary).</span>
+</h2>
+<div class="para">Are <span class="process-math">\((1,1,0)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((0,1,1)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((1,0,1)^{\mathsf{T}}\)</span> linearly independent in <span class="process-math">\(\mathbb{R}^3\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-det-indep-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Square case, so use the determinant. With the vectors as columns,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+X = \begin{bmatrix} 1&amp;0&amp;1\\ 1&amp;1&amp;0\\ 0&amp;1&amp;1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Expanding along the first row (signs <span class="process-math">\(+, -, +\)</span>):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \operatorname{det}(X) &amp;= 1\begin{vmatrix} 1&amp;0\\ 1&amp;1\end{vmatrix} - 0\begin{vmatrix} 1&amp;0\\ 0&amp;1\end{vmatrix} + 1\begin{vmatrix} 1&amp;1\\ 0&amp;1\end{vmatrix}\\ &amp;= 1\bigl[(1)(1) - (1)(0)\bigr] - 0 + 1\bigl[(1)(1) - (0)(1)\bigr]\\ &amp;= 1(1) + 1(1) = 2 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(\operatorname{det}(X) = 2 \neq 0\text{,}\)</span> the matrix is nonsingular and the vectors are <em class="alert">independent</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-det-indep-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Geometric reading.</em> Recall from Lecture 6 that <span class="process-math">\(|\operatorname{det}(X)|\)</span> is the volume of the parallelepiped spanned by the three columns. Here that volume is <span class="process-math">\(2\)</span> — genuinely three-dimensional. Dependent vectors would give volume <span class="process-math">\(0\text{,}\)</span> meaning the parallelepiped is flat: the vectors lie in a common plane. [1]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-det-indep-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.14: An independent triple in \mathbb{R}^3 (supplementary)"><a tabindex="-1" href="#ex-L12-det-indep" title="Copy heading and permalink for Example 3.5.14: An independent triple in \mathbb{R}^3 (supplementary)" aria-label="Copy heading and permalink for Example 3.5.14: An independent triple in \mathbb{R}^3 (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-det-indep">In Context</a></span>
+</body>
+</html>

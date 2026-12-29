@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two vectors in <span class="process-math">\(\mathbb{R}^2\)</span> (Notes, Ex. 4.28).</span>
+</h2>
+<div class="para">The vectors <span class="process-math">\(\begin{bmatrix}2\\1\end{bmatrix}\)</span> and <span class="process-math">\(\begin{bmatrix}1\\1\end{bmatrix}\)</span> in <span class="process-math">\(\mathbb{R}^2\)</span> are linearly independent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-tworn-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Proof.</em> Suppose that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1\begin{bmatrix}2\\1\end{bmatrix} +c_2\begin{bmatrix}1\\1\end{bmatrix} =\begin{bmatrix}0\\0\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">for some scalars <span class="process-math">\(c_1,c_2\text{.}\)</span> We must show that <span class="process-math">\(c_1\)</span> and <span class="process-math">\(c_2\)</span> are forced to be zero.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-tworn-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: turn the vector equation into a system.</em> Carrying out the scaling and addition on the left,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix}2c_1\\c_1\end{bmatrix} +\begin{bmatrix}c_2\\c_2\end{bmatrix} =\begin{bmatrix}2c_1+c_2\\c_1+c_2\end{bmatrix} =\begin{bmatrix}0\\0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Two vectors are equal exactly when their corresponding entries agree, so <span class="process-math">\(c_1,c_2\)</span> must satisfy the <span class="process-math">\(2\times2\)</span> system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{cases}2c_1+c_2=0,\\c_1+c_2=0.\end{cases}
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Step 2: solve it.</em> Subtract the second equation from the first:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(2c_1+c_2)-(c_1+c_2)=0-0\quad\Longrightarrow\quad c_1=0.
+\end{equation*}
+</div>
+<div class="para">Substituting <span class="process-math">\(c_1=0\)</span> into the second equation gives <span class="process-math">\(0+c_2=0\text{,}\)</span> so <span class="process-math">\(c_2=0\)</span> as well.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-tworn-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: conclude.</em> The only solution is <span class="process-math">\(c_1=c_2=0\text{.}\)</span> By Definition <a href="L11-session.html#def-L11-indep" class="xref" data-knowl="./knowl/xref/def-L11-indep.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 3.4.4: Linearly independent (Notes, Def. 4.27)">3.4.4</a>, the two vectors are independent. <span class="process-math">\(\blacksquare\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-tworn-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Remark.</em> We could equally have observed that the coefficient matrix <span class="process-math">\(\begin{bmatrix}2&amp;1\\1&amp;1\end{bmatrix}\)</span> has determinant <span class="process-math">\((2)(1)-(1)(1)=1\ne0\text{,}\)</span> so by the Invertible Matrix Theorem of Lectures 5 and 7 the homogeneous system has only the trivial solution. That shortcut is developed properly in Lecture 12.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-tworn-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.6: Two vectors in \mathbb{R}^2 (Notes, Ex. 4.28)"><a tabindex="-1" href="#ex-L11-tworn" title="Copy heading and permalink for Example 3.4.6: Two vectors in \mathbb{R}^2 (Notes, Ex. 4.28)" aria-label="Copy heading and permalink for Example 3.4.6: Two vectors in \mathbb{R}^2 (Notes, Ex. 4.28)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L11-session.html#ex-L11-tworn">In Context</a></span>
+</body>
+</html>

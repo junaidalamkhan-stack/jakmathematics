@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using column operations (Notes, Ex. 3.20).</span>
+</h2>
+<div class="para logical">
+<div class="para">Find <span class="process-math">\(\operatorname{det}(A)\)</span> where</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1&amp;3&amp;4&amp;8\\ -1&amp;2&amp;1&amp;9\\ 2&amp;5&amp;7&amp;0\\ 3&amp;-4&amp;-1&amp;5\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-colops-ex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Add column 1 to column 2. By Theorem <a href="L07-session.html#thm-L07-colops" class="xref" data-knowl="./knowl/xref/thm-L07-colops.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.2.12: Column operations (Notes, Thm. 3.19)">2.2.12</a>(c) this leaves the determinant unchanged. The new column 2 is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-colops.html ./knowl/xref/thm-L07-colops.html">
+\begin{equation*}
+(3+1,\; 2+(-1),\; 5+2,\; -4+3) = (4,\, 1,\, 7,\, -1),
+\end{equation*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-colops.html ./knowl/xref/thm-L07-colops.html">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}1&amp;4&amp;4&amp;8\\ -1&amp;1&amp;1&amp;9\\ 2&amp;7&amp;7&amp;0\\ 3&amp;-1&amp;-1&amp;5\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="para">Now columns 2 and 3 are identical. Subtracting column 3 from column 2 — again free by Theorem <a href="L07-session.html#thm-L07-colops" class="xref" data-knowl="./knowl/xref/thm-L07-colops.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.2.12: Column operations (Notes, Thm. 3.19)">2.2.12</a>(c) — annihilates column 2 entirely:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-colops.html ./knowl/xref/thm-L07-colops.html">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}1&amp;0&amp;4&amp;8\\ -1&amp;0&amp;1&amp;9\\ 2&amp;0&amp;7&amp;0\\ 3&amp;0&amp;-1&amp;5\end{vmatrix} = 0,
+\end{equation*}
+</div>
+<div class="para">by a cofactor expansion down column 2, every term of which has coefficient zero.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-colops-ex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.2.13: Using column operations (Notes, Ex. 3.20)"><a tabindex="-1" href="#ex-L07-colops-ex" title="Copy heading and permalink for Example 2.2.13: Using column operations (Notes, Ex. 3.20)" aria-label="Copy heading and permalink for Example 2.2.13: Using column operations (Notes, Ex. 3.20)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07-session.html#ex-L07-colops-ex">In Context</a></span>
+</body>
+</html>

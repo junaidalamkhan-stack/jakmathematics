@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Eigenvalues and eigenvectors of a <span class="process-math">\(3\times3\)</span> matrix (Notes, Ex. 6.7).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 2 &amp; -3 &amp; 1\\ 1 &amp; -2 &amp; 1\\ 1 &amp; -3 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Find the eigenvalues and corresponding eigenvectors.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Stage 1: the characteristic polynomial.</em> The notes describe this as “a slightly tedious calculation using repeated cofactor expansions”. Here it is, with a trick that keeps it manageable. Expand along the first row:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A - \lambda I) = \begin{vmatrix} 2-\lambda &amp; -3 &amp; 1\\ 1 &amp; -2-\lambda &amp; 1\\ 1 &amp; -3 &amp; 2-\lambda\end{vmatrix} = (2-\lambda)\,M_1 - (-3)\,M_2 + 1\cdot M_3 ,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(M_1, M_2, M_3\)</span> are the three <span class="process-math">\(2\times2\)</span> minors. Compute each carefully.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} M_1 &amp;= \begin{vmatrix} -2-\lambda &amp; 1\\ -3 &amp; 2-\lambda\end{vmatrix} = (-2-\lambda)(2-\lambda) - (1)(-3) = (\lambda^2 - 4) + 3 = \lambda^2 - 1 ,\\[2pt] M_2 &amp;= \begin{vmatrix} 1 &amp; 1\\ 1 &amp; 2-\lambda\end{vmatrix} = (1)(2-\lambda) - (1)(1) = 1 - \lambda ,\\[2pt] M_3 &amp;= \begin{vmatrix} 1 &amp; -2-\lambda\\ 1 &amp; -3\end{vmatrix} = (1)(-3) - (-2-\lambda)(1) = -3 + 2 + \lambda = \lambda - 1 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">(For <span class="process-math">\(M_1\)</span> we used <span class="process-math">\((-2-\lambda)(2-\lambda) = -(2+\lambda)(2-\lambda) = -(4 - \lambda^2) = \lambda^2 - 4\text{.}\)</span>)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Substituting,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L21-deg.html">
+\begin{equation*}
+p(\lambda) = (2-\lambda)(\lambda^2 - 1) + 3(1 - \lambda) + (\lambda - 1) .
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">The trick: do not multiply out.</em> Every term contains a factor <span class="process-math">\((\lambda - 1)\text{:}\)</span> indeed <span class="process-math">\(\lambda^2 - 1 = (\lambda-1)(\lambda+1)\)</span> and <span class="process-math">\(1 - \lambda = -(\lambda-1)\text{.}\)</span> Pull it out:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L21-deg.html">
+\begin{equation*}
+\begin{aligned} p(\lambda) &amp;= (\lambda - 1)\bigl[(2-\lambda)(\lambda+1) - 3 + 1\bigr]\\ &amp;= (\lambda - 1)\bigl[(2\lambda + 2 - \lambda^2 - \lambda) - 2\bigr]\\ &amp;= (\lambda - 1)\bigl[-\lambda^2 + \lambda\bigr] = (\lambda - 1)\cdot(-\lambda)(\lambda - 1) = -\lambda(\lambda - 1)^2 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para"><em class="emphasis">(Consistent with Theorem <a href="L21-session.html#thm-L21-deg" class="xref" data-knowl="./knowl/xref/thm-L21-deg.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.1.11: The characteristic polynomial (expanding Notes, §6.1)">5.1.11</a>: degree <span class="process-math">\(3\text{,}\)</span> leading coefficient <span class="process-math">\((-1)^3 = -1\text{,}\)</span> and <span class="process-math">\(p(0) = 0 = \operatorname{det}(A)\text{.}\)</span>)</em></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So the eigenvalues are <span class="process-math">\(\lambda_1 = 0\)</span> and <span class="process-math">\(\lambda_2 = 1\)</span> — the latter a <em class="emphasis">repeated</em> root.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Stage 2a: <span class="process-math">\(\lambda_1 = 0\text{.}\)</span></em> Here <span class="process-math">\(A - 0I = A\text{.}\)</span> Swap <span class="process-math">\(R_1\)</span> and <span class="process-math">\(R_2\)</span> to get a leading <span class="process-math">\(1\text{,}\)</span> then clear:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 2 &amp; -3 &amp; 1\\ 1 &amp; -2 &amp; 1\\ 1 &amp; -3 &amp; 2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 \leftrightarrow R_2}\;}\; \begin{bmatrix} 1 &amp; -2 &amp; 1\\ 2 &amp; -3 &amp; 1\\ 1 &amp; -3 &amp; 2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - 2R_1\\ R_3 - R_1}}\;}\; \begin{bmatrix} 1 &amp; -2 &amp; 1\\ 0 &amp; 1 &amp; -1\\ 0 &amp; -1 &amp; 1\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">using <span class="process-math">\(R_2 - 2R_1 = (0,\,-3+4,\,1-2) = (0,1,-1)\)</span> and <span class="process-math">\(R_3 - R_1 = (0,\,-3+2,\,2-1) = (0,-1,1)\text{.}\)</span> Continuing,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 + R_2}\;}\; \begin{bmatrix} 1 &amp; -2 &amp; 1\\ 0 &amp; 1 &amp; -1\\ 0 &amp; 0 &amp; 0\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 + 2R_2}\;}\; \begin{bmatrix} 1 &amp; 0 &amp; -1\\ 0 &amp; 1 &amp; -1\\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Setting <span class="process-math">\(x_3 = \alpha\text{:}\)</span> <span class="process-math">\(x_2 = \alpha\)</span> and <span class="process-math">\(x_1 = \alpha\text{.}\)</span> So the eigenvectors for <span class="process-math">\(\lambda_1 = 0\)</span> are the non-zero multiples of <span class="process-math">\((1,1,1)^{\mathsf{T}}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Check:</em> <span class="process-math">\(A(1,1,1)^{\mathsf{T}} = (2-3+1,\; 1-2+1,\; 1-3+2)^{\mathsf{T}} = (0,0,0)^{\mathsf{T}} = 0\cdot(1,1,1)^{\mathsf{T}}\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Stage 2b: <span class="process-math">\(\lambda_2 = 1\text{.}\)</span></em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+A - I = \begin{bmatrix} 1 &amp; -3 &amp; 1\\ 1 &amp; -3 &amp; 1\\ 1 &amp; -3 &amp; 1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - R_1\\ R_3 - R_1}}\;}\; \begin{bmatrix} 1 &amp; -3 &amp; 1\\ 0 &amp; 0 &amp; 0\\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Now <em class="emphasis">two</em> variables are free. Setting <span class="process-math">\(x_2 = \alpha\text{,}\)</span> <span class="process-math">\(x_3 = \beta\)</span> gives <span class="process-math">\(x_1 = 3\alpha - \beta\text{,}\)</span> so every solution is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 3\alpha - \beta\\ \alpha\\ \beta\end{bmatrix} = \alpha\begin{bmatrix} 3\\ 1\\ 0\end{bmatrix} + \beta\begin{bmatrix} -1\\ 0\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Every non-zero vector of this form is an eigenvector for <span class="process-math">\(\lambda_2 = 1\)</span> — a whole <em class="emphasis">plane</em> of them, not just a line.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Check:</em> <span class="process-math">\(A(3,1,0)^{\mathsf{T}} = (6-3,\; 3-2,\; 3-3)^{\mathsf{T}} = (3,1,0)^{\mathsf{T}}\)</span> and <span class="process-math">\(A(-1,0,1)^{\mathsf{T}} = (-2+1,\; -1+1,\; -1+2)^{\mathsf{T}} = (-1,0,1)^{\mathsf{T}}\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex67-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.16: Eigenvalues and eigenvectors of a 3\times3 matrix (Notes, Ex. 6.7)"><a tabindex="-1" href="#ex-L21-ex67" title="Copy heading and permalink for Example 5.1.16: Eigenvalues and eigenvectors of a 3\times3 matrix (Notes, Ex. 6.7)" aria-label="Copy heading and permalink for Example 5.1.16: Eigenvalues and eigenvectors of a 3\times3 matrix (Notes, Ex. 6.7)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21-session.html#ex-L21-ex67">In Context</a></span>
+</body>
+</html>

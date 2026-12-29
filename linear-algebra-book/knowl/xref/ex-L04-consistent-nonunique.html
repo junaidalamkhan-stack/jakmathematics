@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Same matrix, a reachable target.</span>
+</h2>
+<div class="para">Keep <span class="process-math">\(A = \begin{bmatrix} 1 &amp; 2\\ 2 &amp; 4\\ 3 &amp; 6\end{bmatrix}\)</span> but now take <span class="process-math">\(\mathbf{b} = \begin{bmatrix} 3\\ 6\\ 9\end{bmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-consistent-nonunique-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> This time <span class="process-math">\(\mathbf{b} = 3\mathbf{a}_1\text{,}\)</span> so <span class="process-math">\(\mathbf{b}\)</span> <em class="emphasis">does</em> lie on the line spanned by the columns, and Theorem <a href="L04-session.html#thm-L04-consistency" class="xref" data-knowl="./knowl/xref/thm-L04-consistency.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.4.19: Consistency Theorem for Linear Systems (Notes, Thm. 2.31)">1.4.19</a> predicts consistency. Confirming by elimination:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L04-consistency.html">
+\begin{equation*}
+\left[\begin{array}{cc|c} 1 &amp; 2 &amp; 3\\ 2 &amp; 4 &amp; 6\\ 3 &amp; 6 &amp; 9\end{array}\right] \xrightarrow{\;\substack{R_2 - 2R_1\\ R_3 - 3R_1}\;} \left[\begin{array}{cc|c} 1 &amp; 2 &amp; 3\\ 0 &amp; 0 &amp; 0\\ 0 &amp; 0 &amp; 0\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">The last column is not a pivot column, so the system is consistent. The single surviving equation is <span class="process-math">\(x_1 + 2x_2 = 3\text{,}\)</span> with <span class="process-math">\(x_2\)</span> free. Setting <span class="process-math">\(x_2 = \alpha\)</span> gives <span class="process-math">\(x_1 = 3 - 2\alpha\text{,}\)</span> so the solution set is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L04-consistency.html">
+\begin{equation*}
+\left\{ \begin{bmatrix} 3 - 2\alpha\\ \alpha\end{bmatrix} \;\middle|\; \alpha \in \mathbb{R} \right\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-consistent-nonunique-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The geometric reading.</em> There are infinitely many recipes producing the same <span class="process-math">\(\mathbf{b}\text{,}\)</span> which is exactly what you should expect: because <span class="process-math">\(\mathbf{a}_2\)</span> duplicates <span class="process-math">\(\mathbf{a}_1\text{,}\)</span> you can always trade some of one for the other. For instance <span class="process-math">\(\alpha = 0\)</span> gives <span class="process-math">\(3\mathbf{a}_1\)</span> and <span class="process-math">\(\alpha = 1\)</span> gives <span class="process-math">\(\mathbf{a}_1 + \mathbf{a}_2\)</span> — and indeed</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{a}_1 + \mathbf{a}_2 = \begin{bmatrix} 1\\ 2\\ 3\end{bmatrix} + \begin{bmatrix} 2\\ 4\\ 6\end{bmatrix} = \begin{bmatrix} 3\\ 6\\ 9\end{bmatrix} = \mathbf{b}. \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-consistent-nonunique-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.4.21: Same matrix, a reachable target"><a tabindex="-1" href="#ex-L04-consistent-nonunique" title="Copy heading and permalink for Example 1.4.21: Same matrix, a reachable target" aria-label="Copy heading and permalink for Example 1.4.21: Same matrix, a reachable target">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04-session.html#ex-L04-consistent-nonunique">In Context</a></span>
+</body>
+</html>

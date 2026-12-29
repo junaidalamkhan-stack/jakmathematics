@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The matrix of differentiation (Notes, Ex. 5.46).</span>
+</h2>
+<div class="para">Consider <span class="process-math">\(D : \mathcal{P}_3 \to \mathcal{P}_2\text{,}\)</span> <span class="process-math">\(D(p) = p'\text{,}\)</span> with bases <span class="process-math">\(\mathcal{B} = (1, t, t^2, t^3)\)</span> for <span class="process-math">\(\mathcal{P}_3\)</span> and <span class="process-math">\(\mathcal{C} = (1, t, t^2)\)</span> for <span class="process-math">\(\mathcal{P}_2\text{.}\)</span> Find <span class="process-math">\(\left[D\right]_{\mathcal{C}}^{\mathcal{B}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diffmat-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 1: differentiate each basis vector.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+D(1) = 0, \qquad D(t) = 1, \qquad D(t^2) = 2t, \qquad D(t^3) = 3t^2 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diffmat-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: take <span class="process-math">\(\mathcal{C}\)</span>-coordinates.</em> Relative to <span class="process-math">\(\mathcal{C} = (1, t, t^2)\)</span> we read off the coefficients of <span class="process-math">\(1\text{,}\)</span> <span class="process-math">\(t\text{,}\)</span> <span class="process-math">\(t^2\)</span> in turn:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[0\right]_{\mathcal{C}} = \begin{bmatrix} 0\\ 0\\ 0\end{bmatrix}, \quad \left[1\right]_{\mathcal{C}} = \begin{bmatrix} 1\\ 0\\ 0\end{bmatrix}, \quad \left[2t\right]_{\mathcal{C}} = \begin{bmatrix} 0\\ 2\\ 0\end{bmatrix}, \quad \left[3t^2\right]_{\mathcal{C}} = \begin{bmatrix} 0\\ 0\\ 3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diffmat-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: assemble as columns.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\left[D\right]_{\mathcal{C}}^{\mathcal{B}} = \begin{bmatrix} 0 &amp; 1 &amp; 0 &amp; 0\\ 0 &amp; 0 &amp; 2 &amp; 0\\ 0 &amp; 0 &amp; 0 &amp; 3 \end{bmatrix}} \;\in\; \mathbb{R}^{3\times4} .
+\end{equation*}
+</div>
+<div class="para">The shape is right: <span class="process-math">\(\operatorname{dim}\mathcal{P}_2 = 3\)</span> rows, <span class="process-math">\(\operatorname{dim}\mathcal{P}_3 = 4\)</span> columns.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diffmat-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Checking Theorem <a href="L19-session.html#thm-L19-acts" class="xref" data-knowl="./knowl/xref/thm-L19-acts.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.3.10: Coordinates turn L into matrix multiplication (Notes, Prop. 5.40)">4.3.10</a>.</em> Take <span class="process-math">\(p(t) = 5 - 2t + 4t^3\text{,}\)</span> so <span class="process-math">\(\left[p\right]_{\mathcal{B}} = (5, -2, 0, 4)^{\mathsf{T}}\text{.}\)</span> Then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L19-acts.html">
+\begin{equation*}
+\left[D\right]_{\mathcal{C}}^{\mathcal{B}}\left[p\right]_{\mathcal{B}} = \begin{bmatrix} 0&amp;1&amp;0&amp;0\\ 0&amp;0&amp;2&amp;0\\ 0&amp;0&amp;0&amp;3\end{bmatrix} \begin{bmatrix} 5\\ -2\\ 0\\ 4\end{bmatrix} = \begin{bmatrix} -2\\ 0\\ 12\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">which is the coordinate vector of <span class="process-math">\(-2 + 12t^2\text{.}\)</span> And differentiating directly, <span class="process-math">\(p'(t) = -2 + 12t^2\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diffmat-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Rank and nullity, the easy way.</em> In Example <a href="L19-session.html#ex-L19-diff" class="xref" data-knowl="./knowl/xref/ex-L19-diff.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 4.3.7: Differentiation on \mathcal{P}_3 (Notes, Ex. 5.36)">4.3.7</a> we computed <span class="process-math">\(\operatorname{rank}(D) = 3\)</span> and <span class="process-math">\(\operatorname{nul}(D) = 1\)</span> from first principles. The matrix gives them immediately: <span class="process-math">\(\left[D\right]_{\mathcal{C}}^{\mathcal{B}}\)</span> has pivots in columns <span class="process-math">\(2, 3, 4\text{,}\)</span> so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L19-diff.html">
+\begin{equation*}
+\boxed{\operatorname{rank}(D) = \operatorname{rank}\bigl(\left[D\right]_{\mathcal{C}}^{\mathcal{B}}\bigr) = 3}, \qquad \boxed{\operatorname{nul}(D) = \operatorname{nul}\bigl(\left[D\right]_{\mathcal{C}}^{\mathcal{B}}\bigr) = 4 - 3 = 1} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diffmat-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.12: The matrix of differentiation (Notes, Ex. 5.46)"><a tabindex="-1" href="#ex-L19-diffmat" title="Copy heading and permalink for Example 4.3.12: The matrix of differentiation (Notes, Ex. 5.46)" aria-label="Copy heading and permalink for Example 4.3.12: The matrix of differentiation (Notes, Ex. 5.46)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L19-session.html#ex-L19-diffmat">In Context</a></span>
+</body>
+</html>

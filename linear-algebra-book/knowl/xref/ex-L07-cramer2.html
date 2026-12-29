@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2.20</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Cramer’s Rule on a <span class="process-math">\(2\times2\)</span> system (Notes, Ex. 3.24).</span>
+</h2>
+<div class="para logical">
+<div class="para">Solve</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcr} 3x_1 &amp; - &amp; 2x_2 &amp; = &amp; 6\\ -5x_1 &amp; + &amp; 4x_2 &amp; = &amp; 8 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Write the system as <span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span> with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 3&amp;-2\\ -5&amp;4\end{bmatrix}, \qquad \mathbf{b} = \begin{bmatrix} 6\\ 8\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 1: check invertibility.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A) = (3)(4) - (-2)(-5) = 12 - 10 = 2 \neq 0,
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(A\)</span> is invertible and Cramer’s Rule applies.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: form the replaced matrices.</em> Replacing column 1, then column 2, by <span class="process-math">\(\mathbf{b}\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A_1(\mathbf{b}) = \begin{bmatrix} {\color[RGB]{123,30,58}\boldsymbol{6}}&amp;-2\\ {\color[RGB]{123,30,58}\boldsymbol{8}}&amp;4\end{bmatrix}, \qquad A_2(\mathbf{b}) = \begin{bmatrix} 3&amp;{\color[RGB]{123,30,58}\boldsymbol{6}}\\ -5&amp;{\color[RGB]{123,30,58}\boldsymbol{8}}\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: compute their determinants.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}\bigl(A_1(\mathbf{b})\bigr) = (6)(4) - (-2)(8) = 24 + 16 = 40,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}\bigl(A_2(\mathbf{b})\bigr) = (3)(8) - (6)(-5) = 24 + 30 = 54 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 4: divide.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1 = \frac{40}{2} = 20, \qquad x_2 = \frac{54}{2} = 27 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Check</em> in the original system:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+3(20) - 2(27) = 60 - 54 = 6 \;\checkmark, \qquad -5(20) + 4(27) = -100 + 108 = 8 \;\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-cramer2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.2.20: Cramer’s Rule on a 2\times2 system (Notes, Ex. 3.24)"><a tabindex="-1" href="#ex-L07-cramer2" title="Copy heading and permalink for Example 2.2.20: Cramer’s Rule on a 2\times2 system (Notes, Ex. 3.24)" aria-label="Copy heading and permalink for Example 2.2.20: Cramer’s Rule on a 2\times2 system (Notes, Ex. 3.24)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07-session.html#ex-L07-cramer2">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two subspaces of <span class="process-math">\(\mathbb{R}^3\)</span> (Notes, Ex. 4.9).</span>
+</h2>
+<div class="para logical">
+<div class="para">Show that the following are subspaces of <span class="process-math">\(\mathbb{R}^3\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{(a)}\quad L = \bigl\{\, (r,s,t)^{\mathsf{T}} \;\bigm|\; r,s,t \in \mathbb{R} \text{ and } r = s = t \,\bigr\},
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{(b)}\quad P = \bigl\{\, (r,s,t)^{\mathsf{T}} \;\bigm|\; r,s,t \in \mathbb{R} \text{ and } r - s + 3t = 0 \,\bigr\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution (a).</em> Notice first that an arbitrary element of <span class="process-math">\(L\)</span> has all three entries equal, so it is of the form</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} r\\ r\\ r\end{bmatrix} = r\begin{bmatrix} 1\\ 1\\ 1\end{bmatrix} \qquad\text{for some } r \in \mathbb{R} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 1: <span class="process-math">\(L\)</span> is nonempty.</em> Taking <span class="process-math">\(r = 0\)</span> gives <span class="process-math">\((0,0,0)^{\mathsf{T}} \in L\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 2: closure under addition.</em> Let <span class="process-math">\(\mathbf{x}_1, \mathbf{x}_2 \in L\text{.}\)</span> Then <span class="process-math">\(\mathbf{x}_1 = r_1(1,1,1)^{\mathsf{T}}\)</span> and <span class="process-math">\(\mathbf{x}_2 = r_2(1,1,1)^{\mathsf{T}}\)</span> for some real numbers <span class="process-math">\(r_1, r_2\text{.}\)</span> Adding,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{x}_1 + \mathbf{x}_2 = r_1\begin{bmatrix} 1\\1\\1\end{bmatrix} + r_2\begin{bmatrix} 1\\1\\1\end{bmatrix} = (r_1 + r_2)\begin{bmatrix} 1\\1\\1\end{bmatrix} \in L ,
+\end{equation*}
+</div>
+<div class="para">the middle step being axiom <em class="alert">(A6)</em>. The result is again a multiple of <span class="process-math">\((1,1,1)^{\mathsf{T}}\text{,}\)</span> so it lies in <span class="process-math">\(L\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 3: closure under scalar multiplication.</em> Let <span class="process-math">\(\mathbf{x} \in L\)</span> and let <span class="process-math">\(\alpha \in \mathbb{R}\text{.}\)</span> Then <span class="process-math">\(\mathbf{x} = r(1,1,1)^{\mathsf{T}}\)</span> for some <span class="process-math">\(r\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha\mathbf{x} = \alpha\left(r\begin{bmatrix} 1\\1\\1\end{bmatrix}\right) = (\alpha r)\begin{bmatrix} 1\\1\\1\end{bmatrix} \in L ,
+\end{equation*}
+</div>
+<div class="para">using axiom <em class="alert">(A7)</em>. ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The nonempty set <span class="process-math">\(L\)</span> is closed under both operations, hence <span class="process-math">\(L\)</span> is a subspace of <span class="process-math">\(\mathbb{R}^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution (b).</em> Here membership is described by an <em class="emphasis">equation</em> rather than a formula, so we work directly with that equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 1: <span class="process-math">\(P\)</span> is nonempty.</em> Substituting <span class="process-math">\(r = s = t = 0\)</span> gives <span class="process-math">\(0 - 0 + 3(0) = 0\text{,}\)</span> so <span class="process-math">\((0,0,0)^{\mathsf{T}} \in P\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 2: closure under addition.</em> Let <span class="process-math">\(\mathbf{x}_1 = (r_1,s_1,t_1)^{\mathsf{T}} \in P\)</span> and <span class="process-math">\(\mathbf{x}_2 = (r_2,s_2,t_2)^{\mathsf{T}} \in P\text{.}\)</span> Membership tells us exactly that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+r_1 - s_1 + 3t_1 = 0 \qquad\text{and}\qquad r_2 - s_2 + 3t_2 = 0 .
+\end{equation*}
+</div>
+<div class="para">Their sum is <span class="process-math">\(\mathbf{x}_1 + \mathbf{x}_2 = (r_1+r_2,\; s_1+s_2,\; t_1+t_2)^{\mathsf{T}}\text{,}\)</span> and we must check it satisfies the defining equation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (r_1 + r_2) - (s_1 + s_2) + 3(t_1 + t_2) &amp;= r_1 + r_2 - s_1 - s_2 + 3t_1 + 3t_2\\ &amp;= (r_1 - s_1 + 3t_1) + (r_2 - s_2 + 3t_2) &amp;&amp;\small \color[RGB]{102,102,102}\text{[regrouping by index]}\\ &amp;= 0 + 0 = 0 . &amp;&amp;\small \color[RGB]{102,102,102}\text{[both hypotheses]} \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(\mathbf{x}_1 + \mathbf{x}_2 \in P\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 3: closure under scalar multiplication.</em> Let <span class="process-math">\(\mathbf{x} = (r,s,t)^{\mathsf{T}} \in P\text{,}\)</span> so <span class="process-math">\(r - s + 3t = 0\text{,}\)</span> and let <span class="process-math">\(\alpha\)</span> be a scalar. Then <span class="process-math">\(\alpha\mathbf{x} = (\alpha r,\; \alpha s,\; \alpha t)^{\mathsf{T}}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\alpha r - \alpha s + 3\alpha t = \alpha\bigl(r - s + 3t\bigr) = \alpha \cdot 0 = 0 ,
+\end{equation*}
+</div>
+<div class="para">factoring out <span class="process-math">\(\alpha\text{.}\)</span> So <span class="process-math">\(\alpha\mathbf{x} \in P\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">As <span class="process-math">\(P\)</span> is nonempty and closed under both operations, <span class="process-math">\(P\)</span> is a subspace of <span class="process-math">\(\mathbb{R}^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L09-lineplane-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.3: Two subspaces of \mathbb{R}^3 (Notes, Ex. 4.9)"><a tabindex="-1" href="#ex-L09-lineplane" title="Copy heading and permalink for Example 3.2.3: Two subspaces of \mathbb{R}^3 (Notes, Ex. 4.9)" aria-label="Copy heading and permalink for Example 3.2.3: Two subspaces of \mathbb{R}^3 (Notes, Ex. 4.9)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L09-session.html#ex-L09-lineplane">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.9.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding a nullity (Notes, Ex. 4.68).</span>
+</h2>
+<div class="para logical">
+<div class="para">Find the nullity of</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} -3 &amp; 6 &amp; -1 &amp; 1 &amp; -7\\ 1 &amp; -2 &amp; 2 &amp; 3 &amp; -1\\ 2 &amp; -4 &amp; 5 &amp; 8 &amp; -4\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-nullity-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> We already calculated the null space of this matrix in Lecture 9, by bringing <span class="process-math">\(A\)</span> to echelon form and solving <span class="process-math">\(U\mathbf{x} = \mathbf{0}\)</span> by back substitution. The answer was</div>
+<div class="displaymath process-math">
+\begin{equation*}
+N(A) = \{\, \alpha\mathbf{x}_1 + \beta\mathbf{x}_2 + \gamma\mathbf{x}_3 \mid \alpha,\beta,\gamma \in \mathbb{R} \,\},
+\end{equation*}
+</div>
+<div class="para">where</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{x}_1 = \begin{bmatrix} 2\\ 1\\ 0\\ 0\\ 0\end{bmatrix}, \quad \mathbf{x}_2 = \begin{bmatrix} 1\\ 0\\ -2\\ 1\\ 0\end{bmatrix}, \quad \mathbf{x}_3 = \begin{bmatrix} -3\\ 0\\ 2\\ 0\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-nullity-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Why these three are independent.</em> Look at entries <span class="process-math">\(2\text{,}\)</span> <span class="process-math">\(4\)</span> and <span class="process-math">\(5\)</span> — the positions of the free variables. In those slots the three vectors read <span class="process-math">\((1,0,0)\text{,}\)</span> <span class="process-math">\((0,1,0)\)</span> and <span class="process-math">\((0,0,1)\)</span> respectively. So if <span class="process-math">\(\alpha\mathbf{x}_1 + \beta\mathbf{x}_2 + \gamma\mathbf{x}_3 = \mathbf{0}\text{,}\)</span> then reading entry <span class="process-math">\(2\)</span> gives <span class="process-math">\(\alpha = 0\text{,}\)</span> entry <span class="process-math">\(4\)</span> gives <span class="process-math">\(\beta = 0\text{,}\)</span> and entry <span class="process-math">\(5\)</span> gives <span class="process-math">\(\gamma = 0\text{.}\)</span> Hence <span class="process-math">\(\{\mathbf{x}_1,\mathbf{x}_2,\mathbf{x}_3\}\)</span> is a basis for <span class="process-math">\(N(A)\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{nul} A = 3} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-nullity-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Notice that the nullity of <span class="process-math">\(A\)</span> equals the <em class="alert">number of free variables</em> of the system <span class="process-math">\(A\mathbf{x} = \mathbf{0}\text{.}\)</span> This is no coincidence, but true in general — and it is the observation that drives the next theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-nullity-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.9.11: Finding a nullity (Notes, Ex. 4.68)"><a tabindex="-1" href="#ex-L16-nullity" title="Copy heading and permalink for Example 3.9.11: Finding a nullity (Notes, Ex. 4.68)" aria-label="Copy heading and permalink for Example 3.9.11: Finding a nullity (Notes, Ex. 4.68)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L16-session.html#ex-L16-nullity">In Context</a></span>
+</body>
+</html>

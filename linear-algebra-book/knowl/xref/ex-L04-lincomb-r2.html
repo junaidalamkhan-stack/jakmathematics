@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Solving a vector equation in <span class="process-math">\(\mathbb{R}^2\)</span>.</span>
+</h2>
+<div class="para">Is <span class="process-math">\(\mathbf{b} = \begin{bmatrix} 5\\ 3\end{bmatrix}\)</span> a linear combination of <span class="process-math">\(\mathbf{a}_1 = \begin{bmatrix} 1\\ 2\end{bmatrix}\)</span> and <span class="process-math">\(\mathbf{a}_2 = \begin{bmatrix} 3\\ -1\end{bmatrix}\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-lincomb-r2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> We are asking whether there exist weights <span class="process-math">\(x_1, x_2\)</span> with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1\begin{bmatrix} 1\\ 2\end{bmatrix} + x_2\begin{bmatrix} 3\\ -1\end{bmatrix} = \begin{bmatrix} 5\\ 3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Carrying out the scaling and addition on the left,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} x_1 + 3x_2\\ 2x_1 - x_2\end{bmatrix} = \begin{bmatrix} 5\\ 3\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">and equating corresponding entries gives the ordinary linear system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcr} x_1 &amp; + &amp; 3x_2 &amp; = &amp; 5\\ 2x_1 &amp; - &amp;  x_2 &amp; = &amp; 3 \end{array}
+\end{equation*}
+</div>
+<div class="para">Row-reduce the augmented matrix, showing each step:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{cc|c} 1 &amp; 3 &amp; 5\\ 2 &amp; -1 &amp; 3\end{array}\right] \xrightarrow{\;R_2 - 2R_1\;} \left[\begin{array}{cc|c} 1 &amp; 3 &amp; 5\\ 0 &amp; -7 &amp; -7\end{array}\right] \xrightarrow{\;-\frac{1}{7}R_2\;} \left[\begin{array}{cc|c} 1 &amp; 3 &amp; 5\\ 0 &amp; 1 &amp; 1\end{array}\right] \xrightarrow{\;R_1 - 3R_2\;} \left[\begin{array}{cc|c} 1 &amp; 0 &amp; 2\\ 0 &amp; 1 &amp; 1\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(x_1 = 2\)</span> and <span class="process-math">\(x_2 = 1\text{.}\)</span> <em class="alert">Answer: yes</em>, and the recipe is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2\begin{bmatrix} 1\\ 2\end{bmatrix} + 1\begin{bmatrix} 3\\ -1\end{bmatrix} = \begin{bmatrix} 2 + 3\\ 4 - 1\end{bmatrix} = \begin{bmatrix} 5\\ 3\end{bmatrix}. \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-lincomb-r2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.4.17: Solving a vector equation in \mathbb{R}^2"><a tabindex="-1" href="#ex-L04-lincomb-r2" title="Copy heading and permalink for Example 1.4.17: Solving a vector equation in \mathbb{R}^2" aria-label="Copy heading and permalink for Example 1.4.17: Solving a vector equation in \mathbb{R}^2">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04-session.html#ex-L04-lincomb-r2">In Context</a></span>
+</body>
+</html>

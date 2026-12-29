@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.8.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Converting between two non-standard bases (Notes, Ex. 4.61).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathcal{B} = (\mathbf{b}_1, \mathbf{b}_2)\)</span> be the basis given in Example <a href="L15-session.html#ex-L15-findcoords" class="xref" data-knowl="./knowl/xref/ex-L15-findcoords.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.8.7: Finding coordinates via P_\mathcal{B}^{-1} (Notes, Ex. 4.59)">3.8.7</a>, let <span class="process-math">\(\mathcal{D} = (\mathbf{d}_1, \mathbf{d}_2)\text{,}\)</span> where</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L15-findcoords.html">
+\begin{equation*}
+\mathbf{d}_1 = \begin{bmatrix} 1\\ 0\end{bmatrix}, \qquad \mathbf{d}_2 = \begin{bmatrix} 1\\ 2\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">and let <span class="process-math">\(\mathbf{x} \in \mathbb{R}^2\text{.}\)</span> If the <span class="process-math">\(\mathcal{D}\)</span>-coordinates of <span class="process-math">\(\mathbf{x}\)</span> are <span class="process-math">\((-3, 2)^{\mathsf{T}}\text{,}\)</span> what are the <span class="process-math">\(\mathcal{B}\)</span>-coordinates of <span class="process-math">\(\mathbf{x}\text{?}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> By Theorem <a href="L15-session.html#thm-L15-change" class="xref" data-knowl="./knowl/xref/thm-L15-change.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.8.14: Change of basis (Notes, Thm. 4.60)">3.8.14</a>, <span class="process-math">\(\left[\mathbf{x}\right]_{\mathcal{B}} = P_\mathcal{B}^{-1} P_\mathcal{D} \left[\mathbf{x}\right]_{\mathcal{D}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 1: assemble the matrices.</em> From Example <a href="L15-session.html#ex-L15-findcoords" class="xref" data-knowl="./knowl/xref/ex-L15-findcoords.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.8.7: Finding coordinates via P_\mathcal{B}^{-1} (Notes, Ex. 4.59)">3.8.7</a> we already have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L15-findcoords.html">
+\begin{equation*}
+P_\mathcal{B} = \begin{bmatrix} 2 &amp; -1\\ 1 &amp; 1\end{bmatrix}, \qquad P_\mathcal{B}^{-1} = \frac{1}{3}\begin{bmatrix} 1 &amp; 1\\ -1 &amp; 2\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">and placing <span class="process-math">\(\mathbf{d}_1, \mathbf{d}_2\)</span> as columns,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L15-findcoords.html">
+\begin{equation*}
+P_\mathcal{D} = \begin{bmatrix} 1 &amp; 1\\ 0 &amp; 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 2: recover <span class="process-math">\(\mathbf{x}\)</span> (the intermediate step).</em> Working right to left,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_\mathcal{D}\left[\mathbf{x}\right]_{\mathcal{D}} = \begin{bmatrix} 1 &amp; 1\\ 0 &amp; 2\end{bmatrix}\begin{bmatrix} -3\\ 2\end{bmatrix} = \begin{bmatrix} (1)(-3) + (1)(2)\\ (0)(-3) + (2)(2)\end{bmatrix} = \begin{bmatrix} -1\\ 4\end{bmatrix} = \mathbf{x} .
+\end{equation*}
+</div>
+<div class="para">(Sanity check directly from the definition: <span class="process-math">\(-3\mathbf{d}_1 + 2\mathbf{d}_2 = (-3,0)^{\mathsf{T}} + (2,4)^{\mathsf{T}} = (-1,4)^{\mathsf{T}}\text{.}\)</span> ✓)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="emphasis">Step 3: convert to <span class="process-math">\(\mathcal{B}\)</span>-coordinates.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\mathbf{x}\right]_{\mathcal{B}} = \frac{1}{3}\begin{bmatrix} 1 &amp; 1\\ -1 &amp; 2\end{bmatrix} \begin{bmatrix} -1\\ 4\end{bmatrix} = \frac{1}{3}\begin{bmatrix} (1)(-1) + (1)(4)\\ (-1)(-1) + (2)(4)\end{bmatrix} = \frac{1}{3}\begin{bmatrix} 3\\ 9\end{bmatrix} = \boxed{\begin{bmatrix} 1\\ 3\end{bmatrix}}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Check.</em> The claim is <span class="process-math">\(\mathbf{x} = 1\mathbf{b}_1 + 3\mathbf{b}_2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+1\begin{bmatrix} 2\\ 1\end{bmatrix} + 3\begin{bmatrix} -1\\ 1\end{bmatrix} = \begin{bmatrix} 2\\ 1\end{bmatrix} + \begin{bmatrix} -3\\ 3\end{bmatrix} = \begin{bmatrix} -1\\ 4\end{bmatrix} = \mathbf{x} . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So the single vector <span class="process-math">\(\mathbf{x} = (-1,4)^{\mathsf{T}}\)</span> carries three different addresses:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-changeex-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Basis</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Coordinate vector</em></th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\mathcal{E}\)</span> (standard)</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((-1, 4)^{\mathsf{T}}\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\mathcal{B}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((1, 3)^{\mathsf{T}}\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(\mathcal{D}\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\((-3, 2)^{\mathsf{T}}\)</span></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.8.15: Converting between two non-standard bases (Notes, Ex. 4.61)"><a tabindex="-1" href="#ex-L15-changeex" title="Copy heading and permalink for Example 3.8.15: Converting between two non-standard bases (Notes, Ex. 4.61)" aria-label="Copy heading and permalink for Example 3.8.15: Converting between two non-standard bases (Notes, Ex. 4.61)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15-session.html#ex-L15-changeex">In Context</a></span>
+</body>
+</html>

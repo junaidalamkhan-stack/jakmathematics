@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="lemma theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Multiplying through by an invertible matrix (Notes, Lem. 2.32).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(A\)</span> be an <span class="process-math">\(m\times n\)</span> matrix and let <span class="process-math">\(\mathbf{b} \in \mathbb{R}^m\text{.}\)</span> Suppose <span class="process-math">\(M\)</span> is an <em class="emphasis">invertible</em> <span class="process-math">\(m \times m\)</span> matrix. Then the following two systems are equivalent:</div>
+<div class="displaymath process-math">
+\begin{align}
+A\mathbf{x} &amp;= \mathbf{b}\tag{1.5.1}\\
+MA\mathbf{x} &amp;= M\mathbf{b}\tag{1.5.2}
+\end{align}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L05-multiply-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 1.5.1: Multiplying through by an invertible matrix (Notes, Lem. 2.32)"><a tabindex="-1" href="#lem-L05-multiply" title="Copy heading and permalink for Lemma 1.5.1: Multiplying through by an invertible matrix (Notes, Lem. 2.32)" aria-label="Copy heading and permalink for Lemma 1.5.1: Multiplying through by an invertible matrix (Notes, Lem. 2.32)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">We show each system’s solutions are solutions of the other.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L05-multiply-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Every solution of <a href="L05-session.html#lem-L05-multiply-2-1-7" class="xref" data-knowl="./knowl/xref/eq-L05-orig.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.5.1">(1.5.1)</a> solves <a href="L05-session.html#lem-L05-multiply-2-1-7" class="xref" data-knowl="./knowl/xref/eq-L05-mult.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.5.2">(1.5.2)</a>.</em> Suppose <span class="process-math">\(\mathbf{x}\)</span> satisfies <span class="process-math">\(A\mathbf{x} = \mathbf{b}\text{.}\)</span> Multiplying both sides on the left by <span class="process-math">\(M\)</span> — a legitimate move, since equal matrices have equal products — gives <span class="process-math">\(M(A\mathbf{x}) = M\mathbf{b}\text{,}\)</span> and by associativity (Lecture 3) the left side is <span class="process-math">\((MA)\mathbf{x}\text{.}\)</span> So <span class="process-math">\(MA\mathbf{x} = M\mathbf{b}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L05-multiply-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Every solution of <a href="L05-session.html#lem-L05-multiply-2-1-7" class="xref" data-knowl="./knowl/xref/eq-L05-mult.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.5.2">(1.5.2)</a> solves <a href="L05-session.html#lem-L05-multiply-2-1-7" class="xref" data-knowl="./knowl/xref/eq-L05-orig.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.5.1">(1.5.1)</a>.</em> Suppose <span class="process-math">\(\mathbf{x}\)</span> satisfies <span class="process-math">\(MA\mathbf{x} = M\mathbf{b}\text{.}\)</span> <em class="alert">Because <span class="process-math">\(M\)</span> is invertible</em> we may multiply both sides on the left by <span class="process-math">\(M^{-1}\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L05-mult.html ./knowl/xref/eq-L05-orig.html">
+\begin{equation*}
+M^{-1} M A\mathbf{x} = M^{-1} M \mathbf{b} .
+\end{equation*}
+</div>
+<div class="para">Now <span class="process-math">\(M^{-1} M = I\text{,}\)</span> so this reads <span class="process-math">\(IA\mathbf{x} = I\mathbf{b}\text{,}\)</span> that is <span class="process-math">\(A\mathbf{x} = \mathbf{b}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L05-multiply-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Both inclusions hold, so the two systems have the same solution set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-L05-multiply-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.5.1.1"><a tabindex="-1" href="#lem-L05-multiply-3" title="Copy heading and permalink for Proof 1.5.1.1" aria-label="Copy heading and permalink for Proof 1.5.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L05-session.html#lem-L05-multiply">In Context</a></span>
+</body>
+</html>

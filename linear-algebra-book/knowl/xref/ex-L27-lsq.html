@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.3.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The best-fitting line.</span>
+</h2>
+<div class="para logical">
+<div class="para">The columns of <span class="process-math">\(A\text{,}\)</span> <span class="process-math">\(\mathbf{a}_1 = (1,1,1)^{\mathsf{T}}\)</span> and <span class="process-math">\(\mathbf{a}_2 = (1,-1,0)^{\mathsf{T}}\text{,}\)</span> are orthogonal (<span class="process-math">\(1 - 1 + 0 = 0\)</span>), so we may use <a href="L27-session.html#eq-L27-projsub" class="xref" data-knowl="./knowl/xref/eq-L27-projsub.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.3.4">(6.3.4)</a> directly:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L27-projsub.html">
+\begin{equation*}
+\mathbf{b}\cdot\mathbf{a}_1 = 1 + 2 + 4 = 7,\quad \mathbf{a}_1\cdot\mathbf{a}_1 = 3;\qquad \mathbf{b}\cdot\mathbf{a}_2 = 1 - 2 + 0 = -1,\quad \mathbf{a}_2\cdot\mathbf{a}_2 = 2 .
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L27-projsub.html">
+\begin{equation*}
+\widehat{\mathbf{b}} = \operatorname{proj}_{\operatorname{col}(A)}\mathbf{b} = \frac73\,\mathbf{a}_1 - \frac12\,\mathbf{a}_2 = \begin{bmatrix}7/3 - 1/2\\ 7/3 + 1/2\\ 7/3\end{bmatrix} = \begin{bmatrix}11/6\\ 17/6\\ 14/6\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(\widehat{\mathbf{b}} = \frac73\mathbf{a}_1 - \frac12\mathbf{a}_2 = A\begin{bmatrix}7/3\\ -1/2\end{bmatrix}\text{,}\)</span> the best coefficients are <span class="process-math">\(c_0 = \frac73\text{,}\)</span> <span class="process-math">\(c_1 = -\frac12\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-L27-projsub.html">
+\begin{equation*}
+\text{best line:}\qquad y = \tfrac73 - \tfrac12\,t .
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Check the error is perpendicular:</em> <span class="process-math">\(\mathbf{b} - \widehat{\mathbf{b}} = (-\tfrac56, -\tfrac56, \tfrac{10}{6})^{\mathsf{T}}\text{,}\)</span> and its products with <span class="process-math">\(\mathbf{a}_1\)</span> and <span class="process-math">\(\mathbf{a}_2\)</span> are <span class="process-math">\(\tfrac{-5 - 5 + 10}{6} = 0\)</span> and <span class="process-math">\(\tfrac{-5 + 5}{6} = 0\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L27-lsq-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.3.21: The best-fitting line"><a tabindex="-1" href="#ex-L27-lsq" title="Copy heading and permalink for Example 6.3.21: The best-fitting line" aria-label="Copy heading and permalink for Example 6.3.21: The best-fitting line">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L27-session.html#ex-L27-lsq">In Context</a></span>
+</body>
+</html>

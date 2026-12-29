@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title"><span class="process-math">\(C[a,b]\)</span> is a vector space (Notes, Ex. 4.4).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(C[a,b]\)</span> denote the set of all real-valued functions that are defined and continuous on the closed interval <span class="process-math">\([a,b]\text{.}\)</span> For <span class="process-math">\(f,g\in C[a,b]\)</span> and <span class="process-math">\(\alpha\)</span> a scalar, define <span class="process-math">\(f+g\)</span> and <span class="process-math">\(\alpha f\)</span> <dfn class="terminology">pointwise</dfn>, that is by</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(f+g)(t)=f(t)+g(t)\qquad\text{for all }t\in[a,b],
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(\alpha f)(t)=\alpha f(t)\qquad\text{for all }t\in[a,b].
+\end{equation*}
+</div>
+<div class="para">Equipped with these operations, <span class="process-math">\(C[a,b]\)</span> is a vector space.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Verification.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(C1) The sum of two continuous functions on <span class="process-math">\([a,b]\)</span> is continuous on <span class="process-math">\([a,b]\)</span> — a standard result from calculus. So <span class="process-math">\(f+g\in C[a,b]\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(C2) A constant times a continuous function on <span class="process-math">\([a,b]\)</span> is again continuous on <span class="process-math">\([a,b]\text{,}\)</span> so <span class="process-math">\(\alpha f\in C[a,b]\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A1) Two functions are equal exactly when they agree at every point. For all <span class="process-math">\(t\in[a,b]\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(f+g)(t)=f(t)+g(t)=g(t)+f(t)=(g+f)(t),
+\end{equation*}
+</div>
+<div class="para">the middle equality holding because <span class="process-math">\(f(t)\)</span> and <span class="process-math">\(g(t)\)</span> are real numbers and addition of real numbers is commutative. Hence <span class="process-math">\(f+g=g+f\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A2) For all <span class="process-math">\(t\in[a,b]\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(f+(g+h)\bigr)(t)=f(t)+\bigl(g(t)+h(t)\bigr)=\bigl(f(t)+g(t)\bigr)+h(t)=\bigl((f+g)+h\bigr)(t).\quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A3) Let <span class="process-math">\(\mathbf{0}\)</span> be the <dfn class="terminology">zero function</dfn>, <span class="process-math">\(\mathbf{0}(t)=0\)</span> for all <span class="process-math">\(t\in[a,b]\text{.}\)</span> It is certainly continuous, so <span class="process-math">\(\mathbf{0}\in C[a,b]\text{,}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(f+\mathbf{0})(t)=f(t)+\mathbf{0}(t)=f(t)+0=f(t),
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(f+\mathbf{0}=f\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A4) Given <span class="process-math">\(f\in C[a,b]\text{,}\)</span> let <span class="process-math">\(-f\)</span> be the function <span class="process-math">\((-f)(t)=-f(t)\)</span> for all <span class="process-math">\(t\in[a,b]\text{;}\)</span> it is continuous, being <span class="process-math">\((-1)\)</span> times a continuous function. Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(f+(-f)\bigr)(t)=f(t)+(-f)(t)=f(t)-f(t)=0=\mathbf{0}(t),
+\end{equation*}
+</div>
+<div class="para">that is, <span class="process-math">\(f+(-f)=\mathbf{0}\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A5) For all <span class="process-math">\(t\in[a,b]\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(\alpha(f+g)\bigr)(t)=\alpha\bigl(f(t)+g(t)\bigr)=\alpha f(t)+\alpha g(t)=(\alpha f)(t)+(\alpha g)(t).\quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A6) For all <span class="process-math">\(t\in[a,b]\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl((\alpha+\beta)f\bigr)(t)=(\alpha+\beta)f(t)=\alpha f(t)+\beta f(t)=(\alpha f)(t)+(\beta f)(t).\quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A7) For all <span class="process-math">\(t\in[a,b]\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl((\alpha\beta)f\bigr)(t)=(\alpha\beta)f(t)=\alpha\bigl(\beta f(t)\bigr)=\bigl(\alpha(\beta f)\bigr)(t).\quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(A8) For all <span class="process-math">\(t\in[a,b]\text{,}\)</span> <span class="process-math">\((1f)(t)=1\cdot f(t)=f(t)\text{,}\)</span> so <span class="process-math">\(1f=f\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">All ten axioms hold, so <span class="process-math">\(C[a,b]\)</span> is a vector space. <em class="alert">Here the “vectors” are continuous functions</em> — objects with no obvious arrow-like character at all.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-cont-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.1.4: C[a,b] is a vector space (Notes, Ex. 4.4)"><a tabindex="-1" href="#ex-L08-cont" title="Copy heading and permalink for Example 3.1.4: C[a,b] is a vector space (Notes, Ex. 4.4)" aria-label="Copy heading and permalink for Example 3.1.4: C[a,b] is a vector space (Notes, Ex. 4.4)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L08-session.html#ex-L08-cont">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Determinants are multiplicative (Notes, Thm. 3.22).</span>
+</h2>
+<div class="para logical">
+<div class="para">If <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> are square matrices of the same size, then</div>
+<div class="displaymath process-math">
+\begin{equation}
+\operatorname{det}(AB) = \operatorname{det}(A)\,\operatorname{det}(B).\tag{2.2.8}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L07-multiplicative-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.2.15: Determinants are multiplicative (Notes, Thm. 3.22)"><a tabindex="-1" href="#thm-L07-multiplicative" title="Copy heading and permalink for Theorem 2.2.15: Determinants are multiplicative (Notes, Thm. 3.22)" aria-label="Copy heading and permalink for Theorem 2.2.15: Determinants are multiplicative (Notes, Thm. 3.22)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">We split into two cases according to whether <span class="process-math">\(A\)</span> is invertible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L07-multiplicative-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Case I: <span class="process-math">\(A\)</span> is not invertible.</em> We claim <span class="process-math">\(AB\)</span> is not invertible either. Suppose, for contradiction, that <span class="process-math">\(AB\)</span> were invertible, with inverse <span class="process-math">\((AB)^{-1}\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A\Bigl(B(AB)^{-1}\Bigr) = (AB)(AB)^{-1} = I ,
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(A\)</span> has a right inverse. By Corollary 5.1 of Lecture 5 — for square matrices, one-sided inverses are two-sided — this forces <span class="process-math">\(A\)</span> to be invertible, contradicting our assumption. Hence <span class="process-math">\(AB\)</span> is not invertible.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L07-multiplicative-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now apply Theorem <a href="L07-session.html#thm-L07-invcrit" class="xref" data-knowl="./knowl/xref/thm-L07-invcrit.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.2.7: Determinant test for invertibility (Notes, Thm. 3.15)">2.2.7</a> twice: <span class="process-math">\(\operatorname{det}(A) = 0\)</span> because <span class="process-math">\(A\)</span> is singular, and <span class="process-math">\(\operatorname{det}(AB) = 0\)</span> because <span class="process-math">\(AB\)</span> is singular. Therefore</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-invcrit.html">
+\begin{equation*}
+\operatorname{det}(AB) = 0 = 0 \cdot \operatorname{det}(B) = \operatorname{det}(A)\operatorname{det}(B),
+\end{equation*}
+</div>
+<div class="para">and the identity holds.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L07-multiplicative-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Case II: <span class="process-math">\(A\)</span> is invertible.</em> By the Invertible Matrix Theorem (Lecture 5), <span class="process-math">\(A\)</span> is a product of elementary matrices: there exist <span class="process-math">\(E_1, \ldots, E_k\)</span> with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-detEA.html ./knowl/xref/eq-L07-mult.html">
+\begin{equation*}
+A = E_k E_{k-1}\cdots E_1 .
+\end{equation*}
+</div>
+<div class="para">Write <span class="process-math">\(|M|\)</span> for <span class="process-math">\(\operatorname{det}(M)\text{.}\)</span> Applying Theorem <a href="L07-session.html#thm-L07-detEA" class="xref" data-knowl="./knowl/xref/thm-L07-detEA.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.2.14: Determinant of EA (Notes, Thm. 3.21)">2.2.14</a> repeatedly — peeling off one elementary matrix at a time from the left —</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-detEA.html ./knowl/xref/eq-L07-mult.html">
+\begin{equation*}
+\begin{aligned} |AB| &amp;= |E_k E_{k-1}\cdots E_1 B|\\ &amp;= |E_k|\,|E_{k-1}\cdots E_1 B| &amp;&amp;\text{(Theorem }\text{2.2.14}\text{ with }{E = E_k}\text{)}\\ &amp;= |E_k|\,|E_{k-1}|\,|E_{k-2}\cdots E_1 B| &amp;&amp;\text{(again, with }{E = E_{k-1}}\text{)}\\ &amp;\;\;\vdots\\ &amp;= |E_k|\,|E_{k-1}|\cdots|E_1|\,|B| . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Now run the same peeling in reverse on the product <span class="process-math">\(E_k\cdots E_1\)</span> alone, which by the identical argument satisfies</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-detEA.html ./knowl/xref/eq-L07-mult.html">
+\begin{equation*}
+|E_k|\,|E_{k-1}|\cdots|E_1| = |E_k E_{k-1}\cdots E_1| = |A| .
+\end{equation*}
+</div>
+<div class="para">Substituting this into the previous display gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-detEA.html ./knowl/xref/eq-L07-mult.html">
+\begin{equation*}
+|AB| = |A|\,|B|,
+\end{equation*}
+</div>
+<div class="para">which is <a href="L07-session.html#eq-L07-mult" class="xref" data-knowl="./knowl/xref/eq-L07-mult.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.2.8">(2.2.8)</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L07-multiplicative-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.2.15.1"><a tabindex="-1" href="#thm-L07-multiplicative-3" title="Copy heading and permalink for Proof 2.2.15.1" aria-label="Copy heading and permalink for Proof 2.2.15.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07-session.html#thm-L07-multiplicative">In Context</a></span>
+</body>
+</html>

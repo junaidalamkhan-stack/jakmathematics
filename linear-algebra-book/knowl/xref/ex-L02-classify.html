@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Classifying by pivots, without back-substituting (supplementary).</span>
+</h2>
+<div class="para">Classify each system by reducing to echelon form and inspecting the pivots.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-classify-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(a)</em> <span class="process-math">\(\begin{array}{rcrcr} x_1 &amp; + &amp;  x_2 &amp; = &amp; 2\\ x_1 &amp; - &amp;  x_2 &amp; = &amp; 0\\ x_1 &amp; + &amp; 2x_2 &amp; = &amp; 5 \end{array}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-classify-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L02-exist-unique.html">
+\begin{equation*}
+\left[\begin{array}{@{\,}cc|c@{\,}}1&amp;1&amp;2\\ 1&amp;-1&amp;0\\ 1&amp;2&amp;5\end{array}\right] \;\xrightarrow{\;\substack{{\color[RGB]{154,83,0}\scriptstyle R_2 - R_1}\\[1pt]{\color[RGB]{154,83,0}\scriptstyle R_3 - R_1}}\;}\; \left[\begin{array}{@{\,}cc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;2\\ 0&amp;-2&amp;-2\\ 0&amp;1&amp;3\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\tfrac12 R_2}\;}\; \left[\begin{array}{@{\,}cc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;2\\ 0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1\\ 0&amp;1&amp;3\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \left[\begin{array}{@{\,}cc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;2\\ 0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1\\ 0&amp;0&amp;{\bbox[2px,background-color:#B3261E]{{\color[RGB]{255,255,255}{\boldsymbol{2}}}}}\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Row 3 is <span class="process-math">\(\begin{bmatrix}0&amp;0\mid 2\end{bmatrix}\text{,}\)</span> i.e. <span class="process-math">\(0 = 2\text{.}\)</span> Scaling by <span class="process-math">\(\tfrac12\)</span> makes the last column a pivot column. By Theorem <a href="L02-session.html#thm-L02-exist-unique" class="xref" data-knowl="./knowl/xref/thm-L02-exist-unique.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.2.15: Existence and Uniqueness (supplementary; standard consequence of Notes, §1.2–§1.3)">1.2.15</a>(a) the system is <em class="alert">inconsistent</em>: solution set <span class="process-math">\(\varnothing\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-classify-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Geometrically:</em> the first two lines meet at <span class="process-math">\((1,1)\text{,}\)</span> but the third line requires <span class="process-math">\(x_1 + 2x_2 = 5\text{,}\)</span> and at <span class="process-math">\((1,1)\)</span> we get <span class="process-math">\(1 + 2 = 3 \neq 5\text{.}\)</span> Three lines form a triangle rather than a common point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-classify-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(b)</em> The same system, but with the third equation changed to <span class="process-math">\(x_1 + 2x_2 = 3\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L02-exist-unique.html">
+\begin{equation*}
+\left[\begin{array}{@{\,}cc|c@{\,}}1&amp;1&amp;2\\ 1&amp;-1&amp;0\\ 1&amp;2&amp;3\end{array}\right] \;\xrightarrow{\;\substack{{\color[RGB]{154,83,0}\scriptstyle R_2 - R_1}\\[1pt]{\color[RGB]{154,83,0}\scriptstyle R_3 - R_1}}\;}\; \left[\begin{array}{@{\,}cc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;2\\ 0&amp;-2&amp;-2\\ 0&amp;1&amp;1\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\tfrac12 R_2}\;}\; \left[\begin{array}{@{\,}cc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;2\\ 0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1\\ 0&amp;1&amp;1\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \left[\begin{array}{@{\,}cc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;2\\ 0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1\\ 0&amp;0&amp;0\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">The last column is <em class="emphasis">not</em> a pivot column, so the system is consistent. Columns <span class="process-math">\(1\)</span> and <span class="process-math">\(2\)</span> are both pivot columns, so there are no free variables. By Theorem <a href="L02-session.html#thm-L02-exist-unique" class="xref" data-knowl="./knowl/xref/thm-L02-exist-unique.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.2.15: Existence and Uniqueness (supplementary; standard consequence of Notes, §1.2–§1.3)">1.2.15</a>(b) the solution is <em class="alert">unique</em>. Finishing the Jordan sweep, <span class="process-math">\(R_1 - R_2\)</span> gives <span class="process-math">\(\left[\begin{array}{@{\,}cc|c@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;1\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;1\\ 0&amp;0&amp;0\end{array}\right]\text{,}\)</span> so <span class="process-math">\((x_1,x_2) = (1,1)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-classify-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.16: Classifying by pivots, without back-substituting (supplementary)"><a tabindex="-1" href="#ex-L02-classify" title="Copy heading and permalink for Example 1.2.16: Classifying by pivots, without back-substituting (supplementary)" aria-label="Copy heading and permalink for Example 1.2.16: Classifying by pivots, without back-substituting (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L02-session.html#ex-L02-classify">In Context</a></span>
+</body>
+</html>

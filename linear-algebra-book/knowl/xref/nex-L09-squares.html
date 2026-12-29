@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="problem example-like"><h2 class="heading">
+<span class="type">Non-Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A set that scaling breaks (Notes, Ex. 4.11).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(H = \bigl\{ (r^2, s, r)^{\mathsf{T}} \bigm| r,s \in \mathbb{R} \bigr\}\text{.}\)</span> Then <span class="process-math">\(H\)</span> is <em class="emphasis">not</em> a subspace of <span class="process-math">\(\mathbb{R}^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#nex-L09-squares-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Why.</em> Take <span class="process-math">\(r = 1\)</span> and <span class="process-math">\(s = 0\text{,}\)</span> giving the element</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1^2\\ 0\\ 1\end{bmatrix} = \begin{bmatrix} 1\\ 0\\ 1\end{bmatrix} \in H .
+\end{equation*}
+</div>
+<div class="para">Now scale it by <span class="process-math">\(\alpha = 2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2\begin{bmatrix} 1\\ 0\\ 1\end{bmatrix} = \begin{bmatrix} 2\\ 0\\ 2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Is <span class="process-math">\((2,0,2)^{\mathsf{T}}\)</span> in <span class="process-math">\(H\text{?}\)</span> An element of <span class="process-math">\(H\)</span> has its <em class="emphasis">first</em> entry equal to the <em class="emphasis">square</em> of its third. Here the third entry is <span class="process-math">\(2\text{,}\)</span> so the first would have to be <span class="process-math">\(2^2 = 4\text{,}\)</span> not <span class="process-math">\(2\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 2\\ 0\\ 2\end{bmatrix} \notin H ,
+\end{equation*}
+</div>
+<div class="para">condition (ii) fails, and <span class="process-math">\(H\)</span> is not a subspace.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#nex-L09-squares-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">The underlying reason.</em> The defining relation “first entry <span class="process-math">\(=\)</span> (third entry)<span class="process-math">\(^2\)</span>” is <em class="emphasis">not linear</em>. Scaling multiplies the third entry by <span class="process-math">\(\alpha\)</span> but multiplies its square by <span class="process-math">\(\alpha^2\text{,}\)</span> and these disagree unless <span class="process-math">\(\alpha\)</span> is <span class="process-math">\(0\)</span> or <span class="process-math">\(1\text{.}\)</span> <em class="alert">Non-linear defining conditions are almost always fatal.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#nex-L09-squares-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Non-Example 3.2.4: A set that scaling breaks (Notes, Ex. 4.11)"><a tabindex="-1" href="#nex-L09-squares" title="Copy heading and permalink for Non-Example 3.2.4: A set that scaling breaks (Notes, Ex. 4.11)" aria-label="Copy heading and permalink for Non-Example 3.2.4: A set that scaling breaks (Notes, Ex. 4.11)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L09-session.html#nex-L09-squares">In Context</a></span>
+</body>
+</html>

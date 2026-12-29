@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Differentiating twice (supplementary).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(D_3 : \mathcal{P}_3 \to \mathcal{P}_2\)</span> and <span class="process-math">\(D_2 : \mathcal{P}_2 \to \mathcal{P}_1\)</span> both be differentiation, with bases <span class="process-math">\(\mathcal{B} = (1,t,t^2,t^3)\text{,}\)</span> <span class="process-math">\(\mathcal{C} = (1,t,t^2)\)</span> and <span class="process-math">\(\mathcal{D} = (1,t)\text{.}\)</span> Verify Theorem <a href="L19-session.html#thm-L19-comp" class="xref" data-knowl="./knowl/xref/thm-L19-comp.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.3.14: Matrix of a composite (Notes, Cor. 5.43)">4.3.14</a> for <span class="process-math">\(D_2 \circ D_3\)</span> (the second derivative).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-twice-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The two matrices.</em> From Example <a href="L19-session.html#ex-L19-diffmat" class="xref" data-knowl="./knowl/xref/ex-L19-diffmat.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 4.3.12: The matrix of differentiation (Notes, Ex. 5.46)">4.3.12</a>,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L19-diffmat.html">
+\begin{equation*}
+\left[D_3\right]_{\mathcal{C}}^{\mathcal{B}} = \begin{bmatrix} 0&amp;1&amp;0&amp;0\\ 0&amp;0&amp;2&amp;0\\ 0&amp;0&amp;0&amp;3\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">and by the same method (differentiate <span class="process-math">\(1, t, t^2\)</span> and take <span class="process-math">\(\mathcal{D}\)</span>-coordinates, noting <span class="process-math">\(D(1) = 0\text{,}\)</span> <span class="process-math">\(D(t) = 1\text{,}\)</span> <span class="process-math">\(D(t^2) = 2t\)</span>):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L19-diffmat.html">
+\begin{equation*}
+\left[D_2\right]_{\mathcal{D}}^{\mathcal{C}} = \begin{bmatrix} 0&amp;1&amp;0\\ 0&amp;0&amp;2\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-twice-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">The product.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[D_2\right]_{\mathcal{D}}^{\mathcal{C}}\left[D_3\right]_{\mathcal{C}}^{\mathcal{B}} = \begin{bmatrix} 0&amp;1&amp;0\\ 0&amp;0&amp;2\end{bmatrix} \begin{bmatrix} 0&amp;1&amp;0&amp;0\\ 0&amp;0&amp;2&amp;0\\ 0&amp;0&amp;0&amp;3\end{bmatrix} = \boxed{\begin{bmatrix} 0&amp;0&amp;2&amp;0\\ 0&amp;0&amp;0&amp;6\end{bmatrix}},
+\end{equation*}
+</div>
+<div class="para">computing entry by entry: row <span class="process-math">\(1\)</span> of the first times each column of the second gives <span class="process-math">\((0,\,0,\,2,\,0)\text{,}\)</span> and row <span class="process-math">\(2\)</span> gives <span class="process-math">\((0,\,0,\,0,\,6)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-twice-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Direct computation.</em> The second derivative sends <span class="process-math">\(1 \mapsto 0\text{,}\)</span> <span class="process-math">\(t \mapsto 0\text{,}\)</span> <span class="process-math">\(t^2 \mapsto 2\text{,}\)</span> <span class="process-math">\(t^3 \mapsto 6t\text{.}\)</span> Taking <span class="process-math">\(\mathcal{D}\)</span>-coordinates of these gives the columns</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 0\\ 0\end{bmatrix}, \begin{bmatrix} 0\\ 0\end{bmatrix}, \begin{bmatrix} 2\\ 0\end{bmatrix}, \begin{bmatrix} 0\\ 6\end{bmatrix}, \qquad\text{so}\qquad \boxed{\left[D_2 \circ D_3\right]_{\mathcal{D}}^{\mathcal{B}} = \begin{bmatrix} 0&amp;0&amp;2&amp;0\\ 0&amp;0&amp;0&amp;6\end{bmatrix}}.
+\end{equation*}
+</div>
+<div class="para">The two agree. ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-twice-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.16: Differentiating twice (supplementary)"><a tabindex="-1" href="#ex-L19-twice" title="Copy heading and permalink for Example 4.3.16: Differentiating twice (supplementary)" aria-label="Copy heading and permalink for Example 4.3.16: Differentiating twice (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L19-session.html#ex-L19-twice">In Context</a></span>
+</body>
+</html>

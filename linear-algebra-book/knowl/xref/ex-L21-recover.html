@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Recovering Example 5.1.1 (supplementary).</span>
+</h2>
+<div class="para">Where did the vectors <span class="process-math">\(\mathbf{u} = (1,1)^{\mathsf{T}}\)</span> and <span class="process-math">\(\mathbf{w} = (2,1)^{\mathsf{T}}\)</span> in Example <a href="L21-session.html#ex-L21-motiv" class="xref" data-knowl="./knowl/xref/ex-L21-motiv.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 5.1.1: A matrix that merely stretches two vectors (Notes, Ex. 6.1)">5.1.1</a> come from? Let us find them from scratch for <span class="process-math">\(A = \begin{bsmallmatrix} 1 &amp; 2\\ -1 &amp; 4\end{bsmallmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-recover-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Stage 1.</em> By Theorem <a href="L21-session.html#thm-L21-twobytwo" class="xref" data-knowl="./knowl/xref/thm-L21-twobytwo.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.1.13: Characteristic polynomial of a 2\times2 matrix (supplementary) [3]">5.1.13</a>, with <span class="process-math">\(\operatorname{tr}(A) = 1 + 4 = 5\)</span> and <span class="process-math">\(\operatorname{det}(A) = (1)(4) - (2)(-1) = 4 + 2 = 6\text{,}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L21-twobytwo.html">
+\begin{equation*}
+p(\lambda) = \lambda^2 - 5\lambda + 6 = (\lambda - 2)(\lambda - 3) ,
+\end{equation*}
+</div>
+<div class="para">so the eigenvalues are <span class="process-math">\(2\)</span> and <span class="process-math">\(3\text{.}\)</span> <em class="emphasis">(Check: <span class="process-math">\(2 + 3 = 5 = \operatorname{tr} A\)</span> and <span class="process-math">\(2\cdot3 = 6 = \operatorname{det} A\text{.}\)</span>)</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-recover-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Stage 2, <span class="process-math">\(\lambda = 3\text{.}\)</span></em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+A - 3I = \begin{bmatrix} -2 &amp; 2\\ -1 &amp; 1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\frac12 R_1}\;}\; \begin{bmatrix} 1 &amp; -1\\ -1 &amp; 1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 + R_1}\;}\; \begin{bmatrix} 1 &amp; -1\\ 0 &amp; 0\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(x_1 = x_2\text{:}\)</span> eigenvectors are the non-zero multiples of <span class="process-math">\((1,1)^{\mathsf{T}} = \mathbf{u}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-recover-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Stage 2, <span class="process-math">\(\lambda = 2\text{.}\)</span></em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+A - 2I = \begin{bmatrix} -1 &amp; 2\\ -1 &amp; 2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - R_1}\;}\; \begin{bmatrix} -1 &amp; 2\\ 0 &amp; 0\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(-x_1 + 2x_2 = 0\text{,}\)</span> i.e. <span class="process-math">\(x_1 = 2x_2\text{:}\)</span> eigenvectors are the non-zero multiples of <span class="process-math">\((2,1)^{\mathsf{T}} = \mathbf{w}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-recover-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So the “lucky” vectors of the opening example were not lucky at all — they are exactly what the method produces.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-recover-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.15: Recovering Example 5.1.1 (supplementary)"><a tabindex="-1" href="#ex-L21-recover" title="Copy heading and permalink for Example 5.1.15: Recovering Example 5.1.1 (supplementary)" aria-label="Copy heading and permalink for Example 5.1.15: Recovering Example 5.1.1 (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21-session.html#ex-L21-recover">In Context</a></span>
+</body>
+</html>

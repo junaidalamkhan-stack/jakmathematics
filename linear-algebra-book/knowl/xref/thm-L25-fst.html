@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.1.30</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Fundamental Subspace Theorem (Notes, Thm 7.12, extended).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(A \in \mathbb{R}^{m\times n}\text{.}\)</span> Then</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="thm-L25-fst-2-1-2">
+<li>
+<div class="para">
+<span class="process-math">\(N(A) = \operatorname{row}(A)^{\perp}\)</span>  and  <span class="process-math">\(\operatorname{row}(A) = N(A)^{\perp}\)</span>   (in <span class="process-math">\(\mathbb{R}^n\)</span>);<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L25-fst-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#thm-L25-fst-2-1-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(N(A^{\mathsf{T}}) = \operatorname{col}(A)^{\perp}\)</span>  and  <span class="process-math">\(\operatorname{col}(A) = N(A^{\mathsf{T}})^{\perp}\)</span>   (in <span class="process-math">\(\mathbb{R}^m\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L25-fst-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#thm-L25-fst-2-1-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="para">In words: <em class="emphasis">the row space and null space are orthogonal complements in <span class="process-math">\(\mathbb{R}^n\text{,}\)</span> and the column space and left null space are orthogonal complements in <span class="process-math">\(\mathbb{R}^m\text{.}\)</span></em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L25-fst-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 6.1.30: Fundamental Subspace Theorem (Notes, Thm 7.12, extended)"><a tabindex="-1" href="#thm-L25-fst" title="Copy heading and permalink for Theorem 6.1.30: Fundamental Subspace Theorem (Notes, Thm 7.12, extended)" aria-label="Copy heading and permalink for Theorem 6.1.30: Fundamental Subspace Theorem (Notes, Thm 7.12, extended)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">(a), first equation.</em> Call the rows of <span class="process-math">\(A\)</span> <span class="process-math">\(\mathbf{r}_1^{\mathsf{T}}, \ldots, \mathbf{r}_m^{\mathsf{T}}\text{;}\)</span> then <span class="process-math">\(\operatorname{row}(A) = \operatorname{Span}(\mathbf{r}_1, \ldots, \mathbf{r}_m)\text{.}\)</span> The <span class="process-math">\(i\)</span>-th entry of <span class="process-math">\(A\mathbf{x}\)</span> is (row <span class="process-math">\(i\)</span>)<span class="process-math">\(\cdot\mathbf{x} = \mathbf{r}_i\cdot\mathbf{x}\text{.}\)</span> So for <span class="process-math">\(\mathbf{x} \in \mathbb{R}^n\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L25-dimperp.html">
+\begin{align*}
+\mathbf{x} \in N(A) &amp;\iff A\mathbf{x} = \mathbf{0}\\
+&amp;\iff \mathbf{r}_i\cdot\mathbf{x} = 0 \ \text{ for every } i = 1, \ldots, m &amp;&amp; \text{(each entry of } A\mathbf{x} \text{ is zero)}\\
+&amp;\iff \mathbf{x} \text{ is orthogonal to every row of } A\\
+&amp;\iff \mathbf{x} \in \operatorname{row}(A)^{\perp} &amp;&amp; \text{(Theorem }\text{6.1.21}\text{(b), rows span } \operatorname{row}(A)\text{).}
+\end{align*}
+</div>
+<div class="para">
+<em class="alert">(a), second equation.</em> Take complements of both sides of the first and use Theorem <a href="L25-session.html#thm-L25-dimperp" class="xref" data-knowl="./knowl/xref/thm-L25-dimperp.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.1.27: Dimension and double complement (Notes, Thm 7.28)">6.1.27</a>(b): <span class="process-math">\(N(A)^{\perp} = \bigl(\operatorname{row}(A)^{\perp}\bigr)^{\perp} = \operatorname{row}(A)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L25-fst-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(b)</em> Apply (a) to the <span class="process-math">\(n\times m\)</span> matrix <span class="process-math">\(A^{\mathsf{T}}\text{.}\)</span> Its rows are the columns of <span class="process-math">\(A\text{,}\)</span> so <span class="process-math">\(\operatorname{row}(A^{\mathsf{T}}) = \operatorname{col}(A)\text{,}\)</span> and (a) gives <span class="process-math">\(N(A^{\mathsf{T}}) = \operatorname{col}(A)^{\perp}\)</span> and <span class="process-math">\(\operatorname{col}(A) = N(A^{\mathsf{T}})^{\perp}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L25-fst-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 6.1.30.1"><a tabindex="-1" href="#thm-L25-fst-3" title="Copy heading and permalink for Proof 6.1.30.1" aria-label="Copy heading and permalink for Proof 6.1.30.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L25-session.html#thm-L25-fst">In Context</a></span>
+</body>
+</html>

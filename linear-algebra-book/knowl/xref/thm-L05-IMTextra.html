@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two more equivalent conditions (supplementary) [3,5].</span>
+</h2>
+<div class="para logical">
+<div class="para">For a square <span class="process-math">\(n\times n\)</span> matrix <span class="process-math">\(A\text{,}\)</span> each of the following is equivalent to statements (a)–(d) of Theorem <a href="L05-session.html#thm-L05-IMT" class="xref" data-knowl="./knowl/xref/thm-L05-IMT.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.5.11: Invertible Matrix Theorem (Notes, Thm. 2.41)">1.5.11</a>:</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="thm-L05-IMTextra-2-1-4">
+<li>
+<div class="para">
+<span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span> has a <em class="emphasis">unique</em> solution for every <span class="process-math">\(\mathbf{b} \in \mathbb{R}^n\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-2-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#thm-L05-IMTextra-2-1-4-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li>
+<div class="para">the reduced row echelon form of <span class="process-math">\(A\)</span> is <span class="process-math">\(I\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-2-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#thm-L05-IMTextra-2-1-4-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 1.5.12: Two more equivalent conditions (supplementary) [3,5]"><a tabindex="-1" href="#thm-L05-IMTextra" title="Copy heading and permalink for Theorem 1.5.12: Two more equivalent conditions (supplementary) [3,5]" aria-label="Copy heading and permalink for Theorem 1.5.12: Two more equivalent conditions (supplementary) [3,5]">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">(a) <span class="process-math">\(\Rightarrow\)</span> (e).</em> Suppose <span class="process-math">\(A\)</span> is invertible and let <span class="process-math">\(\mathbf{b} \in \mathbb{R}^n\)</span> be arbitrary. Then <span class="process-math">\(\mathbf{x} = A^{-1}\mathbf{b}\)</span> is a solution, since</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A(A^{-1}\mathbf{b}) = (AA^{-1})\mathbf{b} = I\mathbf{b} = \mathbf{b} .
+\end{equation*}
+</div>
+<div class="para">For uniqueness, suppose <span class="process-math">\(\mathbf{y}\)</span> is any solution, so <span class="process-math">\(A\mathbf{y} = \mathbf{b}\text{.}\)</span> Multiplying on the left by <span class="process-math">\(A^{-1}\)</span> gives</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A^{-1} A\mathbf{y} = A^{-1} \mathbf{b} \quad\Longrightarrow\quad I\mathbf{y} = A^{-1}\mathbf{b} \quad\Longrightarrow\quad \mathbf{y} = A^{-1}\mathbf{b} .
+\end{equation*}
+</div>
+<div class="para">So every solution equals <span class="process-math">\(A^{-1}\mathbf{b}\text{,}\)</span> and the solution is unique.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(e) <span class="process-math">\(\Rightarrow\)</span> (b).</em> Assume (e). Taking the particular choice <span class="process-math">\(\mathbf{b} = \mathbf{0}\text{,}\)</span> the system <span class="process-math">\(A\mathbf{x} = \mathbf{0}\)</span> has a unique solution. Since <span class="process-math">\(\mathbf{x} = \mathbf{0}\)</span> is always a solution of a homogeneous system, that unique solution must be <span class="process-math">\(\mathbf{0}\text{.}\)</span> This is statement (b).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(c) <span class="process-math">\(\Leftrightarrow\)</span> (f).</em> The reduced row echelon form of a matrix is unique (Lecture 2). If the RREF of <span class="process-math">\(A\)</span> is <span class="process-math">\(I\text{,}\)</span> then <span class="process-math">\(A\)</span> is row equivalent to <span class="process-math">\(I\)</span> by definition, giving (c). Conversely, the proof of (b) <span class="process-math">\(\Rightarrow\)</span> (c) above showed that whenever <span class="process-math">\(A\)</span> is row equivalent to <span class="process-math">\(I\)</span> the reduction may be carried all the way to reduced row echelon form, producing <span class="process-math">\(I\text{;}\)</span> by uniqueness of the RREF, that <em class="emphasis">is</em> the RREF of <span class="process-math">\(A\text{.}\)</span> So (c) and (f) are equivalent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Since (e) sits between (a) and (b), which are already known to be equivalent, and (f) is equivalent to (c), all six statements are equivalent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L05-IMTextra-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.5.12.1"><a tabindex="-1" href="#thm-L05-IMTextra-3" title="Copy heading and permalink for Proof 1.5.12.1" aria-label="Copy heading and permalink for Proof 1.5.12.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L05-session.html#thm-L05-IMTextra">In Context</a></span>
+</body>
+</html>

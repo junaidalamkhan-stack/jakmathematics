@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.2.28</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Classification of <span class="process-math">\(2\times 2\)</span> orthogonal matrices (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Every <span class="process-math">\(2\times 2\)</span> orthogonal matrix has one of the two forms</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\underbrace{\begin{bmatrix}\cos\theta &amp; -\sin\theta\\ \sin\theta &amp; \cos\theta\end{bmatrix}}_{\text{rotation by }\theta,\ \operatorname{det} = 1} \qquad\text{or}\qquad \underbrace{\begin{bmatrix}\cos\theta &amp; \sin\theta\\ \sin\theta &amp; -\cos\theta\end{bmatrix}}_{\text{reflection},\ \operatorname{det} = -1}
+\end{equation*}
+</div>
+<div class="para">for some angle <span class="process-math">\(\theta\text{.}\)</span> The second is the reflection in the line through the origin at angle <span class="process-math">\(\theta/2\)</span> to the <span class="process-math">\(x_1\)</span>-axis.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L26-classify-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 6.2.28: Classification of 2\times 2 orthogonal matrices (supplementary)"><a tabindex="-1" href="#thm-L26-classify" title="Copy heading and permalink for Theorem 6.2.28: Classification of 2\times 2 orthogonal matrices (supplementary)" aria-label="Copy heading and permalink for Theorem 6.2.28: Classification of 2\times 2 orthogonal matrices (supplementary)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Let <span class="process-math">\(Q = [\,\mathbf{q}_1\ \mathbf{q}_2\,]\)</span> be orthogonal.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L26-classify-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">First column.</em> <span class="process-math">\(\mathbf{q}_1\)</span> is a unit vector in <span class="process-math">\(\mathbb{R}^2\text{,}\)</span> so it lies on the unit circle: <span class="process-math">\(\mathbf{q}_1 = (\cos\theta, \sin\theta)^{\mathsf{T}}\)</span> for some <span class="process-math">\(\theta\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L26-classify-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Second column.</em> <span class="process-math">\(\mathbf{q}_2\)</span> is orthogonal to <span class="process-math">\(\mathbf{q}_1\text{.}\)</span> In <span class="process-math">\(\mathbb{R}^2\text{,}\)</span> the vectors orthogonal to <span class="process-math">\((c, s)^{\mathsf{T}}\)</span> are the multiples of <span class="process-math">\((-s, c)^{\mathsf{T}}\)</span> (Lecture 25: the complement of a line in <span class="process-math">\(\mathbb{R}^2\)</span> is a line, and <span class="process-math">\((-s,c)\cdot(c,s) = 0\)</span>). So <span class="process-math">\(\mathbf{q}_2 = t(-s, c)^{\mathsf{T}}\text{,}\)</span> and <span class="process-math">\(\lVert \mathbf{q}_2\rVert = |t|\sqrt{s^2 + c^2} = |t| = 1\)</span> gives <span class="process-math">\(t = \pm 1\text{.}\)</span> The choice <span class="process-math">\(t = 1\)</span> gives the rotation; <span class="process-math">\(t = -1\)</span> gives <span class="process-math">\(\mathbf{q}_2 = (s, -c)^{\mathsf{T}}\text{,}\)</span> the second form. Their determinants are <span class="process-math">\(c^2 + s^2 = 1\)</span> and <span class="process-math">\(-c^2 - s^2 = -1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L26-classify-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The second form is a reflection.</em> Let <span class="process-math">\(\varphi = \theta/2\text{.}\)</span> Using the subtraction formulas for <span class="process-math">\(\cos\)</span> and <span class="process-math">\(\sin\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix}\cos\theta &amp; \sin\theta\\ \sin\theta &amp; -\cos\theta\end{bmatrix} \begin{bmatrix}\cos\varphi\\ \sin\varphi\end{bmatrix} = \begin{bmatrix}\cos(\theta - \varphi)\\ \sin(\theta - \varphi)\end{bmatrix} = \begin{bmatrix}\cos\varphi\\ \sin\varphi\end{bmatrix},
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix}\cos\theta &amp; \sin\theta\\ \sin\theta &amp; -\cos\theta\end{bmatrix} \begin{bmatrix}-\sin\varphi\\ \cos\varphi\end{bmatrix} = \begin{bmatrix}\sin\varphi\\ -\cos\varphi\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">So the matrix fixes the direction at angle <span class="process-math">\(\varphi\)</span> and reverses the perpendicular direction: it is the reflection in that line.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L26-classify-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 6.2.28.1"><a tabindex="-1" href="#thm-L26-classify-3" title="Copy heading and permalink for Proof 6.2.28.1" aria-label="Copy heading and permalink for Proof 6.2.28.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L26-session.html#thm-L26-classify">In Context</a></span>
+</body>
+</html>

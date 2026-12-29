@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Spotting a zero determinant (Notes, Ex. 3.13).</span>
+</h2>
+<div class="para logical">
+<div class="para">Compute</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{vmatrix}3&amp;-1&amp;2&amp;-5\\ 0&amp;5&amp;-3&amp;-6\\ -6&amp;7&amp;-7&amp;4\\ -5&amp;-8&amp;0&amp;9\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-zero-ex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Rather than expanding, look for structure. Adding <span class="process-math">\(2\)</span> times row 1 to row 3 gives, entry by entry,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-rowops.html ./knowl/xref/cor-L07-zerodet.html">
+\begin{equation*}
+\bigl(-6 + 2(3),\; 7 + 2(-1),\; -7 + 2(2),\; 4 + 2(-5)\bigr) = (0,\; 5,\; -3,\; -6),
+\end{equation*}
+</div>
+<div class="para">which is <em class="emphasis">exactly row 2</em>. By Theorem <a href="L07-session.html#thm-L07-rowops" class="xref" data-knowl="./knowl/xref/thm-L07-rowops.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.2.1: Row operations and determinants (Notes, Thm. 3.11)">2.2.1</a>(c) this operation leaves the determinant unchanged:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-rowops.html ./knowl/xref/cor-L07-zerodet.html">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}3&amp;-1&amp;2&amp;-5\\ 0&amp;5&amp;-3&amp;-6\\ 0&amp;5&amp;-3&amp;-6\\ -5&amp;-8&amp;0&amp;9\end{vmatrix}.
+\end{equation*}
+</div>
+<div class="para">This matrix has two identical rows, so by Corollary <a href="L07-session.html#cor-L07-zerodet" class="xref" data-knowl="./knowl/xref/cor-L07-zerodet.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 2.2.3: Zero determinants for free (supplementary)">2.2.3</a>(b),</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L07-rowops.html ./knowl/xref/cor-L07-zerodet.html">
+\begin{equation*}
+\operatorname{det}(A) = 0 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-zero-ex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Equivalently, and just as the notes present it: subtract row 2 from row 3 — another Type III operation, so still no change — to obtain a zero row,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A) = \begin{vmatrix}3&amp;-1&amp;2&amp;-5\\ 0&amp;5&amp;-3&amp;-6\\ 0&amp;0&amp;0&amp;0\\ -5&amp;-8&amp;0&amp;9\end{vmatrix} = 0,
+\end{equation*}
+</div>
+<div class="para">by a cofactor expansion across the third row.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L07-zero-ex-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.2.4: Spotting a zero determinant (Notes, Ex. 3.13)"><a tabindex="-1" href="#ex-L07-zero-ex" title="Copy heading and permalink for Example 2.2.4: Spotting a zero determinant (Notes, Ex. 3.13)" aria-label="Copy heading and permalink for Example 2.2.4: Spotting a zero determinant (Notes, Ex. 3.13)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07-session.html#ex-L07-zero-ex">In Context</a></span>
+</body>
+</html>

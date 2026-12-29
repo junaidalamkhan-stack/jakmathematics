@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4.20</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An inconsistent system, and why.</span>
+</h2>
+<div class="para logical">
+<div class="para">Determine whether the system with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1 &amp; 2\\ 2 &amp; 4\\ 3 &amp; 6\end{bmatrix}, \qquad \mathbf{b} = \begin{bmatrix} 1\\ 1\\ 1\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">is consistent.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-inconsistent-geo-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution — the algebra.</em> Row-reduce the augmented matrix:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{cc|c} 1 &amp; 2 &amp; 1\\ 2 &amp; 4 &amp; 1\\ 3 &amp; 6 &amp; 1\end{array}\right] \xrightarrow{\;\substack{R_2 - 2R_1\\ R_3 - 3R_1}\;} \left[\begin{array}{cc|c} 1 &amp; 2 &amp; 1\\ 0 &amp; 0 &amp; -1\\ 0 &amp; 0 &amp; -2\end{array}\right] \xrightarrow{\;-R_2\;} \left[\begin{array}{cc|c} 1 &amp; 2 &amp; 1\\ 0 &amp; 0 &amp; 1\\ 0 &amp; 0 &amp; -2\end{array}\right] \xrightarrow{\;R_3 + 2R_2\;} \left[\begin{array}{cc|c} 1 &amp; 2 &amp; 1\\ 0 &amp; 0 &amp; 1\\ 0 &amp; 0 &amp; 0\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Row 2 reads <span class="process-math">\(0 = 1\text{.}\)</span> By the Existence and Uniqueness Theorem of Lecture 2 the system is <em class="alert">inconsistent</em> — the last column has become a pivot column.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-inconsistent-geo-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution — the geometry.</em> Now look at the columns of <span class="process-math">\(A\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L04-consistency.html">
+\begin{equation*}
+\mathbf{a}_1 = \begin{bmatrix} 1\\ 2\\ 3\end{bmatrix}, \qquad \mathbf{a}_2 = \begin{bmatrix} 2\\ 4\\ 6\end{bmatrix} = 2\mathbf{a}_1 .
+\end{equation*}
+</div>
+<div class="para">The second column is a multiple of the first, so by the warning above the span does <em class="emphasis">not</em> fill up a plane — it collapses to the single <em class="alert">line</em> through the origin in the direction <span class="process-math">\((1,2,3)\text{.}\)</span> Every reachable vector has the form</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L04-consistency.html">
+\begin{equation*}
+x_1\mathbf{a}_1 + x_2\mathbf{a}_2 = (x_1 + 2x_2)\begin{bmatrix} 1\\ 2\\ 3\end{bmatrix} = t\begin{bmatrix} 1\\ 2\\ 3\end{bmatrix} \quad\text{for some } t \in \mathbb{R},
+\end{equation*}
+</div>
+<div class="para">i.e. has its second entry twice its first and its third entry three times its first. But <span class="process-math">\(\mathbf{b} = (1,1,1)\)</span> fails this: we would need <span class="process-math">\(1 = 2\cdot 1\text{.}\)</span> So <span class="process-math">\(\mathbf{b}\)</span> is <em class="emphasis">off the line</em>, hence outside the span, hence — by Theorem <a href="L04-session.html#thm-L04-consistency" class="xref" data-knowl="./knowl/xref/thm-L04-consistency.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.4.19: Consistency Theorem for Linear Systems (Notes, Thm. 2.31)">1.4.19</a> — the system is inconsistent. The two methods agree, as they must.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-inconsistent-geo-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.4.20: An inconsistent system, and why"><a tabindex="-1" href="#ex-L04-inconsistent-geo" title="Copy heading and permalink for Example 1.4.20: An inconsistent system, and why" aria-label="Copy heading and permalink for Example 1.4.20: An inconsistent system, and why">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04-session.html#ex-L04-inconsistent-geo">In Context</a></span>
+</body>
+</html>

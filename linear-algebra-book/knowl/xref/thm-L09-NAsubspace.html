@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title"><span class="process-math">\(N(A)\)</span> is a subspace (Notes, Thm. 4.15).</span>
+</h2>
+<div class="para">If <span class="process-math">\(A \in \mathbb{R}^{m\times n}\text{,}\)</span> then <span class="process-math">\(N(A)\)</span> is a subspace of <span class="process-math">\(\mathbb{R}^n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 3.2.8: N(A) is a subspace (Notes, Thm. 4.15)"><a tabindex="-1" href="#thm-L09-NAsubspace" title="Copy heading and permalink for Theorem 3.2.8: N(A) is a subspace (Notes, Thm. 4.15)" aria-label="Copy heading and permalink for Theorem 3.2.8: N(A) is a subspace (Notes, Thm. 4.15)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">We run the subspace test.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1: <span class="process-math">\(N(A)\)</span> is nonempty.</em> We check <span class="process-math">\(\mathbf{0} \in N(A)\text{.}\)</span> By Lecture 4, multiplying any matrix by the zero vector gives the zero vector: <span class="process-math">\(A\mathbf{0} = \mathbf{0}\text{.}\)</span> So <span class="process-math">\(\mathbf{0}\)</span> satisfies the defining condition, and <span class="process-math">\(\mathbf{0} \in N(A)\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: closure under addition.</em> Let <span class="process-math">\(\mathbf{x}, \mathbf{y} \in N(A)\text{.}\)</span> By Definition <a href="L09-session.html#def-L09-nullspace" class="xref" data-knowl="./knowl/xref/def-L09-nullspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 3.2.7: Null space (Notes, Def. 4.14)">3.2.7</a> this means precisely</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L09-nullspace.html">
+\begin{equation*}
+A\mathbf{x} = \mathbf{0} \qquad\text{and}\qquad A\mathbf{y} = \mathbf{0} .
+\end{equation*}
+</div>
+<div class="para">We must show <span class="process-math">\(A(\mathbf{x}+\mathbf{y}) = \mathbf{0}\text{.}\)</span> Compute:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L09-nullspace.html">
+\begin{equation*}
+\begin{aligned} A(\mathbf{x} + \mathbf{y}) &amp;= A\mathbf{x} + A\mathbf{y} &amp;&amp;\small \color[RGB]{102,102,102}\text{[distributivity, Lecture 3]}\\ &amp;= \mathbf{0} + \mathbf{0} &amp;&amp;\small \color[RGB]{102,102,102}\text{[both hypotheses]}\\ &amp;= \mathbf{0} . &amp;&amp;\small \color[RGB]{102,102,102}\text{[}\textbf{(A3)}\text{]} \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Hence <span class="process-math">\(\mathbf{x} + \mathbf{y} \in N(A)\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: closure under scalar multiplication.</em> Let <span class="process-math">\(\mathbf{x} \in N(A)\)</span> and let <span class="process-math">\(\alpha \in \mathbb{R}\text{.}\)</span> Then <span class="process-math">\(A\mathbf{x} = \mathbf{0}\text{,}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} A(\alpha\mathbf{x}) &amp;= \alpha(A\mathbf{x}) &amp;&amp;\small \color[RGB]{102,102,102}\text{[Theorem 3.1(e) of Lecture 3]}\\ &amp;= \alpha\mathbf{0} &amp;&amp;\small \color[RGB]{102,102,102}\text{[hypothesis]}\\ &amp;= \mathbf{0} . &amp;&amp;\small \color[RGB]{102,102,102}\text{[Theorem 5.2(b) of Lecture 8]} \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Hence <span class="process-math">\(\alpha\mathbf{x} \in N(A)\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<span class="process-math">\(N(A)\)</span> is nonempty and closed under both operations, so by Definition <a href="L09-session.html#def-L09-subspace" class="xref" data-knowl="./knowl/xref/def-L09-subspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 3.2.1: Subspace (Notes, Def. 4.6)">3.2.1</a> it is a subspace of <span class="process-math">\(\mathbb{R}^n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">[<em class="emphasis">Correction in this edition:</em> the original cites “Theorem 5.2(e) of Lecture 3” for <span class="process-math">\(A(\alpha\mathbf{x})=\alpha(A\mathbf{x})\text{;}\)</span> in Lecture 3 this rule is Theorem 3.1(e), <span class="process-math">\(\alpha(AB)=(\alpha A)B=A(\alpha B)\)</span> (Notes, Thm. 2.12), applied with <span class="process-math">\(B=\mathbf{x}\text{.}\)</span> The distributive law used in Step 2 is Theorem 3.1(c) of the same lecture.]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L09-NAsubspace-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 3.2.8.1"><a tabindex="-1" href="#thm-L09-NAsubspace-3" title="Copy heading and permalink for Proof 3.2.8.1" aria-label="Copy heading and permalink for Proof 3.2.8.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L09-session.html#thm-L09-NAsubspace">In Context</a></span>
+</body>
+</html>

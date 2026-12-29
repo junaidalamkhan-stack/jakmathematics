@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The characteristic polynomial (expanding Notes, §6.1).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(A\)</span> be an <span class="process-math">\(n\times n\)</span> matrix. Then <span class="process-math">\(p(\lambda) = \operatorname{det}(A - \lambda I)\)</span> is a polynomial in <span class="process-math">\(\lambda\)</span> of degree exactly <span class="process-math">\(n\text{,}\)</span> with</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="thm-L21-deg-2-1-6">
+<li>
+<div class="para">leading coefficient <span class="process-math">\((-1)^n\text{,}\)</span> i.e. <span class="process-math">\(p(\lambda) = (-1)^n\lambda^n + (\text{lower powers})\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-2-1-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#thm-L21-deg-2-1-6-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li>
+<div class="para">constant term <span class="process-math">\(p(0) = \operatorname{det}(A)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-2-1-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#thm-L21-deg-2-1-6-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 5.1.11: The characteristic polynomial (expanding Notes, §6.1)"><a tabindex="-1" href="#thm-L21-deg" title="Copy heading and permalink for Theorem 5.1.11: The characteristic polynomial (expanding Notes, §6.1)" aria-label="Copy heading and permalink for Theorem 5.1.11: The characteristic polynomial (expanding Notes, §6.1)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="alert">(a)</em> By induction on <span class="process-math">\(n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Base case <span class="process-math">\(n = 1\text{.}\)</span></em> Here <span class="process-math">\(A = [a]\)</span> and <span class="process-math">\(p(\lambda) = a - \lambda = (-1)^1\lambda + a\text{:}\)</span> degree <span class="process-math">\(1\text{,}\)</span> leading coefficient <span class="process-math">\(-1\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Inductive step.</em> Assume the result for <span class="process-math">\((n-1)\times(n-1)\)</span> matrices. Expand <span class="process-math">\(\operatorname{det}(A - \lambda I)\)</span> along its first row:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+p(\lambda) = \underbrace{(a_{11} - \lambda)\,\operatorname{det}(A_{11} - \lambda I_{n-1})}_{\text{the } j = 1 \text{ term}} \;+\; \sum_{j=2}^{n}(-1)^{1+j}a_{1j}\,\operatorname{det}\bigl((A - \lambda I)_{1j}\bigr) .
+\end{equation*}
+</div>
+<div class="para">Here <span class="process-math">\(A_{11}\)</span> is <span class="process-math">\(A\)</span> with row <span class="process-math">\(1\)</span> and column <span class="process-math">\(1\)</span> deleted. Deleting row <span class="process-math">\(1\)</span> and column <span class="process-math">\(1\)</span> of <span class="process-math">\(A - \lambda I\)</span> gives exactly <span class="process-math">\(A_{11} - \lambda I_{n-1}\text{,}\)</span> because the remaining diagonal entries still carry the <span class="process-math">\(-\lambda\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">The <span class="process-math">\(j = 1\)</span> term.</em> By the inductive hypothesis <span class="process-math">\(\operatorname{det}(A_{11} - \lambda I_{n-1}) = (-1)^{n-1}\lambda^{n-1} + (\text{lower})\text{.}\)</span> Multiplying by <span class="process-math">\((a_{11} - \lambda)\text{,}\)</span> the highest power comes from <span class="process-math">\((-\lambda)\cdot(-1)^{n-1}\lambda^{n-1} = (-1)^n\lambda^n\text{.}\)</span> So this term has degree <span class="process-math">\(n\)</span> and leading coefficient <span class="process-math">\((-1)^n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">The terms with <span class="process-math">\(j \geq 2\text{.}\)</span></em> The only entries of <span class="process-math">\(A - \lambda I\)</span> involving <span class="process-math">\(\lambda\)</span> are the <span class="process-math">\(n\)</span> diagonal ones. Deleting row <span class="process-math">\(1\)</span> removes the <span class="process-math">\((1,1)\)</span> entry; deleting column <span class="process-math">\(j \geq 2\)</span> removes the <span class="process-math">\((j,j)\)</span> entry. So <span class="process-math">\((A - \lambda I)_{1j}\)</span> contains at most <span class="process-math">\(n - 2\)</span> entries involving <span class="process-math">\(\lambda\text{,}\)</span> and by Lemma <a href="L21-session.html#lem-L21-count" class="xref" data-knowl="./knowl/xref/lem-L21-count.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 5.1.10: Counting the \lambda’s (supplementary)">5.1.10</a> its determinant has degree at most <span class="process-math">\(n - 2\text{.}\)</span> Multiplying by the constant <span class="process-math">\(a_{1j}\)</span> keeps the degree at most <span class="process-math">\(n-2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Adding up.</em> Only the <span class="process-math">\(j = 1\)</span> term reaches degree <span class="process-math">\(n\text{,}\)</span> so the <span class="process-math">\(\lambda^n\)</span> coefficient of <span class="process-math">\(p(\lambda)\)</span> is exactly <span class="process-math">\((-1)^n \neq 0\text{.}\)</span> Hence <span class="process-math">\(p\)</span> has degree exactly <span class="process-math">\(n\)</span> with leading coefficient <span class="process-math">\((-1)^n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(b)</em> The constant term of any polynomial is its value at <span class="process-math">\(\lambda = 0\text{,}\)</span> and <span class="process-math">\(p(0) = \operatorname{det}(A - 0\cdot I) = \operatorname{det}(A)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-deg-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1.11.1"><a tabindex="-1" href="#thm-L21-deg-3" title="Copy heading and permalink for Proof 5.1.11.1" aria-label="Copy heading and permalink for Proof 5.1.11.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21-session.html#thm-L21-deg">In Context</a></span>
+</body>
+</html>

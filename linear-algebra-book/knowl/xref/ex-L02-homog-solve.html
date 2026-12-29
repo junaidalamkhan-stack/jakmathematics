@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.24</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Solving a homogeneous system (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Find all solutions of</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcrcrcr} x_1 &amp; + &amp; 2x_2 &amp; + &amp; 3x_3 &amp; = &amp; 0\\ 2x_1 &amp; + &amp; 5x_2 &amp; + &amp; 7x_3 &amp; = &amp; 0 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-homog-solve-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> This is a <span class="process-math">\(2 \times 3\)</span> homogeneous system: <span class="process-math">\(m = 2 &lt; 3 = n\text{,}\)</span> so it is underdetermined, and Theorem <a href="L02-session.html#thm-L02-nontrivial" class="xref" data-knowl="./knowl/xref/thm-L02-nontrivial.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.2.23: Non-trivial solutions (Notes, Thm. 1.22)">1.2.23</a> guarantees non-trivial solutions before we compute anything. Let us find them.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L02-nontrivial.html">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;2&amp;3&amp;{\bbox[2px,border:1px solid #0F766E;border-radius:3px]{{\color[RGB]{15,118,110}{\mathbf 0}}}}\\ {\bbox[2px,border:1px dashed #B06A00;background-color:#FFF5E3]{{2}}}&amp;5&amp;7&amp;{\bbox[2px,border:1px solid #0F766E;border-radius:3px]{{\color[RGB]{15,118,110}{\mathbf 0}}}}\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 2R_1}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;{\bbox[2px,border:1px dotted #0F766E;background-color:#E9F6F4]{{2}}}&amp;3&amp;{\bbox[2px,border:1px solid #0F766E;border-radius:3px]{{\color[RGB]{15,118,110}{\mathbf 0}}}}\\ {\color[RGB]{154,160,166}0}&amp;{\bbox[2px,border:2px solid #C1272D;background-color:#F6E1E2;border-radius:0.6em]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;{\bbox[2px,border:1px solid #0F766E;border-radius:3px]{{\color[RGB]{15,118,110}{\mathbf 0}}}}\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_1 - 2R_2}\;}\; \left[\begin{array}{@{\,}ccc|c@{\,}}{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;{\color[RGB]{15,118,110}\boldsymbol{0}}&amp;1&amp;{\bbox[2px,border:1px solid #0F766E;border-radius:3px]{{\color[RGB]{15,118,110}{\mathbf 0}}}}\\ 0&amp;{\bbox[2px,border:1px solid #C1272D;border-radius:50%]{{\color[RGB]{193,39,45}{\boldsymbol{1}}}}}&amp;1&amp;{\bbox[2px,border:1px solid #0F766E;border-radius:3px]{{\color[RGB]{15,118,110}{\mathbf 0}}}}\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Step by step: row 2 becomes <span class="process-math">\((2{-}2,\; 5{-}4,\; 7{-}6 \mid 0{-}0) = (0,1,1\mid 0)\text{;}\)</span> then row 1 becomes <span class="process-math">\((1,\; 2{-}2,\; 3{-}2 \mid 0{-}0) = (1,0,1 \mid 0)\text{.}\)</span> Observe how the constants column stayed <span class="process-math">\(\mathbf{0}\)</span> throughout, exactly as predicted.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-homog-solve-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Pivot columns are <span class="process-math">\(1\)</span> and <span class="process-math">\(2\text{;}\)</span> so <span class="process-math">\({\color[RGB]{193,39,45}\boldsymbol{x_1}}, {\color[RGB]{193,39,45}\boldsymbol{x_2}}\)</span> are leading and <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_3}}\)</span> is free. Setting <span class="process-math">\({\color[RGB]{31,111,178}\mathbf{x_3}} = \alpha\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_2 = -\alpha, \qquad x_1 = -\alpha .
+\end{equation*}
+</div>
+<div class="para">The solution set is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl\{\,(-\alpha,\, -\alpha,\, \alpha) \;\bigm|\; \alpha \in \mathbb{R} \,\bigr\} \;=\; \bigl\{\, \alpha\,(-1,-1,1) \;\bigm|\; \alpha \in \mathbb{R} \,\bigr\}.
+\end{equation*}
+</div>
+<div class="para">Taking <span class="process-math">\(\alpha = 0\)</span> recovers the trivial solution <span class="process-math">\((0,0,0)\text{;}\)</span> every other <span class="process-math">\(\alpha\)</span> gives a non-trivial one. <em class="alert">Check</em> with <span class="process-math">\(\alpha = 1\text{,}\)</span> i.e. <span class="process-math">\((-1,-1,1)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-1 + 2(-1) + 3(1) = -1 - 2 + 3 = 0 \;\checkmark, \qquad 2(-1) + 5(-1) + 7(1) = -2 - 5 + 7 = 0 \;\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L02-homog-solve-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.24: Solving a homogeneous system (supplementary)"><a tabindex="-1" href="#ex-L02-homog-solve" title="Copy heading and permalink for Example 1.2.24: Solving a homogeneous system (supplementary)" aria-label="Copy heading and permalink for Example 1.2.24: Solving a homogeneous system (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L02-session.html#ex-L02-homog-solve">In Context</a></span>
+</body>
+</html>

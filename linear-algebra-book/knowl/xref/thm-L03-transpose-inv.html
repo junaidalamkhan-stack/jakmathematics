@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.32</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Transpose of an inverse (Notes, Thm. 2.22).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(A\)</span> be invertible. Then <span class="process-math">\(A^{\mathsf{T}}\)</span> is invertible and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(A^{\mathsf{T}}\bigr)^{-1} = \bigl(A^{-1}\bigr)^{\mathsf{T}} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L03-transpose-inv-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 1.3.32: Transpose of an inverse (Notes, Thm. 2.22)"><a tabindex="-1" href="#thm-L03-transpose-inv" title="Copy heading and permalink for Theorem 1.3.32: Transpose of an inverse (Notes, Thm. 2.22)" aria-label="Copy heading and permalink for Theorem 1.3.32: Transpose of an inverse (Notes, Thm. 2.22)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">We must show that the matrix <span class="process-math">\(\bigl(A^{-1}\bigr)^{\mathsf{T}}\)</span> satisfies both requirements of Definition <a href="L03-session.html#def-L03-inverse" class="xref" data-knowl="./knowl/xref/def-L03-inverse.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.3.22: Inverse of a matrix (Notes, Def. 2.16)">1.3.22</a> with respect to <span class="process-math">\(A^{\mathsf{T}}\text{.}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L03-inverse.html ./knowl/xref/thm-L03-transposelaws.html">
+\begin{equation*}
+A^{\mathsf{T}} \bigl(A^{-1}\bigr)^{\mathsf{T}} \;\overset{(1)}{=}\; \bigl(A^{-1} A\bigr)^{\mathsf{T}} \;\overset{(2)}{=}\; I^{\mathsf{T}} \;\overset{(3)}{=}\; I,
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L03-inverse.html ./knowl/xref/thm-L03-transposelaws.html">
+\begin{equation*}
+\bigl(A^{-1}\bigr)^{\mathsf{T}} A^{\mathsf{T}} \;\overset{(4)}{=}\; \bigl(A A^{-1}\bigr)^{\mathsf{T}} \;\overset{(5)}{=}\; I^{\mathsf{T}} \;\overset{(6)}{=}\; I .
+\end{equation*}
+</div>
+<div class="para">Justifications: (1) and (4) are Theorem <a href="L03-session.html#thm-L03-transposelaws" class="xref" data-knowl="./knowl/xref/thm-L03-transposelaws.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.3.30: Properties of the transpose (Notes, Thm. 2.21)">1.3.30</a>(d) read from right to left — note how the reversal in that law is exactly what puts the factors back into the useful order; (2) and (5) use <span class="process-math">\(A^{-1} A = A A^{-1} = I\text{;}\)</span> (3) and (6) hold because <span class="process-math">\(I\)</span> is symmetric, so <span class="process-math">\(I^{\mathsf{T}} = I\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L03-transpose-inv-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Both equations hold, so <span class="process-math">\(A^{\mathsf{T}}\)</span> is invertible with inverse <span class="process-math">\(\bigl(A^{-1}\bigr)^{\mathsf{T}}\text{,}\)</span> and by Theorem <a href="L03-session.html#thm-L03-unique-inv" class="xref" data-knowl="./knowl/xref/thm-L03-unique-inv.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.3.24: Uniqueness of the inverse (Notes, Thm. 2.17)">1.3.24</a> that inverse is unique.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L03-transpose-inv-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.3.32.1"><a tabindex="-1" href="#thm-L03-transpose-inv-3" title="Copy heading and permalink for Proof 1.3.32.1" aria-label="Copy heading and permalink for Proof 1.3.32.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L03-session.html#thm-L03-transpose-inv">In Context</a></span>
+</body>
+</html>

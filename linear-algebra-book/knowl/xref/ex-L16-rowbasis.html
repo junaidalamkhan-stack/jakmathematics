@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.9.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing a row space basis and the rank (Notes, Ex. 4.66).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1 &amp; -3 &amp; 2\\ 1 &amp; -2 &amp; 1\\ 2 &amp; -5 &amp; 3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-rowbasis-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: reduce to echelon form.</em> Clear column 1:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} R_2 - R_1 &amp;= (1{-}1,\; -2{+}3,\; 1{-}2) = (0,\,1,\,-1),\\ R_3 - 2R_1 &amp;= (2{-}2,\; -5{+}6,\; 3{-}4) = (0,\,1,\,-1), \end{aligned}
+\end{equation*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; -3 &amp; 2\\ 1 &amp; -2 &amp; 1\\ 2 &amp; -5 &amp; 3\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - R_1\\ R_3 - 2R_1}}\;}\; \begin{bmatrix} {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; -3 &amp; 2\\ 0 &amp; 1 &amp; -1\\ 0 &amp; 1 &amp; -1\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">Rows 2 and 3 are now identical, so subtracting eliminates one of them:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - R_2 = (0,\,0,\,0), \qquad\text{giving}\qquad \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \begin{bmatrix} {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; -3 &amp; 2\\ 0 &amp; {\color[RGB]{193,39,45}\boldsymbol{1}} &amp; -1\\ 0 &amp; 0 &amp; 0\end{bmatrix}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-rowbasis-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: read off the answer.</em> The echelon form has two non-zero rows, so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\bigl\{\, (1\ \, {-}3\ \, 2),\;\; (0\ \, 1\ \, {-}1) \,\bigr\}}
+\end{equation*}
+</div>
+<div class="para">is a basis for <span class="process-math">\(\operatorname{row}(A)\text{,}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{rank} A = 2} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-rowbasis-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">What this tells us about <span class="process-math">\(A\text{.}\)</span></em> The matrix has three rows but only two independent ones — so one equation of the system <span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span> is redundant. Indeed, tracing the operations back, row 3 of <span class="process-math">\(A\)</span> equals row 1 plus row 2:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(1\ \, {-}3\ \, 2) + (1\ \, {-}2\ \, 1) = (2\ \, {-}5\ \, 3) . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L16-rowbasis-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.9.5: Computing a row space basis and the rank (Notes, Ex. 4.66)"><a tabindex="-1" href="#ex-L16-rowbasis" title="Copy heading and permalink for Example 3.9.5: Computing a row space basis and the rank (Notes, Ex. 4.66)" aria-label="Copy heading and permalink for Example 3.9.5: Computing a row space basis and the rank (Notes, Ex. 4.66)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L16-session.html#ex-L16-rowbasis">In Context</a></span>
+</body>
+</html>

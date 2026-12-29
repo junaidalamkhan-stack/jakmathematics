@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.7.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An infinite-dimensional space (Notes, Ex. 4.48).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(\mathcal{P}\)</span> denote the set of <em class="emphasis">all</em> polynomials with real coefficients — of any degree, with no bound. Then <span class="process-math">\(\mathcal{P}\)</span> is infinite dimensional.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-infinite-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">First, <span class="process-math">\(\mathcal{P}\)</span> really is a vector space.</em> It is a subset of the vector space <span class="process-math">\(C[-1,1]\)</span> of continuous functions (indeed of <span class="process-math">\(C[a,b]\)</span> for any <span class="process-math">\(a &lt; b\)</span>), and it is closed under addition and scalar multiplication — the sum of two polynomials is a polynomial, and a scalar multiple of a polynomial is a polynomial. So by the subspace test of Lecture 9, <span class="process-math">\(\mathcal{P}\)</span> is a vector space.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-infinite-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Now suppose, for contradiction, that <span class="process-math">\(\mathcal{P}\)</span> were finite dimensional</em>, say <span class="process-math">\(\operatorname{dim}\mathcal{P} = d\text{.}\)</span> By Corollary <a href="L14-session.html#cor-L14-hasbasis" class="xref" data-knowl="./knowl/xref/cor-L14-hasbasis.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 3.7.6: Finite-dimensional spaces have a finite basis (Notes, Cor. 4.45)">3.7.6</a> it would then have a basis of <span class="process-math">\(d\)</span> vectors, and in particular a <em class="emphasis">spanning set</em> of size <span class="process-math">\(d\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-infinite-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Consider the <span class="process-math">\(d+1\)</span> monomials</div>
+<div class="displaymath process-math">
+\begin{equation*}
+1,\ t,\ t^2,\ \ldots,\ t^d .
+\end{equation*}
+</div>
+<div class="para">These are linearly independent: if <span class="process-math">\(c_0 + c_1t + \cdots + c_dt^d\)</span> is the zero polynomial then all its coefficients vanish, so <span class="process-math">\(c_0 = c_1 = \cdots = c_d = 0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-infinite-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now apply Theorem <a href="L14-session.html#thm-L14-steinitz" class="xref" data-knowl="./knowl/xref/thm-L14-steinitz.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.7.2: Steinitz exchange lemma (Notes, Thm. 4.40)">3.7.2</a> with these <span class="process-math">\(d+1\)</span> independent vectors and the spanning set of size <span class="process-math">\(d\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L14-steinitz.html">
+\begin{equation*}
+d + 1 \leq d ,
+\end{equation*}
+</div>
+<div class="para">which is absurd. Hence <span class="process-math">\(\mathcal{P}\)</span> is not finite dimensional.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-infinite-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">For the same reason <span class="process-math">\(C[a,b]\)</span> and <span class="process-math">\(C^1[a,b]\)</span> are infinite dimensional, since each contains all the monomials. Infinite-dimensional spaces are central to many parts of modern pure and applied mathematics — functional analysis, quantum mechanics, signal processing — but for the rest of this module we concentrate on the finite-dimensional case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-infinite-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.7.8: An infinite-dimensional space (Notes, Ex. 4.48)"><a tabindex="-1" href="#ex-L14-infinite" title="Copy heading and permalink for Example 3.7.8: An infinite-dimensional space (Notes, Ex. 4.48)" aria-label="Copy heading and permalink for Example 3.7.8: An infinite-dimensional space (Notes, Ex. 4.48)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14-session.html#ex-L14-infinite">In Context</a></span>
+</body>
+</html>

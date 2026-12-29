@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Checking closure numerically.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1 &amp; 2 &amp; 3\\ 0 &amp; 4 &amp; 5\\ 0 &amp; 0 &amp; 6\end{bmatrix}, \qquad B = \begin{bmatrix} 2 &amp; 1 &amp; 0\\ 0 &amp; 3 &amp; 1\\ 0 &amp; 0 &amp; 4\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">both upper triangular. Computing <span class="process-math">\(AB\)</span> entry by entry:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (AB)_{11} &amp;= 1(2) + 2(0) + 3(0) = 2, &amp; (AB)_{12} &amp;= 1(1) + 2(3) + 3(0) = 1 + 6 = 7,\\ (AB)_{13} &amp;= 1(0) + 2(1) + 3(4) = 2 + 12 = 14, &amp; (AB)_{21} &amp;= 0(2) + 4(0) + 5(0) = 0,\\ (AB)_{22} &amp;= 0(1) + 4(3) + 5(0) = 12, &amp; (AB)_{23} &amp;= 0(0) + 4(1) + 5(4) = 4 + 20 = 24,\\ (AB)_{31} &amp;= 0(2) + 0(0) + 6(0) = 0, &amp; (AB)_{32} &amp;= 0(1) + 0(3) + 6(0) = 0,\\ (AB)_{33} &amp;= 0(0) + 0(1) + 6(4) = 24. &amp; &amp; \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+AB = \begin{bmatrix} 2 &amp; 7 &amp; 14\\ 0 &amp; 12 &amp; 24\\ 0 &amp; 0 &amp; 24\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">which is upper triangular. ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-tri-product-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Observe the three entries below the diagonal: each came out as a sum in which <em class="emphasis">every term</em> was zero, exactly as the proof predicted. Observe too that the diagonal of <span class="process-math">\(AB\)</span> is <span class="process-math">\((2, 12, 24) = (1\cdot 2,\; 4 \cdot 3,\; 6 \cdot 4)\)</span> — the diagonals simply multiplied, just as for diagonal matrices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L04-tri-product-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.4.10: Checking closure numerically"><a tabindex="-1" href="#ex-L04-tri-product" title="Copy heading and permalink for Example 1.4.10: Checking closure numerically" aria-label="Copy heading and permalink for Example 1.4.10: Checking closure numerically">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04-session.html#ex-L04-tri-product">In Context</a></span>
+</body>
+</html>

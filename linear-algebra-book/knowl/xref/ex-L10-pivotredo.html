@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Redoing Example 3.3.9(d) with the pivot test (supplementary).</span>
+</h2>
+<div class="para">Do <span class="process-math">\((1,2,4)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((2,1,3)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((4,-1,1)^{\mathsf{T}}\)</span> span <span class="process-math">\(\mathbb{R}^3\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-pivotredo-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Form the matrix with these as <em class="emphasis">columns</em> and row-reduce:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} 1&amp;2&amp;4\\ 2&amp;1&amp;-1\\ 4&amp;3&amp;1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - 2R_1\\ R_3 - 4R_1}}\;}\; \begin{bmatrix} 1&amp;2&amp;4\\ 0&amp;-3&amp;-9\\ 0&amp;-5&amp;-15\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">using <span class="process-math">\(R_2 - 2R_1 = (0,\,1{-}4,\,-1{-}8) = (0,-3,-9)\)</span> and <span class="process-math">\(R_3 - 4R_1 = (0,\,3{-}8,\,1{-}16) = (0,-5,-15)\text{.}\)</span> Continuing,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\tfrac13 R_2}\;}\; \begin{bmatrix} 1&amp;2&amp;4\\ 0&amp;1&amp;3\\ 0&amp;-5&amp;-15\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 + 5R_2}\;}\; \begin{bmatrix} 1&amp;2&amp;4\\ 0&amp;1&amp;3\\ 0&amp;0&amp;0\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">since <span class="process-math">\(R_3 + 5R_2 = (0,\,-5{+}5,\,-15{+}15) = (0,0,0)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-pivotredo-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Row 3 has <em class="emphasis">no pivot</em>. By Theorem <a href="L10-session.html#thm-L10-pivottest" class="xref" data-knowl="./knowl/xref/thm-L10-pivottest.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.3.10: The pivot test for spanning \mathbb{R}^m (supplementary) [3,4]">3.3.10</a> the columns do not span <span class="process-math">\(\mathbb{R}^3\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-pivotredo-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Compare the effort: three row operations, no symbolic right-hand side, no determinant. When the question is simply <em class="emphasis">yes or no</em>, this is the method to use.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-pivotredo-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.3.11: Redoing Example 3.3.9(d) with the pivot test (supplementary)"><a tabindex="-1" href="#ex-L10-pivotredo" title="Copy heading and permalink for Example 3.3.11: Redoing Example 3.3.9(d) with the pivot test (supplementary)" aria-label="Copy heading and permalink for Example 3.3.11: Redoing Example 3.3.9(d) with the pivot test (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10-session.html#ex-L10-pivotredo">In Context</a></span>
+</body>
+</html>

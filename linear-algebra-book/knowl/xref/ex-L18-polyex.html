@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.2.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A map on polynomials, prescribed on a basis (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">The monomials <span class="process-math">\((1, t, t^2)\)</span> form a basis of <span class="process-math">\(\mathcal{P}_2\)</span> (Lecture 13). By Theorem <a href="L18-session.html#thm-L18-basis" class="xref" data-knowl="./knowl/xref/thm-L18-basis.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.2.9: Existence and uniqueness (Notes, Prop. 5.15)">4.2.9</a> there is a unique linear map <span class="process-math">\(L : \mathcal{P}_2 \to \mathcal{P}_2\)</span> with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L18-basis.html">
+\begin{equation*}
+L(1) = t, \qquad L(t) = t^2, \qquad L(t^2) = 1 .
+\end{equation*}
+</div>
+<div class="para">Compute <span class="process-math">\(L(2 - 3t + t^2)\)</span> and <span class="process-math">\(L(p)\)</span> for a general <span class="process-math">\(p\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-polyex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> The coordinates of <span class="process-math">\(2 - 3t + t^2\)</span> in the basis <span class="process-math">\((1,t,t^2)\)</span> are <span class="process-math">\(2\text{,}\)</span> <span class="process-math">\(-3\)</span> and <span class="process-math">\(1\)</span> — we simply read off the coefficients. So by linearity,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} L(2 - 3t + t^2) &amp;= 2L(1) - 3L(t) + 1L(t^2)\\ &amp;= 2t - 3t^2 + 1\\ &amp;= \boxed{1 + 2t - 3t^2} . \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-polyex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">In general,</em> for <span class="process-math">\(p(t) = a + bt + ct^2\text{,}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L18-basis.html">
+\begin{equation*}
+L(p) = aL(1) + bL(t) + cL(t^2) = at + bt^2 + c = \boxed{c + at + bt^2} .
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(L\)</span> cyclically permutes the coefficients. Note that we never needed a formula for <span class="process-math">\(L\)</span> in advance — <em class="alert">the three prescribed values <em class="emphasis">are</em> the definition</em>, and Theorem <a href="L18-session.html#thm-L18-basis" class="xref" data-knowl="./knowl/xref/thm-L18-basis.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.2.9: Existence and uniqueness (Notes, Prop. 5.15)">4.2.9</a> guarantees they determine a genuine linear map.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L18-polyex-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.2.12: A map on polynomials, prescribed on a basis (supplementary)"><a tabindex="-1" href="#ex-L18-polyex" title="Copy heading and permalink for Example 4.2.12: A map on polynomials, prescribed on a basis (supplementary)" aria-label="Copy heading and permalink for Example 4.2.12: A map on polynomials, prescribed on a basis (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L18-session.html#ex-L18-polyex">In Context</a></span>
+</body>
+</html>

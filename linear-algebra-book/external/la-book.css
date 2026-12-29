@@ -1,0 +1,17 @@
+/* Box colours that follow the printed book's colour key */
+.ptx-content .assemblage-like { border-width: 0 0 0 4px; border-style: solid; border-radius: 4px; padding: 0.6em 1em; margin: 1.2em 0; }
+.ptx-content .assemblage-like[id^="why-"], .ptx-content .assemblage-like[id^="geo-"] { border-color: #0F766E; background: #E9F6F4; }
+.ptx-content .assemblage-like[id^="warn-"] { border-color: #B3261E; background: #FDEFEE; }
+.ptx-content .assemblage-like[id^="alg-"] { border-color: #B06A00; background: #FFF5E3; }
+.ptx-content .assemblage-like[id^="inv-"] { border-color: #7B1E3A; background: #F7ECEF; }
+.ptx-content .assemblage-like[id^="key-"], .ptx-content .assemblage-like[id^="prev-"] { border-color: #00ADEF; background: #E6F7FD; }
+.ptx-content .assemblage-like[id^="def-"] { border-color: #1B5E8C; background: #EDF4FA; }
+.ptx-content .assemblage-like[id^="box-"] { border-color: #9AA0A6; background: #F5F5F3; }
+.ptx-content .assemblage-like > .heading .title { font-weight: 700; }
+.ptx-content .assemblage-like[id^="why-"] > .heading .title, .ptx-content .assemblage-like[id^="geo-"] > .heading .title { color: #0F766E; }
+.ptx-content .assemblage-like[id^="warn-"] > .heading .title { color: #B3261E; }
+.ptx-content .assemblage-like[id^="alg-"] > .heading .title { color: #8A5300; }
+.ptx-content .assemblage-like[id^="inv-"] > .heading .title { color: #7B1E3A; }
+.ptx-content .assemblage-like[id^="key-"] > .heading .title, .ptx-content .assemblage-like[id^="prev-"] > .heading .title { color: #007FB0; }
+.ptx-content .image-box img { max-width: 100%; }
+body.dark-mode .ptx-content .image-box img, :root.dark-mode .ptx-content .image-box img { background: #fff; }

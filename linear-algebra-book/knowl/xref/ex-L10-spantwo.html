@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The span of two vectors is a subspace (Notes, Ex. 4.19).</span>
+</h2>
+<div class="para">Given vectors <span class="process-math">\(\mathbf{v}_1\)</span> and <span class="process-math">\(\mathbf{v}_2\)</span> in a vector space <span class="process-math">\(V\text{,}\)</span> show that <span class="process-math">\(H = \operatorname{Span}(\mathbf{v}_1, \mathbf{v}_2)\)</span> is a subspace of <span class="process-math">\(V\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-spantwo-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> We run the subspace test from Lecture 9.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-spantwo-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 1: <span class="process-math">\(H\)</span> is nonempty.</em> Taking both weights to be zero,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+0\mathbf{v}_1 + 0\mathbf{v}_2 = \mathbf{0} + \mathbf{0} = \mathbf{0} ,
+\end{equation*}
+</div>
+<div class="para">using Theorem 5.1(a) of Lecture 8 (that <span class="process-math">\(0\mathbf{u} = \mathbf{0}\)</span>) and then <em class="alert">(A3)</em>. So <span class="process-math">\(\mathbf{0} \in H\text{,}\)</span> and <span class="process-math">\(H\)</span> is not empty. ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-spantwo-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 2: closure under addition.</em> Let <span class="process-math">\(\mathbf{u}\)</span> and <span class="process-math">\(\mathbf{w}\)</span> be arbitrary vectors in <span class="process-math">\(H\text{.}\)</span> By Definition <a href="L10-session.html#def-L10-span" class="xref" data-knowl="./knowl/xref/def-L10-span.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 3.3.1: Span (Notes, Def. 4.17)">3.3.1</a> this means there are scalars <span class="process-math">\(\alpha_1, \alpha_2\)</span> and <span class="process-math">\(\beta_1, \beta_2\)</span> with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L10-span.html">
+\begin{equation*}
+\mathbf{u} = \alpha_1\mathbf{v}_1 + \alpha_2\mathbf{v}_2 , \qquad \mathbf{w} = \beta_1\mathbf{v}_1 + \beta_2\mathbf{v}_2 .
+\end{equation*}
+</div>
+<div class="para">Adding and regrouping — using <em class="alert">(A1)</em> to reorder, <em class="alert">(A2)</em> to rebracket, and <em class="alert">(A6)</em> to collect the coefficients of each <span class="process-math">\(\mathbf{v}_i\)</span> —</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L10-span.html">
+\begin{equation*}
+\begin{aligned} \mathbf{u} + \mathbf{w} &amp;= (\alpha_1\mathbf{v}_1 + \alpha_2\mathbf{v}_2) + (\beta_1\mathbf{v}_1 + \beta_2\mathbf{v}_2)\\ &amp;= (\alpha_1\mathbf{v}_1 + \beta_1\mathbf{v}_1) + (\alpha_2\mathbf{v}_2 + \beta_2\mathbf{v}_2) &amp;&amp;\small \color[RGB]{102,102,102}\text{[}\textbf{(A1)}\text{, }\textbf{(A2)}\text{]}\\ &amp;= (\alpha_1 + \beta_1)\mathbf{v}_1 + (\alpha_2 + \beta_2)\mathbf{v}_2 . &amp;&amp;\small \color[RGB]{102,102,102}\text{[}\textbf{(A6)}\text{]} \end{aligned}
+\end{equation*}
+</div>
+<div class="para">The final line is a linear combination of <span class="process-math">\(\mathbf{v}_1\)</span> and <span class="process-math">\(\mathbf{v}_2\text{,}\)</span> with weights <span class="process-math">\(\alpha_1+\beta_1\)</span> and <span class="process-math">\(\alpha_2+\beta_2\text{.}\)</span> So <span class="process-math">\(\mathbf{u} + \mathbf{w} \in H\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-spantwo-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 3: closure under scalar multiplication.</em> Let <span class="process-math">\(\mathbf{u} \in H\text{,}\)</span> say <span class="process-math">\(\mathbf{u} = \alpha_1\mathbf{v}_1 + \alpha_2\mathbf{v}_2\text{,}\)</span> and let <span class="process-math">\(\gamma\)</span> be a scalar. Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \gamma\mathbf{u} &amp;= \gamma(\alpha_1\mathbf{v}_1 + \alpha_2\mathbf{v}_2)\\ &amp;= \gamma(\alpha_1\mathbf{v}_1) + \gamma(\alpha_2\mathbf{v}_2) &amp;&amp;\small \color[RGB]{102,102,102}\text{[}\textbf{(A5)}\text{]}\\ &amp;= (\gamma\alpha_1)\mathbf{v}_1 + (\gamma\alpha_2)\mathbf{v}_2 , &amp;&amp;\small \color[RGB]{102,102,102}\text{[}\textbf{(A7)}\text{]} \end{aligned}
+\end{equation*}
+</div>
+<div class="para">again a linear combination of <span class="process-math">\(\mathbf{v}_1\)</span> and <span class="process-math">\(\mathbf{v}_2\text{.}\)</span> So <span class="process-math">\(\gamma\mathbf{u} \in H\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-spantwo-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<span class="process-math">\(H\)</span> is nonempty and closed under both operations, hence <span class="process-math">\(H\)</span> is a subspace of <span class="process-math">\(V\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L10-spantwo-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.3.5: The span of two vectors is a subspace (Notes, Ex. 4.19)"><a tabindex="-1" href="#ex-L10-spantwo" title="Copy heading and permalink for Example 3.3.5: The span of two vectors is a subspace (Notes, Ex. 4.19)" aria-label="Copy heading and permalink for Example 3.3.5: The span of two vectors is a subspace (Notes, Ex. 4.19)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10-session.html#ex-L10-spantwo">In Context</a></span>
+</body>
+</html>

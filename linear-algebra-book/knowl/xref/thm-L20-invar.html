@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.4.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Invariants of similarity (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">If <span class="process-math">\(A \sim B\text{,}\)</span> then</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="thm-L20-invar-2-1-2">
+<li>
+<div class="para">
+<span class="process-math">\(\operatorname{det}(A) = \operatorname{det}(B)\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#thm-L20-invar-2-1-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\operatorname{tr}(A) = \operatorname{tr}(B)\text{,}\)</span> where <span class="process-math">\(\operatorname{tr}\)</span> denotes the sum of the diagonal entries;<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#thm-L20-invar-2-1-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\operatorname{rank}(A) = \operatorname{rank}(B)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-2-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#thm-L20-invar-2-1-2-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.4.13: Invariants of similarity (supplementary)"><a tabindex="-1" href="#thm-L20-invar" title="Copy heading and permalink for Theorem 4.4.13: Invariants of similarity (supplementary)" aria-label="Copy heading and permalink for Theorem 4.4.13: Invariants of similarity (supplementary)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Write <span class="process-math">\(B = P^{-1} A P\)</span> with <span class="process-math">\(P\)</span> invertible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(a) Determinant.</em> By the multiplicative property of determinants (Lecture 7),</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(B) = \operatorname{det}(P^{-1} A P) = \operatorname{det}(P^{-1})\,\operatorname{det}(A)\,\operatorname{det}(P) .
+\end{equation*}
+</div>
+<div class="para">Also <span class="process-math">\(\operatorname{det}(P^{-1}) = 1/\operatorname{det}(P)\text{,}\)</span> since <span class="process-math">\(\operatorname{det}(P^{-1})\operatorname{det}(P) = \operatorname{det}(P^{-1} P) = \operatorname{det}(I_n) = 1\text{.}\)</span> Substituting and cancelling,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(B) = \frac{1}{\operatorname{det}(P)}\,\operatorname{det}(A)\,\operatorname{det}(P) = \operatorname{det}(A) .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(b) Trace.</em> We first record a useful fact: for any <span class="process-math">\(X, Y \in \mathbb{R}^{n\times n}\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{tr}(XY) = \sum_{i=1}^{n}(XY)_{ii} = \sum_{i=1}^{n}\sum_{j=1}^{n} X_{ij}Y_{ji} ,
+\end{equation*}
+</div>
+<div class="para">while</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{tr}(YX) = \sum_{j=1}^{n}(YX)_{jj} = \sum_{j=1}^{n}\sum_{i=1}^{n} Y_{ji}X_{ij} .
+\end{equation*}
+</div>
+<div class="para">These are the same double sum with the order of summation exchanged, so <span class="process-math">\(\operatorname{tr}(XY) = \operatorname{tr}(YX)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now apply this with <span class="process-math">\(X = P^{-1}\)</span> and <span class="process-math">\(Y = AP\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{tr}(B) = \operatorname{tr}\bigl(P^{-1}(AP)\bigr) = \operatorname{tr}\bigl((AP)P^{-1}\bigr) = \operatorname{tr}\bigl(A(PP^{-1})\bigr) = \operatorname{tr}(A I_n) = \operatorname{tr}(A) .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(c) Rank.</em> By Theorem <a href="L20-session.html#thm-L20-meaning" class="xref" data-knowl="./knowl/xref/thm-L20-meaning.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.4.11: The meaning of similarity (supplementary)">4.4.11</a>, <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> represent the same operator <span class="process-math">\(M\)</span> in two bases. By Lecture 19, the rank of the matrix of a map equals <span class="process-math">\(\operatorname{rank}(M) = \operatorname{dim}\bigl(\operatorname{im}(M)\bigr)\text{,}\)</span> a number attached to the map itself and not to any basis. Hence <span class="process-math">\(\operatorname{rank}(A) = \operatorname{rank}(M) = \operatorname{rank}(B)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L20-invar-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.4.13.1"><a tabindex="-1" href="#thm-L20-invar-3" title="Copy heading and permalink for Proof 4.4.13.1" aria-label="Copy heading and permalink for Proof 4.4.13.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20-session.html#thm-L20-invar">In Context</a></span>
+</body>
+</html>

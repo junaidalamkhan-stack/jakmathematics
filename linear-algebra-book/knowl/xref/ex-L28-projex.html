@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.4.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Projecting onto a plane given by a non-orthogonal basis.</span>
+</h2>
+<div class="para">Find the point of <span class="process-math">\(H = \operatorname{Span}\bigl((1, 1, 0)^{\mathsf{T}}, (1, 0, 1)^{\mathsf{T}}\bigr)\)</span> closest to <span class="process-math">\(\mathbf{y} = (1, 2, 3)^{\mathsf{T}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-projex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The spanning vectors are not orthogonal (<span class="process-math">\(1 + 0 + 0 = 1 \ne 0\)</span>), so Lecture 27’s formula cannot be used directly. Gram–Schmidt (Example <a href="L28-session.html#ex-L28-threed" class="xref" data-knowl="./knowl/xref/ex-L28-threed.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 6.4.11: Three vectors in \mathbb{R}^3">6.4.11</a>, steps 1–2) gives the orthogonal basis <span class="process-math">\(\mathbf{v}_1 = (1,1,0)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\(\mathbf{v}_2 = (1,-1,2)^{\mathsf{T}}\)</span> of the same plane. Now</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L28-threed.html ./knowl/xref/ex-L28-threed.html">
+\begin{equation*}
+\mathbf{y}\cdot\mathbf{v}_1 = 1 + 2 + 0 = 3,\qquad \mathbf{y}\cdot\mathbf{v}_2 = 1 - 2 + 6 = 5,
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-L28-threed.html ./knowl/xref/ex-L28-threed.html">
+\begin{equation*}
+\operatorname{proj}_H\mathbf{y} = \frac32\begin{bmatrix}1\\1\\0\end{bmatrix} + \frac56\begin{bmatrix}1\\-1\\2\end{bmatrix} = \begin{bmatrix}\frac32 + \frac56\\[2pt] \frac32 - \frac56\\[2pt] \frac{10}{6}\end{bmatrix} = \begin{bmatrix}7/3\\ 2/3\\ 5/3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Check.</em> <span class="process-math">\(\mathbf{y} - \operatorname{proj}_H\mathbf{y} = \bigl(-\tfrac43, \tfrac43, \tfrac43\bigr)^{\mathsf{T}} = \tfrac43(-1, 1, 1)^{\mathsf{T}}\text{,}\)</span> which is orthogonal to <span class="process-math">\(\mathbf{v}_1\)</span> (<span class="process-math">\(-1 + 1 + 0 = 0\)</span>) and to <span class="process-math">\(\mathbf{v}_2\)</span> (<span class="process-math">\(-1 - 1 + 2 = 0\)</span>). ✓  It is a multiple of <span class="process-math">\(\mathbf{v}_3\)</span> from Example <a href="L28-session.html#ex-L28-threed" class="xref" data-knowl="./knowl/xref/ex-L28-threed.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 6.4.11: Three vectors in \mathbb{R}^3">6.4.11</a>, as it must be: <span class="process-math">\(H^{\perp}\)</span> is the line through <span class="process-math">\(\mathbf{v}_3\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-projex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Distance</em> from <span class="process-math">\(\mathbf{y}\)</span> to <span class="process-math">\(H\text{:}\)</span> <span class="process-math">\(\tfrac43\sqrt3 = \tfrac{4}{\sqrt3} \approx 2.31\text{.}\)</span>[<em class="emphasis">Clarified in this edition:</em> <span class="process-math">\(\operatorname{dist}(\mathbf{y},H)=\bigl\|\tfrac43(-1,1,1)^{\mathsf{T}}\bigr\|=\tfrac43\sqrt3=\tfrac{4\sqrt3}{3}=\tfrac{4}{\sqrt3}\approx2.309\text{,}\)</span> so <span class="process-math">\(\operatorname{dist}(\mathbf{y},H)^2=\tfrac{16}{9}\cdot3=\tfrac{16}3\text{.}\)</span>]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L28-projex-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.4.14: Projecting onto a plane given by a non-orthogonal basis"><a tabindex="-1" href="#ex-L28-projex" title="Copy heading and permalink for Example 6.4.14: Projecting onto a plane given by a non-orthogonal basis" aria-label="Copy heading and permalink for Example 6.4.14: Projecting onto a plane given by a non-orthogonal basis">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L28-session.html#ex-L28-projex">In Context</a></span>
+</body>
+</html>

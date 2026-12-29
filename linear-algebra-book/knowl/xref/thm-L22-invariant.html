@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Similar matrices share a characteristic polynomial (Notes, Thm. 6.10).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> be <span class="process-math">\(n\times n\)</span> matrices, and suppose they are similar, with <span class="process-math">\(B = P^{-1} AP\)</span> for some invertible <span class="process-math">\(P\text{.}\)</span> Then <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> have the same characteristic polynomial, and consequently the same eigenvalues.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L22-invariant-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 5.2.13: Similar matrices share a characteristic polynomial (Notes, Thm. 6.10)"><a tabindex="-1" href="#thm-L22-invariant" title="Copy heading and permalink for Theorem 5.2.13: Similar matrices share a characteristic polynomial (Notes, Thm. 6.10)" aria-label="Copy heading and permalink for Theorem 5.2.13: Similar matrices share a characteristic polynomial (Notes, Thm. 6.10)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: rewrite <span class="process-math">\(B - \lambda I\)</span> as a similarity.</em> The key idea is to write the identity matrix in a form that lets us factor <span class="process-math">\(P^{-1}\)</span> and <span class="process-math">\(P\)</span> out of both terms. Since <span class="process-math">\(P^{-1} P = I\text{,}\)</span> we have <span class="process-math">\(\lambda I = \lambda P^{-1} P = P^{-1}(\lambda I)P\text{.}\)</span> Therefore</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} B - \lambda I &amp;= P^{-1} AP - \lambda I\\ &amp;= P^{-1} AP - P^{-1}(\lambda I)P &amp;&amp;\small \color[RGB]{102,102,102}\text{[}{\lambda I = P^{-1}(\lambda I)P}\text{]}\\ &amp;= P^{-1}\bigl(AP - \lambda I P\bigr) &amp;&amp;\small \color[RGB]{102,102,102}\text{[factor }{P^{-1}}\text{ on the left]}\\ &amp;= P^{-1}\,(A - \lambda I)\,P . &amp;&amp;\small \color[RGB]{102,102,102}\text{[factor }{P}\text{ on the right]} \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(B - \lambda I\)</span> is similar to <span class="process-math">\(A - \lambda I\text{,}\)</span> <em class="emphasis">via the same matrix <span class="process-math">\(P\)</span></em>, for every scalar <span class="process-math">\(\lambda\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L22-invariant-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: take determinants.</em> By the multiplicativity of determinants (Lecture 7),</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(B - \lambda I) = \operatorname{det}(P^{-1})\,\operatorname{det}(A - \lambda I)\,\operatorname{det}(P) .
+\end{equation*}
+</div>
+<div class="para">The two outer factors are numbers, so they may be multiplied together first:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(P^{-1})\,\operatorname{det}(P) = \operatorname{det}(P^{-1} P) = \operatorname{det}(I) = 1 .
+\end{equation*}
+</div>
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(B - \lambda I) = \operatorname{det}(A - \lambda I)
+\end{equation*}
+</div>
+<div class="para">for every <span class="process-math">\(\lambda\text{:}\)</span> the two characteristic polynomials are identical.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L22-invariant-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: eigenvalues.</em> By Lecture 21 the eigenvalues are exactly the real roots of the characteristic polynomial. Identical polynomials have identical roots.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L22-invariant-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.2.13.1"><a tabindex="-1" href="#thm-L22-invariant-3" title="Copy heading and permalink for Proof 5.2.13.1" aria-label="Copy heading and permalink for Proof 5.2.13.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22-session.html#thm-L22-invariant">In Context</a></span>
+</body>
+</html>

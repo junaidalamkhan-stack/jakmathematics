@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Eigenvectors under a change of basis (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">In Lecture 20 we found that, for</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L22-invariant.html ./knowl/xref/thm-L22-eigvecs.html">
+\begin{equation*}
+A = \begin{bmatrix} 1 &amp; 2\\ 2 &amp; 1\end{bmatrix} \qquad\text{and}\qquad P = \begin{bmatrix} 1 &amp; 1\\ 1 &amp; -1\end{bmatrix}, \qquad B = P^{-1} AP = \begin{bmatrix} 3 &amp; 0\\ 0 &amp; -1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Verify Theorems <a href="L22-session.html#thm-L22-invariant" class="xref" data-knowl="./knowl/xref/thm-L22-invariant.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.2.13: Similar matrices share a characteristic polynomial (Notes, Thm. 6.10)">5.2.13</a> and <a href="L22-session.html#thm-L22-eigvecs" class="xref" data-knowl="./knowl/xref/thm-L22-eigvecs.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.2.15: Eigenspaces of similar matrices (supplementary)">5.2.15</a> for this pair.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-sim-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Characteristic polynomials.</em> Using the <span class="process-math">\(2\times2\)</span> formula,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L22-invariant.html">
+\begin{equation*}
+p_A(\lambda) = \lambda^2 - \operatorname{tr}(A)\lambda + \operatorname{det}(A) = \lambda^2 - 2\lambda + (1 - 4) = \lambda^2 - 2\lambda - 3 = (\lambda - 3)(\lambda + 1) ,
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L22-invariant.html">
+\begin{equation*}
+p_B(\lambda) = (3 - \lambda)(-1 - \lambda) = -3 - 3\lambda + \lambda + \lambda^2 = \lambda^2 - 2\lambda - 3 .
+\end{equation*}
+</div>
+<div class="para">Identical, as Theorem <a href="L22-session.html#thm-L22-invariant" class="xref" data-knowl="./knowl/xref/thm-L22-invariant.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.2.13: Similar matrices share a characteristic polynomial (Notes, Thm. 6.10)">5.2.13</a> predicts. Eigenvalues: <span class="process-math">\(3\)</span> and <span class="process-math">\(-1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-sim-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Eigenvectors of <span class="process-math">\(B\text{.}\)</span></em> <span class="process-math">\(B\)</span> is diagonal, so <span class="process-math">\(B\mathbf{e}_1 = 3\mathbf{e}_1\)</span> and <span class="process-math">\(B\mathbf{e}_2 = -\mathbf{e}_2\text{:}\)</span> <span class="process-math">\(E_3(B) = \operatorname{Span}(\mathbf{e}_1)\)</span> and <span class="process-math">\(E_{-1}(B) = \operatorname{Span}(\mathbf{e}_2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-sim-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Translate by <span class="process-math">\(P\text{.}\)</span></em> Theorem <a href="L22-session.html#thm-L22-eigvecs" class="xref" data-knowl="./knowl/xref/thm-L22-eigvecs.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.2.15: Eigenspaces of similar matrices (supplementary)">5.2.15</a> predicts that <span class="process-math">\(P\mathbf{e}_1\)</span> and <span class="process-math">\(P\mathbf{e}_2\)</span> — the columns of <span class="process-math">\(P\)</span> — are eigenvectors of <span class="process-math">\(A\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L22-eigvecs.html">
+\begin{equation*}
+A\begin{bmatrix} 1\\ 1\end{bmatrix} = \begin{bmatrix} 1 + 2\\ 2 + 1\end{bmatrix} = 3\begin{bmatrix} 1\\ 1\end{bmatrix}, \qquad A\begin{bmatrix} 1\\ -1\end{bmatrix} = \begin{bmatrix} 1 - 2\\ 2 - 1\end{bmatrix} = -1\begin{bmatrix} 1\\ -1\end{bmatrix}. \quad\checkmark
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(E_3(A) = \operatorname{Span}\bigl((1,1)^{\mathsf{T}}\bigr)\)</span> and <span class="process-math">\(E_{-1}(A) = \operatorname{Span}\bigl((1,-1)^{\mathsf{T}}\bigr)\text{:}\)</span> different vectors from <span class="process-math">\(B\)</span>’s, the same dimensions, the same eigenvalues.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-sim-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.17: Eigenvectors under a change of basis (supplementary)"><a tabindex="-1" href="#ex-L22-sim" title="Copy heading and permalink for Example 5.2.17: Eigenvectors under a change of basis (supplementary)" aria-label="Copy heading and permalink for Example 5.2.17: Eigenvectors under a change of basis (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22-session.html#ex-L22-sim">In Context</a></span>
+</body>
+</html>

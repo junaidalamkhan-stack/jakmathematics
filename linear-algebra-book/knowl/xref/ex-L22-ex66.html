@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two one-dimensional eigenspaces (Notes, Ex. 6.6).</span>
+</h2>
+<div class="para">For <span class="process-math">\(A = \begin{bmatrix} -7 &amp; -6\\ 9 &amp; 8\end{bmatrix}\text{,}\)</span> Lecture 21 found eigenvalues <span class="process-math">\(-1\)</span> and <span class="process-math">\(2\text{.}\)</span> Find a basis for each eigenspace.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex66-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert"><span class="process-math">\(\lambda = -1\text{.}\)</span></em> Reduce <span class="process-math">\(A + I\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} -6 &amp; -6\\ 9 &amp; 9\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\frac16 R_1}\;}\; \begin{bmatrix} 1 &amp; 1\\ 9 &amp; 9\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 9R_1}\;}\; \begin{bmatrix} 1 &amp; 1\\ 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">One free variable, <span class="process-math">\(x_2 = \alpha\text{,}\)</span> and <span class="process-math">\(x_1 = -\alpha\text{.}\)</span> So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_{-1} = \left\{ \alpha\begin{bmatrix} -1\\ 1\end{bmatrix} \;\middle|\; \alpha \in \mathbb{R} \right\} = \operatorname{Span}\left(\begin{bmatrix} -1\\ 1\end{bmatrix}\right), \qquad \operatorname{dim}E_{-1} = 1 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex66-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert"><span class="process-math">\(\lambda = 2\text{.}\)</span></em> Reduce <span class="process-math">\(A - 2I\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} -9 &amp; -6\\ 9 &amp; 6\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\frac19 R_1}\;}\; \begin{bmatrix} 1 &amp; 2/3\\ 9 &amp; 6\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 9R_1}\;}\; \begin{bmatrix} 1 &amp; 2/3\\ 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">With <span class="process-math">\(x_2 = \alpha\)</span> we get <span class="process-math">\(x_1 = -\tfrac23\alpha\text{,}\)</span> so the solutions are <span class="process-math">\(\alpha(-\tfrac23, 1)^{\mathsf{T}} = \tfrac{\alpha}{3}(-2,3)^{\mathsf{T}}\text{.}\)</span> Rescaling the basis vector to clear fractions,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_{2} = \operatorname{Span}\left(\begin{bmatrix} -2\\ 3\end{bmatrix}\right), \qquad \operatorname{dim}E_{2} = 1 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex66-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Rank check.</em> In each case <span class="process-math">\(A - \lambda I\)</span> reduced to one non-zero row, so <span class="process-math">\(\operatorname{rank}(A - \lambda I) = 1\text{,}\)</span> and Theorem <a href="L22-session.html#thm-L22-dim" class="xref" data-knowl="./knowl/xref/thm-L22-dim.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.2.5: Dimension of an eigenspace (supplementary)">5.2.5</a> gives <span class="process-math">\(\operatorname{dim}E_{\lambda} = 2 - 1 = 1\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex66-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.7: Two one-dimensional eigenspaces (Notes, Ex. 6.6)"><a tabindex="-1" href="#ex-L22-ex66" title="Copy heading and permalink for Example 5.2.7: Two one-dimensional eigenspaces (Notes, Ex. 6.6)" aria-label="Copy heading and permalink for Example 5.2.7: Two one-dimensional eigenspaces (Notes, Ex. 6.6)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22-session.html#ex-L22-ex66">In Context</a></span>
+</body>
+</html>

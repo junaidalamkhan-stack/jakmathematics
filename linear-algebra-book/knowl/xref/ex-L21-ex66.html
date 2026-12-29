@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A complete <span class="process-math">\(2\times2\)</span> computation (Notes, Ex. 6.6).</span>
+</h2>
+<div class="para logical">
+<div class="para">Find all eigenvalues and eigenvectors of</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \begin{bmatrix} -7 &amp; -6\\ 9 &amp; 8\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex66-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Stage 1: the characteristic polynomial.</em></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L21-twobytwo.html">
+\begin{equation*}
+\begin{aligned} \operatorname{det}(A - \lambda I) &amp;= \begin{vmatrix} -7 - \lambda &amp; -6\\ 9 &amp; 8 - \lambda\end{vmatrix} = (-7 - \lambda)(8 - \lambda) - (-6)(9)\\ &amp;= -56 + 7\lambda - 8\lambda + \lambda^2 + 54 = \lambda^2 - \lambda - 2 = (\lambda + 1)(\lambda - 2) . \end{aligned}
+\end{equation*}
+</div>
+<div class="para"><em class="emphasis">(Cross-check with Theorem <a href="L21-session.html#thm-L21-twobytwo" class="xref" data-knowl="./knowl/xref/thm-L21-twobytwo.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.1.13: Characteristic polynomial of a 2\times2 matrix (supplementary) [3]">5.1.13</a>: <span class="process-math">\(\operatorname{tr}(A) = -7 + 8 = 1\)</span> and <span class="process-math">\(\operatorname{det}(A) = -56 + 54 = -2\text{,}\)</span> giving <span class="process-math">\(\lambda^2 - \lambda - 2\text{.}\)</span> ✓)</em></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex66-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">So the characteristic equation is <span class="process-math">\((\lambda + 1)(\lambda - 2) = 0\text{,}\)</span> and the eigenvalues are</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\lambda_1 = -1, \qquad \lambda_2 = 2 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex66-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Stage 2a: eigenvectors for <span class="process-math">\(\lambda_1 = -1\text{.}\)</span></em> We need the null space of <span class="process-math">\(A - (-1)I = A + I\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A + I = \begin{bmatrix} -7+1 &amp; -6\\ 9 &amp; 8+1\end{bmatrix} = \begin{bmatrix} -6 &amp; -6\\ 9 &amp; 9\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\frac16 R_1}\;}\; \begin{bmatrix} 1 &amp; 1\\ 9 &amp; 9\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 9R_1}\;}\; \begin{bmatrix} 1 &amp; 1\\ 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(x_2\)</span> is free. Setting <span class="process-math">\(x_2 = \alpha\)</span> gives <span class="process-math">\(x_1 = -x_2 = -\alpha\text{,}\)</span> and every solution is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} -\alpha\\ \alpha\end{bmatrix} = \alpha\begin{bmatrix} -1\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Any non-zero multiple of <span class="process-math">\((-1,1)^{\mathsf{T}}\)</span> is an eigenvector for <span class="process-math">\(\lambda_1 = -1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex66-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Stage 2b: eigenvectors for <span class="process-math">\(\lambda_2 = 2\text{.}\)</span></em></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-L21-mult.html">
+\begin{equation*}
+A - 2I = \begin{bmatrix} -9 &amp; -6\\ 9 &amp; 6\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\frac19 R_1}\;}\; \begin{bmatrix} 1 &amp; 2/3\\ 9 &amp; 6\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 9R_1}\;}\; \begin{bmatrix} 1 &amp; 2/3\\ 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Setting <span class="process-math">\(x_2 = \alpha\)</span> gives <span class="process-math">\(x_1 = -\tfrac23\alpha\text{,}\)</span> so the solutions are</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-L21-mult.html">
+\begin{equation*}
+\begin{bmatrix} -\tfrac23\alpha\\ \alpha\end{bmatrix} = \frac{\alpha}{3}\begin{bmatrix} -2\\ 3\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Any non-zero multiple of <span class="process-math">\((-2,3)^{\mathsf{T}}\)</span> is an eigenvector for <span class="process-math">\(\lambda_2 = 2\text{.}\)</span> (Choosing the multiple to clear fractions is permitted by Lemma <a href="L21-session.html#lem-L21-mult" class="xref" data-knowl="./knowl/xref/lem-L21-mult.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 5.1.4: Multiples of eigenvectors (Notes, Rem. 6.3)">5.1.4</a>.)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex66-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Check both.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+A\begin{bmatrix} -1\\ 1\end{bmatrix} = \begin{bmatrix} 7 - 6\\ -9 + 8\end{bmatrix} = \begin{bmatrix} 1\\ -1\end{bmatrix} = -1\begin{bmatrix} -1\\ 1\end{bmatrix}, \;\checkmark
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A\begin{bmatrix} -2\\ 3\end{bmatrix} = \begin{bmatrix} 14 - 18\\ -18 + 24\end{bmatrix} = \begin{bmatrix} -4\\ 6\end{bmatrix} = 2\begin{bmatrix} -2\\ 3\end{bmatrix}. \;\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L21-ex66-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.14: A complete 2\times2 computation (Notes, Ex. 6.6)"><a tabindex="-1" href="#ex-L21-ex66" title="Copy heading and permalink for Example 5.1.14: A complete 2\times2 computation (Notes, Ex. 6.6)" aria-label="Copy heading and permalink for Example 5.1.14: A complete 2\times2 computation (Notes, Ex. 6.6)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21-session.html#ex-L21-ex66">In Context</a></span>
+</body>
+</html>

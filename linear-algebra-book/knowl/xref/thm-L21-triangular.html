@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Eigenvalues of a triangular matrix (Notes, Thm. 6.9).</span>
+</h2>
+<div class="para">The eigenvalues of a triangular matrix are precisely its diagonal entries.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-triangular-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 5.1.18: Eigenvalues of a triangular matrix (Notes, Thm. 6.9)"><a tabindex="-1" href="#thm-L21-triangular" title="Copy heading and permalink for Theorem 5.1.18: Eigenvalues of a triangular matrix (Notes, Thm. 6.9)" aria-label="Copy heading and permalink for Theorem 5.1.18: Eigenvalues of a triangular matrix (Notes, Thm. 6.9)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">The notes say only that Example <a href="L21-session.html#ex-L21-tri" class="xref" data-knowl="./knowl/xref/ex-L21-tri.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 5.1.17: An upper triangular matrix (Notes, Ex. 6.8)">5.1.17</a> “and its method of solution are easily generalised”; here is the general argument.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-triangular-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Let <span class="process-math">\(A\)</span> be <span class="process-math">\(n\times n\)</span> and upper triangular, so <span class="process-math">\(a_{ij} = 0\)</span> whenever <span class="process-math">\(i &gt; j\text{.}\)</span> The matrix <span class="process-math">\(A - \lambda I\)</span> differs from <span class="process-math">\(A\)</span> only on the diagonal, where <span class="process-math">\(a_{ii}\)</span> becomes <span class="process-math">\(a_{ii} - \lambda\text{.}\)</span> Its entries below the diagonal are still zero, so <span class="process-math">\(A - \lambda I\)</span> is upper triangular too.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-triangular-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">By the triangular determinant rule (Lecture 6),</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L21-equiv.html">
+\begin{equation*}
+p(\lambda) = \operatorname{det}(A - \lambda I) = (a_{11} - \lambda)(a_{22} - \lambda)\cdots(a_{nn} - \lambda) .
+\end{equation*}
+</div>
+<div class="para">A product of real numbers is zero exactly when one of the factors is zero. So <span class="process-math">\(p(\lambda) = 0\)</span> if and only if <span class="process-math">\(\lambda = a_{ii}\)</span> for some <span class="process-math">\(i\text{.}\)</span> By Theorem <a href="L21-session.html#thm-L21-equiv" class="xref" data-knowl="./knowl/xref/thm-L21-equiv.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.1.7: Five ways to say “\lambda is an eigenvalue” (Notes, Thm. 6.4)">5.1.7</a>, these are exactly the eigenvalues.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-triangular-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The lower triangular case is identical, since the triangular determinant rule applies to lower triangular matrices too. (Diagonal matrices are both, so their eigenvalues are their diagonal entries as well.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L21-triangular-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1.18.1"><a tabindex="-1" href="#thm-L21-triangular-3" title="Copy heading and permalink for Proof 5.1.18.1" aria-label="Copy heading and permalink for Proof 5.1.18.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21-session.html#thm-L21-triangular">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Differentiation on <span class="process-math">\(\mathcal{P}_3\)</span> (Notes, Ex. 5.36).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(D : \mathcal{P}_3 \to \mathcal{P}_2\)</span> be the derivation operator <span class="process-math">\(D(p) = p'\text{.}\)</span> Find <span class="process-math">\(\ker(D)\text{,}\)</span> <span class="process-math">\(\operatorname{im}(D)\text{,}\)</span> and verify Rank–Nullity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diff-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The kernel.</em> A polynomial has zero derivative exactly when it is constant:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\ker(D) = \{\, p \in \mathcal{P}_3 : p' = 0 \,\} = \text{(the constant polynomials)} = \boxed{\operatorname{Span}(1)} .
+\end{equation*}
+</div>
+<div class="para">So a basis for <span class="process-math">\(\ker(D)\)</span> is <span class="process-math">\((1)\text{,}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{nul}(D) = \operatorname{dim}\ker(D) = 1} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diff-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The image.</em> Choose the basis <span class="process-math">\((1, t, t^2, t^3)\)</span> of <span class="process-math">\(\mathcal{P}_3\text{.}\)</span> Since <span class="process-math">\(D\)</span> sends spanning sets to spanning sets, <span class="process-math">\(\operatorname{im}(D)\)</span> is spanned by the images of the basis vectors:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \operatorname{im}(D) &amp;= \operatorname{Span}\bigl(D(1),\, D(t),\, D(t^2),\, D(t^3)\bigr)\\ &amp;= \operatorname{Span}\bigl(0,\; 1,\; 2t,\; 3t^2\bigr)\\ &amp;= \operatorname{Span}\bigl(1,\; t,\; t^2\bigr) = \mathcal{P}_2 , \end{aligned}
+\end{equation*}
+</div>
+<div class="para">where in the last step we dropped the zero and rescaled: <span class="process-math">\(\operatorname{Span}(2t) = \operatorname{Span}(t)\)</span> and <span class="process-math">\(\operatorname{Span}(3t^2) = \operatorname{Span}(t^2)\text{,}\)</span> since scaling a spanning vector by a non-zero constant does not change the span. A basis for <span class="process-math">\(\operatorname{im}(D)\)</span> is therefore <span class="process-math">\((1, t, t^2)\text{,}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{rank}(D) = \operatorname{dim}\operatorname{im}(D) = 3} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diff-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Verification.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\operatorname{rank}(D) + \operatorname{nul}(D) = 3 + 1 = 4 = \operatorname{dim}(\mathcal{P}_3)} . \quad\checkmark
+\end{equation*}
+</div>
+<div class="para">(Recall <span class="process-math">\(\operatorname{dim}\mathcal{P}_n = n+1\text{,}\)</span> so <span class="process-math">\(\operatorname{dim}\mathcal{P}_3 = 4\text{.}\)</span>)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diff-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Note that <span class="process-math">\(D\)</span> is <em class="emphasis">onto</em> <span class="process-math">\(\mathcal{P}_2\)</span> — every quadratic is the derivative of something — but not one-to-one, since constants are lost. The information destroyed is exactly the constant of integration.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L19-diff-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.7: Differentiation on \mathcal{P}_3 (Notes, Ex. 5.36)"><a tabindex="-1" href="#ex-L19-diff" title="Copy heading and permalink for Example 4.3.7: Differentiation on \mathcal{P}_3 (Notes, Ex. 5.36)" aria-label="Copy heading and permalink for Example 4.3.7: Differentiation on \mathcal{P}_3 (Notes, Ex. 5.36)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L19-session.html#ex-L19-diff">In Context</a></span>
+</body>
+</html>

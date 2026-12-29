@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.7.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A subspace of matrices (supplementary).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(W \subseteq \mathbb{R}^{2\times2}\)</span> be the set of <em class="emphasis">symmetric</em> <span class="process-math">\(2\times2\)</span> matrices. Find <span class="process-math">\(\operatorname{dim} W\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-symm-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> A symmetric <span class="process-math">\(2\times2\)</span> matrix has the form <span class="process-math">\(\begin{bsmallmatrix} a &amp; b\\ b &amp; c\end{bsmallmatrix}\text{,}\)</span> with <span class="process-math">\(a, b, c\)</span> free to be any reals. Now</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} a &amp; b\\ b &amp; c\end{bmatrix} = a\begin{bmatrix} 1&amp;0\\ 0&amp;0\end{bmatrix} + b\begin{bmatrix} 0&amp;1\\ 1&amp;0\end{bmatrix} + c\begin{bmatrix} 0&amp;0\\ 0&amp;1\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">so the three matrices</div>
+<div class="displaymath process-math">
+\begin{equation*}
+S_1 = \begin{bmatrix} 1&amp;0\\ 0&amp;0\end{bmatrix}, \quad S_2 = \begin{bmatrix} 0&amp;1\\ 1&amp;0\end{bmatrix}, \quad S_3 = \begin{bmatrix} 0&amp;0\\ 0&amp;1\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">span <span class="process-math">\(W\text{.}\)</span> They are also independent: if <span class="process-math">\(c_1S_1 + c_2S_2 + c_3S_3 = O\)</span> then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} c_1 &amp; c_2\\ c_2 &amp; c_3\end{bmatrix} = \begin{bmatrix} 0&amp;0\\ 0&amp;0\end{bmatrix},
+\end{equation*}
+</div>
+<div class="para">giving <span class="process-math">\(c_1 = c_2 = c_3 = 0\)</span> at once.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-symm-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So <span class="process-math">\(\{S_1, S_2, S_3\}\)</span> is a basis and <span class="process-math">\(\boxed{\operatorname{dim} W = 3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-symm-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Note <span class="process-math">\(3 &lt; 4 = \operatorname{dim}\mathbb{R}^{2\times2}\text{,}\)</span> as it must be — see Corollary <a href="L14-session.html#cor-L14-subspace" class="xref" data-knowl="./knowl/xref/cor-L14-subspace.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 3.7.12: Dimension of a subspace (supplementary)">3.7.12</a> below. Intuitively, symmetry imposes the single constraint <span class="process-math">\(a_{12} = a_{21}\text{,}\)</span> and each independent constraint costs one dimension.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L14-symm-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.7.11: A subspace of matrices (supplementary)"><a tabindex="-1" href="#ex-L14-symm" title="Copy heading and permalink for Example 3.7.11: A subspace of matrices (supplementary)" aria-label="Copy heading and permalink for Example 3.7.11: A subspace of matrices (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14-session.html#ex-L14-symm">In Context</a></span>
+</body>
+</html>

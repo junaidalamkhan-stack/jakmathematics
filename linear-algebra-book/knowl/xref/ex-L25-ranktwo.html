@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.1.34</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A rank-two <span class="process-math">\(3\times3\)</span> matrix, and a solvability test.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(A = \begin{bmatrix}1 &amp; 0 &amp; -1\\ 2 &amp; 1 &amp; 0\\ 3 &amp; 1 &amp; -1\end{bmatrix}\text{.}\)</span> Notice row 3 <span class="process-math">\(=\)</span> row 1 <span class="process-math">\(+\)</span> row 2.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L25-ranktwo-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Row reduction.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+A \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 - 2R_1,\ R_3 - 3R_1}\;}\; \begin{bmatrix}1 &amp; 0 &amp; -1\\ 0 &amp; 1 &amp; 2\\ 0 &amp; 1 &amp; 2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - R_2}\;}\; \begin{bmatrix}1 &amp; 0 &amp; -1\\ 0 &amp; 1 &amp; 2\\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(\operatorname{rank} A = 2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L25-ranktwo-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">In <span class="process-math">\(\mathbb{R}^3\)</span> (input side).</em> <span class="process-math">\(\operatorname{row}(A) = \operatorname{Span}\bigl((1,0,-1)^{\mathsf{T}}, (0,1,2)^{\mathsf{T}}\bigr)\)</span> (the non-zero rows of the echelon form). From the echelon form, <span class="process-math">\(x_1 = x_3\)</span> and <span class="process-math">\(x_2 = -2x_3\text{:}\)</span> <span class="process-math">\(N(A) = \operatorname{Span}\bigl((1,-2,1)^{\mathsf{T}}\bigr)\text{.}\)</span> Check: <span class="process-math">\((1,-2,1)\cdot(1,0,-1) = 1 + 0 - 1 = 0\)</span> and <span class="process-math">\((1,-2,1)\cdot(0,1,2) = 0 - 2 + 2 = 0\text{.}\)</span> ✓  Dimensions <span class="process-math">\(2 + 1 = 3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L25-ranktwo-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">In <span class="process-math">\(\mathbb{R}^3\)</span> (output side).</em> Pivots are in columns 1 and 2, so <span class="process-math">\(\operatorname{col}(A) = \operatorname{Span}\bigl((1,2,3)^{\mathsf{T}}, (0,1,1)^{\mathsf{T}}\bigr)\text{.}\)</span> For <span class="process-math">\(N(A^{\mathsf{T}})\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A^{\mathsf{T}} = \begin{bmatrix}1 &amp; 2 &amp; 3\\ 0 &amp; 1 &amp; 1\\ -1 &amp; 0 &amp; -1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 + R_1}\;}\; \begin{bmatrix}1 &amp; 2 &amp; 3\\ 0 &amp; 1 &amp; 1\\ 0 &amp; 2 &amp; 2\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_3 - 2R_2}\;}\; \begin{bmatrix}1 &amp; 2 &amp; 3\\ 0 &amp; 1 &amp; 1\\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(y_2 = -y_3\)</span> and <span class="process-math">\(y_1 = -2y_2 - 3y_3 = 2y_3 - 3y_3 = -y_3\text{.}\)</span> With <span class="process-math">\(y_3 = 1\text{:}\)</span> <span class="process-math">\(N(A^{\mathsf{T}}) = \operatorname{Span}\bigl((-1,-1,1)^{\mathsf{T}}\bigr)\text{.}\)</span> Check: <span class="process-math">\((-1,-1,1)\cdot(1,2,3) = -1 - 2 + 3 = 0\)</span> and <span class="process-math">\((-1,-1,1)\cdot(0,1,1) = 0\text{.}\)</span> ✓  Dimensions <span class="process-math">\(2 + 1 = 3\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L25-ranktwo-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Application: when is <span class="process-math">\(A\mathbf{x} = \mathbf{b}\)</span> solvable?</em> It is solvable exactly when <span class="process-math">\(\mathbf{b} \in \operatorname{col}(A)\text{.}\)</span> By Theorem <a href="L25-session.html#thm-L25-fst" class="xref" data-knowl="./knowl/xref/thm-L25-fst.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.1.30: Fundamental Subspace Theorem (Notes, Thm 7.12, extended)">6.1.30</a>(b), <span class="process-math">\(\operatorname{col}(A) = N(A^{\mathsf{T}})^{\perp}\text{,}\)</span> so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-L25-fst.html">
+\begin{equation*}
+A\mathbf{x} = \mathbf{b} \text{ is solvable} \iff \mathbf{b}\cdot(-1,-1,1)^{\mathsf{T}} = 0 \iff b_3 = b_1 + b_2 .
+\end{equation*}
+</div>
+<div class="para">For example, <span class="process-math">\(\mathbf{b} = (1, 2, 3)^{\mathsf{T}}\)</span> gives a solvable system, while <span class="process-math">\(\mathbf{b} = (1, 2, 4)^{\mathsf{T}}\)</span> does not. This matches the observation that row 3 is row 1 <span class="process-math">\(+\)</span> row 2: the third equation is the sum of the first two, so its right-hand side must be <span class="process-math">\(b_1 + b_2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L25-ranktwo-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.1.34: A rank-two 3\times3 matrix, and a solvability test"><a tabindex="-1" href="#ex-L25-ranktwo" title="Copy heading and permalink for Example 6.1.34: A rank-two 3\times3 matrix, and a solvability test" aria-label="Copy heading and permalink for Example 6.1.34: A rank-two 3\times3 matrix, and a solvability test">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L25-session.html#ex-L25-ranktwo">In Context</a></span>
+</body>
+</html>

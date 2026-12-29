@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title"><span class="process-math">\(\mathcal{P}_n\)</span> is a vector space (Notes, Ex. 4.3).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathcal{P}_n\)</span> denote the set of all polynomials with real coefficients of degree less than or equal to <span class="process-math">\(n\text{.}\)</span> Thus an element <span class="process-math">\(p\in\mathcal{P}_n\)</span> has the form</div>
+<div class="displaymath process-math">
+\begin{equation*}
+p(t)=a_0+a_1t+a_2t^2+\cdots+a_nt^n,
+\end{equation*}
+</div>
+<div class="para">where the coefficients <span class="process-math">\(a_0,\ldots,a_n\)</span> and the variable <span class="process-math">\(t\)</span> are real numbers.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Define addition and scalar multiplication on <span class="process-math">\(\mathcal{P}_n\)</span> as follows: if <span class="process-math">\(q\in\mathcal{P}_n\)</span> is given by <span class="process-math">\(q(t)=b_0+b_1t+\cdots+b_nt^n\text{,}\)</span> <span class="process-math">\(p\)</span> is as above and <span class="process-math">\(\alpha\)</span> is a scalar, then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(p+q)(t)=(a_0+b_0)+(a_1+b_1)t+\cdots+(a_n+b_n)t^n,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(\alpha p)(t)=(\alpha a_0)+(\alpha a_1)t+\cdots+(\alpha a_n)t^n.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Verification.</em> Note first that a polynomial in <span class="process-math">\(\mathcal{P}_n\)</span> is completely determined by its list of coefficients <span class="process-math">\((a_0,a_1,\ldots,a_n)\text{,}\)</span> and that both operations act on that list exactly as they would in <span class="process-math">\(\mathbb{R}^{n+1}\text{.}\)</span> Every axiom therefore reduces to a statement about real numbers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(C1) If <span class="process-math">\(p,q\in\mathcal{P}_n\)</span> then <span class="process-math">\(p+q\)</span> has coefficients <span class="process-math">\(a_i+b_i\)</span> and no powers of <span class="process-math">\(t\)</span> beyond <span class="process-math">\(t^n\text{,}\)</span> so <span class="process-math">\(p+q\)</span> is again a polynomial of degree at most <span class="process-math">\(n\text{.}\)</span> Hence <span class="process-math">\(p+q\in\mathcal{P}_n\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(C2) Similarly <span class="process-math">\(\alpha p\)</span> has coefficients <span class="process-math">\(\alpha a_i\)</span> and degree at most <span class="process-math">\(n\text{,}\)</span> so <span class="process-math">\(\alpha p\in\mathcal{P}_n\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A1) For every real <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (p+q)(t)&amp;=(a_0+b_0)+(a_1+b_1)t+\cdots+(a_n+b_n)t^n\\ &amp;=(b_0+a_0)+(b_1+a_1)t+\cdots+(b_n+a_n)t^n\qquad\text{[commutativity in }{\mathbb{R}}\text{]}\\ &amp;=(q+p)(t), \end{aligned}
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(p+q=q+p\text{,}\)</span> the second line holding coefficient by coefficient. ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A2) Let <span class="process-math">\(r(t)=c_0+c_1t+\cdots+c_nt^n\text{.}\)</span> Then for every <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \bigl(p+(q+r)\bigr)(t)&amp;=\sum_{i=0}^{n}\bigl(a_i+(b_i+c_i)\bigr)t^i\\ &amp;=\sum_{i=0}^{n}\bigl((a_i+b_i)+c_i\bigr)t^i\qquad\text{[associativity in }{\mathbb{R}}\text{]}\\ &amp;=\bigl((p+q)+r\bigr)(t).\quad\checkmark \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A3) Let <span class="process-math">\(\mathbf{0}\)</span> be the <dfn class="terminology">zero polynomial</dfn>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathbf{0}(t)=0+0\cdot t+\cdots+0\cdot t^n.
+\end{equation*}
+</div>
+<div class="para">Then <span class="process-math">\((p+\mathbf{0})(t)=(a_0+0)+(a_1+0)t+\cdots+(a_n+0)t^n=p(t)\text{,}\)</span> so <span class="process-math">\(p+\mathbf{0}=p\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A4) Given <span class="process-math">\(p\in\mathcal{P}_n\text{,}\)</span> set <span class="process-math">\(-p=(-1)p\text{,}\)</span> so that <span class="process-math">\((-p)(t)=-a_0-a_1t-\cdots-a_nt^n\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(p+(-p)\bigr)(t)=(a_0-a_0)+(a_1-a_1)t+\cdots+(a_n-a_n)t^n=0=\mathbf{0}(t),
+\end{equation*}
+</div>
+<div class="para">that is, <span class="process-math">\(p+(-p)=\mathbf{0}\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A5) For every <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(\alpha(p+q)\bigr)(t)=\sum_{i=0}^{n}\alpha(a_i+b_i)t^i=\sum_{i=0}^{n}(\alpha a_i+\alpha b_i)t^i =(\alpha p)(t)+(\alpha q)(t),
+\end{equation*}
+</div>
+<div class="para">using distributivity in <span class="process-math">\(\mathbb{R}\)</span> at the middle step. ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A6) For every <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl((\alpha+\beta)p\bigr)(t)=\sum_{i=0}^{n}(\alpha+\beta)a_it^i=\sum_{i=0}^{n}(\alpha a_i+\beta a_i)t^i =(\alpha p)(t)+(\beta p)(t).\quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">(A7) For every <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl((\alpha\beta)p\bigr)(t)=\sum_{i=0}^{n}(\alpha\beta)a_it^i=\sum_{i=0}^{n}\alpha(\beta a_i)t^i =\bigl(\alpha(\beta p)\bigr)(t).\quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(A8) For every <span class="process-math">\(t\text{,}\)</span> <span class="process-math">\((1p)(t)=\sum_{i=0}^{n}1\cdot a_it^i=p(t)\text{,}\)</span> so <span class="process-math">\(1p=p\text{.}\)</span> ✓<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">All ten axioms hold, so <span class="process-math">\(\mathcal{P}_n\)</span> is a vector space. <em class="alert">Here the “vectors” are polynomials.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A concrete instance.</em> In <span class="process-math">\(\mathcal P_2\text{,}\)</span> with <span class="process-math">\(p(t)=1+2t-t^2\)</span> and <span class="process-math">\(q(t)=3-t+4t^2\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (2p+q)(t)&amp;=2(1+2t-t^2)+(3-t+4t^2)\\ &amp;=(2+4t-2t^2)+(3-t+4t^2)\\ &amp;=(2+3)+(4-1)t+(-2+4)t^2\\ &amp;=5+3t+2t^2, \end{aligned}
+\end{equation*}
+</div>
+<div class="para">which is again in <span class="process-math">\(\mathcal P_2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L08-poly-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.1.3: \mathcal{P}_n is a vector space (Notes, Ex. 4.3)"><a tabindex="-1" href="#ex-L08-poly" title="Copy heading and permalink for Example 3.1.3: \mathcal{P}_n is a vector space (Notes, Ex. 4.3)" aria-label="Copy heading and permalink for Example 3.1.3: \mathcal{P}_n is a vector space (Notes, Ex. 4.3)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L08-session.html#ex-L08-poly">In Context</a></span>
+</body>
+</html>

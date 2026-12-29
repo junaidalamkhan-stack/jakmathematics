@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Matrices via coordinates (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Are</div>
+<div class="displaymath process-math">
+\begin{equation*}
+B_1 = \begin{bmatrix} 1&amp;2\\ 0&amp;1\end{bmatrix}, \qquad B_2 = \begin{bmatrix} 0&amp;1\\ 1&amp;1\end{bmatrix}, \qquad B_3 = \begin{bmatrix} 2&amp;3\\ -1&amp;1\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">linearly independent in <span class="process-math">\(\mathbb{R}^{2\times2}\text{?}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-matcoord-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> Read the entries in the fixed order <span class="process-math">\(\bigl((1,1), (1,2), (2,1), (2,2)\bigr)\text{,}\)</span> giving coordinate vectors in <span class="process-math">\(\mathbb{R}^4\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+B_1 \leftrightarrow \begin{bmatrix} 1\\ 2\\ 0\\ 1\end{bmatrix}, \qquad B_2 \leftrightarrow \begin{bmatrix} 0\\ 1\\ 1\\ 1\end{bmatrix}, \qquad B_3 \leftrightarrow \begin{bmatrix} 2\\ 3\\ -1\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Three vectors in <span class="process-math">\(\mathbb{R}^4\text{:}\)</span> <em class="emphasis">not</em> square, so the determinant test is unavailable. Use row reduction on the matrix of columns:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccc@{\,}}1&amp;0&amp;2\\ 2&amp;1&amp;3\\ 0&amp;1&amp;-1\\ 1&amp;1&amp;1\end{array}\right]
+\end{equation*}
+</div>
+<div class="para"><em class="emphasis">Clear column 1:</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_2 - 2R_1 = (0,\; 1{-}0,\; 3{-}4) = (0,1,-1), \qquad R_4 - R_1 = (0,\; 1{-}0,\; 1{-}2) = (0,1,-1),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - 2R_1\\ R_4 - R_1}}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;2\\ 0&amp;1&amp;-1\\ 0&amp;1&amp;-1\\ 0&amp;1&amp;-1\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Clear below the second pivot:</em> rows 3 and 4 are now identical to row 2, so <span class="process-math">\(R_3 - R_2 = (0,0,0)\)</span> and <span class="process-math">\(R_4 - R_2 = (0,0,0)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_3 - R_2\\ R_4 - R_2}}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;{\color[RGB]{150,90,0}\mathbf{2}}\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;{\color[RGB]{150,90,0}\mathbf{-1}}\\ 0&amp;0&amp;{\color[RGB]{150,90,0}\mathbf{0}}\\ 0&amp;0&amp;{\color[RGB]{150,90,0}\mathbf{0}}\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-matcoord-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Column <span class="process-math">\(3\)</span> has no pivot, so <span class="process-math">\(c_3\)</span> is free and the matrices are <em class="alert">dependent</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-matcoord-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The relation.</em> The rows give <span class="process-math">\(c_1 + 2c_3 = 0\)</span> and <span class="process-math">\(c_2 - c_3 = 0\text{.}\)</span> Setting <span class="process-math">\(c_3 = 1\)</span> yields <span class="process-math">\(c_1 = -2\text{,}\)</span> <span class="process-math">\(c_2 = 1\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{-2B_1 + B_2 + B_3 = O,} \qquad\text{that is}\qquad \boxed{B_3 = 2B_1 - B_2 .}
+\end{equation*}
+</div>
+<div class="para"><em class="alert">Check:</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+2\begin{bmatrix} 1&amp;2\\ 0&amp;1\end{bmatrix} - \begin{bmatrix} 0&amp;1\\ 1&amp;1\end{bmatrix} = \begin{bmatrix} 2-0 &amp; 4-1\\ 0-1 &amp; 2-1\end{bmatrix} = \begin{bmatrix} 2&amp;3\\ -1&amp;1\end{bmatrix} = B_3 . \quad\checkmark
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-matcoord-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.18: Matrices via coordinates (supplementary)"><a tabindex="-1" href="#ex-L12-matcoord" title="Copy heading and permalink for Example 3.5.18: Matrices via coordinates (supplementary)" aria-label="Copy heading and permalink for Example 3.5.18: Matrices via coordinates (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-matcoord">In Context</a></span>
+</body>
+</html>

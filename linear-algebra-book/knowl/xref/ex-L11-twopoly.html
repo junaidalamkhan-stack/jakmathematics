@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two polynomials in <span class="process-math">\(\mathcal{P}_1\)</span> (Notes, Ex. 4.29).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(p_1,p_2\in\mathcal{P}_1\)</span> be given by</div>
+<div class="displaymath process-math">
+\begin{equation*}
+p_1(t)=2+t,\qquad p_2(t)=1+t.
+\end{equation*}
+</div>
+<div class="para">Then <span class="process-math">\(p_1\)</span> and <span class="process-math">\(p_2\)</span> are linearly independent.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-twopoly-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Proof.</em> Suppose that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1p_1+c_2p_2=0,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(0\)</span> denotes the <em class="emphasis">zero polynomial</em> — the polynomial that takes the value <span class="process-math">\(0\)</span> at every <span class="process-math">\(t\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-twopoly-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: write out what this means.</em> Two polynomials are equal precisely when they agree at every value of <span class="process-math">\(t\text{.}\)</span> So for all <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1(2+t)+c_2(1+t)=0.
+\end{equation*}
+</div>
+<div class="para"><em class="alert">Step 2: expand and group by powers of <span class="process-math">\(t\text{.}\)</span></em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} c_1(2+t)+c_2(1+t)&amp;=2c_1+c_1t+c_2+c_2t\\ &amp;=\underbrace{(2c_1+c_2)}_{\text{constant term}}+ \underbrace{(c_1+c_2)}_{\text{coefficient of }t}\,t. \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So for all <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(2c_1+c_2)+(c_1+c_2)t=0.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Step 3: use the key fact about polynomials.</em> The polynomial on the left-hand side is the zero polynomial if and only if <em class="emphasis">all of its coefficients vanish</em>. (It is not enough that it vanishes at one or two points — but a polynomial vanishing at every <span class="process-math">\(t\)</span> must have all coefficients zero.) Hence <span class="process-math">\(c_1\)</span> and <span class="process-math">\(c_2\)</span> must satisfy the <span class="process-math">\(2\times2\)</span> system</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{cases}2c_1+c_2=0,\\c_1+c_2=0.\end{cases}
+\end{equation*}
+</div>
+<div class="para">[<em class="emphasis">Clarification added in this edition:</em> for a polynomial <span class="process-math">\(a+bt\)</span> of degree at most <span class="process-math">\(1\)</span> the key fact can be checked directly: if <span class="process-math">\(a+bt=0\)</span> for every <span class="process-math">\(t\text{,}\)</span> then <span class="process-math">\(t=0\)</span> gives <span class="process-math">\(a=0\text{,}\)</span> and then <span class="process-math">\(t=1\)</span> gives <span class="process-math">\(b=0\text{.}\)</span> The general statement for <span class="process-math">\(\mathcal{P}_n\)</span> follows because a non-zero polynomial of degree at most <span class="process-math">\(n\)</span> has at most <span class="process-math">\(n\)</span> roots.]</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-twopoly-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: solve.</em> This is exactly the system of Example <a href="L11-session.html#ex-L11-tworn" class="xref" data-knowl="./knowl/xref/ex-L11-tworn.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.4.6: Two vectors in \mathbb{R}^2 (Notes, Ex. 4.28)">3.4.6</a>. Subtracting the second equation from the first gives <span class="process-math">\(c_1=0\text{,}\)</span> and then <span class="process-math">\(c_2=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-twopoly-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus <span class="process-math">\(p_1\)</span> and <span class="process-math">\(p_2\)</span> are independent. <span class="process-math">\(\blacksquare\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-twopoly-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.7: Two polynomials in \mathcal{P}_1 (Notes, Ex. 4.29)"><a tabindex="-1" href="#ex-L11-twopoly" title="Copy heading and permalink for Example 3.4.7: Two polynomials in \mathcal{P}_1 (Notes, Ex. 4.29)" aria-label="Copy heading and permalink for Example 3.4.7: Two polynomials in \mathcal{P}_1 (Notes, Ex. 4.29)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L11-session.html#ex-L11-twopoly">In Context</a></span>
+</body>
+</html>

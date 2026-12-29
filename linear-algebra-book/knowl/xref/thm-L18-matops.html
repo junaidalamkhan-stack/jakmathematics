@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.2.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Operations on maps versus operations on matrices (Notes, Ex. 5.18).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(A, A' \in \mathbb{R}^{m\times n}\text{,}\)</span> let <span class="process-math">\(B \in \mathbb{R}^{n\times p}\)</span> and let <span class="process-math">\(\alpha \in \mathbb{R}\text{.}\)</span> Using the notation <span class="process-math">\(L_A\)</span> of Theorem <a href="L18-session.html#thm-L18-induce" class="xref" data-knowl="./knowl/xref/thm-L18-induce.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.2.1: Matrices give linear maps (Notes, Rem. 5.8)">4.2.1</a>:</div>
+<ol class="decimal" style="list-style: ptx-marker-4;" id="thm-L18-matops-2-1-6">
+<li>
+<div class="para">
+<span class="process-math">\(\boxed{L_A + L_{A'} = L_{A + A'}}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-2-1-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#thm-L18-matops-2-1-6-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\boxed{\alpha L_A = L_{\alpha A}}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-2-1-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#thm-L18-matops-2-1-6-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\boxed{L_A \circ L_B = L_{AB}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-2-1-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#thm-L18-matops-2-1-6-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.2.15: Operations on maps versus operations on matrices (Notes, Ex. 5.18)"><a tabindex="-1" href="#thm-L18-matops" title="Copy heading and permalink for Theorem 4.2.15: Operations on maps versus operations on matrices (Notes, Ex. 5.18)" aria-label="Copy heading and permalink for Theorem 4.2.15: Operations on maps versus operations on matrices (Notes, Ex. 5.18)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Two maps are equal exactly when they agree on every input, so in each case we evaluate at an arbitrary vector.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">1.</em> For <span class="process-math">\(\mathbf{x} \in \mathbb{R}^n\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(L_A + L_{A'})(\mathbf{x}) = L_A(\mathbf{x}) + L_{A'}(\mathbf{x}) = A\mathbf{x} + A'\mathbf{x} = (A + A')\mathbf{x} = L_{A+A'}(\mathbf{x}) ,
+\end{equation*}
+</div>
+<div class="para">using the distributive law for matrices (Lecture 3) at the third step.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">2.</em> For <span class="process-math">\(\mathbf{x} \in \mathbb{R}^n\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(\alpha L_A)(\mathbf{x}) = \alpha L_A(\mathbf{x}) = \alpha(A\mathbf{x}) = (\alpha A)\mathbf{x} = L_{\alpha A}(\mathbf{x}) .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">3.</em> For <span class="process-math">\(\mathbf{x} \in \mathbb{R}^p\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} (L_A \circ L_B)(\mathbf{x}) &amp;= L_A\bigl(L_B(\mathbf{x})\bigr) = L_A(B\mathbf{x}) = A(B\mathbf{x})\\ &amp;= (AB)\mathbf{x} &amp;&amp;\small \color[RGB]{102,102,102}\text{[associativity, Lecture 3]}\\ &amp;= L_{AB}(\mathbf{x}) . \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-L18-matops-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.2.15.1"><a tabindex="-1" href="#thm-L18-matops-3" title="Copy heading and permalink for Proof 4.2.15.1" aria-label="Copy heading and permalink for Proof 4.2.15.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L18-session.html#thm-L18-matops">In Context</a></span>
+</body>
+</html>

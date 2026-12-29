@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.8.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Coordinates of a polynomial (supplementary).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\mathcal{B} = (\,1,\ 1+t,\ 1+t+t^2\,)\text{,}\)</span> which we showed in Lecture 13 to be a basis for <span class="process-math">\(\mathcal{P}_2\text{.}\)</span> Find <span class="process-math">\(\left[p\right]_{\mathcal{B}}\)</span> for</div>
+<div class="displaymath process-math">
+\begin{equation*}
+p(t) = 2 + 3t - t^2 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution.</em> We seek <span class="process-math">\(c_1, c_2, c_3\)</span> with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1 \cdot 1 + c_2(1+t) + c_3(1+t+t^2) = 2 + 3t - t^2 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="emphasis">Step 1: expand the left side and group by powers of <span class="process-math">\(t\text{.}\)</span></em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \text{LHS} &amp;= c_1 + c_2 + c_2 t + c_3 + c_3 t + c_3 t^2\\ &amp;= \underbrace{(c_1 + c_2 + c_3)}_{\text{constant}} + \underbrace{(c_2 + c_3)}_{\text{coeff.}\ \text{of } t}t + \underbrace{c_3}_{\text{coeff.}\ \text{of } t^2}t^2 . \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 2: compare coefficients.</em> Two polynomials are equal exactly when all corresponding coefficients agree, so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{rcl} c_1 + c_2 + c_3 &amp;=&amp; 2\\ c_2 + c_3 &amp;=&amp; 3\\ c_3 &amp;=&amp; -1 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 3: back-substitute.</em> From the third equation <span class="process-math">\(c_3 = -1\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_2 = 3 - c_3 = 3 - (-1) = 4 ,
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1 = 2 - c_2 - c_3 = 2 - 4 - (-1) = 2 - 4 + 1 = -1 .
+\end{equation*}
+</div>
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\left[p\right]_{\mathcal{B}} = \begin{bmatrix} -1\\ 4\\ -1\end{bmatrix} \in \mathbb{R}^3 .}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Check.</em> Expanding <span class="process-math">\(-1 \cdot 1 + 4(1+t) - 1(1+t+t^2)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} &amp;= -1 + 4 + 4t - 1 - t - t^2\\ &amp;= (-1 + 4 - 1) + (4 - 1)t - t^2\\ &amp;= 2 + 3t - t^2 = p(t) . \quad\checkmark \end{aligned}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Contrast with the standard basis.</em> Relative to <span class="process-math">\(\mathcal{E} = (1, t, t^2)\)</span> we would simply read off the coefficients: <span class="process-math">\(\left[p\right]_{\mathcal{E}} = (2, 3, -1)^{\mathsf{T}}\text{.}\)</span> The polynomial is the same; the address depends on the basis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L15-poly-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.8.9: Coordinates of a polynomial (supplementary)"><a tabindex="-1" href="#ex-L15-poly" title="Copy heading and permalink for Example 3.8.9: Coordinates of a polynomial (supplementary)" aria-label="Copy heading and permalink for Example 3.8.9: Coordinates of a polynomial (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15-session.html#ex-L15-poly">In Context</a></span>
+</body>
+</html>

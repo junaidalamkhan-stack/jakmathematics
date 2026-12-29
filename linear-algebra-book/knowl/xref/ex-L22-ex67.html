@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A plane of eigenvectors (Notes, Ex. 6.7).</span>
+</h2>
+<div class="para">Let <span class="process-math">\(A = \begin{bmatrix} 2 &amp; -3 &amp; 1\\ 1 &amp; -2 &amp; 1\\ 1 &amp; -3 &amp; 2\end{bmatrix}\text{.}\)</span> Lecture 21 showed <span class="process-math">\(p(\lambda) = -\lambda(\lambda - 1)^2\text{,}\)</span> so the eigenvalues are <span class="process-math">\(0\)</span> and <span class="process-math">\(1\text{.}\)</span> Find bases for both eigenspaces and describe them geometrically.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex67-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert"><span class="process-math">\(\lambda = 0\text{.}\)</span></em> Here <span class="process-math">\(A - 0I = A\text{,}\)</span> and Lecture 21 reduced it to</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; 0 &amp; -1\\ 0 &amp; 1 &amp; -1\\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">One free variable, <span class="process-math">\(x_3 = \alpha\text{,}\)</span> giving <span class="process-math">\(x_1 = x_2 = \alpha\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_{0} = \operatorname{Span}\left(\begin{bmatrix} 1\\ 1\\ 1\end{bmatrix}\right), \qquad \operatorname{dim}E_{0} = 1 \quad\text{(a line)}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex67-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert"><span class="process-math">\(\lambda = 1\text{.}\)</span></em> Reduce <span class="process-math">\(A - I\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-L22-indep.html">
+\begin{equation*}
+\begin{bmatrix} 1 &amp; -3 &amp; 1\\ 1 &amp; -3 &amp; 1\\ 1 &amp; -3 &amp; 1\end{bmatrix} \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - R_1\\ R_3 - R_1}}\;}\; \begin{bmatrix} 1 &amp; -3 &amp; 1\\ 0 &amp; 0 &amp; 0\\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Two free variables, <span class="process-math">\(x_2 = \alpha\)</span> and <span class="process-math">\(x_3 = \beta\text{,}\)</span> and <span class="process-math">\(x_1 = 3\alpha - \beta\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-L22-indep.html">
+\begin{equation*}
+\begin{bmatrix} 3\alpha - \beta\\ \alpha\\ \beta\end{bmatrix} = \alpha\begin{bmatrix} 3\\ 1\\ 0\end{bmatrix} + \beta\begin{bmatrix} -1\\ 0\\ 1\end{bmatrix}.
+\end{equation*}
+</div>
+<div class="para">Hence</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-L22-indep.html">
+\begin{equation*}
+E_{1} = \operatorname{Span}\left(\begin{bmatrix} 3\\ 1\\ 0\end{bmatrix}, \begin{bmatrix} -1\\ 0\\ 1\end{bmatrix}\right), \qquad \operatorname{dim}E_{1} = 2 \quad\text{(a plane)}.
+\end{equation*}
+</div>
+<div class="para">These two vectors are independent by Lemma <a href="L22-session.html#lem-L22-indep" class="xref" data-knowl="./knowl/xref/lem-L22-indep.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 5.2.6: Why the recipe gives a basis (supplementary)">5.2.6</a>: in the free positions <span class="process-math">\(2\)</span> and <span class="process-math">\(3\)</span> they read <span class="process-math">\((1,0)\)</span> and <span class="process-math">\((0,1)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex67-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The plane as an equation.</em> The single non-zero row of <span class="process-math">\(A - I\)</span> says <span class="process-math">\(E_{1}\)</span> is exactly the plane</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x_1 - 3x_2 + x_3 = 0 .
+\end{equation*}
+</div>
+<div class="para">Note that <span class="process-math">\((1,1,1)^{\mathsf{T}}\)</span> does <em class="emphasis">not</em> lie in it (<span class="process-math">\(1 - 3 + 1 = -1 \neq 0\)</span>), so the line <span class="process-math">\(E_{0}\)</span> pierces the plane <span class="process-math">\(E_{1}\)</span> at the origin only.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex67-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">What <span class="process-math">\(A\)</span> does.</em> Any <span class="process-math">\(\mathbf{x} \in \mathbb{R}^3\)</span> splits as a vector in the plane plus a vector on the line. <span class="process-math">\(A\)</span> keeps the plane part (eigenvalue <span class="process-math">\(1\)</span>) and kills the line part (eigenvalue <span class="process-math">\(0\)</span>). For instance, <span class="process-math">\(\mathbf{x} = (1,0,0)^{\mathsf{T}}\)</span> splits as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1\\ 0\\ 0\end{bmatrix} = \underbrace{\begin{bmatrix} 2\\ 1\\ 1\end{bmatrix}}_{\in\,E_{1}} + \underbrace{\begin{bmatrix} -1\\ -1\\ -1\end{bmatrix}}_{\in\,E_{0}} ,
+\end{equation*}
+</div>
+<div class="para">(check: <span class="process-math">\(2 - 3(1) + 1 = 0\text{,}\)</span> so the first piece is in the plane), and so <span class="process-math">\(A\mathbf{x} = (2,1,1)^{\mathsf{T}} + \mathbf{0} = (2,1,1)^{\mathsf{T}}\)</span> — which is indeed the first column of <span class="process-math">\(A\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex67-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So <span class="process-math">\(A\)</span> is a <em class="alert">projection</em>: it flattens space onto the plane <span class="process-math">\(E_{1}\text{,}\)</span> sliding each point along the direction <span class="process-math">\((1,1,1)^{\mathsf{T}}\text{.}\)</span> [<em class="emphasis">Clarified in this edition:</em> this is an <em class="emphasis">oblique</em> projection, not an orthogonal one. The sliding direction <span class="process-math">\((1,1,1)^{\mathsf{T}}\)</span> is not perpendicular to the plane, whose normal is <span class="process-math">\((1,-3,1)^{\mathsf{T}}\text{:}\)</span> indeed <span class="process-math">\((1,1,1)\cdot(1,-3,1)=-1\neq0\text{.}\)</span> The orthogonal projection of <span class="process-math">\((1,0,0)^{\mathsf{T}}\)</span> onto the plane would be <span class="process-math">\(\tfrac1{11}(10,3,-1)^{\mathsf{T}}\text{,}\)</span> not <span class="process-math">\((2,1,1)^{\mathsf{T}}\text{;}\)</span> equivalently, <span class="process-math">\(A\)</span> is not symmetric.]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L22-ex67-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.8: A plane of eigenvectors (Notes, Ex. 6.7)"><a tabindex="-1" href="#ex-L22-ex67" title="Copy heading and permalink for Example 5.2.8: A plane of eigenvectors (Notes, Ex. 6.7)" aria-label="Copy heading and permalink for Example 5.2.8: A plane of eigenvectors (Notes, Ex. 6.7)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22-session.html#ex-L22-ex67">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Four-dimensional vectors, independent (Notes, Ex. 4.31).</span>
+</h2>
+<div class="para logical">
+<div class="para">Are the vectors</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{bmatrix} 1\\ 2\\ -3\\ 1\end{bmatrix}, \qquad \begin{bmatrix} 2\\ 0\\ 4\\ 1\end{bmatrix}, \qquad \begin{bmatrix} 5\\ -4\\ 14\\ -3\end{bmatrix}
+\end{equation*}
+</div>
+<div class="para">linearly independent?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution.</em> Form the matrix with these as columns and reduce <span class="process-math">\([\,A \mid \mathbf{0}\,]\text{.}\)</span> The augmented column stays zero throughout, so we track only <span class="process-math">\(A\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Clear column 1.</em> The <span class="process-math">\((1,1)\)</span> entry is already <span class="process-math">\(1\text{.}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} R_2 - 2R_1 &amp;= (2{-}2,\; 0{-}4,\; -4{-}10) = (0,-4,-14),\\ R_3 + 3R_1 &amp;= (-3{+}3,\; 4{+}6,\; 14{+}15) = (0,10,29),\\ R_4 - R_1 &amp;= (1{-}1,\; 1{-}2,\; -3{-}5) = (0,-1,-8), \end{aligned}
+\end{equation*}
+</div>
+<div class="para">so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left[\begin{array}{@{\,}ccc@{\,}}1&amp;2&amp;5\\ 2&amp;0&amp;-4\\ -3&amp;4&amp;14\\ 1&amp;1&amp;-3\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_2 - 2R_1\\ R_3 + 3R_1\\ R_4 - R_1}}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;5\\ 0&amp;-4&amp;-14\\ 0&amp;10&amp;29\\ 0&amp;-1&amp;-8\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Get a convenient pivot in column 2.</em> Swap rows 2 and 4, then negate:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_2 \leftrightarrow R_4}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;5\\ 0&amp;-1&amp;-8\\ 0&amp;10&amp;29\\ 0&amp;-4&amp;-14\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -R_2}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;5\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;8\\ 0&amp;10&amp;29\\ 0&amp;-4&amp;-14\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="emphasis">Clear below.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_3 - 10R_2 = (0,\; 10{-}10,\; 29{-}80) = (0,0,-51),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_4 + 4R_2 = (0,\; -4{+}4,\; -14{+}32) = (0,0,18),
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle \substack{R_3 - 10R_2\\ R_4 + 4R_2}}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;5\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;8\\ 0&amp;0&amp;-51\\ 0&amp;0&amp;18\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle -\tfrac{1}{51}R_3}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;5\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;8\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}\\ 0&amp;0&amp;18\end{array}\right] \;\xrightarrow{\;{\color[RGB]{154,83,0}\scriptstyle R_4 - 18R_3}\;}\; \left[\begin{array}{@{\,}ccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;2&amp;5\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;8\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}\\ 0&amp;0&amp;0\end{array}\right]
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Read the answer.</em> There are pivots in columns <span class="process-math">\(1\text{,}\)</span> <span class="process-math">\(2\)</span> and <span class="process-math">\(3\)</span> — that is, in <em class="emphasis">every</em> column. So there are no free variables, and the vectors are <em class="alert">independent</em>. (The final zero row does not matter: it is a row without a pivot, not a column.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">(Continuing the Jordan phase, <span class="process-math">\(R_2 - 8R_3\text{,}\)</span> <span class="process-math">\(R_1 - 5R_3\)</span> and then <span class="process-math">\(R_1 - 2R_2\text{,}\)</span> gives the reduced form <span class="process-math">\(\begin{bsmallmatrix} 1&amp;0&amp;0\\ 0&amp;1&amp;0\\ 0&amp;0&amp;1\\ 0&amp;0&amp;0\end{bsmallmatrix}\)</span> quoted in the notes, but the conclusion was already visible at echelon form.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-n431-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.8: Four-dimensional vectors, independent (Notes, Ex. 4.31)"><a tabindex="-1" href="#ex-L12-n431" title="Copy heading and permalink for Example 3.5.8: Four-dimensional vectors, independent (Notes, Ex. 4.31)" aria-label="Copy heading and permalink for Example 3.5.8: Four-dimensional vectors, independent (Notes, Ex. 4.31)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-n431">In Context</a></span>
+</body>
+</html>

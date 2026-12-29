@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The motivating vectors are dependent (Notes, Ex. 4.26).</span>
+</h2>
+<div class="para">The three vectors <span class="process-math">\(\mathbf{x}_1,\mathbf{x}_2,\mathbf{x}_3\)</span> defined in <a href="L11-session.html#eq-L11-vectors" class="xref" data-knowl="./knowl/xref/eq-L11-vectors.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.4.1">(3.4.1)</a> are linearly dependent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-motdep-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Why.</em> Definition <a href="L11-session.html#def-L11-dep" class="xref" data-knowl="./knowl/xref/def-L11-dep.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 3.4.2: Linearly dependent (Notes, Def. 4.25)">3.4.2</a> asks us to exhibit scalars, not all zero, whose combination gives <span class="process-math">\(\mathbf{0}\text{.}\)</span> We already have them: take</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L11-dep.html ./knowl/xref/eq-L11-dep-relation.html">
+\begin{equation*}
+c_1=3,\qquad c_2=2,\qquad c_3=-1.
+\end{equation*}
+</div>
+<div class="para">These are not all zero (indeed none of them is), and by <a href="L11-session.html#eq-L11-dep-relation" class="xref" data-knowl="./knowl/xref/eq-L11-dep-relation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.4.3">(3.4.3)</a>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L11-dep.html ./knowl/xref/eq-L11-dep-relation.html">
+\begin{equation*}
+3\mathbf{x}_1+2\mathbf{x}_2+(-1)\mathbf{x}_3=\mathbf{0}.
+\end{equation*}
+</div>
+<div class="para">Verifying entry by entry:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-L11-dep.html ./knowl/xref/eq-L11-dep-relation.html">
+\begin{equation*}
+3\begin{bmatrix}-3\\1\\2\end{bmatrix} +2\begin{bmatrix}2\\-1\\1\end{bmatrix} -\begin{bmatrix}-5\\1\\8\end{bmatrix} =\begin{bmatrix}-9+4+5\\3-2-1\\6+2-8\end{bmatrix} =\begin{bmatrix}0\\0\\0\end{bmatrix}.\quad\checkmark
+\end{equation*}
+</div>
+<div class="para">So the vectors are <em class="alert">dependent</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-motdep-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">Coefficient</em></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">Vector</em></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">Contribution</em></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">entries</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\({\color[RGB]{150,90,0}3}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\({\textcolor[RGB]{193,39,45}{\mathbf{x}_1}}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(3\mathbf{x}_1\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-9,\ 3,\ 6)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\({\color[RGB]{150,90,0}2}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\({\textcolor[RGB]{31,111,178}{\mathbf{x}_2}}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(2\mathbf{x}_2\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((4,\ -2,\ 2)\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\({\color[RGB]{150,90,0}-1}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\({\textcolor[RGB]{106,61,154}{\mathbf{x}_3}}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(-\mathbf{x}_3\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((5,\ -1,\ -8)\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines" colspan="2"><em class="alert">sum, entry by entry</em></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(3\mathbf{x}_1+2\mathbf{x}_2-\mathbf{x}_3\)</span></td>
+<td class="c m b1 r0 l0 t0 lines">
+<span class="process-math">\((0,\ 0,\ 0)\)</span> ✓</td>
+</tr>
+</table></div>
+<div class="para">Annotated verification (supplementary): one row per term; each column of entries sums to <span class="process-math">\(0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L11-motdep-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.3: The motivating vectors are dependent (Notes, Ex. 4.26)"><a tabindex="-1" href="#ex-L11-motdep" title="Copy heading and permalink for Example 3.4.3: The motivating vectors are dependent (Notes, Ex. 4.26)" aria-label="Copy heading and permalink for Example 3.4.3: The motivating vectors are dependent (Notes, Ex. 4.26)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L11-session.html#ex-L11-motdep">In Context</a></span>
+</body>
+</html>

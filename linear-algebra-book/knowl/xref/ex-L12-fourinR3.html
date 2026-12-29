@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.5.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Four vectors in <span class="process-math">\(\mathbb{R}^3\)</span> (supplementary).</span>
+</h2>
+<div class="para">Are <span class="process-math">\((1,0,0)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((0,1,0)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((0,0,1)^{\mathsf{T}}\text{,}\)</span> <span class="process-math">\((1,2,3)^{\mathsf{T}}\)</span> linearly independent in <span class="process-math">\(\mathbb{R}^3\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-fourinR3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Solution — the instant answer.</em> There are <span class="process-math">\(4\)</span> vectors in <span class="process-math">\(\mathbb{R}^3\text{,}\)</span> and <span class="process-math">\(4 &gt; 3\text{.}\)</span> The matrix <span class="process-math">\(A\)</span> is <span class="process-math">\(3\times4\text{:}\)</span> it has <span class="process-math">\(4\)</span> columns but only <span class="process-math">\(3\)</span> rows, and there can be at most one pivot per row. So at least one column has no pivot, there is a free variable, and the vectors are <em class="alert">dependent</em> — with no computation at all. [4,5]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-fourinR3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Solution — the explicit relation.</em> The matrix is already in reduced echelon form:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A = \left[\begin{array}{@{\,}cccc@{\,}}{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;0&amp;{\color[RGB]{150,90,0}\mathbf{1}}\\ 0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;0&amp;{\color[RGB]{150,90,0}\mathbf{2}}\\ 0&amp;0&amp;{\color[RGB]{193,39,45}\boldsymbol{1}}&amp;{\color[RGB]{150,90,0}\mathbf{3}}\end{array}\right]
+\end{equation*}
+</div>
+<div class="para">Column <span class="process-math">\(4\)</span> has no pivot, so <span class="process-math">\(c_4\)</span> is free. The rows read <span class="process-math">\(c_1 + c_4 = 0\text{,}\)</span> <span class="process-math">\(c_2 + 2c_4 = 0\text{,}\)</span> <span class="process-math">\(c_3 + 3c_4 = 0\text{.}\)</span> Setting <span class="process-math">\(c_4 = 1\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c_1 = -1, \qquad c_2 = -2, \qquad c_3 = -3 ,
+\end{equation*}
+</div>
+<div class="para">giving the relation</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{-\mathbf{e}_1 - 2\mathbf{e}_2 - 3\mathbf{e}_3 + (1,2,3)^{\mathsf{T}} = \mathbf{0} ,}
+\end{equation*}
+</div>
+<div class="para">that is, <span class="process-math">\((1,2,3)^{\mathsf{T}} = \mathbf{e}_1 + 2\mathbf{e}_2 + 3\mathbf{e}_3\)</span> — which is obvious in hindsight, and exactly the redundancy we noticed in Lecture 10.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-fourinR3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">[<em class="emphasis">Clarification added in this edition:</em> Lecture 10 (Example 4.1(a)) used the fourth vector <span class="process-math">\((1,2,4)^{\mathsf{T}}\text{;}\)</span> the redundancy here is of exactly the same kind: a vector that is a combination of <span class="process-math">\(\mathbf{e}_1,\mathbf{e}_2,\mathbf{e}_3\text{.}\)</span>]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L12-fourinR3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.5.10: Four vectors in \mathbb{R}^3 (supplementary)"><a tabindex="-1" href="#ex-L12-fourinR3" title="Copy heading and permalink for Example 3.5.10: Four vectors in \mathbb{R}^3 (supplementary)" aria-label="Copy heading and permalink for Example 3.5.10: Four vectors in \mathbb{R}^3 (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12-session.html#ex-L12-fourinR3">In Context</a></span>
+</body>
+</html>

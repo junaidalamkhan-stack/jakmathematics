@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The same matrix, three different expansions (supplementary).</span>
+</h2>
+<div class="para">Verify Theorem <a href="L06-session.html#thm-L06-cofexp" class="xref" data-knowl="./knowl/xref/thm-L06-cofexp.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.1.11: Cofactor Expansion Theorem (Notes, Thm. 3.7)">2.1.11</a> on <span class="process-math">\(A=\begin{bmatrix}2&amp;-1&amp;3\\0&amp;4&amp;1\\5&amp;0&amp;-2\end{bmatrix}\)</span> by computing <span class="process-math">\(\operatorname{det}(A)\)</span> down column 1, across row 2, and down column 3. (We found <span class="process-math">\(\operatorname{det}(A)=-81\)</span> in Example <a href="L06-session.html#ex-L06-threedef" class="xref" data-knowl="./knowl/xref/ex-L06-threedef.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.1.9: A 3\times3 determinant, every step (supplementary)">2.1.9</a> using column 1.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L06-three-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Across row 2.</em> Row 2 is <span class="process-math">\((0,4,1)\text{;}\)</span> signs <span class="process-math">\(-,+,-\text{.}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+C_{21}&amp;=-\begin{vmatrix}-1&amp;3\\0&amp;-2\end{vmatrix}=-\big[(-1)(-2)-(0)(3)\big]=-(2-0)=-2,\\
+C_{22}&amp;=+\begin{vmatrix}2&amp;3\\5&amp;-2\end{vmatrix}=(2)(-2)-(5)(3)=-4-15=-19,\\
+C_{23}&amp;=-\begin{vmatrix}2&amp;-1\\5&amp;0\end{vmatrix}=-\big[(2)(0)-(5)(-1)\big]=-(0+5)=-5.
+\end{align*}
+</div>
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A)=(0)(-2)+(4)(-19)+(1)(-5)=0-76-5=-81.\quad\checkmark
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Down column 3.</em> Column 3 is <span class="process-math">\((3,1,-2)\text{;}\)</span> signs <span class="process-math">\(+,-,+\text{.}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+C_{13}&amp;=+\begin{vmatrix}0&amp;4\\5&amp;0\end{vmatrix}=(0)(0)-(5)(4)=-20,\\
+C_{23}&amp;=-5\qquad\text{(computed above)},\\
+C_{33}&amp;=+\begin{vmatrix}2&amp;-1\\0&amp;4\end{vmatrix}=(2)(4)-(0)(-1)=8.
+\end{align*}
+</div>
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{det}(A)=(3)(-20)+(1)(-5)+(-2)(8)=-60-5-16=-81.\quad\checkmark
+\end{equation*}
+</div>
+<div class="para">All three routes give <span class="process-math">\(-81\text{,}\)</span> exactly as the theorem promises. Note that row 2 was the cheapest: its leading zero killed one cofactor entirely.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L06-three-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">[<em class="emphasis">Clarification added in this edition:</em> column 1, <span class="process-math">\((2,0,5)\text{,}\)</span> also has one zero, so column 1 and row 2 are equally cheap — each needs only two <span class="process-math">\(2\times2\)</span> minors (<span class="process-math">\(C_{21}\)</span> above was computed for completeness but is multiplied by <span class="process-math">\(0\)</span>). Column 3 has no zeros and needs all three. See <a href="L06-session.html#fig-L06-threeways" class="xref" data-knowl="./knowl/xref/fig-L06-threeways.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 2.1.18">Figure 2.1.18</a>.]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-L06-three-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.1.14: The same matrix, three different expansions (supplementary)"><a tabindex="-1" href="#ex-L06-three" title="Copy heading and permalink for Example 2.1.14: The same matrix, three different expansions (supplementary)" aria-label="Copy heading and permalink for Example 2.1.14: The same matrix, three different expansions (supplementary)">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L06-session.html#ex-L06-three">In Context</a></span>
+</body>
+</html>
