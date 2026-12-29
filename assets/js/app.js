@@ -234,6 +234,7 @@
     if (view.indexOf("course-") === 0 && $("#lecList")) bindCourse(view.slice(7));
     if (view === "research") bindResearch();
     if (view === "developer") loadRepos();
+    if (view === "contact") bindContactForm();
     if (focusLecture != null) {
       var el = document.getElementById("lec-" + focusLecture);
       if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); }
@@ -845,7 +846,42 @@
       (S.emailAlt ? '<div><p class="eyebrow">Alternative email</p>' + emailLine(S.emailAlt, false) + '</div>' : "") +
       (L.iba ? '<div><p class="eyebrow">Official IBA profile</p><a class="link-arrow" href="' + esc(L.iba) + '" target="_blank" rel="noopener">Faculty profile at IBA Karachi ' + I.ext + '</a></div>' : "") +
       '<div><p class="eyebrow">Online</p><div class="social">' + socialLinks("social-link") + '</div></div></div>' +
+      contactForm() +
       '</div></section>';
+  }
+  // Query form: posts to FormSubmit, which emails each message to S.email (one-time activation by the site owner).
+  function contactForm() {
+    return '<form class="panel contact-form" id="contactForm" novalidate>' +
+      '<h2>Send a message</h2><p class="muted">Your message comes straight to my email, and I reply to the address you give.</p>' +
+      '<div class="cf-row"><label>Your name<input name="name" type="text" autocomplete="name" required maxlength="120"></label>' +
+      '<label>Your email<input name="email" type="email" autocomplete="email" required maxlength="160"></label></div>' +
+      '<label>About<select name="topic"><option>Online tutoring</option><option>A course or study material</option><option>Research or collaboration</option><option>Something else</option></select></label>' +
+      '<label>Message<textarea name="message" rows="6" required maxlength="5000"></textarea></label>' +
+      '<label class="cf-hp" aria-hidden="true">Leave this empty<input name="_honey" type="text" tabindex="-1" autocomplete="off"></label>' +
+      '<p class="cf-actions"><button class="btn btn-primary" type="submit">Send message</button><span class="cf-status" role="status" aria-live="polite"></span></p>' +
+      '</form>';
+  }
+  function bindContactForm() {
+    var f = $("#contactForm"); if (!f || f.dataset.bound) return; f.dataset.bound = "1";
+    var st = f.querySelector(".cf-status"), btn = f.querySelector("button[type=submit]");
+    f.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var d = {}; Array.prototype.forEach.call(f.elements, function (el) { if (el.name) d[el.name] = el.value.trim(); });
+      if (d._honey) return;
+      if (!d.name || !d.message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { st.textContent = "Please give your name, a valid email and a message."; st.className = "cf-status err"; return; }
+      btn.disabled = true; st.textContent = "Sending…"; st.className = "cf-status";
+      fetch("https://formsubmit.co/ajax/" + S.email, {
+        method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ name: d.name, email: d.email, topic: d.topic, message: d.message,
+          _subject: "jakmathematics.com: " + d.topic + " (from " + d.name + ")", _replyto: d.email, _template: "table", _captcha: "false" })
+      }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && String(j.success) === "true"; }); })
+        .then(function (ok) {
+          if (ok) { f.reset(); st.textContent = "Thank you, your message has been sent. I will reply by email."; st.className = "cf-status ok"; }
+          else throw new Error("not sent");
+        }).catch(function () {
+          st.innerHTML = 'Sorry, the message could not be sent. Please email <a href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a> instead.'; st.className = "cf-status err";
+        }).then(function () { btn.disabled = false; });
+    });
   }
   function pageNotFound() {
     return '<section class="page-head"><div class="wrap"><h1>Page not found</h1><p>This page does not exist or the course is no longer listed. <a href="#courses">Go to all courses</a>.</p></div></section>';
