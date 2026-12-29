@@ -6900,14 +6900,15 @@
       "order": 8,
       "icon": "integral",
       "term": "O Level \u00b7 Papers 1 & 2",
-      "summary": "Cambridge O Level Mathematics 4024 in one place: topic-wise past papers from 2020 to 2026, with answer keys and worked solutions.",
-      "description": "Everything for Cambridge O Level Mathematics (Syllabus D) 4024, Papers 1 and 2: past-paper questions from May/June 2020 to May/June 2026, sorted by the nine topics of the 2025\u20132027 syllabus, each with an answer key and worked solutions.",
+      "summary": "Cambridge O Level Mathematics 4024 in one place: topic-wise past papers from 2020 to 2026 with answer keys and worked solutions, and a student workbook for every topic.",
+      "description": "Everything for Cambridge O Level Mathematics (Syllabus D) 4024, Papers 1 and 2: past-paper questions from May/June 2020 to May/June 2026, sorted by the nine topics of the 2025\u20132027 syllabus, each with an answer key and worked solutions. There is also a student workbook for every topic of the syllabus, fifteen workbooks in all, with the complete workbook in one book.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
-        "4024-o-level-mathematics-past-papers"
+        "4024-o-level-mathematics-past-papers",
+        "4024-o-level-mathematics-workbook"
       ]
     },
     {
@@ -6935,7 +6936,9 @@
       ],
       "coveredBy": "",
       "cvTitle": "",
-      "related": [],
+      "related": [
+        "4024-o-level-mathematics-workbook"
+      ],
       "unitWord": "Topic",
       "unitsHeading": "Topics",
       "unitsIntro": "Open a topic for its past-paper questions, answer key and worked solutions.",
@@ -7274,6 +7277,389 @@
           ],
           "video": "",
           "updated": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "4024-o-level-mathematics-workbook",
+      "parent": "4024-o-level-mathematics",
+      "folderLabel": "Student Workbook",
+      "cover": "materials/4024-o-level-mathematics-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge O Level Mathematics, Syllabus 4024, student workbook for topics 1.1 to 9.7",
+      "title": "4024 O Level Mathematics: Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 9,
+      "icon": "integral",
+      "term": "O Level \u00b7 Papers 1 & 2",
+      "summary": "Fifteen student workbooks covering all 68 topics of the 4024 syllabus, 1.1 to 9.7, and the complete workbook in one book: worked examples, graded exercises, and checked answers with worked solutions.",
+      "description": "A student workbook for Cambridge O Level Mathematics (Syllabus D) 4024, written by Dr. Junaid Alam Khan for examination in 2025, 2026 and 2027. Fifteen workbooks follow the order of the syllabus and together cover all 68 topics, from 1.1 Types of number to 9.7 Histograms. Each starts from the basics and builds up to exam-style questions, with worked examples, graded exercises, a mixed review, and checked answers with worked solutions. Questions are tagged for Paper 1 (no calculator) or Paper 2 (calculator). The complete workbook, all fifteen in one 688-page book, is first in the list. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topics",
+      "countLabel": "workbooks",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "4024-o-level-mathematics-past-papers"
+      ],
+      "lectures": [
+        {
+          "number": 0,
+          "numLabel": "1.1\u20139.7",
+          "title": "Complete workbook",
+          "topic": "Complete workbook",
+          "summary": "All fifteen workbooks in one 688-page book, covering every one of the 68 syllabus topics from 1.1 Types of number to 9.7 Histograms: worked examples, graded exercises, and checked answers with worked solutions.",
+          "cover": "materials/4024-o-level-mathematics-workbook/complete-workbook/complete-workbook-cover-1200.jpg",
+          "coverAlt": "4024 O Level Mathematics complete student workbook, topics 1.1 to 9.7, JAK Mathematics",
+          "unitNumber": 0,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Complete workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/complete-workbook/4024-complete-workbook-topics-1.1-to-9.7.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 1,
+          "numLabel": "1.1\u20131.6",
+          "title": "Number I",
+          "topic": "Number I",
+          "summary": "Topics 1.1 to 1.6: types of number, sets, powers and roots, fractions, decimals and percentages, ordering, and the four operations. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-01-number-1/4024-01-number-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-01-number-1/topic-01-number-1-cover-1200.jpg",
+          "coverAlt": "Workbook 1, topics 1.1\u20131.6: Number I, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "1.7\u20131.10, 1.18",
+          "title": "Indices, standard form and surds",
+          "topic": "Indices, standard form and surds",
+          "summary": "Topics 1.7 to 1.10 and 1.18: indices, standard form, estimation, limits of accuracy and surds. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-02-indices-standard-form-surds/4024-02-indices-standard-form-surds-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-02-indices-standard-form-surds/topic-02-indices-standard-form-surds-cover-1200.jpg",
+          "coverAlt": "Workbook 2, topics 1.7\u20131.10, 1.18: Indices, standard form and surds, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "1.11\u20131.17",
+          "title": "Ratio, rates and percentages",
+          "topic": "Ratio, rates and percentages",
+          "summary": "Topics 1.11 to 1.17: ratio and proportion, rates, percentages, using a calculator, time, money, and exponential growth and decay. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-03-ratio-rates-percentages/4024-03-ratio-rates-percentages-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-03-ratio-rates-percentages/topic-03-ratio-rates-percentages-cover-1200.jpg",
+          "coverAlt": "Workbook 3, topics 1.11\u20131.17: Ratio, rates and percentages, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "2.1\u20132.4",
+          "title": "Algebra I",
+          "topic": "Algebra I",
+          "summary": "Topics 2.1 to 2.4: introduction to algebra, expanding and factorising, algebraic fractions, and indices. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-04-algebra-1/4024-04-algebra-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-04-algebra-1/topic-04-algebra-1-cover-1200.jpg",
+          "coverAlt": "Workbook 4, topics 2.1\u20132.4: Algebra I, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "2.5\u20132.6",
+          "title": "Equations and inequalities",
+          "topic": "Equations and inequalities",
+          "summary": "Topics 2.5 and 2.6: linear, simultaneous, quadratic and fractional equations, changing the subject of a formula, and inequalities. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-05-equations-inequalities/4024-05-equations-inequalities-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-05-equations-inequalities/topic-05-equations-inequalities-cover-1200.jpg",
+          "coverAlt": "Workbook 5, topics 2.5\u20132.6: Equations and inequalities, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "2.7, 2.8, 2.12",
+          "title": "Sequences, proportion and functions",
+          "topic": "Sequences, proportion and functions",
+          "summary": "Topics 2.7, 2.8 and 2.12: sequences and nth terms, direct and inverse proportion, and inverse and composite functions. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-06-sequences-proportion-functions/4024-06-sequences-proportion-functions-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-06-sequences-proportion-functions/topic-06-sequences-proportion-functions-cover-1200.jpg",
+          "coverAlt": "Workbook 6, topics 2.7, 2.8, 2.12: Sequences, proportion and functions, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "2.9\u20132.11",
+          "title": "Graphs",
+          "topic": "Graphs",
+          "summary": "Topics 2.9 to 2.11: graphs in practical situations such as travel graphs, graphs of functions, and sketching curves. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-07-graphs/4024-07-graphs-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-07-graphs/topic-07-graphs-cover-1200.jpg",
+          "coverAlt": "Workbook 7, topics 2.9\u20132.11: Graphs, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "3.1\u20133.7",
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Topics 3.1 to 3.7: coordinates, drawing straight-line graphs, gradient, length and midpoint, the equation of a line, and parallel and perpendicular lines. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-08-coordinate-geometry/4024-08-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-08-coordinate-geometry/topic-08-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Workbook 8, topics 3.1\u20133.7: Coordinate geometry, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "4.1\u20134.5",
+          "title": "Geometry I",
+          "topic": "Geometry I",
+          "summary": "Topics 4.1 to 4.5: geometrical terms, constructions, scale drawings, similarity and symmetry. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-09-geometry-1/4024-09-geometry-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-09-geometry-1/topic-09-geometry-1-cover-1200.jpg",
+          "coverAlt": "Workbook 9, topics 4.1\u20134.5: Geometry I, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 10,
+          "numLabel": "4.6\u20134.8",
+          "title": "Geometry II",
+          "topic": "Geometry II",
+          "summary": "Topics 4.6 to 4.8: angles, angles in polygons, and the circle theorems, with reasons. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-10-geometry-2/4024-10-geometry-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-10-geometry-2/topic-10-geometry-2-cover-1200.jpg",
+          "coverAlt": "Workbook 10, topics 4.6\u20134.8: Geometry II, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 11,
+          "numLabel": "5.1\u20135.5",
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Topics 5.1 to 5.5: units of measure, perimeter and area, circles, arcs and sectors, surface area and volume, and compound shapes. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-11-mensuration/4024-11-mensuration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-11-mensuration/topic-11-mensuration-cover-1200.jpg",
+          "coverAlt": "Workbook 11, topics 5.1\u20135.5: Mensuration, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 12,
+          "numLabel": "6.1\u20136.4",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topics 6.1 to 6.4: Pythagoras\u2019 theorem, right-angled triangles, bearings, the sine and cosine rules, the area of a triangle, and trigonometry in 3D. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-12-trigonometry/4024-12-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-12-trigonometry/topic-12-trigonometry-cover-1200.jpg",
+          "coverAlt": "Workbook 12, topics 6.1\u20136.4: Trigonometry, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 13,
+          "numLabel": "7.1\u20137.4",
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "summary": "Topics 7.1 to 7.4: reflection, rotation, enlargement and translation, column vectors, the magnitude of a vector, and vector geometry. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-13-transformations-vectors/4024-13-transformations-vectors-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-13-transformations-vectors/topic-13-transformations-vectors-cover-1200.jpg",
+          "coverAlt": "Workbook 13, topics 7.1\u20137.4: Transformations and vectors, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 14,
+          "numLabel": "8.1\u20138.3",
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Topics 8.1 to 8.3: the probability scale, relative and expected frequencies, and combined events with sample spaces, Venn diagrams and tree diagrams. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-14-probability/4024-14-probability-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-14-probability/topic-14-probability-cover-1200.jpg",
+          "coverAlt": "Workbook 14, topics 8.1\u20138.3: Probability, 4024 O Level Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 15,
+          "numLabel": "9.1\u20139.7",
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Topics 9.1 to 9.7: tables and charts, averages and spread, scatter diagrams, cumulative frequency and histograms. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 15,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4024-o-level-mathematics-workbook/topic-15-statistics/4024-15-statistics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-29",
+          "cover": "materials/4024-o-level-mathematics-workbook/topic-15-statistics/topic-15-statistics-cover-1200.jpg",
+          "coverAlt": "Workbook 15, topics 9.1\u20139.7: Statistics, 4024 O Level Mathematics student workbook, JAK Mathematics"
         }
       ]
     },

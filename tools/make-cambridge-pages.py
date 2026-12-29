@@ -20,6 +20,7 @@ PAGES = [
             "These are Cambridge O Level Mathematics (Syllabus D) 4024 past-paper questions, sorted by the nine topics of the 2025–2027 syllabus. They come from every Paper 1 and Paper 2 question paper from May/June 2020 to May/June 2026. Paper 1 is the non-calculator paper; a calculator is allowed in Paper 2.",
             "Each topic has three PDFs: the questions, a short answer key to check your work, and full worked solutions. Try a question first, check the answer, then read the worked solution for any question you got wrong.",
         ],
+        "workbook": "4024-o-level-mathematics-workbook",
         "see_also": [("/0580-igcse-mathematics", "Cambridge IGCSE Mathematics 0580: topic-wise past papers"),
                      ("/9709-pure-mathematics-1", "Cambridge 9709 Pure Mathematics 1: worked solutions and past papers")],
     },
@@ -117,6 +118,10 @@ def build(p):
             {"@type": "ListItem", "position": 1, "name": "JAK Mathematics", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": "Cambridge O & A Level", "item": f"{SITE}/#courses-cambridge"},
             {"@type": "ListItem", "position": 3, "name": parent["title"], "item": url}]}]
+    if p.get("workbook"):
+        wb = courses[p["workbook"]]
+        items = "".join(f'<li><a href="/{e(l["extras"][0]["url"])}">{e(("Complete workbook, topics " + l["numLabel"]) if l["number"] == 0 else ("Workbook " + str(l["number"]) + ": " + l["title"] + " (topics " + l["numLabel"] + ")"))}</a></li>' for l in wb["lectures"])
+        secs.append(f'<section id="student-workbook"><h2>Student workbook</h2><p>{e(wb["summary"])} Free PDFs by Dr. Junaid Alam Khan, also on the <a href="/#course-{wb["id"]}">{e(wb["title"])}</a> course page.</p><ul>{items}</ul></section>')
     cover = parent["cover"] if multi else child["cover"]
     title = f"{p['title']} | JAK Mathematics"
     intro = "".join(f"<p>{e(t)}</p>" for t in p["intro"])
