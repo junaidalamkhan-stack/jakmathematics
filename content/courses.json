@@ -8037,14 +8037,15 @@
       "order": 9,
       "icon": "integral",
       "term": "O Level \u00b7 Papers 1 & 2",
-      "summary": "Cambridge O Level Additional Mathematics 4037 in one place: topic-wise past papers from 2020 to 2026, with answer keys and worked solutions.",
-      "description": "Everything for Cambridge O Level Additional Mathematics 4037, Papers 1 and 2: past-paper questions from May/June 2020 to May/June 2026, sorted by the fourteen topics of the 2025\u20132027 syllabus, each with an answer key and worked solutions.",
+      "summary": "Cambridge O Level Additional Mathematics 4037 in one place: topic-wise past papers from 2020 to 2026 with answer keys and worked solutions, and a student workbook for every topic.",
+      "description": "Everything for Cambridge O Level Additional Mathematics 4037, Papers 1 and 2: past-paper questions from May/June 2020 to May/June 2026, sorted by the fourteen topics of the 2025\u20132027 syllabus, each with an answer key and worked solutions. There is also a student workbook for every topic of the syllabus, fifteen workbooks in all, with the complete workbook in one book.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
-        "4037-o-level-additional-mathematics-past-papers"
+        "4037-o-level-additional-mathematics-past-papers",
+        "4037-o-level-additional-mathematics-workbook"
       ]
     },
     {
@@ -8073,6 +8074,7 @@
       "coveredBy": "",
       "cvTitle": "",
       "related": [
+        "4037-o-level-additional-mathematics-workbook",
         "4024-o-level-mathematics-past-papers"
       ],
       "unitWord": "Topic",
@@ -8697,6 +8699,389 @@
           ],
           "video": "",
           "updated": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "4037-o-level-additional-mathematics-workbook",
+      "parent": "4037-o-level-additional-mathematics",
+      "folderLabel": "Student Workbook",
+      "cover": "materials/4037-o-level-additional-mathematics-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge O Level Additional Mathematics, Syllabus 4037, student workbook for topics 1.1 to 14.15",
+      "title": "4037 O Level Additional Mathematics: Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 9,
+      "icon": "integral",
+      "term": "O Level \u00b7 Papers 1 & 2",
+      "summary": "Fifteen student workbooks covering all fourteen topics of the 4037 syllabus, 1.1 to 14.15, and the complete workbook in one book: worked examples, graded exercises, and checked answers with worked solutions.",
+      "description": "A student workbook for Cambridge O Level Additional Mathematics 4037, written by Dr. Junaid Alam Khan for examination in 2025 to 2027 and 2028 to 2030. Fifteen workbooks follow the order of the syllabus and together cover all fourteen topics, from 1.1 Functions to 14.15 Kinematics, with Topic 14 split into Differentiation and Integration and kinematics. Each starts gently and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels, a mixed review, and checked answers with worked solutions. Questions are tagged for Paper 1 (no calculator) or Paper 2 (calculator). The complete workbook, all fifteen in one 592-page book, is first in the list. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topics",
+      "countLabel": "workbooks",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "4037-o-level-additional-mathematics-past-papers"
+      ],
+      "lectures": [
+        {
+          "number": 0,
+          "numLabel": "1.1\u201314.15",
+          "title": "Complete workbook",
+          "topic": "Complete workbook",
+          "summary": "All fifteen workbooks in one 592-page book, covering the whole 4037 syllabus from 1.1 Functions to 14.15 Kinematics: worked examples, graded exercises, and checked answers with worked solutions.",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/complete-workbook/complete-workbook-cover-1200.jpg",
+          "coverAlt": "4037 O Level Additional Mathematics complete student workbook, topics 1.1 to 14.15, JAK Mathematics",
+          "unitNumber": 0,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Complete workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/complete-workbook/4037-complete-workbook-topics-1.1-to-14.15.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30"
+        },
+        {
+          "number": 1,
+          "numLabel": "1.1\u20131.8",
+          "title": "Functions",
+          "topic": "Functions",
+          "summary": "Topics 1.1 to 1.8: mappings, domain and range, composite functions, modulus graphs, and inverse functions and their graphs. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-01-functions/4037-01-functions-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-01-functions/topic-01-functions-cover-1200.jpg",
+          "coverAlt": "Workbook 1, topics 1.1\u20131.8: Functions, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "2.1\u20132.5",
+          "title": "Quadratic functions",
+          "topic": "Quadratic functions",
+          "summary": "Topics 2.1 to 2.5: solving quadratic equations, completing the square, maximum and minimum values, sketching and range, quadratic inequalities, the discriminant, and where lines meet curves. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-02-quadratic-functions/4037-02-quadratic-functions-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-02-quadratic-functions/topic-02-quadratic-functions-cover-1200.jpg",
+          "coverAlt": "Workbook 2, topics 2.1\u20132.5: Quadratic functions, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "3.1\u20133.3",
+          "title": "Polynomials",
+          "topic": "Polynomials",
+          "summary": "Topics 3.1 to 3.3: the remainder and factor theorems, factorising polynomials, and solving cubic equations. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-03-polynomials/4037-03-polynomials-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-03-polynomials/topic-03-polynomials-cover-1200.jpg",
+          "coverAlt": "Workbook 3, topics 3.1\u20133.3: Polynomials, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "4.1\u20134.5",
+          "title": "Equations, inequalities and graphs",
+          "topic": "Equations, inequalities and graphs",
+          "summary": "Topics 4.1 to 4.5: modulus equations and inequalities, cubic graphs and inequalities, and equations solved by substitution. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-04-equations-inequalities-graphs/4037-04-equations-inequalities-graphs-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-04-equations-inequalities-graphs/topic-04-equations-inequalities-graphs-cover-1200.jpg",
+          "coverAlt": "Workbook 4, topics 4.1\u20134.5: Equations, inequalities and graphs, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "5.1",
+          "title": "Simultaneous equations",
+          "topic": "Simultaneous equations",
+          "summary": "Topic 5.1: linear pairs, one linear and one non-linear equation, and equations with products, powers and fractions. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-05-simultaneous-equations/4037-05-simultaneous-equations-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-05-simultaneous-equations/topic-05-simultaneous-equations-cover-1200.jpg",
+          "coverAlt": "Workbook 5, topic 5.1: Simultaneous equations, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "6.1\u20136.3",
+          "title": "Logarithmic and exponential functions",
+          "topic": "Logarithmic and exponential functions",
+          "summary": "Topics 6.1 to 6.3: logarithms to any base, the laws of logarithms, change of base, solving a\u02e3 = b, e\u02e3 and ln x, and graphs and asymptotes. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-06-logarithms-exponentials/4037-06-logarithms-exponentials-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-06-logarithms-exponentials/topic-06-logarithms-exponentials-cover-1200.jpg",
+          "coverAlt": "Workbook 6, topics 6.1\u20136.3: Logarithmic and exponential functions, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "7.1\u20137.4",
+          "title": "Straight-line graphs",
+          "topic": "Straight-line graphs",
+          "summary": "Topics 7.1 to 7.4: equations of lines, parallel and perpendicular lines, midpoints, lengths and perpendicular bisectors, and linear form. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-07-straight-line-graphs/4037-07-straight-line-graphs-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-07-straight-line-graphs/topic-07-straight-line-graphs-cover-1200.jpg",
+          "coverAlt": "Workbook 7, topics 7.1\u20137.4: Straight-line graphs, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "8.1\u20138.4",
+          "title": "Coordinate geometry of the circle",
+          "topic": "Coordinate geometry of the circle",
+          "summary": "Topics 8.1 to 8.4: the equation of a circle, circles and lines, tangents, and two circles. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-08-circle-coordinate-geometry/4037-08-circle-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-08-circle-coordinate-geometry/topic-08-circle-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Workbook 8, topics 8.1\u20138.4: Coordinate geometry of the circle, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "9.1",
+          "title": "Circular measure",
+          "topic": "Circular measure",
+          "summary": "Topic 9.1: radian measure, arc length, sector area, and segments and compound shapes. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-09-circular-measure/4037-09-circular-measure-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-09-circular-measure/topic-09-circular-measure-cover-1200.jpg",
+          "coverAlt": "Workbook 9, topic 9.1: Circular measure, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 10,
+          "numLabel": "10.1\u201310.6",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topics 10.1 to 10.6: the six trigonometric functions, graphs, amplitude and period, trigonometric equations, and proving identities. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-10-trigonometry/4037-10-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-10-trigonometry/topic-10-trigonometry-cover-1200.jpg",
+          "coverAlt": "Workbook 10, topics 10.1\u201310.6: Trigonometry, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 11,
+          "numLabel": "11.1\u201311.3",
+          "title": "Permutations and combinations",
+          "topic": "Permutations and combinations",
+          "summary": "Topics 11.1 to 11.3: factorial notation, arrangements, permutations, combinations, and problems on arrangement and selection. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-11-permutations-combinations/4037-11-permutations-combinations-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-11-permutations-combinations/topic-11-permutations-combinations-cover-1200.jpg",
+          "coverAlt": "Workbook 11, topics 11.1\u201311.3: Permutations and combinations, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 12,
+          "numLabel": "12.1\u201312.5",
+          "title": "Series",
+          "topic": "Series",
+          "summary": "Topics 12.1 to 12.5: the binomial theorem, arithmetic and geometric progressions, and the sum to infinity. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-12-series/4037-12-series-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-12-series/topic-12-series-cover-1200.jpg",
+          "coverAlt": "Workbook 12, topics 12.1\u201312.5: Series, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 13,
+          "numLabel": "13.1\u201313.4",
+          "title": "Vectors in two dimensions",
+          "topic": "Vectors in two dimensions",
+          "summary": "Topics 13.1 to 13.4: vector notation, position and unit vectors, vector geometry, composing and resolving velocities, and constant velocity problems. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-13-vectors/4037-13-vectors-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-13-vectors/topic-13-vectors-cover-1200.jpg",
+          "coverAlt": "Workbook 13, topics 13.1\u201313.4: Vectors in two dimensions, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 14,
+          "numLabel": "14.1\u201314.9",
+          "title": "Differentiation",
+          "topic": "Differentiation",
+          "summary": "Topics 14.1 to 14.9: derivatives, the chain, product and quotient rules, tangents and normals, stationary points, maxima and minima, connected rates of change, and small increments. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-14-differentiation/4037-14-differentiation-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-14-differentiation/topic-14-differentiation-cover-1200.jpg",
+          "coverAlt": "Workbook 14, topics 14.1\u201314.9: Differentiation, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 15,
+          "numLabel": "14.10\u201314.15",
+          "title": "Integration and kinematics",
+          "topic": "Integration and kinematics",
+          "summary": "Topics 14.10 to 14.15: integration, definite integrals and areas, kinematics, and motion graphs. Worked examples, graded exercises, and checked answers with worked solutions.",
+          "unitNumber": 15,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Student workbook",
+              "type": "notes",
+              "url": "materials/4037-o-level-additional-mathematics-workbook/topic-15-integration-kinematics/4037-15-integration-kinematics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2026-12-30",
+          "cover": "materials/4037-o-level-additional-mathematics-workbook/topic-15-integration-kinematics/topic-15-integration-kinematics-cover-1200.jpg",
+          "coverAlt": "Workbook 15, topics 14.10\u201314.15: Integration and kinematics, 4037 O Level Additional Mathematics student workbook, JAK Mathematics"
         }
       ]
     },

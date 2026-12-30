@@ -27,13 +27,14 @@ PAGES = [
     {
         "parent": "4037-o-level-additional-mathematics",
         "child": "4037-o-level-additional-mathematics-past-papers",
-        "title": "O Level Additional Maths 4037 Past Papers by Topic",
+        "title": "O Level Additional Maths 4037 Past Papers and Workbooks",
         "h1": "Cambridge O Level Additional Mathematics 4037: Topic-wise Past Papers with Answers and Worked Solutions",
         "level": "Cambridge O Level",
         "intro": [
             "These are Cambridge O Level Additional Mathematics 4037 past-paper questions, sorted by the fourteen topics of the 2025–2027 syllabus. They come from every Paper 1 and Paper 2 question paper, all variants, from May/June 2020 to May/June 2026. From 2025 Paper 1 is a non-calculator paper; a calculator is allowed in Paper 2.",
             "Each topic has three PDFs: the questions, a short answer key to check your work, and full worked solutions. Try a question first, check the answer, then read the worked solution for any question you got wrong.",
         ],
+        "workbook": "4037-o-level-additional-mathematics-workbook",
         "see_also": [("/4024-o-level-mathematics", "Cambridge O Level Mathematics 4024: topic-wise past papers"),
                      ("/9709-pure-mathematics-1", "Cambridge 9709 Pure Mathematics 1: worked solutions and past papers")],
     },
