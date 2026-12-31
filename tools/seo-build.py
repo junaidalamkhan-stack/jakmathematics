@@ -181,7 +181,9 @@ def tutoring_page():
             f'<p><a class="cta" href="{e(mail)}">Email me about lessons</a></p></header>' + levels +
             f'<section><h2>How I teach</h2><ul class="links">{approach}</ul></section>'
             f'<section><h2>How to start</h2><ol class="links">{steps}</ol>'
-            f'<p>Email: <a href="{e(mail)}">{e(S["email"])}</a></p></section>'
+            f'<p>Email: <a href="{e(mail)}">{e(S["email"])}</a></p>'
+            + (f'<p>WhatsApp: <a href="https://wa.me/{re.sub(r"[^0-9]", "", S["whatsappNumber"])}">{e(S["whatsappNumber"])}</a></p>' if S.get("whatsappNumber") else "")
+            + '</section>'
             '<p><a href="/#teaching">Open the Teaching page on the main site</a> · <a href="/#about">About Dr. Junaid Alam Khan</a></p>'
             '</main></body></html>\n')
 

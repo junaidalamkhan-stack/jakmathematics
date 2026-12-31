@@ -566,6 +566,8 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .tutor-wa p { color: var(--muted); font-size: var(--t-sm); max-width: 40rem; }
 .btn-wa { background: #25d366; color: #0b2b17; font-size: var(--t-md); padding: .8rem 1.3rem; white-space: nowrap; }
 .btn-wa:hover { filter: brightness(1.05); }
+.btn-wa.btn-sm { font-size: var(--t-xs); padding: .42rem .7rem; }
+#footer a.mono { color: inherit; }
 :root[data-theme="dark"] .tutor-wa .eyebrow { color: #4fe08a; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tutor-wa .eyebrow { color: #4fe08a; } }
 @media (max-width: 700px) { .tutor-wa { grid-template-columns: auto minmax(0, 1fr); } .tutor-wa .btn-wa { grid-column: 1 / -1; } }

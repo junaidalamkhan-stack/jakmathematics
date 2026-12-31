@@ -682,7 +682,8 @@
       (T.steps || []).map(function (st, i) { return '<li><span class="num">' + (i + 1) + '</span><div><h3>' + esc(st.title) + '</h3><p>' + esc(st.text) + '</p></div></li>'; }).join("") +
       '</ol></div></section>' +
       '<section class="section"><div class="wrap"><div class="tutor-cta"><div><h2>' + esc(T.ctaHeading || "Ready to start?") + '</h2><p>' + esc(T.ctaText || "") + '</p></div>' +
-      '<div class="tutor-cta-actions"><a class="btn btn-sun" href="' + esc(mail) + '">Email about tutoring</a><span class="tutor-mail"><span class="addr">' + esc(S.email) + '</span><button class="btn btn-glass btn-sm" type="button" data-copy="' + esc(S.email) + '">Copy</button></span></div></div></div></section>';
+      '<div class="tutor-cta-actions"><a class="btn btn-sun" href="' + esc(mail) + '">Email about tutoring</a><span class="tutor-mail"><span class="addr">' + esc(S.email) + '</span><button class="btn btn-glass btn-sm" type="button" data-copy="' + esc(S.email) + '">Copy</button></span>' +
+      (S.whatsappNumber ? '<a class="btn btn-wa" href="' + esc(waLink(S.whatsappNumber)) + '" target="_blank" rel="noopener">' + I.whatsapp + 'WhatsApp ' + esc(S.whatsappNumber) + '</a>' : "") + '</div></div></div></section>';
   }
 
   function timeline(list, roleKey, placeKey) {
@@ -838,12 +839,20 @@
       '<button class="btn btn-ghost btn-sm" type="button" data-copy="' + esc(addr) + '">Copy</button>' +
       '<a class="btn ' + (primary ? "btn-primary" : "btn-ghost") + ' btn-sm" href="mailto:' + esc(addr) + '">Write email</a></div>';
   }
+  // WhatsApp chat number (site.json whatsappNumber, shown as written); waLink makes the wa.me click-to-chat link.
+  function waLink(num) { return "https://wa.me/" + String(num || "").replace(/\D/g, ""); }
+  function waLine(num) {
+    return '<div class="contact-line"><span class="addr">' + esc(num) + '</span>' +
+      '<button class="btn btn-ghost btn-sm" type="button" data-copy="' + esc(num) + '">Copy</button>' +
+      '<a class="btn btn-wa btn-sm" href="' + esc(waLink(num)) + '" target="_blank" rel="noopener">' + I.whatsapp + 'Chat on WhatsApp</a></div>';
+  }
   function pageContact() {
     var L = S.links || {};
     return '<section class="page-head"><div class="wrap"><p class="eyebrow">Contact</p><h1>Contact</h1><p>' + esc(S.studentNote || "") + '</p></div></section>' +
       '<section class="section"><div class="wrap"><div class="panel contact-card">' +
       '<div><p class="eyebrow">Email</p>' + emailLine(S.email, true) + '</div>' +
       (S.emailAlt ? '<div><p class="eyebrow">Alternative email</p>' + emailLine(S.emailAlt, false) + '</div>' : "") +
+      (S.whatsappNumber ? '<div><p class="eyebrow">WhatsApp</p>' + waLine(S.whatsappNumber) + '</div>' : "") +
       (L.iba ? '<div><p class="eyebrow">Official IBA profile</p><a class="link-arrow" href="' + esc(L.iba) + '" target="_blank" rel="noopener">Faculty profile at IBA Karachi ' + I.ext + '</a></div>' : "") +
       '<div><p class="eyebrow">Online</p><div class="social">' + socialLinks("social-link") + '</div></div></div>' +
       contactForm() +
@@ -898,7 +907,7 @@
 
   function renderFooter() {
     var lu = lastUpdated();
-    $("#footer").innerHTML = '<div class="wrap"><div><strong>' + esc(S.name) + '</strong><br>' + esc(S.title) + '<br>' + esc(S.department) + ', ' + esc(S.institution) + '<br><span class="mono">' + esc(S.email) + '</span></div>' +
+    $("#footer").innerHTML = '<div class="wrap"><div><strong>' + esc(S.name) + '</strong><br>' + esc(S.title) + '<br>' + esc(S.department) + ', ' + esc(S.institution) + '<br><span class="mono">' + esc(S.email) + '</span>' + (S.whatsappNumber ? '<br><a class="mono" href="' + esc(waLink(S.whatsappNumber)) + '" target="_blank" rel="noopener">WhatsApp ' + esc(S.whatsappNumber) + '</a>' : "") + '</div>' +
       '<div style="display:grid;gap:.6rem;align-content:start"><nav aria-label="Footer"><a href="#courses-university">Undergraduate Courses</a><a href="#courses-cambridge">Cambridge O &amp; A Level</a><a href="#courses-aku-eb">AKU-EB Matric &amp; Inter</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#books">Books</a><a href="#developer">Developer</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>' +
       '<div class="social">' + socialLinks("social-link social-sm") + '</div>' + (lu ? '<span class="mono">Materials last updated ' + esc(fmtDate(lu)) + '</span>' : "") + '</div></div>';
     $$("[data-bind]").forEach(function (el) {
@@ -910,7 +919,7 @@
   function injectJSONLD() {
     try {
       var s = document.createElement("script"); s.type = "application/ld+json";
-      s.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: S.name, jobTitle: S.title, email: "mailto:" + S.email,
+      s.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: S.name, jobTitle: S.title, email: "mailto:" + S.email, telephone: S.whatsappNumber || undefined,
         worksFor: { "@type": "CollegeOrUniversity", name: S.institution }, alumniOf: (S.education || []).map(function (e) { return { "@type": "CollegeOrUniversity", name: e.institution }; }) });
       document.head.appendChild(s);
     } catch (e) {}
