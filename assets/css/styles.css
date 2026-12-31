@@ -572,7 +572,7 @@ code { font-family: var(--f-mono); font-size: .9em; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tutor-wa .eyebrow { color: #4fe08a; } }
 @media (max-width: 700px) { .tutor-wa { grid-template-columns: auto minmax(0, 1fr); } .tutor-wa .btn-wa { grid-column: 1 / -1; } }
 /* hero email button shows the address itself */
-.tutor-email { font-family: var(--f-mono); letter-spacing: -.01em; }
+.tutor-email, .tutor-phone { font-family: var(--f-mono); letter-spacing: -.01em; }
 .tutor-hero .btn-wa { box-shadow: 0 8px 20px -10px rgba(37, 211, 102, .7); }
 @media (max-width: 760px) { .hero-cta .tutor-email, .hero-cta .btn-wa { flex: 1 1 100%; } }
 /* short descriptions under the hero buttons */
