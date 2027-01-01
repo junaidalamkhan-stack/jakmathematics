@@ -845,6 +845,7 @@
       "description": "The course begins with the symmetries of a triangle and a square and the group axioms, then studies subgroups, cyclic groups, permutation and dihedral groups, isomorphisms, cosets and Lagrange\u2019s theorem, normal subgroups, quotient groups and homomorphisms with the First Isomorphism Theorem, group actions, Cayley\u2019s theorem and the orbit\u2013stabilizer theorem, conjugation and automorphisms, the Second and Third Isomorphism Theorems, direct products, and the Fundamental Theorem of Finite Abelian Groups. Each of the 28 lectures has compact study notes with learning goals, worked examples and proofs.",
       "prerequisites": "",
       "textbook": "",
+      "book": "group-theory",
       "hideFacts": [
         "Offering",
         "Textbook",

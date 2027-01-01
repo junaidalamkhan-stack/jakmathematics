@@ -593,6 +593,19 @@
         "Five units cover fundamental concepts (graphs, degrees and distance); graph isomorphisms, subgraphs and degree sequences; bipartite graphs and trees; Eulerian multigraphs and the Chinese Postman Problem; and Hamiltonian graphs and the Traveling Salesman Problem.",
         "Each lecture gives the motivation, definitions, results with proofs and worked examples, followed by Check Yourself questions with answers, revision sheets, exercises and reading. Each unit ends with a short retrospective and a list of resources."
       ]
+    },
+    {
+      "id": "group-theory",
+      "title": "Group Theory",
+      "subtitle": "From symmetry to finite abelian groups",
+      "meta": "Lecture notes · Junaid Alam Khan · PDF",
+      "pdf": "materials/group-theory/group-theory-book.pdf",
+      "cover": "assets/img/book-group-theory-cover.jpg",
+      "description": [
+        "The lecture notes of my undergraduate Group Theory course at the Institute of Business Administration, Karachi, brought together in a single volume and a single design. It is a companion to the Linear Algebra book.",
+        "Six units cover groups and subgroups; cyclic, permutation and dihedral groups; isomorphisms, cosets and Lagrange’s theorem; normal subgroups, quotient groups and homomorphisms; group actions and conjugation; and the isomorphism theorems, direct products and the fundamental theorem of finite abelian groups.",
+        "Each of the 28 sessions opens with its learning objectives and ends with a summary and exercises, a quick-reference sheet, the answers to its Your Turn questions, answers or solutions to the exercises, printable cut-outs and further reading. The text, exercises and illustrations are licensed under CC BY 4.0."
+      ]
     }
   ],
   "tutoring": {

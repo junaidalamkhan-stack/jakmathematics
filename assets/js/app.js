@@ -757,7 +757,7 @@
         if (b.pdf) {
           acts += '<button type="button" class="btn btn-primary btn-sm" data-view="' + esc(b.pdf) + '" data-title="' + esc(b.title) + '" data-sub="' + esc(b.subtitle || "") + '">' + I.eye + 'View book</button>' +
             '<a class="btn btn-ghost btn-sm" href="' + esc(dlUrl(b.pdf)) + '" download target="_blank" rel="noopener">' + I.down + 'Download PDF</a>' +
-            '<a class="btn btn-ghost btn-sm" href="' + esc(b.pdf) + '" target="_blank" rel="noopener">' + I.ext + 'Open in Google Drive</a>';
+            (driveId(b.pdf) ? '<a class="btn btn-ghost btn-sm" href="' + esc(b.pdf) + '" target="_blank" rel="noopener">' + I.ext + 'Open in Google Drive</a>' : "");
         }
         return '<article class="panel" style="display:flex;flex-wrap:wrap;gap:1.75rem;align-items:flex-start">' +
           (b.cover ? '<img src="' + esc(b.cover) + '" alt="' + esc("Front cover of " + b.title) + '" loading="lazy" style="flex:0 1 240px;width:240px;max-width:100%;height:auto;border-radius:6px;border:1px solid rgba(127,127,127,.25);box-shadow:0 8px 24px rgba(0,0,0,.15)">' : "") +
