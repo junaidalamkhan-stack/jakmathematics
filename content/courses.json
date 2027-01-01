@@ -9098,15 +9098,17 @@
       "order": 10,
       "icon": "integral",
       "term": "IGCSE \u00b7 Core & Extended",
-      "summary": "Cambridge IGCSE Mathematics 0580 in one place: Core and Extended topic-wise past papers from 2020 to 2026, with answer keys and worked solutions.",
-      "description": "Everything for Cambridge IGCSE Mathematics 0580, in two folders: Core (Papers 1 and 3) and Extended (Papers 2 and 4). Past-paper questions from February/March 2020 to May/June 2026 are sorted by the topics and subtopics of the 2025\u20132027 syllabus, each with an answer key and worked solutions.",
+      "summary": "Cambridge IGCSE Mathematics 0580 in one place: Core and Extended topic-wise past papers from 2020 to 2026 with answer keys and worked solutions, and Core and Extended student workbooks for every topic.",
+      "description": "Everything for Cambridge IGCSE Mathematics 0580, for Core (Papers 1 and 3) and Extended (Papers 2 and 4), in four folders. The topic-wise past papers sort questions from February/March 2020 to May/June 2026 by the topics and subtopics of the 2025\u20132027 syllabus, each with an answer key and worked solutions. The student workbooks, one Core and one Extended set of fifteen, teach every topic with worked examples, graded exercises and answers with worked solutions.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
         "0580-igcse-mathematics-core-past-papers",
-        "0580-igcse-mathematics-past-papers"
+        "0580-igcse-mathematics-past-papers",
+        "0580-igcse-mathematics-core-workbook",
+        "0580-igcse-mathematics-extended-workbook"
       ]
     },
     {
@@ -9135,6 +9137,7 @@
       "coveredBy": "",
       "cvTitle": "",
       "related": [
+        "0580-igcse-mathematics-core-workbook",
         "0607-igcse-international-mathematics-core-past-papers"
       ],
       "unitWord": "Topic",
@@ -10917,6 +10920,7 @@
       "coveredBy": "",
       "cvTitle": "",
       "related": [
+        "0580-igcse-mathematics-extended-workbook",
         "0607-igcse-international-mathematics-past-papers"
       ],
       "unitWord": "Topic",
@@ -13228,6 +13232,732 @@
           ],
           "video": "",
           "updated": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "0580-igcse-mathematics-core-workbook",
+      "parent": "0580-igcse-mathematics",
+      "folderLabel": "Core: Student Workbook",
+      "cover": "materials/0580-igcse-mathematics-core-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE Mathematics 0580, Core, student workbook for topics C1.1 to C9.5",
+      "title": "0580 IGCSE Mathematics: Core Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 11,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Core \u00b7 Papers 1 & 3",
+      "summary": "Fifteen Core student workbooks for 0580, topics C1.1 to C9.5 for Papers 1 and 3: worked examples, graded exercises, and answers with worked solutions.",
+      "description": "A Core student workbook for Cambridge IGCSE Mathematics 0580, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Fifteen workbooks follow the order of the syllabus and cover the Core topics from C1.1 Types of number to C9.5 Scatter diagrams; topics that are Extended only are left out. Each starts gently and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 1 (no calculator) or Paper 3 (calculator). Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topics",
+      "countLabel": "workbooks",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "0580-igcse-mathematics-core-past-papers",
+        "0580-igcse-mathematics-extended-workbook"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "C1.1\u20131.6",
+          "title": "Number I",
+          "topic": "Number I",
+          "summary": "Topics C1.1 to C1.6: types of number, sets, powers and roots, fractions, decimals and percentages, ordering, and the four operations. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-01-number-1/0580-core-01-number-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-01-number-1/topic-01-number-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 1, topics C1.1\u20131.6: Number I, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "C1.7\u20131.10",
+          "title": "Indices, standard form and estimation",
+          "topic": "Indices, standard form and estimation",
+          "summary": "Topics C1.7 to C1.10: indices, standard form, estimation and limits of accuracy. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-02-indices-standard-form-estimation/0580-core-02-indices-standard-form-estimation-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-02-indices-standard-form-estimation/topic-02-indices-standard-form-estimation-cover-1200.jpg",
+          "coverAlt": "Core workbook 2, topics C1.7\u20131.10: Indices, standard form and estimation, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "C1.11\u20131.16",
+          "title": "Ratio, rates and percentages",
+          "topic": "Ratio, rates and percentages",
+          "summary": "Topics C1.11 to C1.16: ratio and proportion, rates, percentages, using a calculator, time, and money. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-03-ratio-rates-percentages/0580-core-03-ratio-rates-percentages-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-03-ratio-rates-percentages/topic-03-ratio-rates-percentages-cover-1200.jpg",
+          "coverAlt": "Core workbook 3, topics C1.11\u20131.16: Ratio, rates and percentages, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "C2.1, 2.2, 2.4",
+          "title": "Algebra I",
+          "topic": "Algebra I",
+          "summary": "Topics C2.1, C2.2 and C2.4: introduction to algebra, expanding brackets and factorising, and indices. (Algebraic fractions, topic 2.3, are Extended only.) Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-04-algebra-1/0580-core-04-algebra-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-04-algebra-1/topic-04-algebra-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 4, topics C2.1, 2.2, 2.4: Algebra I, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "C2.5\u20132.6",
+          "title": "Equations and inequalities",
+          "topic": "Equations and inequalities",
+          "summary": "Topics C2.5 and C2.6: linear equations, simultaneous linear equations, changing the subject of a formula, and inequalities. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-05-equations-inequalities/0580-core-05-equations-inequalities-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-05-equations-inequalities/topic-05-equations-inequalities-cover-1200.jpg",
+          "coverAlt": "Core workbook 5, topics C2.5\u20132.6: Equations and inequalities, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "C2.7",
+          "tag": "Topic",
+          "title": "Sequences",
+          "topic": "Sequences",
+          "summary": "Topic C2.7: continuing sequences, the nth term of linear sequences, sequences of patterns, and simple quadratic and cubic sequences. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-06-sequences/0580-core-06-sequences-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-06-sequences/topic-06-sequences-cover-1200.jpg",
+          "coverAlt": "Core workbook 6, topic C2.7: Sequences, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "C2.9\u20132.11",
+          "title": "Graphs",
+          "topic": "Graphs",
+          "summary": "Topics C2.9 to C2.11: graphs in practical situations, graphs of functions, and sketching curves. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-07-graphs/0580-core-07-graphs-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-07-graphs/topic-07-graphs-cover-1200.jpg",
+          "coverAlt": "Core workbook 7, topics C2.9\u20132.11: Graphs, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "C3.1\u20133.6",
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Topics C3.1 to C3.6: coordinates, drawing linear graphs, gradient, equations of straight lines, and parallel lines. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-08-coordinate-geometry/0580-core-08-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-08-coordinate-geometry/topic-08-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Core workbook 8, topics C3.1\u20133.6: Coordinate geometry, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "C4.1\u20134.5",
+          "title": "Geometry I",
+          "topic": "Geometry I",
+          "summary": "Topics C4.1 to C4.5: geometrical terms, constructions, scale drawings and bearings, similarity, and symmetry. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-09-geometry-1/0580-core-09-geometry-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-09-geometry-1/topic-09-geometry-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 9, topics C4.1\u20134.5: Geometry I, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 10,
+          "numLabel": "C4.6\u20134.7",
+          "title": "Geometry II",
+          "topic": "Geometry II",
+          "summary": "Topics C4.6 and C4.7: angle facts, parallel lines, polygons, and circle theorems. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-10-geometry-2/0580-core-10-geometry-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-10-geometry-2/topic-10-geometry-2-cover-1200.jpg",
+          "coverAlt": "Core workbook 10, topics C4.6\u20134.7: Geometry II, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 11,
+          "numLabel": "C5.1\u20135.5",
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Topics C5.1 to C5.5: units of measure, area and perimeter, circles, arcs and sectors, and surface area and volume. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-11-mensuration/0580-core-11-mensuration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-11-mensuration/topic-11-mensuration-cover-1200.jpg",
+          "coverAlt": "Core workbook 11, topics C5.1\u20135.5: Mensuration, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 12,
+          "numLabel": "C6.1\u20136.2",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topics C6.1 and C6.2: Pythagoras\u2019 theorem and right-angled triangles, with bearings. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-12-trigonometry/0580-core-12-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-12-trigonometry/topic-12-trigonometry-cover-1200.jpg",
+          "coverAlt": "Core workbook 12, topics C6.1\u20136.2: Trigonometry, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 13,
+          "numLabel": "C7.1",
+          "tag": "Topic",
+          "title": "Transformations",
+          "topic": "Transformations",
+          "summary": "Topic C7.1: reflections, rotations, enlargements and translations, drawn on a grid and described in words, with column vectors for translations. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-13-transformations/0580-core-13-transformations-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-13-transformations/topic-13-transformations-cover-1200.jpg",
+          "coverAlt": "Core workbook 13, topic C7.1: Transformations, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 14,
+          "numLabel": "C8.1\u20138.3",
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Topics C8.1 to C8.3: single events, relative and expected frequency, and combined events. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-14-probability/0580-core-14-probability-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-14-probability/topic-14-probability-cover-1200.jpg",
+          "coverAlt": "Core workbook 14, topics C8.1\u20138.3: Probability, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 15,
+          "numLabel": "C9.1\u20139.5",
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Topics C9.1 to C9.5: types of data, averages and range, statistical charts, and scatter diagrams. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 15,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-core-workbook/topic-15-statistics/0580-core-15-statistics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-core-workbook/topic-15-statistics/topic-15-statistics-cover-1200.jpg",
+          "coverAlt": "Core workbook 15, topics C9.1\u20139.5: Statistics, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        }
+      ]
+    },
+    {
+      "id": "0580-igcse-mathematics-extended-workbook",
+      "parent": "0580-igcse-mathematics",
+      "folderLabel": "Extended: Student Workbook",
+      "cover": "materials/0580-igcse-mathematics-extended-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE Mathematics 0580, Extended, student workbook for topics E1.1 to E9.7",
+      "title": "0580 IGCSE Mathematics: Extended Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 11,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Extended \u00b7 Papers 2 & 4",
+      "summary": "Fifteen Extended student workbooks for 0580, topics E1.1 to E9.7 for Papers 2 and 4: worked examples, graded exercises, and answers with worked solutions.",
+      "description": "An Extended student workbook for Cambridge IGCSE Mathematics 0580, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Fifteen workbooks follow the order of the syllabus and cover every Extended topic, from E1.1 Types of number to E9.7 Histograms. Each starts gently and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 2 (no calculator) or Paper 4 (calculator). Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topics",
+      "countLabel": "workbooks",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "0580-igcse-mathematics-past-papers",
+        "0580-igcse-mathematics-core-workbook"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "E1.1\u20131.6",
+          "title": "Number I",
+          "topic": "Number I",
+          "summary": "Topics E1.1 to E1.6: types of number, sets, powers and roots, fractions, decimals and percentages, ordering, and the four operations. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-01-number-1/0580-extended-01-number-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-01-number-1/topic-01-number-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 1, topics E1.1\u20131.6: Number I, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "E1.7\u20131.10, 1.18",
+          "title": "Indices, standard form and surds",
+          "topic": "Indices, standard form and surds",
+          "summary": "Topics E1.7 to E1.10 and E1.18: indices, standard form, estimation, limits of accuracy and surds. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-02-indices-standard-form-surds/0580-extended-02-indices-standard-form-surds-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-02-indices-standard-form-surds/topic-02-indices-standard-form-surds-cover-1200.jpg",
+          "coverAlt": "Extended workbook 2, topics E1.7\u20131.10, 1.18: Indices, standard form and surds, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "E1.11\u20131.17",
+          "title": "Ratio, rates and percentages",
+          "topic": "Ratio, rates and percentages",
+          "summary": "Topics E1.11 to E1.17: ratio and proportion, rates, percentages, using a calculator, time, money, and exponential growth and decay. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-03-ratio-rates-percentages/0580-extended-03-ratio-rates-percentages-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-03-ratio-rates-percentages/topic-03-ratio-rates-percentages-cover-1200.jpg",
+          "coverAlt": "Extended workbook 3, topics E1.11\u20131.17: Ratio, rates and percentages, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "E2.1\u20132.4",
+          "title": "Algebra I",
+          "topic": "Algebra I",
+          "summary": "Topics E2.1 to E2.4: introduction to algebra, expanding brackets and factorising, algebraic fractions, and indices. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-04-algebra-1/0580-extended-04-algebra-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-04-algebra-1/topic-04-algebra-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 4, topics E2.1\u20132.4: Algebra I, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "E2.5\u20132.6",
+          "title": "Equations and inequalities",
+          "topic": "Equations and inequalities",
+          "summary": "Topics E2.5 and E2.6: linear, fractional, simultaneous and quadratic equations, changing the subject of a formula, and inequalities, including regions on a graph. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-05-equations-inequalities/0580-extended-05-equations-inequalities-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-05-equations-inequalities/topic-05-equations-inequalities-cover-1200.jpg",
+          "coverAlt": "Extended workbook 5, topics E2.5\u20132.6: Equations and inequalities, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "E2.7, 2.8, 2.13",
+          "title": "Sequences, proportion and functions",
+          "topic": "Sequences, proportion and functions",
+          "summary": "Topics E2.7, E2.8 and E2.13: sequences, direct and inverse proportion, and functions, including inverse and composite functions. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-06-sequences-proportion-functions/0580-extended-06-sequences-proportion-functions-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-06-sequences-proportion-functions/topic-06-sequences-proportion-functions-cover-1200.jpg",
+          "coverAlt": "Extended workbook 6, topics E2.7, 2.8, 2.13: Sequences, proportion and functions, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "E2.9\u20132.12",
+          "title": "Graphs",
+          "topic": "Graphs",
+          "summary": "Topics E2.9 to E2.12: graphs in practical situations, graphs of functions, sketching curves, and differentiation. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-07-graphs/0580-extended-07-graphs-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-07-graphs/topic-07-graphs-cover-1200.jpg",
+          "coverAlt": "Extended workbook 7, topics E2.9\u20132.12: Graphs, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "E3.1\u20133.7",
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Topics E3.1 to E3.7: coordinates, drawing linear graphs, gradient, length and midpoint, equations of straight lines, and parallel and perpendicular lines. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-08-coordinate-geometry/0580-extended-08-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-08-coordinate-geometry/topic-08-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Extended workbook 8, topics E3.1\u20133.7: Coordinate geometry, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "E4.1\u20134.5",
+          "title": "Geometry I",
+          "topic": "Geometry I",
+          "summary": "Topics E4.1 to E4.5: geometrical terms, constructions, scale drawings and bearings, similarity, and symmetry. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-09-geometry-1/0580-extended-09-geometry-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-09-geometry-1/topic-09-geometry-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 9, topics E4.1\u20134.5: Geometry I, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 10,
+          "numLabel": "E4.6\u20134.8",
+          "title": "Geometry II",
+          "topic": "Geometry II",
+          "summary": "Topics E4.6 to E4.8: angle facts, parallel lines, polygons, circle theorems, and the symmetry properties of circles. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-10-geometry-2/0580-extended-10-geometry-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-10-geometry-2/topic-10-geometry-2-cover-1200.jpg",
+          "coverAlt": "Extended workbook 10, topics E4.6\u20134.8: Geometry II, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 11,
+          "numLabel": "E5.1\u20135.5",
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Topics E5.1 to E5.5: units of measure, area and perimeter, circles, arcs and sectors, and surface area and volume, including frustums. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-11-mensuration/0580-extended-11-mensuration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-11-mensuration/topic-11-mensuration-cover-1200.jpg",
+          "coverAlt": "Extended workbook 11, topics E5.1\u20135.5: Mensuration, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 12,
+          "numLabel": "E6.1\u20136.6",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topics E6.1 to E6.6: Pythagoras\u2019 theorem, right-angled triangles, exact values, trigonometric graphs, the sine and cosine rules, and problems in three dimensions. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-12-trigonometry/0580-extended-12-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-12-trigonometry/topic-12-trigonometry-cover-1200.jpg",
+          "coverAlt": "Extended workbook 12, topics E6.1\u20136.6: Trigonometry, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 13,
+          "numLabel": "E7.1\u20137.4",
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "summary": "Topics E7.1 to E7.4: transformations, vectors in two dimensions, the magnitude of a vector, and vector geometry. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-13-transformations-vectors/0580-extended-13-transformations-vectors-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-13-transformations-vectors/topic-13-transformations-vectors-cover-1200.jpg",
+          "coverAlt": "Extended workbook 13, topics E7.1\u20137.4: Transformations and vectors, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 14,
+          "numLabel": "E8.1\u20138.4",
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Topics E8.1 to E8.4: single events, relative and expected frequency, combined events, and conditional probability. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-14-probability/0580-extended-14-probability-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-14-probability/topic-14-probability-cover-1200.jpg",
+          "coverAlt": "Extended workbook 14, topics E8.1\u20138.4: Probability, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 15,
+          "numLabel": "E9.1\u20139.7",
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Topics E9.1 to E9.7: types of data, averages and spread, statistical charts, scatter diagrams, cumulative frequency, and histograms. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 15,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0580-igcse-mathematics-extended-workbook/topic-15-statistics/0580-extended-15-statistics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-01",
+          "cover": "materials/0580-igcse-mathematics-extended-workbook/topic-15-statistics/topic-15-statistics-cover-1200.jpg",
+          "coverAlt": "Extended workbook 15, topics E9.1\u20139.7: Statistics, 0580 IGCSE Mathematics student workbook, JAK Mathematics"
         }
       ]
     },

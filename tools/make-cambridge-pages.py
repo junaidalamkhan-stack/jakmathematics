@@ -48,6 +48,7 @@ PAGES = [
             "These are Cambridge IGCSE Mathematics 0580 past-paper questions, Core (Papers 1 and 3) and Extended (Papers 2 and 4), sorted by the topics and subtopics of the 2025–2027 syllabus. They come from the question papers from February/March 2020 to May/June 2026.",
             "Each subtopic has three PDFs: the questions, a short answer key, and full worked solutions marked the way the mark scheme marks them. Try a question first, check the answer, then read the worked solution for any question you got wrong.",
         ],
+        "workbook": ["0580-igcse-mathematics-core-workbook", "0580-igcse-mathematics-extended-workbook"],
         "see_also": [("/0607-igcse-international-mathematics", "Cambridge IGCSE International Mathematics 0607: Core and Extended topic-wise past papers"),
                      ("/4024-o-level-mathematics", "Cambridge O Level Mathematics 4024: topic-wise past papers")],
     },
@@ -119,10 +120,13 @@ def build(p):
             {"@type": "ListItem", "position": 1, "name": "JAK Mathematics", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": "Cambridge O & A Level", "item": f"{SITE}/#courses-cambridge"},
             {"@type": "ListItem", "position": 3, "name": parent["title"], "item": url}]}]
-    if p.get("workbook"):
-        wb = courses[p["workbook"]]
-        items = "".join(f'<li><a href="/{e(l["extras"][0]["url"])}">{e(("Complete workbook, topics " + l["numLabel"]) if l["number"] == 0 else ("Workbook " + str(l["number"]) + ": " + l["title"] + " (topics " + l["numLabel"] + ")"))}</a></li>' for l in wb["lectures"])
-        secs.append(f'<section id="student-workbook"><h2>Student workbook</h2><p>{e(wb["summary"])} Free PDFs by Dr. Junaid Alam Khan, also on the <a href="/#course-{wb["id"]}">{e(wb["title"])}</a> course page.</p><ul>{items}</ul></section>')
+    wbs = p.get("workbook") or []
+    for wid in (wbs if isinstance(wbs, list) else [wbs]):
+        wb = courses[wid]
+        tier = wb["folderLabel"].split(":")[0] if isinstance(wbs, list) else ""
+        items = "".join(f'<li><a href="/{e(l["extras"][0]["url"])}">{e(("Complete workbook, topics " + l["numLabel"]) if l["number"] == 0 else ("Workbook " + str(l["number"]) + ": " + l["title"] + " (" + ("topic " if l.get("tag") else "topics ") + l["numLabel"] + ")"))}</a></li>' for l in wb["lectures"])
+        sid = slug(f"{tier} student workbook")
+        secs.append(f'<section id="{sid}"><h2>{e((tier + " student workbook").strip().capitalize())}</h2><p>{e(wb["summary"])} Free PDFs by Dr. Junaid Alam Khan, also on the <a href="/#course-{wb["id"]}">{e(wb["title"])}</a> course page.</p><ul>{items}</ul></section>')
     cover = parent["cover"] if multi else child["cover"]
     title = f"{p['title']} | JAK Mathematics"
     intro = "".join(f"<p>{e(t)}</p>" for t in p["intro"])
