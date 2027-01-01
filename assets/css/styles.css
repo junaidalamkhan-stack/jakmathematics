@@ -580,6 +580,20 @@ code { font-family: var(--f-mono); font-size: .9em; }
 .tutor-cta-item { display: flex; flex-direction: column; align-items: center; gap: .4rem; }
 .tutor-cta-item .btn, .hero-cta .tutor-cta-item .btn { width: 100%; flex: none; }
 .tutor-cta-note { font-size: var(--t-xs); color: rgba(255, 255, 255, .82); text-align: center; line-height: 1.35; max-width: 16rem; }
+/* Floating WhatsApp button for teaching and tuition enquiries (Teaching page only) */
+.wa-float { position: fixed; right: calc(env(safe-area-inset-right, 0px) + 1.1rem); bottom: calc(env(safe-area-inset-bottom, 0px) + 1.1rem); z-index: 70; display: inline-flex; align-items: center; gap: .65rem; padding: .55rem 1.1rem .55rem .55rem; border-radius: 999px; background: #25d366; color: #0b2b17; text-decoration: none; font-weight: 600; font-size: var(--t-sm); line-height: 1.2; box-shadow: 0 12px 28px -10px rgba(11, 43, 23, .55), 0 2px 6px rgba(11, 43, 23, .18); transition: transform .15s, filter .15s; }
+.wa-float:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.wa-float:focus-visible { outline: 3px solid #0b2b17; outline-offset: 3px; }
+.wa-float-icon { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #fff; color: #128c4a; flex: none; }
+.wa-float-icon svg { width: 1.5rem; height: 1.5rem; }
+.wa-float-text { display: flex; flex-direction: column; }
+.wa-float-text small { font-size: .68rem; font-weight: 500; letter-spacing: .02em; opacity: .85; }
+.wa-float-icon { animation: wa-pulse 2.6s ease-out infinite; }
+@keyframes wa-pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .8); } 70% { box-shadow: 0 0 0 10px rgba(255, 255, 255, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); } }
+@media (max-width: 560px) { .wa-float { right: .75rem; bottom: calc(env(safe-area-inset-bottom, 0px) + .75rem); padding-right: .9rem; font-size: .8rem; } .wa-float-icon { width: 2.2rem; height: 2.2rem; } .wa-float-text small { display: none; } }
+@media (prefers-reduced-motion: reduce) { .wa-float, .wa-float-icon { transition: none; animation: none; } .wa-float:hover { transform: none; } }
+@media print { .wa-float { display: none; } }
+body:has(.wa-float) #footer { padding-bottom: 5.5rem; }
 @media (max-width: 760px) { .tutor-cta-item { flex: 1 1 100%; } }
 @media (max-width: 900px) { .tutor-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {

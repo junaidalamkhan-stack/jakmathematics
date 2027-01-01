@@ -630,6 +630,7 @@
   function pageTeaching() {
     var T = S.tutoring || {}, L = S.links || {}, BN = T.heroButtonNotes || {};
     var mail = "mailto:" + S.email + "?subject=" + encodeURIComponent(T.emailSubject || "Online maths tutoring enquiry");
+    var waEnq = S.whatsappNumber ? waLink(S.whatsappNumber, T.whatsappEnquiryText || "") : "";
     var ug = cvCourses("Undergraduate");
     var camb = active().filter(function (c) { return courseGroup(c) === "cambridge" && topLevel(c); });
     var uni = active().filter(function (c) { return courseGroup(c) === "university" && topLevel(c); });
@@ -654,7 +655,7 @@
       ((T.pills || []).length ? '<ul class="tutor-pills" aria-label="Syllabuses I tutor">' + T.pills.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' : "") +
       '<div class="hero-cta tutor-ctas"><div class="tutor-cta-item"><a class="btn btn-sun tutor-email" href="' + esc(mail) + '" aria-label="Email ' + esc(S.email) + ' about tutoring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>' + esc(S.email) + '</a><span class="tutor-cta-note">' + esc(BN.email || "") + '</span></div>' +
       '<div class="tutor-cta-item"><a class="btn btn-glass" href="#courses-cambridge">Try my material for free</a><span class="tutor-cta-note">' + esc(BN.material || "") + '</span></div>' +
-      (S.whatsappNumber ? '<div class="tutor-cta-item"><a class="btn btn-wa tutor-phone" href="' + esc(waLink(S.whatsappNumber)) + '" target="_blank" rel="noopener" aria-label="Chat on WhatsApp at ' + esc(S.whatsappNumber) + '">' + I.whatsapp + esc(S.whatsappNumber) + '</a><span class="tutor-cta-note">' + esc(BN.whatsapp || "") + '</span></div>' : "") + '</div></div>' +
+      (S.whatsappNumber ? '<div class="tutor-cta-item"><a class="btn btn-wa tutor-phone" href="' + esc(waEnq) + '" target="_blank" rel="noopener" aria-label="Chat on WhatsApp at ' + esc(S.whatsappNumber) + '">' + I.whatsapp + esc(S.whatsappNumber) + '</a><span class="tutor-cta-note">' + esc(BN.whatsapp || "") + '</span></div>' : "") + '</div></div>' +
       (S.photo ? '<div class="tutor-photo-wrap"><img class="tutor-photo" src="' + esc(S.photo) + '" alt="Portrait of ' + esc(S.name) + '" width="250" height="344">' +
         '<span class="tutor-float tf-1"><strong>' + yearsTeaching() + '+</strong> years teaching</span><span class="tutor-float tf-2"><strong>Ph.D.</strong> in Mathematics</span></div>' : "") +
       '</div></section>' +
@@ -683,7 +684,8 @@
       '</ol></div></section>' +
       '<section class="section"><div class="wrap"><div class="tutor-cta"><div><h2>' + esc(T.ctaHeading || "Ready to start?") + '</h2><p>' + esc(T.ctaText || "") + '</p></div>' +
       '<div class="tutor-cta-actions"><a class="btn btn-sun" href="' + esc(mail) + '">Email about tutoring</a><span class="tutor-mail"><span class="addr">' + esc(S.email) + '</span><button class="btn btn-glass btn-sm" type="button" data-copy="' + esc(S.email) + '">Copy</button></span>' +
-      (S.whatsappNumber ? '<a class="btn btn-wa" href="' + esc(waLink(S.whatsappNumber)) + '" target="_blank" rel="noopener">' + I.whatsapp + 'WhatsApp ' + esc(S.whatsappNumber) + '</a>' : "") + '</div></div></div></section>';
+      (S.whatsappNumber ? '<a class="btn btn-wa" href="' + esc(waEnq) + '" target="_blank" rel="noopener">' + I.whatsapp + 'WhatsApp ' + esc(S.whatsappNumber) + '</a>' : "") + '</div></div></div></section>' +
+      (S.whatsappNumber ? '<a class="wa-float" href="' + esc(waEnq) + '" target="_blank" rel="noopener" aria-label="' + esc((T.whatsappEnquiryButton || "WhatsApp me about tuition") + " at " + S.whatsappNumber) + '"><span class="wa-float-icon" aria-hidden="true">' + I.whatsapp + '</span><span class="wa-float-text"><small>' + esc(T.whatsappEnquiryNote || "Teaching and tuition enquiries") + '</small>' + esc(T.whatsappEnquiryButton || "WhatsApp me about tuition") + '</span></a>' : "");
   }
 
   function timeline(list, roleKey, placeKey) {
@@ -840,7 +842,7 @@
       '<a class="btn ' + (primary ? "btn-primary" : "btn-ghost") + ' btn-sm" href="mailto:' + esc(addr) + '">Write email</a></div>';
   }
   // WhatsApp chat number (site.json whatsappNumber, shown as written); waLink makes the wa.me click-to-chat link.
-  function waLink(num) { return "https://wa.me/" + String(num || "").replace(/\D/g, ""); }
+  function waLink(num, text) { return "https://wa.me/" + String(num || "").replace(/\D/g, "") + (text ? "?text=" + encodeURIComponent(text) : ""); }
   function waLine(num) {
     return '<div class="contact-line"><span class="addr">' + esc(num) + '</span>' +
       '<button class="btn btn-ghost btn-sm" type="button" data-copy="' + esc(num) + '">Copy</button>' +

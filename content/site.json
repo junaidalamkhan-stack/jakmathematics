@@ -678,10 +678,13 @@
     "whatsappHeading": "Get new material straight to your phone",
     "whatsappText": "Follow my free WhatsApp channel to hear first when new worked solutions, topic-wise past papers and lecture notes go up on this site, along with news about online tutoring.",
     "whatsappButton": "Follow on WhatsApp",
+    "whatsappEnquiryButton": "WhatsApp me about tuition",
+    "whatsappEnquiryNote": "Teaching and tuition enquiries",
+    "whatsappEnquiryText": "Hello Dr. Junaid, I found your website and would like to ask about maths tuition.\nMy level and syllabus: \nMy exam date: ",
     "heroButtonNotes": {
       "email": "For tutoring and guidance",
       "material": "Cambridge O & A Level material",
-      "whatsapp": "Chat with me on WhatsApp"
+      "whatsapp": "Teaching and tuition enquiries"
     }
   },
   "formEndpoint": "https://formspree.io/f/moewrybj"
