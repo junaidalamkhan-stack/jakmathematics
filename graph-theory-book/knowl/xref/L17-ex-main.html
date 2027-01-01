@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">17.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Dijkstra’s algorithm, traced in full.</span>
+</h2>
+<div class="para">Apply the algorithm to Figure <a href="L17.html#L17-fig-Gmain" class="xref" data-knowl="./knowl/xref/L17-fig-Gmain.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 17.1.1">17.1.1</a> from <span class="process-math">\(s\text{.}\)</span> Each row records relaxation from the current permanent vertex, followed by the next vertex settled.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-ex-main-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">Processed</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Successful updates</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Other comparison</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Next permanent</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(s\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a:(s,2),\ b:(s,5)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">—</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a:2\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(a\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(b:(a,4),\ c:(a,9)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(4&lt;5\)</span> improves <span class="process-math">\(b\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(b:4\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(b\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(c:(b,5),\ d:(b,8)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(5&lt;9\)</span> improves <span class="process-math">\(c\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(c:5\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(c\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e:(c,6)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(d:5+3=8\)</span> (tie, keep <span class="process-math">\(b\)</span>)</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e:6\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(e\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(f:(e,10)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(d:6+2=8\)</span> (tie)</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(d:8\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(d\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">none</td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(f:8+6=14&gt;10\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(f:10\)</span></td>
+</tr>
+</table></div>
+<div class="para">
+<em class="alert">Complete label table</em> (parentheses: temporary; brackets: permanent).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-ex-main-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">iter</em></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(s\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(a\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(b\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(c\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(d\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(e\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(f\)</span></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">next settled</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">0</td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\([-,0]\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(s\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((s,2)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((s,5)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\([s,2]\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((a,4)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((a,9)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(b\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\([a,4]\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((b,5)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((b,8)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(c\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\([b,5]\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((b,8)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((c,6)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((-,*)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((b,8)\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\([c,6]\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\((e,10)\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(d\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">6</td>
+<td class="c m b1 r0 l0 t0 lines"></td>
+<td class="c m b1 r0 l0 t0 lines"></td>
+<td class="c m b1 r0 l0 t0 lines"></td>
+<td class="c m b1 r0 l0 t0 lines"></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\([b,8]\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((e,10)\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(f\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">The permanent order is <span class="process-math">\(s,a,b,c,e,d,f\text{.}\)</span> The resulting distances are</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{d(s,a)=2,\ d(s,b)=4,\ d(s,c)=5,\ d(s,d)=8,\ d(s,e)=6,\ d(s,f)=10.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-ex-main-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 17.2.3: Dijkstra’s algorithm, traced in full"><a tabindex="-1" href="#L17-ex-main" title="Copy heading and permalink for Example 17.2.3: Dijkstra’s algorithm, traced in full" aria-label="Copy heading and permalink for Example 17.2.3: Dijkstra’s algorithm, traced in full">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L17.html#L17-ex-main">In Context</a></span>
+</body>
+</html>

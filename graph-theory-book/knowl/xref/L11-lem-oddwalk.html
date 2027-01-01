@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="lemma theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">11.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Every closed walk of odd length contains an odd cycle.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be a graph and let <span class="process-math">\(W\)</span> be a closed walk in <span class="process-math">\(G\)</span> of odd length <span class="process-math">\(p\text{.}\)</span> Then <span class="process-math">\(W\)</span> contains an odd cycle of <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 11.4.3: Every closed walk of odd length contains an odd cycle"><a tabindex="-1" href="#L11-lem-oddwalk" title="Copy heading and permalink for Lemma 11.4.3: Every closed walk of odd length contains an odd cycle" aria-label="Copy heading and permalink for Lemma 11.4.3: Every closed walk of odd length contains an odd cycle">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">We argue by strong induction on the odd number <span class="process-math">\(p\text{.}\)</span> Note first that <span class="process-math">\(p\ne1\text{:}\)</span> a closed walk of length <span class="process-math">\(1\)</span> would traverse an edge from a vertex back to itself, i.e. a loop, which a simple graph does not have. So <span class="process-math">\(p\ge3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Basis: <span class="process-math">\(p=3\text{.}\)</span></em> Then <span class="process-math">\(W=w_1w_2w_3w_1\text{.}\)</span> The three edges <span class="process-math">\(w_1w_2\text{,}\)</span> <span class="process-math">\(w_2w_3\text{,}\)</span> <span class="process-math">\(w_3w_1\)</span> exist, and the three vertices are distinct: if two coincided, one of these edges would be a loop. So <span class="process-math">\(W\)</span> is itself a triangle, an odd cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Induction hypothesis.</em> Let <span class="process-math">\(p\ge5\)</span> be odd, and suppose every closed walk of odd length less than <span class="process-math">\(p\)</span> contains an odd cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Induction step.</em> Let <span class="process-math">\(W=w_1w_2\cdots w_pw_1\)</span> be a closed walk of length <span class="process-math">\(p\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Case 1: the vertices <span class="process-math">\(w_1,\dots,w_p\)</span> are pairwise distinct.</em> Then <span class="process-math">\(W\)</span> is itself a cycle, of odd length <span class="process-math">\(p\text{,}\)</span> and we are done.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Case 2: two of them coincide.</em> Say <span class="process-math">\(w_i=w_j\)</span> with <span class="process-math">\(1\le i&lt;j\le p\text{.}\)</span> (The pair <span class="process-math">\((i,j)=(1,p)\)</span> cannot occur: <span class="process-math">\(w_pw_1\)</span> is an edge, so <span class="process-math">\(w_p\ne w_1\text{.}\)</span>) Split <span class="process-math">\(W\)</span> at these two positions into two closed walks:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+W_1=w_1\,w_2\cdots w_i\,w_{j+1}\,w_{j+2}\cdots w_p\,w_1, \qquad W_2=w_i\,w_{i+1}\cdots w_{j-1}\,w_j .
+\end{equation*}
+</div>
+<div class="para">Both really are closed walks: <span class="process-math">\(W_2\)</span> begins at <span class="process-math">\(w_i\)</span> and ends at <span class="process-math">\(w_j=w_i\text{;}\)</span> and in <span class="process-math">\(W_1\)</span> the step from <span class="process-math">\(w_i\)</span> to <span class="process-math">\(w_{j+1}\)</span> is legitimate because <span class="process-math">\(w_i=w_j\)</span> and <span class="process-math">\(w_jw_{j+1}\)</span> is an edge of <span class="process-math">\(W\text{.}\)</span> (When <span class="process-math">\(j=p\text{,}\)</span> read <span class="process-math">\(w_{j+1}\)</span> as <span class="process-math">\(w_1\text{,}\)</span> so that <span class="process-math">\(W_1\)</span> is simply <span class="process-math">\(w_1\cdots w_i w_1\text{.}\)</span>)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Their lengths add to <span class="process-math">\(p\text{.}\)</span></em> Counting edges: <span class="process-math">\(W_2\)</span> uses the <span class="process-math">\(j-i\)</span> edges from position <span class="process-math">\(i\)</span> to position <span class="process-math">\(j\text{,}\)</span> and <span class="process-math">\(W_1\)</span> uses all the others, namely <span class="process-math">\(p-(j-i)\)</span> of them. So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{length}(W_1)+\operatorname{length}(W_2)=\bigl(p-(j-i)\bigr)+(j-i)=p .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">One of them is odd.</em> Since <span class="process-math">\(p\)</span> is odd and the two lengths sum to <span class="process-math">\(p\text{,}\)</span> they cannot both be even and cannot both be odd; exactly one is odd. Call it <span class="process-math">\(W'\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(W'\)</span> is shorter than <span class="process-math">\(W\text{.}\)</span></em> Both pieces have length at most <span class="process-math">\(p-1\text{,}\)</span> because each omits at least one edge of <span class="process-math">\(W\text{:}\)</span> indeed <span class="process-math">\(j-i\ge1\text{,}\)</span> so <span class="process-math">\(\operatorname{length}(W_1)\le p-1\text{,}\)</span> and <span class="process-math">\(j-i\le p-1\)</span> (as <span class="process-math">\((i,j)\ne(1,p)\)</span> and <span class="process-math">\(i\ge1,j\le p\)</span>), so <span class="process-math">\(\operatorname{length}(W_2)\le p-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Apply the hypothesis.</em> <span class="process-math">\(W'\)</span> is a closed walk of odd length less than <span class="process-math">\(p\text{,}\)</span> so by the induction hypothesis it contains an odd cycle. Every edge of <span class="process-math">\(W'\)</span> is an edge of <span class="process-math">\(W\text{,}\)</span> so that odd cycle is contained in <span class="process-math">\(W\)</span> as well.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">In both cases <span class="process-math">\(W\)</span> contains an odd cycle, completing the induction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-lem-oddwalk-3-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 11.4.3.1"><a tabindex="-1" href="#L11-lem-oddwalk-3" title="Copy heading and permalink for Proof 11.4.3.1" aria-label="Copy heading and permalink for Proof 11.4.3.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L11.html#L11-lem-oddwalk">In Context</a></span>
+</body>
+</html>

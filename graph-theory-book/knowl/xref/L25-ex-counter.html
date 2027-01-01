@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">25.7.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A graph that passes the test but is not Hamiltonian.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be the graph of Figure <a href="L25.html#L25-fig-counter" class="xref" data-knowl="./knowl/xref/L25-fig-counter.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 25.7.1">25.7.1</a>: a triangle <span class="process-math">\(a\,b\,c\text{,}\)</span> a hub <span class="process-math">\(h\text{,}\)</span> and three connecting vertices <span class="process-math">\(p,q,r\text{,}\)</span> with edges</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L25-fig-counter.html">
+\begin{equation*}
+ab,\;bc,\;ca,\qquad ap,\;bq,\;cr,\qquad ph,\;qh,\;rh .
+\end{equation*}
+</div>
+<div class="para">Seven vertices, nine edges. Degrees: <span class="process-math">\(a,b,c,h\)</span> have degree <span class="process-math">\(3\text{;}\)</span> <span class="process-math">\(p,q,r\)</span> have degree <span class="process-math">\(2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Part 1: <span class="process-math">\(G\)</span> is not Hamiltonian.</em> By Rule (i) of Lecture 24, the degree-<span class="process-math">\(2\)</span> vertices force</div>
+<div class="displaymath process-math">
+\begin{equation*}
+ap,\;ph,\qquad bq,\;qh,\qquad cr,\;rh .
+\end{equation*}
+</div>
+<div class="para">That puts three required edges <span class="process-math">\(ph,qh,rh\)</span> at the hub <span class="process-math">\(h\)</span> — impossible by Rule (iv), since a Hamiltonian cycle uses exactly two edges at every vertex. So <span class="process-math">\(G\)</span> is not Hamiltonian.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Part 2: <span class="process-math">\(c(G-S)\le|S|\)</span> for every non-empty proper <span class="process-math">\(S\text{.}\)</span></em> The graph has a symmetry rotating <span class="process-math">\((a,p)\to(b,q)\to(c,r)\to(a,p)\text{,}\)</span> which cuts down the cases.</div>
+<ul class="disc" id="L25-ex-counter-4-3">
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(|S|\ge4\text{.}\)</span></em> At most <span class="process-math">\(3\)</span> vertices remain, so <span class="process-math">\(c(G-S)\le3&lt;|S|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-ex-counter-4-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(|S|=3\text{.}\)</span></em> Violating the condition would need <span class="process-math">\(4\)</span> components among the <span class="process-math">\(4\)</span> remaining vertices, i.e. <span class="process-math">\(4\)</span> pairwise non-adjacent vertices. But <span class="process-math">\(\alpha(G)\le3\text{.}\)</span> An independent set <span class="process-math">\(I\)</span> contains at most one vertex of the triangle <span class="process-math">\(a,b,c\text{.}\)</span> If <span class="process-math">\(h\in I\text{,}\)</span> then none of <span class="process-math">\(p,q,r\)</span> is in <span class="process-math">\(I\text{,}\)</span> so <span class="process-math">\(|I|\le1+1=2\text{.}\)</span> If <span class="process-math">\(h\notin I\text{:}\)</span> either <span class="process-math">\(I\)</span> contains no triangle vertex, and then <span class="process-math">\(I\subseteq\{p,q,r\}\)</span> has at most <span class="process-math">\(3\)</span> vertices; or it contains one, say <span class="process-math">\(a\text{,}\)</span> and then <span class="process-math">\(p\notin I\)</span> (as <span class="process-math">\(ap\)</span> is an edge), so <span class="process-math">\(|I|\le1+2=3\text{.}\)</span> In every case <span class="process-math">\(|I|\le3\text{,}\)</span> so four independent vertices do not exist, and there is no violation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-4-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-ex-counter-4-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(|S|=1\text{.}\)</span></em> We need <span class="process-math">\(G-v\)</span> connected for every <span class="process-math">\(v\text{.}\)</span>   <span class="process-math">\(G-a\text{:}\)</span> <span class="process-math">\(b,c\)</span> are joined; <span class="process-math">\(q,r\)</span> hang from <span class="process-math">\(b,c\)</span> and meet at <span class="process-math">\(h\text{;}\)</span> <span class="process-math">\(p\)</span> hangs from <span class="process-math">\(h\)</span> — connected. By symmetry the same for <span class="process-math">\(b,c\text{.}\)</span>   <span class="process-math">\(G-p\text{:}\)</span> the triangle is intact and <span class="process-math">\(h\)</span> is reached via <span class="process-math">\(q\)</span> — connected (same for <span class="process-math">\(q,r\)</span>).   <span class="process-math">\(G-h\text{:}\)</span> the triangle with the three pendant edges <span class="process-math">\(ap,bq,cr\)</span> — connected. So <span class="process-math">\(c(G-S)=1=|S|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-4-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-ex-counter-4-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(|S|=2\text{.}\)</span></em> Up to symmetry the pairs are <span class="process-math">\(\{a,b\},\{a,p\},\{a,q\},\{a,h\},\{p,q\},\{p,h\}\)</span> (every other pair is a rotation or reflection of one of these). Compute each:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-4-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines"><span class="process-math">\(S\)</span></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">what remains</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><span class="process-math">\(c(G-S)\)</span></th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{a,b\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(c\)</span>–<span class="process-math">\(r\)</span>–<span class="process-math">\(h\text{,}\)</span> with <span class="process-math">\(p\)</span> and <span class="process-math">\(q\)</span> attached to <span class="process-math">\(h\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{a,p\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(b\)</span>–<span class="process-math">\(c\text{,}\)</span> <span class="process-math">\(b\)</span>–<span class="process-math">\(q\)</span>–<span class="process-math">\(h\)</span>–<span class="process-math">\(r\)</span>–<span class="process-math">\(c\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{a,q\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(b\)</span>–<span class="process-math">\(c\)</span>–<span class="process-math">\(r\)</span>–<span class="process-math">\(h\)</span>–<span class="process-math">\(p\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{a,h\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(b\)</span>–<span class="process-math">\(c\)</span> with <span class="process-math">\(q\)</span> and <span class="process-math">\(r\)</span> attached; <span class="process-math">\(p\)</span> alone</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{p,q\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">triangle, with <span class="process-math">\(c\)</span>–<span class="process-math">\(r\)</span>–<span class="process-math">\(h\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(\{p,h\}\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">triangle with pendants <span class="process-math">\(q\text{,}\)</span> <span class="process-math">\(r\)</span>
+</td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+</tr>
+</table></div>
+<div class="para">In every case <span class="process-math">\(c(G-S)\le2=|S|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-4-3-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-ex-counter-4-3-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">So <span class="process-math">\(G\)</span> satisfies the component condition for every <span class="process-math">\(S\text{,}\)</span> yet it is not Hamiltonian. <em class="alert">The converse of Theorem <a href="L25.html#L25-thm-main" class="xref" data-knowl="./knowl/xref/L25-thm-main.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 25.4.1: The component condition (Koh et al., Theorem 5.2.2)">25.4.1</a> is false.</em>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-counter-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 25.7.1: A graph that passes the test but is not Hamiltonian"><a tabindex="-1" href="#L25-ex-counter" title="Copy heading and permalink for Example 25.7.1: A graph that passes the test but is not Hamiltonian" aria-label="Copy heading and permalink for Example 25.7.1: A graph that passes the test but is not Hamiltonian">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L25.html#L25-ex-counter">In Context</a></span>
+</body>
+</html>

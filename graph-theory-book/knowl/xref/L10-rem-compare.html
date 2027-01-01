@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="remark remark-like"><h2 class="heading">
+<span class="type" lang="en-US">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.6.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A practical shortcut, and a comparison.</span>
+</h2>
+<div class="para">
+<em class="alert">You need not check every <span class="process-math">\(k\text{.}\)</span></em> The inequality is automatic once <span class="process-math">\(k\)</span> exceeds the largest index with <span class="process-math">\(d_k\ge k\text{.}\)</span> (Look at the table in Example <a href="L10.html#L10-ex-eg" class="xref" data-knowl="./knowl/xref/L10-ex-eg.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 10.6.2: Applying Erdős–Gallai">10.6.2</a>(b): from <span class="process-math">\(k=4\)</span> onwards the right-hand side races ahead.) That largest index is called the <em class="emphasis">Durfee number</em> of the sequence, and in practice it is small. For <span class="process-math">\((4,3,2,2,1)\)</span> we have <span class="process-math">\(d_1=4\ge1\)</span> and <span class="process-math">\(d_2=3\ge2\)</span> but <span class="process-math">\(d_3=2&lt;3\text{,}\)</span> so only <span class="process-math">\(k=1\)</span> and <span class="process-math">\(k=2\)</span> genuinely needed checking — and both were done in two lines.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-rem-compare-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Which test should you use?</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-rem-compare-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<td class="l m b1 r0 l0 t1 lines"></td>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Havel–Hakimi</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">Erdős–Gallai</em></th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">form</td>
+<td class="l m b0 r0 l0 t0 lines">recursive algorithm</td>
+<td class="l m b0 r0 l0 t0 lines">closed-form list of inequalities</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">work</td>
+<td class="l m b0 r0 l0 t0 lines">repeated sorting and subtracting</td>
+<td class="l m b0 r0 l0 t0 lines">one sum per value of <span class="process-math">\(k\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">by hand</td>
+<td class="l m b0 r0 l0 t0 lines">very quick for short sequences</td>
+<td class="l m b0 r0 l0 t0 lines">quick with the Durfee shortcut</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">gives a graph?</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">yes</em> — reverse the reduction</td>
+<td class="l m b0 r0 l0 t0 lines">no, only a yes/no answer</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines">proof of sufficiency</td>
+<td class="l m b1 r0 l0 t0 lines">short (Theorem <a href="L10.html#L10-thm-hh" class="xref" data-knowl="./knowl/xref/L10-thm-hh.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 10.3.3: Havel (1955) and Hakimi (1962)">10.3.3</a>)</td>
+<td class="l m b1 r0 l0 t0 lines">long; omitted here</td>
+</tr>
+</table></div>
+<div class="para">For this course, use Havel–Hakimi when you are asked to <em class="emphasis">construct</em> a graph, and either method when you are asked only to <em class="emphasis">decide</em>. Erdős–Gallai is the more illuminating of the two, because its inequalities say something you can picture: <em class="emphasis">the biggest vertices cannot demand more edge-ends than the rest of the graph is able to supply.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-rem-compare-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 10.6.3: A practical shortcut, and a comparison"><a tabindex="-1" href="#L10-rem-compare" title="Copy heading and permalink for Remark 10.6.3: A practical shortcut, and a comparison" aria-label="Copy heading and permalink for Remark 10.6.3: A practical shortcut, and a comparison">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10.html#L10-rem-compare">In Context</a></span>
+</body>
+</html>

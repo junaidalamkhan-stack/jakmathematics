@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A bijection that fails — and one that works.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> be the graphs of Figure <a href="L06.html#L06-fig-failwork" class="xref" data-knowl="./knowl/xref/L06-fig-failwork.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 6.4.2">6.4.2</a>, with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L06-fig-failwork.html">
+\begin{equation*}
+V(G)=\{w_1,\dots,w_5\},\qquad E(G)=\{w_1w_2,\;w_2w_3,\;w_3w_4,\;w_4w_5,\;w_5w_1,\;w_1w_3\},
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L06-fig-failwork.html">
+\begin{equation*}
+V(H)=\{z_1,\dots,z_5\},\qquad E(H)=\{z_1z_3,\;z_1z_4,\;z_2z_4,\;z_2z_5,\;z_3z_5,\;z_4z_5\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Part 1: the obvious map fails.</em> Define <span class="process-math">\(g(w_i)=z_i\)</span> for each <span class="process-math">\(i\text{.}\)</span> This is certainly a bijection. But</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w_1w_2\in E(G) \qquad\text{while}\qquad g(w_1)g(w_2)=z_1z_2\notin E(H).
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(g\)</span> destroys an edge and is <em class="alert">not</em> an isomorphism.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Part 2: what this does and does not prove.</em> It proves only that <em class="emphasis">this particular map</em> fails. Definition <a href="L06.html#L06-def-iso" class="xref" data-knowl="./knowl/xref/L06-def-iso.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 6.2.1: Isomorphic graphs; isomorphism">6.2.1</a> asks whether <em class="emphasis">some</em> bijection works, and there are <span class="process-math">\(5!=120\)</span> of them. To conclude <span class="process-math">\(G\not\cong H\)</span> we would have to rule out all <span class="process-math">\(120\)</span> — which is why, in Session 7, we develop <em class="emphasis">invariants</em>: properties that let us reject all bijections at once. Here no such obstruction exists, and in fact <span class="process-math">\(G\cong H\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Part 3: constructing a map that works.</em> We use degrees as a guide.</div>
+<ul class="disc" id="L06-ex-failwork-5-2">
+<li>
+<div class="para">
+<em class="emphasis">Degrees in <span class="process-math">\(G\)</span></em>: <span class="process-math">\(d(w_1)=3\)</span> (neighbours <span class="process-math">\(w_2,w_5,w_3\)</span>), <span class="process-math">\(d(w_3)=3\)</span> (neighbours <span class="process-math">\(w_2,w_4,w_1\)</span>), and <span class="process-math">\(d(w_2)=d(w_4)=d(w_5)=2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis">Degrees in <span class="process-math">\(H\)</span></em>: <span class="process-math">\(d(z_4)=3\)</span> (neighbours <span class="process-math">\(z_1,z_2,z_5\)</span>), <span class="process-math">\(d(z_5)=3\)</span> (neighbours <span class="process-math">\(z_2,z_3,z_4\)</span>), and <span class="process-math">\(d(z_1)=d(z_2)=d(z_3)=2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">So each graph has exactly two vertices of degree <span class="process-math">\(3\)</span> and three of degree <span class="process-math">\(2\text{:}\)</span> the degree data match, and any isomorphism must send <span class="process-math">\(\{w_1,w_3\}\)</span> onto <span class="process-math">\(\{z_4,z_5\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Refine using adjacency between the high-degree vertices</em>: <span class="process-math">\(w_1\)</span> and <span class="process-math">\(w_3\)</span> are adjacent in <span class="process-math">\(G\text{;}\)</span> <span class="process-math">\(z_4\)</span> and <span class="process-math">\(z_5\)</span> are adjacent in <span class="process-math">\(H\text{.}\)</span> Consistent so far. Try</div>
+<div class="displaymath process-math">
+\begin{equation*}
+g(w_1)=z_4,\qquad g(w_3)=z_5 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis">Now place the degree-<span class="process-math">\(2\)</span> vertices.</em> The vertex <span class="process-math">\(w_2\)</span> is adjacent to <em class="emphasis">both</em> <span class="process-math">\(w_1\)</span> and <span class="process-math">\(w_3\text{,}\)</span> so its image must be adjacent to both <span class="process-math">\(z_4\)</span> and <span class="process-math">\(z_5\text{.}\)</span> Scanning <span class="process-math">\(H\text{:}\)</span> <span class="process-math">\(z_2\)</span> is adjacent to <span class="process-math">\(z_4\)</span> and <span class="process-math">\(z_5\)</span> — and it is the only degree-<span class="process-math">\(2\)</span> vertex that is. So set <span class="process-math">\(g(w_2)=z_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">The vertex <span class="process-math">\(w_5\)</span> is adjacent to <span class="process-math">\(w_1\)</span> only (among <span class="process-math">\(\{w_1,w_3\}\)</span>), so its image must be adjacent to <span class="process-math">\(z_4\)</span> but not <span class="process-math">\(z_5\text{:}\)</span> that is <span class="process-math">\(z_1\text{.}\)</span> Set <span class="process-math">\(g(w_5)=z_1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">The vertex <span class="process-math">\(w_4\)</span> is adjacent to <span class="process-math">\(w_3\)</span> only, so its image must be adjacent to <span class="process-math">\(z_5\)</span> but not <span class="process-math">\(z_4\text{:}\)</span> that is <span class="process-math">\(z_3\text{.}\)</span> Set <span class="process-math">\(g(w_4)=z_3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5-2-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L06-ex-failwork-5-2-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">The construction leaves no freedom, and it produces</div>
+<div class="displaymath process-math">
+\begin{equation*}
+g(w_1)=z_4,\quad g(w_2)=z_2,\quad g(w_3)=z_5,\quad g(w_4)=z_3,\quad g(w_5)=z_1 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Part 4: verification.</em> <span class="process-math">\(g\)</span> is a bijection (five distinct images covering <span class="process-math">\(V(H)\)</span>). Since <span class="process-math">\(e(G)=e(H)=6\text{,}\)</span> Lemma <a href="L06.html#L06-lem-edgebij" class="xref" data-knowl="./knowl/xref/L06-lem-edgebij.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 6.2.4: Edges to edges is enough, provided the sizes match">6.2.4</a> lets us check the six edges only:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">edge of</em> <span class="process-math">\(G\)</span>
+</th>
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">image under</em> <span class="process-math">\(g\)</span>
+</th>
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">in</em> <span class="process-math">\(E(H)\text{?}\)</span>
+</th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(w_1w_2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(z_4z_2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(w_2w_3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(z_2z_5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(w_3w_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(z_5z_3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(w_4w_5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(z_3z_1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(w_5w_1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(z_1z_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(w_1w_3\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(z_4z_5\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">yes ✓</td>
+</tr>
+</table></div>
+<div class="para">Every edge of <span class="process-math">\(G\)</span> maps to an edge of <span class="process-math">\(H\text{,}\)</span> and the two sizes agree, so <span class="process-math">\(g\)</span> is an isomorphism: <span class="process-math">\(G\cong H\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A second isomorphism.</em> Swapping the two degree-<span class="process-math">\(3\)</span> vertices yields another valid map:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{h(w_1)=z_5,\ h(w_2)=z_2,\ h(w_3)=z_4,\ h(w_4)=z_1,\ h(w_5)=z_3.}
+\end{equation*}
+</div>
+<div class="para">It maps the edges of <span class="process-math">\(G\)</span> to <span class="process-math">\(z_5z_2,z_2z_4,z_4z_1,z_1z_3,z_3z_5,z_5z_4\text{,}\)</span> exactly the six edges of <span class="process-math">\(H\text{.}\)</span> Thus <em class="alert">two</em> bijections work, and a failed candidate does not establish non-isomorphism.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-failwork-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.4.2: A bijection that fails — and one that works"><a tabindex="-1" href="#L06-ex-failwork" title="Copy heading and permalink for Example 6.4.2: A bijection that fails — and one that works" aria-label="Copy heading and permalink for Example 6.4.2: A bijection that fails — and one that works">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L06.html#L06-ex-failwork">In Context</a></span>
+</body>
+</html>

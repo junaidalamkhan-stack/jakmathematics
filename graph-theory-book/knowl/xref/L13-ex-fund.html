@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13.3.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing fundamental cycles and cuts.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be the graph of Figure <a href="L13.html#L13-fig-fund" class="xref" data-knowl="./knowl/xref/L13-fig-fund.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 13.3.1">13.3.1</a>, with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-fig-fund.html">
+\begin{equation*}
+V(G)=\{a,b,c,d,e,f,g,h\},\quad E(G)=\{ab,ac,ad,be,cf,cg,dg,ef,fh,gh\},
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(n=8\)</span> and <span class="process-math">\(m=10\text{.}\)</span> Take the spanning tree</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-fig-fund.html">
+\begin{equation*}
+T:\quad E(T)=\{ab,\;ac,\;ad,\;be,\;cf,\;cg,\;fh\}
+\end{equation*}
+</div>
+<div class="para">(seven edges <span class="process-math">\(=n-1\)</span> ✓). The non-tree edges are <span class="process-math">\(ef\text{,}\)</span> <span class="process-math">\(dg\)</span> and <span class="process-math">\(gh\)</span> — three of them, and indeed <span class="process-math">\(m-n+1=10-8+1=3\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The three fundamental cycles.</em> For each chord, find the unique path in <span class="process-math">\(T\)</span> between its ends and close it up.</div>
+<ul class="disc" id="L13-ex-fund-3-3">
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Chord <span class="process-math">\(ef\text{.}\)</span></em> The <span class="process-math">\(e\)</span>–<span class="process-math">\(f\)</span> path in <span class="process-math">\(T\text{:}\)</span> from <span class="process-math">\(e\)</span> the only tree edge is <span class="process-math">\(be\text{,}\)</span> so go to <span class="process-math">\(b\text{;}\)</span> from <span class="process-math">\(b\)</span> to <span class="process-math">\(a\text{;}\)</span> from <span class="process-math">\(a\)</span> to <span class="process-math">\(c\text{;}\)</span> from <span class="process-math">\(c\)</span> to <span class="process-math">\(f\text{.}\)</span> So <span class="process-math">\(P=e\,b\,a\,c\,f\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+C_T(ef)=\{\,ef,\;eb,\;ba,\;ac,\;cf\,\},
+\end{equation*}
+</div>
+<div class="para">a cycle of length <span class="process-math">\(5\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L13-ex-fund-3-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Chord <span class="process-math">\(dg\text{.}\)</span></em> The <span class="process-math">\(d\)</span>–<span class="process-math">\(g\)</span> path in <span class="process-math">\(T\)</span> is <span class="process-math">\(d\,a\,c\,g\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+C_T(dg)=\{\,dg,\;da,\;ac,\;cg\,\},\quad\text{length } 4 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-3-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L13-ex-fund-3-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Chord <span class="process-math">\(gh\text{.}\)</span></em> The <span class="process-math">\(g\)</span>–<span class="process-math">\(h\)</span> path in <span class="process-math">\(T\)</span> is <span class="process-math">\(g\,c\,f\,h\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+C_T(gh)=\{\,gh,\;gc,\;cf,\;fh\,\},\quad\text{length } 4 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-3-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L13-ex-fund-3-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A fundamental cut.</em> Take the tree edge <span class="process-math">\(f=ac\text{.}\)</span> Deleting it from <span class="process-math">\(T\)</span> leaves two components:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+S=\{a,b,d,e\} \quad(\text{joined by } ab,\,ad,\,be), \qquad V\setminus S=\{c,f,g,h\} \quad(\text{joined by } cf,\,cg,\,fh).
+\end{equation*}
+</div>
+<div class="para">Now scan all ten edges of <span class="process-math">\(G\)</span> and keep those with one end on each side:</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">edge</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">ends</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">crosses?</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">edge, ends, crosses?</em></th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(ab\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a,b\in S\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">no</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\quad ef\text{:}\)</span> <span class="process-math">\(e\in S\text{,}\)</span> <span class="process-math">\(f\notin S\)</span> <em class="alert">yes</em>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(ac\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(a\in S\text{,}\)</span> <span class="process-math">\(c\notin S\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><em class="alert">yes</em></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\quad cf\text{:}\)</span> both outside no</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(ad\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">both in <span class="process-math">\(S\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">no</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\quad cg\text{:}\)</span> both outside no</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(be\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">both in <span class="process-math">\(S\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">no</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\quad fh\text{:}\)</span> both outside no</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(dg\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">
+<span class="process-math">\(d\in S\text{,}\)</span> <span class="process-math">\(g\notin S\)</span>
+</td>
+<td class="l m b1 r0 l0 t0 lines"><em class="alert">yes</em></td>
+<td class="l m b1 r0 l0 t0 lines">
+<span class="process-math">\(\quad gh\text{:}\)</span> both outside no</td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">Hence</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-thm-fcut.html">
+\begin{equation*}
+D_T(ac)=\{\,ac,\;dg,\;ef\,\}.
+\end{equation*}
+</div>
+<div class="para">Note that <span class="process-math">\(ac\)</span> is the only <em class="emphasis">tree</em> edge in the list, exactly as Theorem <a href="L13.html#L13-thm-fcut" class="xref" data-knowl="./knowl/xref/L13-thm-fcut.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 13.3.4: The fundamental cut and its exchange">13.3.4</a>(1) predicts.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Checking the duality.</em> Theorem <a href="L13.html#L13-thm-duality" class="xref" data-knowl="./knowl/xref/L13-thm-duality.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 13.3.5: Duality of fundamental cycles and cuts">13.3.5</a> says <span class="process-math">\(ac\in C_T(e)\)</span> precisely for the chords <span class="process-math">\(e\in D_T(ac)\text{,}\)</span> namely <span class="process-math">\(ef\)</span> and <span class="process-math">\(dg\text{.}\)</span> Look back at the three fundamental cycles: <span class="process-math">\(ac\in C_T(ef)\)</span> ✓, <span class="process-math">\(ac\in C_T(dg)\)</span> ✓, and <span class="process-math">\(ac\notin C_T(gh)\)</span> ✓ — and indeed <span class="process-math">\(gh\notin D_T(ac)\text{.}\)</span> The duality holds.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Performing an exchange.</em> By Theorem <a href="L13.html#L13-thm-fcut" class="xref" data-knowl="./knowl/xref/L13-thm-fcut.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 13.3.4: The fundamental cut and its exchange">13.3.4</a>(2), since <span class="process-math">\(dg\in D_T(ac)\text{,}\)</span> the graph</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-thm-fcut.html ./knowl/xref/L13-thm-fc.html">
+\begin{equation*}
+T-ac+dg,\qquad\text{with edges } \{ab,\;ad,\;be,\;cf,\;cg,\;fh,\;dg\},
+\end{equation*}
+</div>
+<div class="para">is again a spanning tree. Check: seven edges ✓; and it is connected — from <span class="process-math">\(a\)</span> we reach <span class="process-math">\(b,d\text{;}\)</span> from <span class="process-math">\(d\)</span> we reach <span class="process-math">\(g\text{;}\)</span> from <span class="process-math">\(g\)</span> we reach <span class="process-math">\(c\text{;}\)</span> from <span class="process-math">\(c\)</span> we reach <span class="process-math">\(f\text{;}\)</span> from <span class="process-math">\(f\)</span> we reach <span class="process-math">\(h\text{;}\)</span> and <span class="process-math">\(e\)</span> from <span class="process-math">\(b\)</span> ✓. The same conclusion follows from Theorem <a href="L13.html#L13-thm-fc" class="xref" data-knowl="./knowl/xref/L13-thm-fc.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 13.3.2: The fundamental cycle exists and is unique">13.3.2</a> read the other way: <span class="process-math">\(ac\)</span> lies on the fundamental cycle of the chord <span class="process-math">\(dg\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fund-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 13.3.7: Computing fundamental cycles and cuts"><a tabindex="-1" href="#L13-ex-fund" title="Copy heading and permalink for Example 13.3.7: Computing fundamental cycles and cuts" aria-label="Copy heading and permalink for Example 13.3.7: Computing fundamental cycles and cuts">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L13.html#L13-ex-fund">In Context</a></span>
+</body>
+</html>

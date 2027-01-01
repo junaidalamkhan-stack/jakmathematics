@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">15.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The four-cycle and the complete graph <span class="process-math">\(K_4\)</span>.</span>
+</h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">(a) <span class="process-math">\(\tau(C_4)\text{.}\)</span></em> Label the cycle <span class="process-math">\(v_1v_2v_3v_4\text{.}\)</span> Every vertex has degree <span class="process-math">\(2\text{,}\)</span> and <span class="process-math">\(v_i\)</span> is adjacent to its two neighbours around the ring, so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+L=\begin{pmatrix} 2&amp;-1&amp;0&amp;-1\\ -1&amp;2&amp;-1&amp;0\\ 0&amp;-1&amp;2&amp;-1\\ -1&amp;0&amp;-1&amp;2 \end{pmatrix}, \qquad \tau(C_4)=\det\begin{pmatrix}2&amp;-1&amp;0\\ -1&amp;2&amp;-1\\ 0&amp;-1&amp;2\end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">Expanding along the first row,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2\bigl(4-1\bigr)-(-1)\bigl(-2-0\bigr)+0=2(3)-2=6-2=4 .
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(\tau(C_4)=4\text{,}\)</span> agreeing with <span class="process-math">\(\tau(C_n)=n\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-c4k4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(b) <span class="process-math">\(\tau(K_4)\text{.}\)</span></em> Every vertex has degree <span class="process-math">\(3\)</span> and every off-diagonal entry is <span class="process-math">\(-1\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+L=\begin{pmatrix} 3&amp;-1&amp;-1&amp;-1\\ -1&amp;3&amp;-1&amp;-1\\ -1&amp;-1&amp;3&amp;-1\\ -1&amp;-1&amp;-1&amp;3 \end{pmatrix}, \qquad \tau(K_4)=\det\begin{pmatrix}3&amp;-1&amp;-1\\ -1&amp;3&amp;-1\\ -1&amp;-1&amp;3\end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">This time use row operations, which generalise to all <span class="process-math">\(n\)</span> in the next section. Add rows <span class="process-math">\(2\)</span> and <span class="process-math">\(3\)</span> to row <span class="process-math">\(1\text{;}\)</span> the determinant is unchanged, and each entry of the new row <span class="process-math">\(1\)</span> is the column sum <span class="process-math">\(3-1-1=1\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\det\begin{pmatrix}1&amp;1&amp;1\\ -1&amp;3&amp;-1\\ -1&amp;-1&amp;3\end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">Now add row <span class="process-math">\(1\)</span> to row <span class="process-math">\(2\)</span> and to row <span class="process-math">\(3\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\det\begin{pmatrix}1&amp;1&amp;1\\ 0&amp;4&amp;0\\ 0&amp;0&amp;4\end{pmatrix}=1\times4\times4=16 ,
+\end{equation*}
+</div>
+<div class="para">the matrix now being upper triangular. So <span class="process-math">\(\tau(K_4)=16\text{,}\)</span> matching Lecture 14 and Cayley’s <span class="process-math">\(4^2\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-c4k4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(c) The multigraph of Example <a href="L15.html#L15-ex-buildlap" class="xref" data-knowl="./knowl/xref/L15-ex-buildlap.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 15.2.3: Building L for a multigraph">15.2.3</a>.</em> We computed two of its cofactors in Example <a href="L15.html#L15-ex-twocof" class="xref" data-knowl="./knowl/xref/L15-ex-twocof.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 15.2.5: Two cofactors of the same Laplacian">15.2.5</a> and both gave <span class="process-math">\(29\text{.}\)</span> By Theorem <a href="L15.html#L15-thm-mtt" class="xref" data-knowl="./knowl/xref/L15-thm-mtt.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 15.3.1: Kirchhoff’s Matrix–Tree Theorem">15.3.1</a>, that multigraph has <span class="process-math">\(\tau(G)=29\)</span> spanning trees — a number it would be tedious to obtain by listing, and awkward by deletion–contraction because of the parallel edges.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-c4k4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 15.3.4: The four-cycle and the complete graph K_4"><a tabindex="-1" href="#L15-ex-c4k4" title="Copy heading and permalink for Example 15.3.4: The four-cycle and the complete graph K_4" aria-label="Copy heading and permalink for Example 15.3.4: The four-cycle and the complete graph K_4">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15.html#L15-ex-c4k4">In Context</a></span>
+</body>
+</html>

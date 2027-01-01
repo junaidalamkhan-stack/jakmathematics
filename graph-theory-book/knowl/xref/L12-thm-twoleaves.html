@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Every tree of order at least two has at least two leaves.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(T\)</span> be a tree with <span class="process-math">\(v(T)=n\ge2\text{.}\)</span> Then <span class="process-math">\(T\)</span> has at least two leaves.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 12.3.1: Every tree of order at least two has at least two leaves"><a tabindex="-1" href="#L12-thm-twoleaves" title="Copy heading and permalink for Theorem 12.3.1: Every tree of order at least two has at least two leaves" aria-label="Copy heading and permalink for Theorem 12.3.1: Every tree of order at least two has at least two leaves">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: a longest path exists.</em> <span class="process-math">\(T\)</span> is connected with <span class="process-math">\(n\ge2\text{,}\)</span> so it has at least one edge, and hence at least one path of length <span class="process-math">\(\ge1\text{.}\)</span> A path cannot repeat a vertex, so no path has length more than <span class="process-math">\(n-1\text{;}\)</span> therefore among the finitely many paths of <span class="process-math">\(T\)</span> there is one of <em class="emphasis">greatest</em> length. Fix such a path and write it</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P=v_0\,v_1\,v_2\,\cdots\,v_k, \qquad k\ge1 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: the first endpoint <span class="process-math">\(v_0\)</span> is a leaf.</em> Certainly <span class="process-math">\(d(v_0)\ge1\text{,}\)</span> since <span class="process-math">\(v_0\)</span> is adjacent to <span class="process-math">\(v_1\text{.}\)</span> Suppose, for a contradiction, that <span class="process-math">\(d(v_0)\ge2\text{;}\)</span> then <span class="process-math">\(v_0\)</span> has a neighbour <span class="process-math">\(u\ne v_1\text{.}\)</span> Two cases.</div>
+<ul class="disc" id="L12-thm-twoleaves-3-2-8">
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis"><span class="process-math">\(u\)</span> does not lie on <span class="process-math">\(P\text{.}\)</span></em> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+u\,v_0\,v_1\,\cdots\,v_k
+\end{equation*}
+</div>
+<div class="para">is a path — its vertices are distinct, since those of <span class="process-math">\(P\)</span> are distinct and <span class="process-math">\(u\)</span> is not among them — and it has length <span class="process-math">\(k+1\text{.}\)</span> This contradicts the choice of <span class="process-math">\(P\)</span> as a longest path.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-2-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-twoleaves-3-2-8-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis"><span class="process-math">\(u\)</span> lies on <span class="process-math">\(P\)</span></em>, say <span class="process-math">\(u=v_i\text{.}\)</span> Since <span class="process-math">\(u\ne v_1\)</span> and <span class="process-math">\(u\ne v_0\)</span> (no loops), we have <span class="process-math">\(i\ge2\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+v_0\,v_1\,\cdots\,v_i\,v_0
+\end{equation*}
+</div>
+<div class="para">is a cycle: its vertices <span class="process-math">\(v_0,\dots,v_i\)</span> are distinct, consecutive ones are adjacent, the closing edge <span class="process-math">\(v_iv_0\)</span> exists, and its length <span class="process-math">\(i+1\ge3\text{.}\)</span> This contradicts the assumption that <span class="process-math">\(T\)</span> is acyclic.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-twoleaves-3-2-8-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Both cases are impossible, so <span class="process-math">\(d(v_0)=1\)</span> and <span class="process-math">\(v_0\)</span> is a leaf.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: the other endpoint <span class="process-math">\(v_k\)</span> is a leaf.</em> The identical argument applies to <span class="process-math">\(v_k\text{,}\)</span> reading <span class="process-math">\(P\)</span> backwards.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: they are different vertices.</em> Since <span class="process-math">\(k\ge1\)</span> and the vertices of a path are distinct, <span class="process-math">\(v_0\ne v_k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So <span class="process-math">\(T\)</span> has at least the two leaves <span class="process-math">\(v_0\)</span> and <span class="process-math">\(v_k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-twoleaves-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 12.3.1.1"><a tabindex="-1" href="#L12-thm-twoleaves-3" title="Copy heading and permalink for Proof 12.3.1.1" aria-label="Copy heading and permalink for Proof 12.3.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12.html#L12-thm-twoleaves">In Context</a></span>
+</body>
+</html>

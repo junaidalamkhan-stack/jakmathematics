@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.5.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A graph in which <span class="process-math">\(\operatorname{diam}&lt;2\operatorname{rad}\)</span>.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be the <span class="process-math">\(4\times3\)</span> grid of Figure <a href="L05.html#L05-fig-grid" class="xref" data-knowl="./knowl/xref/L05-fig-grid.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.5.2">5.5.2</a>: twelve vertices arranged in four rows and three columns, each joined to its horizontal and vertical neighbours.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L05-ex-grid-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Distances in a grid.</em> If <span class="process-math">\(p\)</span> sits in row <span class="process-math">\(i\text{,}\)</span> column <span class="process-math">\(j\)</span> and <span class="process-math">\(q\)</span> in row <span class="process-math">\(k\text{,}\)</span> column <span class="process-math">\(\ell\text{,}\)</span> then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+d(p,q)=|i-k|+|j-\ell| ,
+\end{equation*}
+</div>
+<div class="para">because every edge changes exactly one of the two coordinates by exactly <span class="process-math">\(1\)</span> (so no route can be shorter), and one can always achieve this total by moving first vertically and then horizontally (so no route need be longer). This is the “taxicab” distance you may have met in geometry.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L05-ex-grid-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Eccentricities.</em> The farthest vertex is a corner:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L05-fig-grid.html">
+\begin{equation*}
+e(i,j)=\max\{|i-1|,|i-4|\}+\max\{|j-1|,|j-3|\}.
+\end{equation*}
+</div>
+<div class="para">Thus <span class="process-math">\(e(v_1)=5\text{,}\)</span> <span class="process-math">\(e(v_2)=4\text{,}\)</span> <span class="process-math">\(e(v_6)=3\text{,}\)</span> <span class="process-math">\(e(v_7)=3\text{,}\)</span> and <span class="process-math">\(e(v_{12})=5\text{.}\)</span> All twelve values appear in Figure <a href="L05.html#L05-fig-grid" class="xref" data-knowl="./knowl/xref/L05-fig-grid.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.5.2">5.5.2</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L05-ex-grid-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Conclusion.</em> The smallest eccentricity is <span class="process-math">\(3\text{,}\)</span> attained at <span class="process-math">\(v_6\)</span> and <span class="process-math">\(v_7\text{;}\)</span> the largest is <span class="process-math">\(5\text{,}\)</span> attained at the four corners. Hence</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L05-thm-radidiam.html">
+\begin{equation*}
+\operatorname{rad}(G)=3,\qquad \operatorname{diam}(G)=5,\qquad C(G)=\{v_6,v_7\} .
+\end{equation*}
+</div>
+<div class="para">Here <span class="process-math">\(\operatorname{diam}(G)=5&lt;6=2\operatorname{rad}(G)\text{:}\)</span> the inequality of Theorem <a href="L05.html#L05-thm-radidiam" class="xref" data-knowl="./knowl/xref/L05-thm-radidiam.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.5.6: The fundamental inequality">5.5.6</a> is strict. So a graph is <em class="emphasis">not</em> like a circle, in which the diameter is always exactly twice the radius.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L05-ex-grid-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">An interpretation.</em> If <span class="process-math">\(G\)</span> is the street grid of a small town, then <span class="process-math">\(v_6\)</span> and <span class="process-math">\(v_7\)</span> are genuinely the “town centre” — the junctions from which the worst-case journey is shortest. That is exactly the fire-station criterion from the start of Section <a href="L05.html#L05-sec-ecc" class="internal" title="Section 5.4: Eccentricity">5.4</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L05-ex-grid-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.5.3: A graph in which \operatorname{diam}&lt;2\operatorname{rad}"><a tabindex="-1" href="#L05-ex-grid" title="Copy heading and permalink for Example 5.5.3: A graph in which \operatorname{diam}&lt;2\operatorname{rad}" aria-label="Copy heading and permalink for Example 5.5.3: A graph in which \operatorname{diam}&lt;2\operatorname{rad}">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L05.html#L05-ex-grid">In Context</a></span>
+</body>
+</html>

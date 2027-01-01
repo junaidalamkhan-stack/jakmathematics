@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.6.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Applying Erdős–Gallai.</span>
+</h2>
+<div class="para">
+<em class="alert">(a) <span class="process-math">\({\mathbf{d}}=(4,3,3,1,1)\text{,}\)</span> with <span class="process-math">\(n=5\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Condition (i).</em> The sum is <span class="process-math">\(4+3+3+1+1=12\text{,}\)</span> even ✓. So the easy test gives nothing.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Condition (ii) with <span class="process-math">\(k=1\text{.}\)</span></em> Left-hand side: <span class="process-math">\(d_1=4\text{.}\)</span> Right-hand side:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+1\cdot0+\min\{1,3\}+\min\{1,3\}+\min\{1,1\}+\min\{1,1\} =0+1+1+1+1=4 .
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(4\le4\)</span> ✓ — no contradiction yet.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Condition (ii) with <span class="process-math">\(k=2\text{.}\)</span></em> Left-hand side:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L10-thm-eg.html">
+\begin{equation*}
+d_1+d_2=4+3=7 .
+\end{equation*}
+</div>
+<div class="para">Right-hand side:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L10-thm-eg.html">
+\begin{equation*}
+\begin{aligned} 2\cdot1+\min\{2,d_3\}+\min\{2,d_4\}+\min\{2,d_5\} &amp;=2+\min\{2,3\}+\min\{2,1\}+\min\{2,1\}\\ &amp;=2+2+1+1\\ &amp;=6 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">But <span class="process-math">\(7\le6\)</span> is <em class="alert">false</em>. Condition (ii) fails at <span class="process-math">\(k=2\text{,}\)</span> so by Theorem <a href="L10.html#L10-thm-eg" class="xref" data-knowl="./knowl/xref/L10-thm-eg.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 10.6.1: Erdős–Gallai (1960)">10.6.1</a> the sequence is <em class="alert">not graphic</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">What the failure means in words.</em> The two biggest vertices between them need <span class="process-math">\(7\)</span> edge-ends. At most <span class="process-math">\(2\cdot1=2\)</span> of these can be used up by the edge between them, and the three remaining vertices can absorb at most <span class="process-math">\(2+1+1=4\)</span> more. Total capacity <span class="process-math">\(6&lt;7\text{:}\)</span> there is nowhere for the seventh end to go.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Cross-check with Havel–Hakimi.</em> Reducing <span class="process-math">\((4,3,3,1,1)\)</span> gives <span class="process-math">\((3-1,3-1,1-1,1-1)=(2,2,0,0)\text{,}\)</span> which we showed to be non-graphic in Example <a href="L10.html#L10-ex-twelve" class="xref" data-knowl="./knowl/xref/L10-ex-twelve.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 10.2.2: Sorting twelve short sequences">10.2.2</a>(g). Same verdict, by a different route.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(b) <span class="process-math">\({\mathbf{d}}=(4,3,2,2,1)\text{,}\)</span> with <span class="process-math">\(n=5\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Condition (i).</em> The sum is <span class="process-math">\(12\text{,}\)</span> even ✓.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Condition (ii), all five values of <span class="process-math">\(k\text{:}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(k\)</span></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">left</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">right-hand side</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">holds?</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(0+\min\{1,3\}+\min\{1,2\}+\min\{1,2\}+\min\{1,1\}=4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(4\le4\)</span> ✓</td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(7\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(2+\min\{2,2\}+\min\{2,2\}+\min\{2,1\}=2+2+2+1=7\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(7\le7\)</span> ✓</td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(9\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(6+\min\{3,2\}+\min\{3,1\}=6+2+1=9\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(9\le9\)</span> ✓</td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(11\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(12+\min\{4,1\}=12+1=13\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(11\le13\)</span> ✓</td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(5\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(12\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(20+0=20\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">
+<span class="process-math">\(12\le20\)</span> ✓</td>
+</tr>
+</table></div>
+<div class="para">All five inequalities hold, and the sum is even, so by Theorem <a href="L10.html#L10-thm-eg" class="xref" data-knowl="./knowl/xref/L10-thm-eg.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 10.6.1: Erdős–Gallai (1960)">10.6.1</a> the sequence <em class="alert">is graphic</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Cross-check.</em> Reducing gives <span class="process-math">\((3-1,2-1,2-1,1-1)=(2,1,1,0)\text{,}\)</span> realised by <span class="process-math">\(P_3\cup K_1\text{.}\)</span> Thus Havel–Hakimi gives the same verdict.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-eg-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 10.6.2: Applying Erdős–Gallai"><a tabindex="-1" href="#L10-ex-eg" title="Copy heading and permalink for Example 10.6.2: Applying Erdős–Gallai" aria-label="Copy heading and permalink for Example 10.6.2: Applying Erdős–Gallai">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10.html#L10-ex-eg">In Context</a></span>
+</body>
+</html>

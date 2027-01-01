@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">20.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Where odd vertices can be.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected multigraph, and let <span class="process-math">\(T\)</span> be an open Euler trail of <span class="process-math">\(G\)</span> with initial vertex <span class="process-math">\(u\)</span> and terminal vertex <span class="process-math">\(w\text{,}\)</span> so <span class="process-math">\(u\ne w\text{.}\)</span> Then</div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="L20-thm-necessity-2-1-7">
+<li>
+<div class="para">
+<span class="process-math">\(d(u)\)</span> and <span class="process-math">\(d(w)\)</span> are odd; and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-2-1-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#L20-thm-necessity-2-1-7-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li>
+<div class="para">every other vertex of <span class="process-math">\(G\)</span> has even degree.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-2-1-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#L20-thm-necessity-2-1-7-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+</ol>
+<div class="para">In particular <span class="process-math">\(G\)</span> has exactly two odd vertices, and they are the two ends of <span class="process-math">\(T\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 20.3.1: Where odd vertices can be"><a tabindex="-1" href="#L20-thm-necessity" title="Copy heading and permalink for Theorem 20.3.1: Where odd vertices can be" aria-label="Copy heading and permalink for Theorem 20.3.1: Where odd vertices can be">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Write <span class="process-math">\(T=v_0\,e_1\,v_1\,e_2\,\cdots\,e_k\,v_k\)</span> with <span class="process-math">\(v_0=u\)</span> and <span class="process-math">\(v_k=w\text{.}\)</span> Since <span class="process-math">\(T\)</span> is an Euler trail, the edges <span class="process-math">\(e_1,\dots,e_k\)</span> are <em class="emphasis">all</em> the edges of <span class="process-math">\(G\text{,}\)</span> each appearing exactly once.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Fix a vertex <span class="process-math">\(v\text{.}\)</span> We count <span class="process-math">\(d(v)\)</span> by looking at the ends of the edges <span class="process-math">\(e_1,\dots,e_k\)</span> that lie at <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: each position contributes a fixed number of ends.</em> Every edge <span class="process-math">\(e_i\)</span> has two ends in the sequence: it starts at <span class="process-math">\(v_{i-1}\)</span> and finishes at <span class="process-math">\(v_i\text{.}\)</span> So each occurrence of <span class="process-math">\(v\)</span> as some <span class="process-math">\(v_j\)</span> in the sequence accounts for some edge-ends at <span class="process-math">\(v\text{:}\)</span>
+</div>
+<ul class="disc" id="L20-thm-necessity-3-3-8">
+<li>
+<div class="para">an <em class="emphasis">interior</em> occurrence, <span class="process-math">\(0&lt;j&lt;k\text{,}\)</span> accounts for <em class="alert">two</em> ends — the finish of <span class="process-math">\(e_j\)</span> and the start of <span class="process-math">\(e_{j+1}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-3-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-necessity-3-3-8-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">the <em class="emphasis">first</em> position, <span class="process-math">\(j=0\text{,}\)</span> accounts for <em class="alert">one</em> end — the start of <span class="process-math">\(e_1\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-3-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-necessity-3-3-8-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">the <em class="emphasis">last</em> position, <span class="process-math">\(j=k\text{,}\)</span> accounts for <em class="alert">one</em> end — the finish of <span class="process-math">\(e_k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-3-8-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-necessity-3-3-8-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: those ends are exactly the edges at <span class="process-math">\(v\text{.}\)</span></em> Every edge of <span class="process-math">\(G\)</span> appears in <span class="process-math">\(T\)</span> exactly once, and there are no loops, so each edge incident with <span class="process-math">\(v\)</span> contributes exactly one end at <span class="process-math">\(v\text{.}\)</span> Hence <span class="process-math">\(d(v)\)</span> equals the total number of ends at <span class="process-math">\(v\)</span> counted in Step 1.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: add them up, case by case.</em> Suppose <span class="process-math">\(v\)</span> occurs <span class="process-math">\(i\)</span> times in the interior of the sequence.</div>
+<ul class="disc" id="L20-thm-necessity-3-5-4">
+<li>
+<div class="para">
+<em class="emphasis">If <span class="process-math">\(v\notin\{u,w\}\)</span></em>: <span class="process-math">\(v\)</span> is neither first nor last, so <span class="process-math">\(d(v)=2i\text{,}\)</span> which is <em class="alert">even</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-necessity-3-5-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis">If <span class="process-math">\(v=u\)</span></em>: <span class="process-math">\(v\)</span> is first but, since <span class="process-math">\(u\ne w\text{,}\)</span> not last. So <span class="process-math">\(d(u)=2i+1\text{,}\)</span> which is <em class="alert">odd</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-necessity-3-5-4-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis">If <span class="process-math">\(v=w\)</span></em>: <span class="process-math">\(v\)</span> is last but not first. So <span class="process-math">\(d(w)=2i+1\text{,}\)</span> which is <em class="alert">odd</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-5-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-necessity-3-5-4-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">This proves (i) and (ii). Since <span class="process-math">\(u\ne w\text{,}\)</span> there are exactly two odd vertices, namely <span class="process-math">\(u\)</span> and <span class="process-math">\(w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-necessity-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 20.3.1.1"><a tabindex="-1" href="#L20-thm-necessity-3" title="Copy heading and permalink for Proof 20.3.1.1" aria-label="Copy heading and permalink for Proof 20.3.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20.html#L20-thm-necessity">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Deleting a leaf leaves a tree.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(T\)</span> be a tree with <span class="process-math">\(v(T)=n\ge2\)</span> and let <span class="process-math">\(w\)</span> be a leaf of <span class="process-math">\(T\text{.}\)</span> Then <span class="process-math">\(T-w\)</span> is a tree of order <span class="process-math">\(n-1\)</span> and size <span class="process-math">\(e(T)-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Conversely, if <span class="process-math">\(T'\)</span> is a tree and <span class="process-math">\(T\)</span> is obtained from <span class="process-math">\(T'\)</span> by adding one new vertex <span class="process-math">\(w\)</span> joined by a single edge to one vertex of <span class="process-math">\(T'\text{,}\)</span> then <span class="process-math">\(T\)</span> is a tree.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 12.3.2: Deleting a leaf leaves a tree"><a tabindex="-1" href="#L12-thm-leafdel" title="Copy heading and permalink for Theorem 12.3.2: Deleting a leaf leaves a tree" aria-label="Copy heading and permalink for Theorem 12.3.2: Deleting a leaf leaves a tree">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="alert">Part 1 (deletion).</em> Recall from Lecture 8 that <span class="process-math">\(T-w\)</span> removes <span class="process-math">\(w\)</span> together with all <span class="process-math">\(d(w)\)</span> edges at it; here <span class="process-math">\(d(w)=1\text{,}\)</span> so <span class="process-math">\(v(T-w)=n-1\)</span> and <span class="process-math">\(e(T-w)=e(T)-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(T-w\)</span> is acyclic.</em> Any cycle of <span class="process-math">\(T-w\)</span> would be a cycle of <span class="process-math">\(T\)</span> as well, since <span class="process-math">\(T-w\)</span> is a subgraph of <span class="process-math">\(T\text{;}\)</span> and <span class="process-math">\(T\)</span> has none.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(T-w\)</span> is connected.</em> Let <span class="process-math">\(u,v\)</span> be two vertices of <span class="process-math">\(T-w\text{,}\)</span> so <span class="process-math">\(u,v\ne w\text{.}\)</span> Since <span class="process-math">\(T\)</span> is connected there is a <span class="process-math">\(u\)</span>–<span class="process-math">\(v\)</span> path <span class="process-math">\(P\)</span> in <span class="process-math">\(T\text{.}\)</span> We claim <span class="process-math">\(P\)</span> does not pass through <span class="process-math">\(w\text{.}\)</span> Indeed, suppose it did. Since <span class="process-math">\(u\ne w\)</span> and <span class="process-math">\(v\ne w\text{,}\)</span> the vertex <span class="process-math">\(w\)</span> would be an <em class="emphasis">internal</em> vertex of <span class="process-math">\(P\)</span> — neither its first nor its last. But an internal vertex of a path is incident with two distinct edges of that path, one arriving and one leaving, so it has degree at least <span class="process-math">\(2\)</span> in <span class="process-math">\(T\text{.}\)</span> That contradicts <span class="process-math">\(d(w)=1\text{.}\)</span> Hence <span class="process-math">\(P\)</span> avoids <span class="process-math">\(w\)</span> entirely, so all its vertices and edges survive in <span class="process-math">\(T-w\text{,}\)</span> and <span class="process-math">\(P\)</span> is a <span class="process-math">\(u\)</span>–<span class="process-math">\(v\)</span> path there.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So <span class="process-math">\(T-w\)</span> is connected and acyclic: a tree.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Part 2 (addition).</em> Let <span class="process-math">\(T'\)</span> be a tree, <span class="process-math">\(w\)</span> a new vertex, and <span class="process-math">\(p\)</span> a vertex of <span class="process-math">\(T'\text{;}\)</span> let <span class="process-math">\(T=T'+w\)</span> with the single new edge <span class="process-math">\(wp\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(T\)</span> is connected.</em> Let <span class="process-math">\(u,v\in V(T)\text{.}\)</span> If neither is <span class="process-math">\(w\text{,}\)</span> a <span class="process-math">\(u\)</span>–<span class="process-math">\(v\)</span> path exists inside <span class="process-math">\(T'\)</span> and survives in <span class="process-math">\(T\text{.}\)</span> If one of them is <span class="process-math">\(w\text{,}\)</span> say <span class="process-math">\(v=w\text{:}\)</span> take a <span class="process-math">\(u\)</span>–<span class="process-math">\(p\)</span> path in <span class="process-math">\(T'\)</span> (or the single vertex <span class="process-math">\(p\)</span> if <span class="process-math">\(u=p\)</span>) and append the edge <span class="process-math">\(pw\text{.}\)</span> The result is a walk from <span class="process-math">\(u\)</span> to <span class="process-math">\(w\text{,}\)</span> and it is a path since <span class="process-math">\(w\)</span> is new and hence not already on it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(T\)</span> is acyclic.</em> Suppose <span class="process-math">\(T\)</span> contained a cycle <span class="process-math">\(C\text{.}\)</span> If <span class="process-math">\(C\)</span> avoided <span class="process-math">\(w\text{,}\)</span> it would be a cycle of <span class="process-math">\(T'\)</span> — impossible. So <span class="process-math">\(C\)</span> passes through <span class="process-math">\(w\text{;}\)</span> but every vertex of a cycle has two distinct neighbours on the cycle, whereas <span class="process-math">\(d_T(w)=1\text{.}\)</span> Contradiction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Hence <span class="process-math">\(T\)</span> is a tree.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafdel-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 12.3.2.1"><a tabindex="-1" href="#L12-thm-leafdel-3" title="Copy heading and permalink for Proof 12.3.2.1" aria-label="Copy heading and permalink for Proof 12.3.2.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12.html#L12-thm-leafdel">In Context</a></span>
+</body>
+</html>

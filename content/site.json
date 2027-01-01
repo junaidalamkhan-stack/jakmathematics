@@ -587,6 +587,7 @@
       "subtitle": "From Königsberg to the Traveling Salesman",
       "meta": "Lecture notes · Junaid Alam Khan · PDF",
       "pdf": "materials/graph-theory/graph-theory-book.pdf",
+      "web": "graph-theory-book/",
       "cover": "assets/img/book-graph-theory-cover-2027.jpg",
       "description": [
         "The lecture notes of Graph Theory, taught in the Department of Mathematical Sciences at the Institute of Business Administration, Karachi, collected in one volume.",

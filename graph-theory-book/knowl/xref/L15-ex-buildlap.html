@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">15.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Building <span class="process-math">\(L\)</span> for a multigraph.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be the multigraph of Figure <a href="L15.html#L15-fig-multi" class="xref" data-knowl="./knowl/xref/L15-fig-multi.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 15.2.1">15.2.1</a>, with <span class="process-math">\(V(G)=\{v_1,v_2,v_3,v_4\}\)</span> and edges: one <span class="process-math">\(v_1v_2\text{,}\)</span> two <span class="process-math">\(v_1v_4\text{,}\)</span> three <span class="process-math">\(v_2v_3\text{,}\)</span> one <span class="process-math">\(v_2v_4\text{,}\)</span> one <span class="process-math">\(v_3v_4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-buildlap-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: the adjacency matrix.</em> Record how many edges join each pair:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A(G)=\begin{pmatrix} 0&amp;1&amp;0&amp;2\\ 1&amp;0&amp;3&amp;1\\ 0&amp;3&amp;0&amp;1\\ 2&amp;1&amp;1&amp;0 \end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">It is symmetric with zero diagonal, as it must be.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-buildlap-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: the degrees.</em> Add up each row of <span class="process-math">\(A\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+d(v_1)=0+1+0+2=3,\qquad d(v_2)=1+0+3+1=5,
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+d(v_3)=0+3+0+1=4,\qquad d(v_4)=2+1+1+0=4 .
+\end{equation*}
+</div>
+<div class="para">(Check: the degrees sum to <span class="process-math">\(3+5+4+4=16=2\times8\text{,}\)</span> and <span class="process-math">\(G\)</span> has <span class="process-math">\(8\)</span> edges ✓.) So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+D(G)=\begin{pmatrix} 3&amp;0&amp;0&amp;0\\ 0&amp;5&amp;0&amp;0\\ 0&amp;0&amp;4&amp;0\\ 0&amp;0&amp;0&amp;4 \end{pmatrix}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-buildlap-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: subtract.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+L(G)=D(G)-A(G)= \begin{pmatrix} {\color[RGB]{205,30,60}\mathbf{3}}&amp;{\color[RGB]{20,90,190}-1}&amp;{\color[RGB]{20,90,190}0}&amp;{\color[RGB]{20,90,190}-2}\\ {\color[RGB]{20,90,190}-1}&amp;{\color[RGB]{205,30,60}\mathbf{5}}&amp;{\color[RGB]{20,90,190}-3}&amp;{\color[RGB]{20,90,190}-1}\\ {\color[RGB]{20,90,190}0}&amp;{\color[RGB]{20,90,190}-3}&amp;{\color[RGB]{205,30,60}\mathbf{4}}&amp;{\color[RGB]{20,90,190}-1}\\ {\color[RGB]{20,90,190}-2}&amp;{\color[RGB]{20,90,190}-1}&amp;{\color[RGB]{20,90,190}-1}&amp;{\color[RGB]{205,30,60}\mathbf{4}} \end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">Red entries are degrees, blue entries are (negated) edge multiplicities.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-buildlap-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Check:</em> All four row sums are zero and <span class="process-math">\(\sum_v d(v)=3+5+4+4=16=2e(G)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-buildlap-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 15.2.3: Building L for a multigraph"><a tabindex="-1" href="#L15-ex-buildlap" title="Copy heading and permalink for Example 15.2.3: Building L for a multigraph" aria-label="Copy heading and permalink for Example 15.2.3: Building L for a multigraph">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15.html#L15-ex-buildlap">In Context</a></span>
+</body>
+</html>

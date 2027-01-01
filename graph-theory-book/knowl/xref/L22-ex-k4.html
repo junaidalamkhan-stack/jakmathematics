@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.6.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Four odd vertices: comparing the three pairings.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G=K_4\)</span> on <span class="process-math">\(\{1,2,3,4\}\)</span> with road lengths</div>
+<div class="displaymath process-math">
+\begin{equation*}
+12{:}1,\quad 13{:}4,\quad 14{:}3,\quad 23{:}2,\quad 24{:}5,\quad 34{:}1 .
+\end{equation*}
+</div>
+<div class="para">Every vertex has degree <span class="process-math">\(3\text{,}\)</span> so all four are odd, and <span class="process-math">\(w(G)=1+4+3+2+5+1=16\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-k4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Distances.</em> Checking the short routes between each pair:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{lll} d(1,2)=1 &amp; (\text{direct}) &amp; \\ d(1,3)=3 &amp; (1\,2\,3:\ 1+2) &amp; \text{beats direct } 4\\ d(1,4)=3 &amp; (\text{direct}) &amp; \\ d(2,3)=2 &amp; (\text{direct}) &amp; \\ d(2,4)=3 &amp; (2\,3\,4:\ 2+1) &amp; \text{beats direct } 5\\ d(3,4)=1 &amp; (\text{direct}) &amp; \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-k4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">The three pairings.</em> Four points can be paired in exactly <span class="process-math">\(3\)</span> ways:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-k4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">pairing</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">cost</em></th>
+<td class="l m b1 r0 l0 t1 lines"></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{1,2\},\{3,4\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(d(1,2)+d(3,4)=1+1=2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\leftarrow\)</span> <em class="alert">minimum</em>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{1,3\},\{2,4\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(d(1,3)+d(2,4)=3+3=6\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(\{1,4\},\{2,3\}\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(d(1,4)+d(2,3)=3+2=5\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="para">
+<em class="alert">Double the winning paths.</em> Double <span class="process-math">\(12\)</span> and <span class="process-math">\(34\text{.}\)</span> Every vertex now has degree <span class="process-math">\(4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-k4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">An Euler circuit.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+1\;2\;1\;3\;4\;3\;2\;4\;1 ,
+\end{equation*}
+</div>
+<div class="para">using <span class="process-math">\(12\)</span> twice, <span class="process-math">\(34\)</span> twice, and <span class="process-math">\(13,32,24,41\)</span> once. Its weight is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w(G)+2=16+2=\boxed{18}.
+\end{equation*}
+</div>
+<div class="para">This tour is optimal: every admissible <span class="process-math">\(D\)</span> must have at least two edges (four odd-degree endpoints), and every edge here has weight <span class="process-math">\(\ge1\text{;}\)</span> hence <span class="process-math">\(w(D)\ge2\text{,}\)</span> attained by doubling <span class="process-math">\(12\)</span> and <span class="process-math">\(34\text{.}\)</span> More generally there are <span class="process-math">\((2n-1)(2n-3)\cdots3\cdot1\)</span> pairings of <span class="process-math">\(2n\)</span> odd vertices (945 for ten). Lecture 23 proves the general pairing theorem.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-k4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 22.6.1: Four odd vertices: comparing the three pairings"><a tabindex="-1" href="#L22-ex-k4" title="Copy heading and permalink for Example 22.6.1: Four odd vertices: comparing the three pairings" aria-label="Copy heading and permalink for Example 22.6.1: Four odd vertices: comparing the three pairings">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22.html#L22-ex-k4">In Context</a></span>
+</body>
+</html>

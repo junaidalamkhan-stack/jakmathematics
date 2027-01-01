@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">20.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sufficiency.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected multigraph with exactly two odd vertices, <span class="process-math">\(u\)</span> and <span class="process-math">\(w\text{.}\)</span> Then <span class="process-math">\(G\)</span> has an open Euler trail from <span class="process-math">\(u\)</span> to <span class="process-math">\(w\text{.}\)</span> In particular <span class="process-math">\(G\)</span> is semi-Eulerian.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 20.4.1: Sufficiency"><a tabindex="-1" href="#L20-thm-sufficiency" title="Copy heading and permalink for Theorem 20.4.1: Sufficiency" aria-label="Copy heading and permalink for Theorem 20.4.1: Sufficiency">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="alert">Step 1: add an edge.</em> Form a new multigraph <span class="process-math">\(G^{*}\)</span> from <span class="process-math">\(G\)</span> by adding one new edge <span class="process-math">\(e^{*}\)</span> with ends <span class="process-math">\(u\)</span> and <span class="process-math">\(w\text{.}\)</span> This is allowed even if <span class="process-math">\(u\)</span> and <span class="process-math">\(w\)</span> are already adjacent in <span class="process-math">\(G\text{,}\)</span> because we are working with multigraphs: <span class="process-math">\(e^{*}\)</span> is then just one more parallel edge. (This is precisely why the theory is developed for multigraphs.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: <span class="process-math">\(G^{*}\)</span> is Eulerian.</em> We check the two hypotheses of Euler’s theorem.</div>
+<ul class="disc" id="L20-thm-sufficiency-3-2-2">
+<li>
+<div class="para">
+<em class="emphasis">Connected:</em> <span class="process-math">\(G^{*}\)</span> contains <span class="process-math">\(G\)</span> as a spanning subgraph, and <span class="process-math">\(G\)</span> is connected, so <span class="process-math">\(G^{*}\)</span> is connected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-sufficiency-3-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">All degrees even:</em> the new edge <span class="process-math">\(e^{*}\)</span> is incident with <span class="process-math">\(u\)</span> and <span class="process-math">\(w\)</span> only. So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+d_{G^{*}}(u)=d_G(u)+1,\qquad d_{G^{*}}(w)=d_G(w)+1,\qquad d_{G^{*}}(v)=d_G(v)\ \ (v\ne u,w).
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(d_G(u)\)</span> and <span class="process-math">\(d_G(w)\)</span> are odd, adding <span class="process-math">\(1\)</span> makes them even; every other degree was even in <span class="process-math">\(G\)</span> and is unchanged.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-sufficiency-3-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">By Euler’s theorem, <span class="process-math">\(G^{*}\)</span> has an Euler circuit <span class="process-math">\(W^{*}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: rotate the circuit to begin with <span class="process-math">\(e^{*}\text{.}\)</span></em> A circuit has no preferred starting point: reading it from any of its vertices gives the same set of edges in the same cyclic order. Since <span class="process-math">\(W^{*}\)</span> uses every edge of <span class="process-math">\(G^{*}\text{,}\)</span> it uses <span class="process-math">\(e^{*}\text{,}\)</span> and we may read it so that <span class="process-math">\(e^{*}\)</span> is the <em class="emphasis">first</em> edge. Traversing <span class="process-math">\(e^{*}\)</span> in whichever direction <span class="process-math">\(W^{*}\)</span> does, we may, after swapping the names <span class="process-math">\(u\)</span> and <span class="process-math">\(w\)</span> if necessary, write</div>
+<div class="displaymath process-math">
+\begin{equation*}
+W^{*}=u\;e^{*}\;w\;f_1\;x_1\;f_2\;x_2\;\cdots\;f_m\;u ,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(f_1,\dots,f_m\)</span> are the remaining edges and the circuit returns to <span class="process-math">\(u\)</span> at the end.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: delete <span class="process-math">\(e^{*}\text{.}\)</span></em> Remove the first two entries <span class="process-math">\(u\;e^{*}\text{.}\)</span> What remains is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+T=w\;f_1\;x_1\;f_2\;\cdots\;f_m\;u .
+\end{equation*}
+</div>
+<ul class="disc" id="L20-thm-sufficiency-3-4-4">
+<li>
+<div class="para">
+<span class="process-math">\(T\)</span> is a <em class="emphasis">walk</em>: it is a consecutive piece of the walk <span class="process-math">\(W^{*}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(T\)</span> is a <em class="emphasis">trail</em>: <span class="process-math">\(W^{*}\)</span> repeats no edge, so neither does any piece of it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(T\)</span> contains <em class="emphasis">every edge of <span class="process-math">\(G\)</span></em>: <span class="process-math">\(W^{*}\)</span> contains every edge of <span class="process-math">\(G^{*}\text{,}\)</span> which is every edge of <span class="process-math">\(G\)</span> together with <span class="process-math">\(e^{*}\text{;}\)</span> and <span class="process-math">\(T\)</span> contains all of them except <span class="process-math">\(e^{*}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(T\)</span> is <em class="emphasis">open</em>: it starts at <span class="process-math">\(w\)</span> and ends at <span class="process-math">\(u\text{,}\)</span> and <span class="process-math">\(u\ne w\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-sufficiency-3-4-4-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">So <span class="process-math">\(T\)</span> is an open Euler trail of <span class="process-math">\(G\text{,}\)</span> from <span class="process-math">\(w\)</span> to <span class="process-math">\(u\text{.}\)</span> Reading it backwards gives one from <span class="process-math">\(u\)</span> to <span class="process-math">\(w\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-sufficiency-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 20.4.1.1"><a tabindex="-1" href="#L20-thm-sufficiency-3" title="Copy heading and permalink for Proof 20.4.1.1" aria-label="Copy heading and permalink for Proof 20.4.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20.html#L20-thm-sufficiency">In Context</a></span>
+</body>
+</html>

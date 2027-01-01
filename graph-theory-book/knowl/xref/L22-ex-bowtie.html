@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A small Eulerian network.</span>
+</h2>
+<div class="para logical">
+<div class="para">Two clusters of villages form a bow-tie: triangles <span class="process-math">\(a\,b\,c\)</span> and <span class="process-math">\(c\,d\,e\)</span> sharing the junction <span class="process-math">\(c\text{,}\)</span> with road lengths</div>
+<div class="displaymath process-math">
+\begin{equation*}
+ab:2,\quad bc:3,\quad ca:4,\quad cd:1,\quad de:5,\quad ec:2 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-bowtie-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1: check.</em> <span class="process-math">\(d(a)=d(b)=d(d)=d(e)=2\)</span> and <span class="process-math">\(d(c)=4\text{:}\)</span> all even, and the network is connected. Eulerian.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-bowtie-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: cost.</em> <span class="process-math">\(w(G)=2+3+4+1+5+2=17\text{.}\)</span> By Theorem <a href="L22.html#L22-thm-eulerian" class="xref" data-knowl="./knowl/xref/L22-thm-eulerian.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 22.3.3: The Eulerian case">22.3.3</a>, this is the minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-bowtie-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: route.</em> Hierholzer from <span class="process-math">\(a\text{:}\)</span> walk <span class="process-math">\(a\to b\to c\to a\)</span> (back at <span class="process-math">\(a\)</span>), then from <span class="process-math">\(c\)</span> walk <span class="process-math">\(c\to d\to e\to c\text{,}\)</span> and splice at <span class="process-math">\(c\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+a\;b\;c\;d\;e\;c\;a .
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Check:</em> edges <span class="process-math">\(ab,bc,cd,de,ec,ca\)</span> — all six, once each — and weight <span class="process-math">\(2+3+1+5+2+4=17\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-bowtie-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: rotate.</em> If the depot is at <span class="process-math">\(d\text{,}\)</span> read the same circuit from <span class="process-math">\(d\text{:}\)</span>   <span class="process-math">\(d\;e\;c\;a\;b\;c\;d\text{,}\)</span> still of weight <span class="process-math">\(17\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-bowtie-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 22.3.4: A small Eulerian network"><a tabindex="-1" href="#L22-ex-bowtie" title="Copy heading and permalink for Example 22.3.4: A small Eulerian network" aria-label="Copy heading and permalink for Example 22.3.4: A small Eulerian network">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22.html#L22-ex-bowtie">In Context</a></span>
+</body>
+</html>

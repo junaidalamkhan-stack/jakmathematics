@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<link rel="canonical" href="https://jakmathematics.com/graph-theory-book/frontmatter">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Front Matter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends decimal; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends decimal; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-4 { system: extends decimal; prefix: 'Step '; suffix: '. '; }
+@counter-style ptx-marker-5 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: 'T'; suffix: '. '; }
+@counter-style ptx-marker-7 { system: extends decimal; prefix: '(N'; suffix: ') '; }
+@counter-style ptx-marker-8 { system: extends decimal; prefix: '(T'; suffix: ') '; }
+@counter-style ptx-marker-9 { system: extends decimal; prefix: '(R'; suffix: ') '; }
+@counter-style ptx-marker-10 { system: extends decimal; prefix: '(I'; suffix: ') '; }
+@counter-style ptx-marker-11 { system: extends lower-roman; prefix: 'Rule ('; suffix: ') '; }
+@counter-style ptx-marker-12 { system: extends decimal; prefix: 'A'; suffix: '. '; }
+@counter-style ptx-marker-13 { system: extends decimal; prefix: 'B'; suffix: '. '; }
+</style>
+<link rel="stylesheet" type="text/css" href="external/gr-book.css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Graph Theory">
+<meta property="og:title" content="Graph Theory">
+<meta property="book:title" content="Graph Theory">
+<meta name="twitter:description" content="From Königsberg to the Traveling Salesman">
+<meta property="og:description" content="From Königsberg to the Traveling Salesman">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.61"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.61"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="graph-theory.html"><span class="title">Graph Theory</span> <span class="subtitle">From Königsberg to the Traveling Salesman</span></a></div>
+<p class="byline">Junaid Alam Khan</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="book-index.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="graph-theory.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="graph-theory.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="frontmatter-3.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{mathtools}\require{bbox}\require{unicode}\require{color}\require{cancel}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth3 parts focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter contains-active">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-frontmatter">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="frontmatter-3.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface.html" class="internal"><span class="title">Preface</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="unit-1.html" class="internal"><span class="codenumber">I</span> <span class="title">Unit I. Fundamental Concepts: Graphs, Degrees and Distance</span></a></div>
+<ul id="ptx-toc-group-unit-1" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L01.html" class="internal"><span class="codenumber">1</span> <span class="title">Origins of Graph Theory</span></a></div>
+<ul id="ptx-toc-group-L01" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d1" class="internal"><span class="codenumber">1.1</span> <span class="title">A puzzle in an eighteenth-century city</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d2" class="internal"><span class="codenumber">1.2</span> <span class="title">Euler’s abstraction: throwing information away</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d3" class="internal"><span class="codenumber">1.3</span> <span class="title">Counting at a vertex: the degree</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d4" class="internal"><span class="codenumber">1.4</span> <span class="title">The parity theorem</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L01.html#L01-d5" class="internal"><span class="codenumber">1.5</span> <span class="title">Variations: relaxing and repairing the problem</span></a></div>
+<ul id="ptx-toc-group-L01-d5" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01.html#L01-d6" class="internal"><span class="codenumber">1.5.1</span> <span class="title">What if you need not come home?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01.html#L01-d7" class="internal"><span class="codenumber">1.5.2</span> <span class="title">Repairing Königsberg</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01.html#L01-d8" class="internal"><span class="codenumber">1.5.3</span> <span class="title">Drawing without lifting your pen</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d9" class="internal"><span class="codenumber">1.6</span> <span class="title">The full theorem — a preview of Unit IV</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d10" class="internal"><span class="codenumber">1.7</span> <span class="title">Why modelling precedes computation</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d11" class="internal"><span class="codenumber">1.8</span> <span class="title">The road ahead</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L01.html#L01-d12" class="internal"><span class="codenumber">1.9</span> <span class="title">Exercises</span></a></div>
+<ul id="ptx-toc-group-L01-d12" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L01.html#L01-d13" class="internal"><span class="codenumber">1.9.1</span> <span class="title">Next lecture</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-sec-answers" class="internal"><span class="codenumber">1.10</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L01.html#L01-d15" class="internal"><span class="codenumber">1.11</span> <span class="title">Lecture 1 at a glance</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L02.html" class="internal"><span class="codenumber">2</span> <span class="title">Multigraphs and Graphs</span></a></div>
+<ul id="ptx-toc-group-L02" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-d1" class="internal"><span class="codenumber">2.1</span> <span class="title">From a map to a diagram: Euler’s abstraction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-d2" class="internal"><span class="codenumber">2.2</span> <span class="title">Parallel edges and loops</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-d3" class="internal"><span class="codenumber">2.3</span> <span class="title">The formal definitions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-d4" class="internal"><span class="codenumber">2.4</span> <span class="title">Adjacency and incidence</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-d5" class="internal"><span class="codenumber">2.5</span> <span class="title">Standard families of graphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-sec-adjmat" class="internal"><span class="codenumber">2.6</span> <span class="title">The adjacency matrix</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-sec-incmat" class="internal"><span class="codenumber">2.7</span> <span class="title">The incidence matrix</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-d8" class="internal"><span class="codenumber">2.8</span> <span class="title">Comparing the two matrices</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L02.html#L02-d9" class="internal"><span class="codenumber">2.9</span> <span class="title">Summary and exercises</span></a></div>
+<ul id="ptx-toc-group-L02-d9" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L02.html#L02-d10" class="internal"><span class="codenumber">2.9.1</span> <span class="title">Assigned exercises</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L02.html#L02-d11" class="internal"><span class="codenumber">2.9.2</span> <span class="title">Looking ahead</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L02.html#L02-sec-answers" class="internal"><span class="codenumber">2.10</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L03.html" class="internal"><span class="codenumber">3</span> <span class="title">Vertex Degree</span></a></div>
+<ul id="ptx-toc-group-L03" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L03.html#L03-d1" class="internal"><span class="codenumber">3.1</span> <span class="title">Motivation: counting from the point of view of a vertex</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L03.html#L03-d2" class="internal"><span class="codenumber">3.2</span> <span class="title">Neighbours and the degree of a vertex</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L03.html#L03-d3" class="internal"><span class="codenumber">3.3</span> <span class="title">Minimum degree <span class="process-math">\(\delta(G)\)</span> and maximum degree <span class="process-math">\(\Delta(G)\)</span></span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L03.html#L03-sec-handshake" class="internal"><span class="codenumber">3.4</span> <span class="title">The Handshake Lemma</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L03.html#L03-d5" class="internal"><span class="codenumber">3.5</span> <span class="title">Regular graphs</span></a></div>
+<ul id="ptx-toc-group-L03-d5" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L03.html#L03-d6" class="internal"><span class="codenumber">3.5.1</span> <span class="title">Three families of regular graphs</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L03.html#L03-d7" class="internal"><span class="codenumber">3.6</span> <span class="title">Degree arguments: ruling graphs in and out</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L03.html#L03-d8" class="internal"><span class="codenumber">3.7</span> <span class="title">Summary and exercises</span></a></div>
+<ul id="ptx-toc-group-L03-d8" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L03.html#L03-d9" class="internal"><span class="codenumber">3.7.1</span> <span class="title">Assigned exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L03.html#L03-sec-answers" class="internal"><span class="codenumber">3.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L04.html" class="internal"><span class="codenumber">4</span> <span class="title">Paths, Cycles and Connectedness</span></a></div>
+<ul id="ptx-toc-group-L04" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L04.html#L04-d1" class="internal"><span class="codenumber">4.1</span> <span class="title">Motivation: describing a journey through a network</span></a></div>
+<ul id="ptx-toc-group-L04-d1" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L04.html#L04-d2" class="internal"><span class="codenumber">4.1.1</span> <span class="title">The reference multigraph for this lecture</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-d3" class="internal"><span class="codenumber">4.2</span> <span class="title">Walks</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-d4" class="internal"><span class="codenumber">4.3</span> <span class="title">Trails and paths</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-d5" class="internal"><span class="codenumber">4.4</span> <span class="title">Closed walks, circuits and cycles</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-d6" class="internal"><span class="codenumber">4.5</span> <span class="title">Connectedness and components</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-d7" class="internal"><span class="codenumber">4.6</span> <span class="title">The central theorem: every walk contains a path</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-d8" class="internal"><span class="codenumber">4.7</span> <span class="title">Cut-vertices and bridges</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L04.html#L04-d9" class="internal"><span class="codenumber">4.8</span> <span class="title">Summary and exercises</span></a></div>
+<ul id="ptx-toc-group-L04-d9" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L04.html#L04-d10" class="internal"><span class="codenumber">4.8.1</span> <span class="title">Assigned exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L04.html#L04-sec-answers" class="internal"><span class="codenumber">4.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L05.html" class="internal"><span class="codenumber">5</span> <span class="title">Distance in Graphs</span></a></div>
+<ul id="ptx-toc-group-L05" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L05.html#L05-d1" class="internal"><span class="codenumber">5.1</span> <span class="title">Motivation: how far apart are two vertices?</span></a></div>
+<ul id="ptx-toc-group-L05-d1" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05.html#L05-d2" class="internal"><span class="codenumber">5.1.1</span> <span class="title">The reference graph for this lecture</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-d3" class="internal"><span class="codenumber">5.2</span> <span class="title">The distance between two vertices</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-d4" class="internal"><span class="codenumber">5.3</span> <span class="title">The metric axioms</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-sec-ecc" class="internal"><span class="codenumber">5.4</span> <span class="title">Eccentricity</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-sec-radiusdiam" class="internal"><span class="codenumber">5.5</span> <span class="title">Radius, diameter and centre</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-d7" class="internal"><span class="codenumber">5.6</span> <span class="title">Distance parameters of the standard families</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-sec-small" class="internal"><span class="codenumber">5.7</span> <span class="title">Two applications</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L05.html#L05-d9" class="internal"><span class="codenumber">5.8</span> <span class="title">Summary and exercises</span></a></div>
+<ul id="ptx-toc-group-L05-d9" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L05.html#L05-d10" class="internal"><span class="codenumber">5.8.1</span> <span class="title">Assigned exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L05.html#L05-sec-answers" class="internal"><span class="codenumber">5.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="L05.html#unit-1-resources" class="internal"><span class="codenumber">5.10</span> <span class="title">Resources for Unit I</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="unit-2.html" class="internal"><span class="codenumber">II</span> <span class="title">Unit II. Graph Isomorphisms, Subgraphs and Degree Sequences</span></a></div>
+<ul id="ptx-toc-group-unit-2" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L06.html" class="internal"><span class="codenumber">6</span> <span class="title">Isomorphic Graphs and Isomorphisms</span></a></div>
+<ul id="ptx-toc-group-L06" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d1" class="internal"><span class="codenumber">6.1</span> <span class="title">Motivation: when are two graphs “the same”?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d2" class="internal"><span class="codenumber">6.2</span> <span class="title">The definition of an isomorphism</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-sec-oneway" class="internal"><span class="codenumber">6.3</span> <span class="title">Why both directions are needed</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d4" class="internal"><span class="codenumber">6.4</span> <span class="title">Constructing an isomorphism in practice</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d5" class="internal"><span class="codenumber">6.5</span> <span class="title">What isomorphisms preserve</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d6" class="internal"><span class="codenumber">6.6</span> <span class="title">Isomorphism is an equivalence relation</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d7" class="internal"><span class="codenumber">6.7</span> <span class="title">Labelled and unlabelled graphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-sec-auto" class="internal"><span class="codenumber">6.8</span> <span class="title">Automorphisms: isomorphisms from a graph to itself</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d9" class="internal"><span class="codenumber">6.9</span> <span class="title">Isomorphism of multigraphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-d10" class="internal"><span class="codenumber">6.10</span> <span class="title">A note on the Graph Isomorphism Problem</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L06.html#L06-d11" class="internal"><span class="codenumber">6.11</span> <span class="title">Summary and exercises</span></a></div>
+<ul id="ptx-toc-group-L06-d11" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L06.html#L06-d12" class="internal"><span class="codenumber">6.11.1</span> <span class="title">Assigned exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L06.html#L06-sec-answers" class="internal"><span class="codenumber">6.12</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L07.html" class="internal"><span class="codenumber">7</span> <span class="title">Testing Isomorphic Graphs</span></a></div>
+<ul id="ptx-toc-group-L07" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-d1" class="internal"><span class="codenumber">7.1</span> <span class="title">Motivation: the asymmetry of the problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-d2" class="internal"><span class="codenumber">7.2</span> <span class="title">Invariants: the general principle</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L07.html#L07-d3" class="internal"><span class="codenumber">7.3</span> <span class="title">The basic invariants: order, size, degree sequence</span></a></div>
+<ul id="ptx-toc-group-L07-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07.html#L07-d4" class="internal"><span class="codenumber">7.3.1</span> <span class="title">Order and size</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L07.html#L07-d5" class="internal"><span class="codenumber">7.3.2</span> <span class="title">The degree sequence</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-d6" class="internal"><span class="codenumber">7.4</span> <span class="title">More invariants: components, cycles, distances</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-sec-limits" class="internal"><span class="codenumber">7.5</span> <span class="title">Why no single invariant is a complete test</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-d8" class="internal"><span class="codenumber">7.6</span> <span class="title">A systematic testing procedure</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-sec-refine" class="internal"><span class="codenumber">7.7</span> <span class="title">Refinement by neighbour degrees</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-d10" class="internal"><span class="codenumber">7.8</span> <span class="title">Adjacency matrices as certificates</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-d11" class="internal"><span class="codenumber">7.9</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L07.html#L07-sec-answers" class="internal"><span class="codenumber">7.10</span> <span class="title">Check Yourself: concise answers</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L08.html" class="internal"><span class="codenumber">8</span> <span class="title">Subgraphs of a Graph</span></a></div>
+<ul id="ptx-toc-group-L08" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L08.html#L08-d1" class="internal"><span class="codenumber">8.1</span> <span class="title">Why study parts of a graph?</span></a></div>
+<ul id="ptx-toc-group-L08-d1" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08.html#L08-d2" class="internal"><span class="codenumber">8.1.1</span> <span class="title">The reference graph <span class="process-math">\(G\)</span> (used in every example)</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d3" class="internal"><span class="codenumber">8.2</span> <span class="title">Subgraphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d4" class="internal"><span class="codenumber">8.3</span> <span class="title">Spanning subgraphs and edge deletion</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L08.html#L08-d5" class="internal"><span class="codenumber">8.4</span> <span class="title">Induced subgraphs and vertex deletion</span></a></div>
+<ul id="ptx-toc-group-L08-d5" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08.html#L08-d6" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Edge deletion vs. vertex deletion: the commonest confusion</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L08.html#L08-d7" class="internal"><span class="codenumber">8.4.2</span> <span class="title">The central comparison: same graph, different choices</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d8" class="internal"><span class="codenumber">8.5</span> <span class="title">Cliques</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d9" class="internal"><span class="codenumber">8.6</span> <span class="title">Subgraphs as invariants</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d10" class="internal"><span class="codenumber">8.7</span> <span class="title">Deletion as a tool in inductive proofs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d11" class="internal"><span class="codenumber">8.8</span> <span class="title">Enrichment: the Reconstruction Conjecture</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d12" class="internal"><span class="codenumber">8.9</span> <span class="title">Summary sheet</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d13" class="internal"><span class="codenumber">8.10</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L08.html#L08-d14" class="internal"><span class="codenumber">8.11</span> <span class="title">Answers to Check Yourself</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L09.html" class="internal"><span class="codenumber">9</span> <span class="title">The Complement of a Graph</span></a></div>
+<ul id="ptx-toc-group-L09" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-why" class="internal"><span class="codenumber">9.1</span> <span class="title">Why complements? The other half of the picture</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L09.html#L09-sec-def" class="internal"><span class="codenumber">9.2</span> <span class="title">The complement: definition and first properties</span></a></div>
+<ul id="ptx-toc-group-L09-sec-def" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09.html#L09-d5" class="internal"><span class="codenumber">9.2.1</span> <span class="title">Three basic facts</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-iso" class="internal"><span class="codenumber">9.3</span> <span class="title">Complements and isomorphism</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-conn" class="internal"><span class="codenumber">9.4</span> <span class="title">Complements and connectedness</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-sc" class="internal"><span class="codenumber">9.5</span> <span class="title">Self-complementary graphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-ind" class="internal"><span class="codenumber">9.6</span> <span class="title">Independent sets: cliques seen in the mirror</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L09.html#L09-sec-fs" class="internal"><span class="codenumber">9.7</span> <span class="title">The friends-and-strangers theorem</span></a></div>
+<ul id="ptx-toc-group-L09-sec-fs" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09.html#L09-d17" class="internal"><span class="codenumber">9.7.1</span> <span class="title">Five people are not enough: <span class="process-math">\(C_5\)</span> is the sharp example</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L09.html#L09-sec-ramsey" class="internal"><span class="codenumber">9.8</span> <span class="title">Ramsey numbers: order out of chaos</span></a></div>
+<ul id="ptx-toc-group-L09-sec-ramsey" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L09.html#L09-d20" class="internal"><span class="codenumber">9.8.1</span> <span class="title">A Ramsey-type argument in general form</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-summary" class="internal"><span class="codenumber">9.9</span> <span class="title">Summary: the whole lecture on one page</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-ex" class="internal"><span class="codenumber">9.10</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L09.html#L09-sec-answers" class="internal"><span class="codenumber">9.11</span> <span class="title">Answers to the Check Yourself questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L10.html" class="internal"><span class="codenumber">10</span> <span class="title">Graphic Sequences</span></a></div>
+<ul id="ptx-toc-group-L10" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-d1" class="internal"><span class="codenumber">10.1</span> <span class="title">Motivation: from degrees to graphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-d2" class="internal"><span class="codenumber">10.2</span> <span class="title">Three easy tests — and their limits</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-d3" class="internal"><span class="codenumber">10.3</span> <span class="title">The Havel–Hakimi theorem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-d4" class="internal"><span class="codenumber">10.4</span> <span class="title">The Havel–Hakimi algorithm</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-d5" class="internal"><span class="codenumber">10.5</span> <span class="title">Realising a graphic sequence</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-d6" class="internal"><span class="codenumber">10.6</span> <span class="title">The Erdős–Gallai condition</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L10.html#L10-d7" class="internal"><span class="codenumber">10.7</span> <span class="title">Exercises</span></a></div>
+<ul id="ptx-toc-group-L10-d7" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L10.html#L10-d8" class="internal"><span class="codenumber">10.7.1</span> <span class="title">Looking ahead</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L10.html#L10-sec-answers" class="internal"><span class="codenumber">10.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="L10.html#unit-2-resources" class="internal"><span class="codenumber">10.9</span> <span class="title">Resources for Unit II</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="unit-3.html" class="internal"><span class="codenumber">III</span> <span class="title">Unit III. Bipartite Graphs and Trees</span></a></div>
+<ul id="ptx-toc-group-unit-3" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L11.html" class="internal"><span class="codenumber">11</span> <span class="title">Bipartite Graphs</span></a></div>
+<ul id="ptx-toc-group-L11" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L11.html#L11-d1" class="internal"><span class="codenumber">11.1</span> <span class="title">Motivation: when a graph has two kinds of vertex</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L11.html#L11-d2" class="internal"><span class="codenumber">11.2</span> <span class="title">Bipartition: the definition</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L11.html#L11-sec-kmn" class="internal"><span class="codenumber">11.3</span> <span class="title">Counting in a bipartite graph, and the family <span class="process-math">\(K_{m,n}\)</span></span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L11.html#L11-sec-konig" class="internal"><span class="codenumber">11.4</span> <span class="title">König’s theorem: bipartite <span class="process-math">\(\iff\)</span> no odd cycle</span></a></div>
+<ul id="ptx-toc-group-L11-sec-konig" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11.html#L11-d5" class="internal"><span class="codenumber">11.4.1</span> <span class="title">The easy direction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11.html#L11-d6" class="internal"><span class="codenumber">11.4.2</span> <span class="title">A lemma about odd closed walks</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L11.html#L11-d7" class="internal"><span class="codenumber">11.4.3</span> <span class="title">The theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L11.html#L11-sec-algorithm" class="internal"><span class="codenumber">11.5</span> <span class="title">Two-colouring by breadth-first layering</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L11.html#L11-d9" class="internal"><span class="codenumber">11.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L11.html#L11-sec-answers" class="internal"><span class="codenumber">11.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L12.html" class="internal"><span class="codenumber">12</span> <span class="title">Trees and Their Characterisations</span></a></div>
+<ul id="ptx-toc-group-L12" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-d1" class="internal"><span class="codenumber">12.1</span> <span class="title">Motivation: the leanest connected graphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-d2" class="internal"><span class="codenumber">12.2</span> <span class="title">Trees, forests and leaves</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-sec-template" class="internal"><span class="codenumber">12.3</span> <span class="title">Leaves, and the leaf-deletion template</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L12.html#L12-sec-char" class="internal"><span class="codenumber">12.4</span> <span class="title">The characterisations</span></a></div>
+<ul id="ptx-toc-group-L12-sec-char" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12.html#L12-d5" class="internal"><span class="codenumber">12.4.1</span> <span class="title">Unique paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L12.html#L12-d6" class="internal"><span class="codenumber">12.4.2</span> <span class="title">Counting edges: the flagship induction</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-d7" class="internal"><span class="codenumber">12.5</span> <span class="title">Forests</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-d8" class="internal"><span class="codenumber">12.6</span> <span class="title">How many leaves? A counting formula</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-sec-apply" class="internal"><span class="codenumber">12.7</span> <span class="title">The template at work</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-d10" class="internal"><span class="codenumber">12.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L12.html#L12-sec-answers" class="internal"><span class="codenumber">12.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L13.html" class="internal"><span class="codenumber">13</span> <span class="title">Spanning Trees of a Graph</span></a></div>
+<ul id="ptx-toc-group-L13" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L13.html#L13-d1" class="internal"><span class="codenumber">13.1</span> <span class="title">Motivation: the skeleton of a network</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L13.html#L13-d2" class="internal"><span class="codenumber">13.2</span> <span class="title">Spanning trees: definition and existence</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L13.html#L13-sec-fund" class="internal"><span class="codenumber">13.3</span> <span class="title">Fundamental cycles, fundamental cuts, and edge exchange</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L13.html#L13-d4" class="internal"><span class="codenumber">13.4</span> <span class="title">Building spanning trees by search</span></a></div>
+<ul id="ptx-toc-group-L13-d4" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13.html#L13-d5" class="internal"><span class="codenumber">13.4.1</span> <span class="title">Breadth-first search</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L13.html#L13-d6" class="internal"><span class="codenumber">13.4.2</span> <span class="title">Depth-first search</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L13.html#L13-sec-oneway" class="internal"><span class="codenumber">13.5</span> <span class="title">Application: the one-way street problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L13.html#L13-d8" class="internal"><span class="codenumber">13.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L13.html#L13-sec-answers" class="internal"><span class="codenumber">13.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L14.html" class="internal"><span class="codenumber">14</span> <span class="title">Counting Spanning Trees</span></a></div>
+<ul id="ptx-toc-group-L14" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d1" class="internal"><span class="codenumber">14.1</span> <span class="title">Why count spanning trees?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d2" class="internal"><span class="codenumber">14.2</span> <span class="title">The number <span class="process-math">\(\tau(G)\)</span></span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d3" class="internal"><span class="codenumber">14.3</span> <span class="title">Deletion and contraction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d4" class="internal"><span class="codenumber">14.4</span> <span class="title">The deletion–contraction recurrence</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d5" class="internal"><span class="codenumber">14.5</span> <span class="title">Running the recursion</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-sec-short" class="internal"><span class="codenumber">14.6</span> <span class="title">Shortcuts, and how to choose the edge</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d7" class="internal"><span class="codenumber">14.7</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-sec-answers" class="internal"><span class="codenumber">14.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L14.html#L14-d9" class="internal"><span class="codenumber">14.9</span> <span class="title">Rapid revision</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L15.html" class="internal"><span class="codenumber">15</span> <span class="title">Matrix–Tree Theorem and Cayley’s Formula</span></a></div>
+<ul id="ptx-toc-group-L15" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-d1" class="internal"><span class="codenumber">15.1</span> <span class="title">Motivation: from recursion to a determinant</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-d2" class="internal"><span class="codenumber">15.2</span> <span class="title">The Laplacian matrix</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-sec-mtt" class="internal"><span class="codenumber">15.3</span> <span class="title">The Matrix–Tree Theorem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-d4" class="internal"><span class="codenumber">15.4</span> <span class="title">Cayley’s formula</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-sec-prufer" class="internal"><span class="codenumber">15.5</span> <span class="title">Prüfer sequences: a second proof</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-d6" class="internal"><span class="codenumber">15.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L15.html#L15-sec-answers" class="internal"><span class="codenumber">15.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L16.html" class="internal"><span class="codenumber">16</span> <span class="title">Weighted Graphs I: Minimum Spanning Trees</span></a></div>
+<ul id="ptx-toc-group-L16" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-d1" class="internal"><span class="codenumber">16.1</span> <span class="title">The connector problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-sec-kruskal" class="internal"><span class="codenumber">16.2</span> <span class="title">Kruskal’s algorithm</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-sec-prim" class="internal"><span class="codenumber">16.3</span> <span class="title">Prim’s algorithm</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-sec-proof" class="internal"><span class="codenumber">16.4</span> <span class="title">Why greed works: the exchange argument</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-d5" class="internal"><span class="codenumber">16.5</span> <span class="title">Comparing the two algorithms, and common mistakes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-d6" class="internal"><span class="codenumber">16.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L16.html#L16-sec-answers" class="internal"><span class="codenumber">16.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L17.html" class="internal"><span class="codenumber">17</span> <span class="title">Weighted Graphs II — Shortest Paths</span></a></div>
+<ul id="ptx-toc-group-L17" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-d1" class="internal"><span class="codenumber">17.1</span> <span class="title">The shortest path problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-d2" class="internal"><span class="codenumber">17.2</span> <span class="title">Dijkstra’s algorithm</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-d3" class="internal"><span class="codenumber">17.3</span> <span class="title">Why the algorithm is correct</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-sec-negative" class="internal"><span class="codenumber">17.4</span> <span class="title">What goes wrong with negative weights</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-sec-compare" class="internal"><span class="codenumber">17.5</span> <span class="title">Three algorithms that look alike</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-d6" class="internal"><span class="codenumber">17.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L17.html#L17-sec-answers" class="internal"><span class="codenumber">17.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="L17.html#unit-3-resources" class="internal"><span class="codenumber">17.8</span> <span class="title">Resources for Unit III</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="unit-4.html" class="internal"><span class="codenumber">IV</span> <span class="title">Unit IV. Eulerian Multigraphs and the Chinese Postman Problem</span></a></div>
+<ul id="ptx-toc-group-unit-4" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L18.html" class="internal"><span class="codenumber">18</span> <span class="title">Euler Circuits</span></a></div>
+<ul id="ptx-toc-group-L18" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L18.html#L18-d1" class="internal"><span class="codenumber">18.1</span> <span class="title">Motivation: back to Königsberg</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L18.html#L18-d2" class="internal"><span class="codenumber">18.2</span> <span class="title">Euler circuits and Eulerian multigraphs</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L18.html#L18-sec-char" class="internal"><span class="codenumber">18.3</span> <span class="title">The characterisation</span></a></div>
+<ul id="ptx-toc-group-L18-sec-char" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18.html#L18-d4" class="internal"><span class="codenumber">18.3.1</span> <span class="title">The easy half: even degrees are necessary</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18.html#L18-d5" class="internal"><span class="codenumber">18.3.2</span> <span class="title">The hard half, and Veblen’s cycle decomposition</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L18.html#L18-d6" class="internal"><span class="codenumber">18.4</span> <span class="title">Semi-Eulerian multigraphs</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L18.html#L18-sec-algorithms" class="internal"><span class="codenumber">18.5</span> <span class="title">Building an Euler circuit</span></a></div>
+<ul id="ptx-toc-group-L18-sec-algorithms" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18.html#L18-d8" class="internal"><span class="codenumber">18.5.1</span> <span class="title">Hierholzer’s algorithm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L18.html#L18-d9" class="internal"><span class="codenumber">18.5.2</span> <span class="title">Fleury’s algorithm</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L18.html#L18-d10" class="internal"><span class="codenumber">18.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L18.html#L18-sec-answers" class="internal"><span class="codenumber">18.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L19.html" class="internal"><span class="codenumber">19</span> <span class="title">Characterising Eulerian Multigraphs</span></a></div>
+<ul id="ptx-toc-group-L19" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-d1" class="internal"><span class="codenumber">19.1</span> <span class="title">Motivation: from a puzzle to a criterion</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-d2" class="internal"><span class="codenumber">19.2</span> <span class="title">The vocabulary, one term at a time</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L19.html#L19-d3" class="internal"><span class="codenumber">19.3</span> <span class="title">The theorem and its proof</span></a></div>
+<ul id="ptx-toc-group-L19-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19.html#L19-d4" class="internal"><span class="codenumber">19.3.1</span> <span class="title">Step one: Eulerian implies even</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19.html#L19-d5" class="internal"><span class="codenumber">19.3.2</span> <span class="title">Step two: even implies a cycle decomposition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L19.html#L19-d6" class="internal"><span class="codenumber">19.3.3</span> <span class="title">Step three: a cycle decomposition implies Eulerian</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-sec-examples" class="internal"><span class="codenumber">19.4</span> <span class="title">Worked decompositions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-d8" class="internal"><span class="codenumber">19.5</span> <span class="title">A fourth characterisation: odd numbers of cycles</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-d9" class="internal"><span class="codenumber">19.6</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-sec-answers" class="internal"><span class="codenumber">19.7</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L19.html#L19-d11" class="internal"><span class="codenumber">19.8</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L20.html" class="internal"><span class="codenumber">20</span> <span class="title">Semi‑Eulerian Multigraphs</span></a></div>
+<ul id="ptx-toc-group-L20" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d1" class="internal"><span class="codenumber">20.1</span> <span class="title">Motivation: when the route need not come home</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d2" class="internal"><span class="codenumber">20.2</span> <span class="title">Definitions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-sec-nec" class="internal"><span class="codenumber">20.3</span> <span class="title">Necessity: an open Euler trail forces exactly two odd vertices</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d4" class="internal"><span class="codenumber">20.4</span> <span class="title">Sufficiency: the add-an-edge trick</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d5" class="internal"><span class="codenumber">20.5</span> <span class="title">Classifying families</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d6" class="internal"><span class="codenumber">20.6</span> <span class="title">Finding the trail with Fleury’s algorithm</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d7" class="internal"><span class="codenumber">20.7</span> <span class="title">More than two odd vertices: how many strokes?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d8" class="internal"><span class="codenumber">20.8</span> <span class="title">Directed Euler trails (enrichment)</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-d9" class="internal"><span class="codenumber">20.9</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L20.html#L20-sec-answers" class="internal"><span class="codenumber">20.10</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L21.html" class="internal"><span class="codenumber">21</span> <span class="title">Finding Euler Circuits and Trails</span></a></div>
+<ul id="ptx-toc-group-L21" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-d1" class="internal"><span class="codenumber">21.1</span> <span class="title">Motivation: from “does it exist?” to “here it is”</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-d2" class="internal"><span class="codenumber">21.2</span> <span class="title">Key definitions</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L21.html#L21-d3" class="internal"><span class="codenumber">21.3</span> <span class="title">Fleury’s algorithm</span></a></div>
+<ul id="ptx-toc-group-L21-d3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-d4" class="internal"><span class="codenumber">21.3.1</span> <span class="title">The rule</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-d5" class="internal"><span class="codenumber">21.3.2</span> <span class="title">Worked examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-sec-fleuryproof" class="internal"><span class="codenumber">21.3.3</span> <span class="title">Why Fleury’s algorithm works</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L21.html#L21-sec-hier" class="internal"><span class="codenumber">21.4</span> <span class="title">Hierholzer’s algorithm</span></a></div>
+<ul id="ptx-toc-group-L21-sec-hier" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-d8" class="internal"><span class="codenumber">21.4.1</span> <span class="title">The idea: walk carelessly, then patch</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-d9" class="internal"><span class="codenumber">21.4.2</span> <span class="title">Worked examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-d10" class="internal"><span class="codenumber">21.4.3</span> <span class="title">The stack version: how a computer does it</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L21.html#L21-d11" class="internal"><span class="codenumber">21.4.4</span> <span class="title">Why Hierholzer’s algorithm works</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-d12" class="internal"><span class="codenumber">21.5</span> <span class="title">Comparing the two algorithms</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-d13" class="internal"><span class="codenumber">21.6</span> <span class="title">Applications</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-d14" class="internal"><span class="codenumber">21.7</span> <span class="title">Practice problems</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-sec-answers" class="internal"><span class="codenumber">21.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L21.html#L21-d16" class="internal"><span class="codenumber">21.9</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L22.html" class="internal"><span class="codenumber">22</span> <span class="title">The Chinese Postman Problem I</span></a></div>
+<ul id="ptx-toc-group-L22" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-d1" class="internal"><span class="codenumber">22.1</span> <span class="title">Motivation: the postman’s day</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-d2" class="internal"><span class="codenumber">22.2</span> <span class="title">Formulating the problem</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L22.html#L22-d3" class="internal"><span class="codenumber">22.3</span> <span class="title">A lower bound, and the Eulerian case</span></a></div>
+<ul id="ptx-toc-group-L22-d3" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L22.html#L22-d4" class="internal"><span class="codenumber">22.3.1</span> <span class="title">Worked examples: Eulerian networks</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-sec-dup" class="internal"><span class="codenumber">22.4</span> <span class="title">When the network is not Eulerian: edge duplication</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-d6" class="internal"><span class="codenumber">22.5</span> <span class="title">Two odd vertices: a complete solution</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-d7" class="internal"><span class="codenumber">22.6</span> <span class="title">A first look at more odd vertices</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-d8" class="internal"><span class="codenumber">22.7</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-sec-answers" class="internal"><span class="codenumber">22.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L22.html#L22-d10" class="internal"><span class="codenumber">22.9</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L23.html" class="internal"><span class="codenumber">23</span> <span class="title">The Chinese Postman Problem II</span></a></div>
+<ul id="ptx-toc-group-L23" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L23.html#L23-d1" class="internal"><span class="codenumber">23.1</span> <span class="title">Motivation: which streets should be covered twice?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L23.html#L23-d2" class="internal"><span class="codenumber">23.2</span> <span class="title">Key definitions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L23.html#L23-d3" class="internal"><span class="codenumber">23.3</span> <span class="title">The main theorem</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L23.html#L23-d4" class="internal"><span class="codenumber">23.4</span> <span class="title">Worked examples</span></a></div>
+<ul id="ptx-toc-group-L23-d4" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23.html#L23-d5" class="internal"><span class="codenumber">23.4.1</span> <span class="title">Two odd vertices: a campus inspection round</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23.html#L23-d6" class="internal"><span class="codenumber">23.4.2</span> <span class="title">Four odd vertices: Koh’s network</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23.html#L23-d7" class="internal"><span class="codenumber">23.4.3</span> <span class="title">Four odd vertices: a snowplough in a street grid</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L23.html#L23-d8" class="internal"><span class="codenumber">23.5</span> <span class="title">Further theory</span></a></div>
+<ul id="ptx-toc-group-L23-d8" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23.html#L23-d9" class="internal"><span class="codenumber">23.5.1</span> <span class="title">Shortest paths in an optimal pairing never overlap</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23.html#L23-d10" class="internal"><span class="codenumber">23.5.2</span> <span class="title">Guan’s algorithm and bad cycles</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L23.html#L23-d11" class="internal"><span class="codenumber">23.5.3</span> <span class="title">How many pairings are there?</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L23.html#L23-d12" class="internal"><span class="codenumber">23.6</span> <span class="title">Interpreting the optimal route</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L23.html#L23-d13" class="internal"><span class="codenumber">23.7</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L23.html#L23-sec-answers" class="internal"><span class="codenumber">23.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="L23.html#unit-4-resources" class="internal"><span class="codenumber">23.9</span> <span class="title">Resources for Unit IV</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="unit-5.html" class="internal"><span class="codenumber">V</span> <span class="title">Unit V. Hamiltonian Graphs and the Traveling Salesman Problem</span></a></div>
+<ul id="ptx-toc-group-unit-5" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L24.html" class="internal"><span class="codenumber">24</span> <span class="title">Spanning Cycles of a Graph</span></a></div>
+<ul id="ptx-toc-group-L24" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d1" class="internal"><span class="codenumber">24.1</span> <span class="title">Motivation: a journey round the world</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d2" class="internal"><span class="codenumber">24.2</span> <span class="title">Definitions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d3" class="internal"><span class="codenumber">24.3</span> <span class="title">First facts about Hamiltonian graphs</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d4" class="internal"><span class="codenumber">24.4</span> <span class="title">Deciding by hand: the required-edge rules</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d5" class="internal"><span class="codenumber">24.5</span> <span class="title">The Petersen graph is not Hamiltonian</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-sec-compare" class="internal"><span class="codenumber">24.6</span> <span class="title">Eulerian versus Hamiltonian</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d7" class="internal"><span class="codenumber">24.7</span> <span class="title">Applications</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d8" class="internal"><span class="codenumber">24.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-sec-answers" class="internal"><span class="codenumber">24.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L24.html#L24-d10" class="internal"><span class="codenumber">24.10</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L25.html" class="internal"><span class="codenumber">25</span> <span class="title">A Necessary Condition for Hamiltonian Graphs</span></a></div>
+<ul id="ptx-toc-group-L25" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d1" class="internal"><span class="codenumber">25.1</span> <span class="title">Motivation: a short certificate of impossibility</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d2" class="internal"><span class="codenumber">25.2</span> <span class="title">Definitions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d3" class="internal"><span class="codenumber">25.3</span> <span class="title">Two lemmas</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-sec-theorem" class="internal"><span class="codenumber">25.4</span> <span class="title">The theorem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d5" class="internal"><span class="codenumber">25.5</span> <span class="title">Worked examples</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d6" class="internal"><span class="codenumber">25.6</span> <span class="title">How to find the witnessing set</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-sec-notsuff" class="internal"><span class="codenumber">25.7</span> <span class="title">The condition is not sufficient</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d8" class="internal"><span class="codenumber">25.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-sec-answers" class="internal"><span class="codenumber">25.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L25.html#L25-d10" class="internal"><span class="codenumber">25.10</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L26.html" class="internal"><span class="codenumber">26</span> <span class="title">Sufficient Conditions for Hamiltonicity</span></a></div>
+<ul id="ptx-toc-group-L26" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d1" class="internal"><span class="codenumber">26.1</span> <span class="title">Motivation: when is a dense graph Hamiltonian?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d2" class="internal"><span class="codenumber">26.2</span> <span class="title">Dirac and Ore: two sufficient conditions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d3" class="internal"><span class="codenumber">26.3</span> <span class="title">The crossing-edge lemma</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d4" class="internal"><span class="codenumber">26.4</span> <span class="title">Proving Ore’s and Dirac’s theorems</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d5" class="internal"><span class="codenumber">26.5</span> <span class="title">Bondy–Chvátal closure</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d6" class="internal"><span class="codenumber">26.6</span> <span class="title">Sharpness and limitations</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d7" class="internal"><span class="codenumber">26.7</span> <span class="title">Choosing the right tool</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d8" class="internal"><span class="codenumber">26.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-sec-answers" class="internal"><span class="codenumber">26.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L26.html#L26-d10" class="internal"><span class="codenumber">26.10</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L27.html" class="internal"><span class="codenumber">27</span> <span class="title">The Traveling Salesman Problem I</span></a></div>
+<ul id="ptx-toc-group-L27" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-d1" class="internal"><span class="codenumber">27.1</span> <span class="title">Motivation: visit each town once, then return home</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-d2" class="internal"><span class="codenumber">27.2</span> <span class="title">Formulating the problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-sec-exhaustive" class="internal"><span class="codenumber">27.3</span> <span class="title">Exact solution by exhaustive search</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-d4" class="internal"><span class="codenumber">27.4</span> <span class="title">The nearest-neighbour heuristic</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-d5" class="internal"><span class="codenumber">27.5</span> <span class="title">The cheapest-link heuristic</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-sec-quality" class="internal"><span class="codenumber">27.6</span> <span class="title">How good is a heuristic tour?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-d7" class="internal"><span class="codenumber">27.7</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-sec-answers" class="internal"><span class="codenumber">27.8</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L27.html#L27-d9" class="internal"><span class="codenumber">27.9</span> <span class="title">Compact revision sheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="L28.html" class="internal"><span class="codenumber">28</span> <span class="title">The Traveling Salesman Problem II &amp; Synthesis</span></a></div>
+<ul id="ptx-toc-group-L28" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d1" class="internal"><span class="codenumber">28.1</span> <span class="title">Motivation: trapping the optimum</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d2" class="internal"><span class="codenumber">28.2</span> <span class="title">The minimum spanning tree lower bound</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d3" class="internal"><span class="codenumber">28.3</span> <span class="title">The deleted-vertex lower bound</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="L28.html#L28-d4" class="internal"><span class="codenumber">28.4</span> <span class="title">Upper bounds from spanning trees</span></a></div>
+<ul id="ptx-toc-group-L28-d4" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28.html#L28-d5" class="internal"><span class="codenumber">28.4.1</span> <span class="title">Shortcuts and the triangle inequality</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28.html#L28-d6" class="internal"><span class="codenumber">28.4.2</span> <span class="title">Twice around the tree</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="L28.html#L28-d7" class="internal"><span class="codenumber">28.4.3</span> <span class="title">Christofides’ algorithm</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d8" class="internal"><span class="codenumber">28.5</span> <span class="title">Bracketing in practice</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d9" class="internal"><span class="codenumber">28.6</span> <span class="title">Intractability in practice</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d10" class="internal"><span class="codenumber">28.7</span> <span class="title">Synthesis: the Unit V toolkit</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-d11" class="internal"><span class="codenumber">28.8</span> <span class="title">Exercises</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="L28.html#L28-sec-answers" class="internal"><span class="codenumber">28.9</span> <span class="title">Answers to the “Check Yourself” questions</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="L28.html#unit-5-resources" class="internal"><span class="codenumber">28.10</span> <span class="title">Resources for Unit V</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list"><li class="toc-item toc-index"><div class="toc-title-box"><a href="book-index.html" class="internal"><span class="title">Index</span></a></div></li></ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="frontmatter" id="frontmatter"><style>.la-cover{margin:0.5rem auto 1.5rem;text-align:center}.la-cover img{width:100%;max-width:560px;height:auto;box-shadow:0 4px 18px rgba(0,0,0,.25);border-radius:4px}section.frontmatter>h1.heading,section.frontmatter>.author{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style><figure class="la-cover" style="max-width:560px;margin:0.5rem auto 1.5rem"><img src="external/cover-image.png" style="width:100%;height:auto" alt="Cover of Graph Theory: From Königsberg to the Traveling Salesman, by Junaid Alam Khan"></figure><h1 class="heading">
+<span class="title">Graph Theory</span><span class="subtitle">From Königsberg to the Traveling Salesman</span>
+</h1>
+<div class="author">
+<div class="author-name">Junaid Alam Khan</div>
+<div class="author-info">Institute of Business Administration, Karachi, Pakistan</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Front Matter"><a tabindex="-1" href="#frontmatter" title="Copy heading and permalink for Front Matter" aria-label="Copy heading and permalink for Front Matter">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="graph-theory.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="frontmatter-3.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHYAAABgCAMAAAD/9nalAAABgFBMVEXqZAYScdXkjhrZKQDpVQvsjRF6aXFYYJFnkJevKwCcRzQxbbGHT1nKLwDeQQo/P38AJP94jYKZmWbhKgD/sBHMmWYAAAABfvYBhP0AfvzSPQr1og/yhwvrRgoAAP/+fgD0lg3/AAAAffUAqv8A///0eAoAfvb1pA4AVf8AfvYAffYAfvb0Rgr8qQPaQAoAffb1Zwq+PgD3WAr//wDGNgXzRgnyhAoAgPrJOQoAh/v2pAwAhfn+VQDyhgkAgfz1pQ4AhfwAg/z1pQ0Ah/oAf7+6NgrSKwDrRgnMOQfLOguqVQDxJAD5VwnyeAn0mg35PQHoRgr0oQ71Zwnyegn0mg0AlP/IOAjzmAwAaP/oJgDpRAvxHQDmRQoAVap/AAC2OBG/fwDHOQr1WAn3VgnyeAn0lgzdQAryiQrEOAnyaQkAkP8BkP/xRwf1eQnylgzaJwDUQg75Zwj1aAn0dwnxmRDxoA4Af38Alf/1WQnyiArxmw7/ugN/fwDTQA/anQD0Ugr9ymCvAAAAgHRSTlMhDVAaUyMOGB0HGhgZhrAEB0oFYP8FAPz9B/z8/vwBA/0BLgMB/NCNA09vr3MF/I39Bf0Bj4p10a0TcC0EirBRbo8uTwSPb08S0AMvjY0QB9GrkHWvLm7MB02sLC8DAnEEUm2rVJHTri9zSP8O0E9YcK/RrXPWAgXMzS4GAokHWscQg/MAAArDSURBVHjavZqJW9rKGodj957l7nfIFEkMRExYpAiCyiIULaJVsa51qbVu97THLlq7ntP+6+ebSQIzkwSw2js+T60KefP75lsnSKjHpWP4B4fD4XH4HsHockvq8XWEE67KgUAgWq6EETJ2/h9YjHAlL7dWCsBKRP/R2AgKAyzgLPh/uUB+vfNDsRgVGKgNzlfobr//YVgd4zxPtclVsDUyDOXHYCMo7qaykqf0H4CNIFN2A8mi38smkC/qXt2xCsZRWWAKkmMAVq4YO4ViPCafMsMYj9OvcNiMpcguY4SvFIsxZtXJcmxcfMmHWvllvg/jq8RGUIql5sF5sYF1RdFhvcc4giPwKlMuo4hydViDJApGaxh9cF1diZBXVS9i5u5YNnhkE214vuwDcGPgBleE5YNHjvsq2gDHi8FNXglW0dn8JMsFxfANM5SXwwq+EizmgkeOIr2jE8R7ltsNy7lxpZPXkBRqosjVYDmHCnfCGkpBjm5g5fJYBbF5ES7aMQUaF5DbEauj8YDM+jF7TS1tLa2NBbm4N7lSZxtz2FiXhLBD5eLLYxUmauUAu7UamtnbW1u7kahLSGN3F2P9sliuvsMVGfupaCx0L0TWKEoz+ftlrKfd7YTFOmfjFCP2KZq5B2t4OBRq/t6Si3WoVuO9lCKp96hlbZxGaxRL5NZRsS039jKFLofFfPGJspumFRu2WGLlFlYx9DjcnnEJrCLkCtaPZ9H/7rWwobaV6a3me/Aqqdd8HMBK+2JFlHVMHAqNfNMWmZxhQnxvKN+L5U1MxEbY6CFiQ3+rU+w++DV7t+DNH74TK1JlVqztUKFtNEqwI8W2lck7q92ThuRL5QYBTiyEzxihHkmzdUK9/xwtsi0OcMERlAtjFReVy7Wa5VChN0idaQJ25GNGY99toArUSOM71Jr8qMVXlrTtUNvgWqNAHbkvsbtLuGaXjk7yHAOqApWvPSjdoDZGT4tom2Ifs1amnVW4c+GQunXG1J+4hFdEe9TGCZKMix+Bev9U1dzRZ3aws+RRdsKCVuECs9ShhocXwbUW0SOCHTxoZyqrUht94Pz+aUPqPlZCDWAb4KdO0JL9LCKJYudR0iUXsrPRM5Z0gDw1rnNjhhO0dVrwtMWP9wE7qCLezLoC1ct/HpO6jpV5rHAHBdrThm1jAgIrU+yBprrK18tYz1hxhpbFgmJXAag7s1a5lyj2DKnuNAeNgdITVlFwgMeKd+wErVNlteLpIGDByqq72TX9xiKp4wztilgwbJqKPZqxN1NFjwE62J9zYRXTf2ZyqY3KgolFsXtUbKuDAitT7CeUcbWdsq9TSUJjzNvYPTxaVWA4JFlbS/T/cUKw/Te9rdwLdoePHqjtQiFxqsDRrNbuIZf7gTpQcmNjrj3yxk7xfiy7uk8raIdDCe33YnpxcVElSyJi+z9JmubWMO49v0idekXo2sQ33W3YxYddJ0DtH7gmZCo6QfkMRVKHxOjeWacKNNF2vf7t+fPnv8Fanh+k2JKYIMlw4pMxRJdiJzyua2OqACk+zRFS32mmGOy3sAMLgjNbm9sdq6CNqOxXAtqt2zC0qImQjaVcugZeCQmSZLyo9+ZK/vHj7rMdh9qEtyVGWmod7Irgy5hcznsUl4Q8yjqULpZLDTXsxJimhXaEE0us/IfLeGZ3rMHGj9sbnCpAxgCtiPbv8zYeCL5zyY3Lqe5YLmzd5nGqAC0+mirtszYGscF1l0+l5KiidDdyuxDIUfFUXEN37zHFR0XFU97GAwOfebm0imL0viu2nS3c1kk7QVt0glg6ZcWC3CEeS3zFO2FIftnC/XLVrgKt4lOkxYcRGzxf4HsbRY96b67kcwxFjIOF2mMNl5AYHUlJJPHY4AM+UxHzxb2O7oR00coWED6KV9CCjZnJQ0UHDBWwQzyW9oPYgyv5JCmwjWBjLW0FbYKdAEjVY8QGg194Z9ZpNZjqiGWTlCtqraAdJjbWuA0vDbTFBoOT2jPeypAf+9zTnyQ6noOtCZnRGeA3eWcFCnDb2CVerULkepwZ+WILaMezCiTax1B0ZYqZ4zY1GBQSJC0H7hNByeeIUVTrVAFIjE+FuMqo6wx2QkiQBop7HJFJPuVWTOGaHbSbrdaN2d6b6y1q8FxMkOSBDharil+WEqJcdRyqrqVdbplENweCDhZC1111XWEhVKCC7N2XO1WAPYNiuZ+DrTUkdpAk92HhKYJfmZejbFegITtoR1Haq0dR0asW9vyL5p4hxZlT8jm25o/K7VnAOq7wWl8Y7mexlSPH6sJDE1+1XE6zB/hQc8ZvTv6KJtpWFrGK66GJX3fBYa0BftjXxpadhxzugnscikMeMFxYO7uzngz9vC4ELVt8XAvS1ZKNnUTP/J8RZTKsWlVNZpASYSoQs7fabGOYuHFTlMGlK/WLxf3Pkmhl0BOFHimiZVSVUat+XqB/TLY/cMB5sjY7dq9xdNSs+ziUY+aFpeD5+bk7hCCGanL+zi0abLQToNjkxNDQxORnBf0jRR+3e/TmM+mZmbtdjk3BFMkvX79+dW+A+q9bUXkD3ZwE0CS5KYqdPbj2ivxmaOLBnVg8StE1LktpzL8duBkHzyKf0Z/vXKPaXh1I5O+Wka/lSvPLwCZ/mbj2z5qZimP1v0nm/RpZ3Z8BZDT4ciGTk/TCrw6W50u5m6REUexiIlG/cZDLlZaXc7l39K4eLFhpL6n2APP0bNW664UHxIzvcrnlUi53cKOeqNt7OzX19+16YnQ0kUjcACz8Nffu3RBlU9dQnyUzF2SqySSHJOvgW4JAvm3v9GE7gNamd3f34E4SwIahdZm+7vCQopMXlM0hD+mVln97TmXV93Z3s3uk6ZAQNmvh23NzTx5mpwH+JkEXYRPlBE3YUiu2e0NOEmSpBB4DRLre7O5OZ9eezF3vK9TCoDZFPqRSrlZWC7/MPfk3ha9Z8EePHs/Pw3sPD5d6kG0jkwS5QpHzjx+NWsTp6ezDJ3OLePVFtUziJCzRjtz6hEy+XK2t4p9AOIFn/3xDNsNmH66sUDZNexlxt1mVKyuUCEiw659Zizgzvlqr5m0OtKUSeSrg/GTDK7XVvpkWHN5N2I/nS8cEPdRy8mdqRkAurawclwiRIHkix4iPw6btkM/FxAMBEf6i8PN1gP+anR7LZi32/NnxsSXbkgu7Tb/ZyOMzS2Q2O0aIW0Cs2Bqd60ZTMfIhPslJRhjgkKBaydGCV0H57bmt1w/hSmNjm5ub+/tv354dr6+vLw3Zu02Q6+ufjs/e7u9vbsKrskTjT75EetgskSNkAzvPAnDBjJWjvHDib4XCLQofo3Bgn518IuwJijx5+9YijmUfzm39UnhRKXNEGYgFbD8lwobOlHmFfChHaSlPxaOi1am/bVF4o3HUbH48PTnp7z85/dhsHjWA+Hpr65ZIDATKKdMm6lOU6HXCqtufCKINbjjmAa/UCji9NUfZjWYzdNRoAHHu+u1CTSBG46maQ8TC4wrPx086hhtzhNdiqaiXv/Vd34IU8+vrres/g6uWAwLRDGOnPcf6RZ7f6syW+/jbi1UnAbSJ5YoZ7rOJEdzbob3HIzADT71v+5todZaYj8ccjTv+xJ6wHv5WMKvxqBP+TnAA0f6wmtGFeAFs29+Mlr9VUiTSAkw4okgvxAtjnedo2IF/CJsXJ9L1F+diDpU1L1tmAAAAAElFTkSuQmCC"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

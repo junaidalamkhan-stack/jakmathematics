@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.3.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Characterisation of Eulerian multigraphs.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected multigraph. The following are equivalent:</div>
+<ol class="decimal" style="list-style: ptx-marker-2;" id="L18-thm-main-2-1-2">
+<li>
+<div class="para">
+<span class="process-math">\(G\)</span> is Eulerian;<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#L18-thm-main-2-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para">every vertex of <span class="process-math">\(G\)</span> is even;<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#L18-thm-main-2-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para">the edge set <span class="process-math">\(E(G)\)</span> can be partitioned into cycles — that is, <span class="process-math">\(E(G)\)</span> can be split into groups, each group forming a cycle, with no edge in two groups.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-2-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#L18-thm-main-2-1-2-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 18.3.5: Characterisation of Eulerian multigraphs"><a tabindex="-1" href="#L18-thm-main" title="Copy heading and permalink for Theorem 18.3.5: Characterisation of Eulerian multigraphs" aria-label="Copy heading and permalink for Theorem 18.3.5: Characterisation of Eulerian multigraphs">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">We prove <span class="process-math">\((1)\Rightarrow(2)\Rightarrow(3)\Rightarrow(1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert"><span class="process-math">\((1)\Rightarrow(2)\text{.}\)</span></em> This is Theorem <a href="L18.html#L18-thm-necessary" class="xref" data-knowl="./knowl/xref/L18-thm-necessary.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 18.3.1: Euler’s condition (necessity)">18.3.1</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert"><span class="process-math">\((2)\Rightarrow(3)\text{:}\)</span> by strong induction on <span class="process-math">\(e(G)\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Base case <span class="process-math">\(e(G)=0\text{.}\)</span></em> There are no edges, so the empty partition works (there is nothing to partition). The empty edge set has the empty partition, regardless of isolated vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Induction hypothesis.</em> Let <span class="process-math">\(k&gt;0\)</span> and suppose the statement holds for every multigraph with all degrees even and fewer than <span class="process-math">\(k\)</span> edges. (We drop connectedness from the hypothesis: the statement (3) makes sense for any multigraph with all degrees even, and that is what we shall need.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Induction step.</em> Let <span class="process-math">\(G\)</span> have <span class="process-math">\(e(G)=k\)</span> edges and all degrees even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Find a cycle.</em> Since <span class="process-math">\(k&gt;0\text{,}\)</span> some vertex has degree <span class="process-math">\(\ge1\text{;}\)</span> being even, its degree is <span class="process-math">\(\ge2\text{.}\)</span> Restrict attention to the vertices of positive degree: each has even degree <span class="process-math">\(\ge2\text{,}\)</span> so by Lemma <a href="L18.html#L18-lem-cycle" class="xref" data-knowl="./knowl/xref/L18-lem-cycle.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 18.3.4: A multigraph with all degrees at least two contains a cycle">18.3.4</a> there is a cycle <span class="process-math">\(C\)</span> in <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Remove it.</em> Let <span class="process-math">\(G'=G-E(C)\text{,}\)</span> the multigraph obtained by deleting the edges of <span class="process-math">\(C\)</span> but keeping all the vertices. Every vertex of <span class="process-math">\(C\)</span> lies on exactly two edges of <span class="process-math">\(C\)</span> (that is what a cycle means), so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+d_{G'}(v)=\begin{cases} d_G(v)-2, &amp; v \text{ on } C,\\ d_G(v), &amp; \text{otherwise,}\end{cases}
+\end{equation*}
+</div>
+<div class="para">and in both cases <span class="process-math">\(d_{G'}(v)\)</span> is again <em class="alert">even</em>. Also <span class="process-math">\(e(G')=k-\ell&lt;k\text{,}\)</span> where <span class="process-math">\(\ell\ge2\)</span> is the length of <span class="process-math">\(C\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Apply the hypothesis.</em> By the induction hypothesis applied to <span class="process-math">\(G'\text{,}\)</span> the edge set <span class="process-math">\(E(G')\)</span> partitions into cycles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Restore.</em> Adding the cycle <span class="process-math">\(C\)</span> to that collection partitions <span class="process-math">\(E(G)=E(G')\cup E(C)\)</span> into cycles, since <span class="process-math">\(E(C)\)</span> is disjoint from <span class="process-math">\(E(G')\text{.}\)</span> This completes the induction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert"><span class="process-math">\((3)\Rightarrow(1)\text{:}\)</span> splice the cycles together.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Let <span class="process-math">\(E(G)\)</span> be partitioned into cycles <span class="process-math">\(S_1,S_2,\dots,S_p\text{.}\)</span> If <span class="process-math">\(p=0\text{,}\)</span> connectedness gives <span class="process-math">\(G=K_1\text{,}\)</span> Eulerian by our empty-trail convention. Assume <span class="process-math">\(p\ge1\text{.}\)</span> We build an Euler circuit by absorbing the cycles one at a time.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Start.</em> Set <span class="process-math">\(W_1:=S_1\text{,}\)</span> a circuit of <span class="process-math">\(G\)</span> (a cycle is in particular a closed trail).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Grow.</em> Suppose we have built a circuit <span class="process-math">\(W_i\)</span> whose edges are exactly those of some of the cycles, say <span class="process-math">\(S_1,\dots,S_i\text{,}\)</span> and suppose <span class="process-math">\(i&lt;p\text{,}\)</span> so some cycle remains unused.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We claim some unused cycle shares a vertex with <span class="process-math">\(W_i\text{.}\)</span> Indeed, let <span class="process-math">\(X\)</span> be the set of vertices visited by <span class="process-math">\(W_i\)</span> and suppose no unused cycle met <span class="process-math">\(X\text{.}\)</span> Then every edge of <span class="process-math">\(G\)</span> either belongs to <span class="process-math">\(W_i\)</span> — and so has both ends in <span class="process-math">\(X\)</span> — or belongs to an unused cycle, all of whose vertices lie outside <span class="process-math">\(X\text{.}\)</span> In that case no edge of <span class="process-math">\(G\)</span> would join <span class="process-math">\(X\)</span> to its complement, contradicting the connectedness of <span class="process-math">\(G\)</span> (both sets are non-empty, the second containing the vertices of the unused cycles).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So choose an unused cycle <span class="process-math">\(S\)</span> meeting <span class="process-math">\(W_i\)</span> at a vertex <span class="process-math">\(v\text{.}\)</span> Form <span class="process-math">\(W_{i+1}\)</span> as follows: <em class="emphasis">start at <span class="process-math">\(v\text{,}\)</span> travel all the way round <span class="process-math">\(S\)</span> and return to <span class="process-math">\(v\text{,}\)</span> then continue along <span class="process-math">\(W_i\)</span> from <span class="process-math">\(v\)</span> all the way round and back to <span class="process-math">\(v\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Why <span class="process-math">\(W_{i+1}\)</span> is a circuit.</em> It is a closed walk, being two closed walks glued at the common vertex <span class="process-math">\(v\text{;}\)</span> and it repeats no edge, since the edges of <span class="process-math">\(S\)</span> and the edges of <span class="process-math">\(W_i\)</span> are disjoint (they come from different cycles of the partition).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Finish.</em> Each step absorbs at least one more cycle, so after at most <span class="process-math">\(p\)</span> steps every cycle has been absorbed, and the resulting circuit contains every edge of <span class="process-math">\(G\text{.}\)</span> That is an Euler circuit, so <span class="process-math">\(G\)</span> is Eulerian.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-thm-main-3-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 18.3.5.1"><a tabindex="-1" href="#L18-thm-main-3" title="Copy heading and permalink for Proof 18.3.5.1" aria-label="Copy heading and permalink for Proof 18.3.5.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L18.html#L18-thm-main">In Context</a></span>
+</body>
+</html>

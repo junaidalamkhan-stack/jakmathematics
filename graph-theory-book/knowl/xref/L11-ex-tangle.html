@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">11.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A bipartite graph in disguise.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(H\)</span> be the graph of Figure <a href="L11.html#L11-fig-tangle" class="xref" data-knowl="./knowl/xref/L11-fig-tangle.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 11.2.1">11.2.1</a>(a), with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L11-fig-tangle.html ./knowl/xref/L11-def-bip.html">
+\begin{equation*}
+V(H)=\{u,v,w,x,y,z\},\qquad E(H)=\{uv,\;uw,\;uy,\;xv,\;xy,\;zw,\;zy\}.
+\end{equation*}
+</div>
+<div class="para">Is <span class="process-math">\(H\)</span> bipartite? By Definition <a href="L11.html#L11-def-bip" class="xref" data-knowl="./knowl/xref/L11-def-bip.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 11.2.1: Bipartite graph, bipartition, partite sets">11.2.1</a> we must hunt for a bipartition.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">A first attempt, and why it fails.</em> Try <span class="process-math">\(A=\{u,v\}\)</span> and <span class="process-math">\(B=\{w,x,y,z\}\text{.}\)</span> These are non-empty and partition <span class="process-math">\(V(H)\text{.}\)</span> But the edge <span class="process-math">\(uv\)</span> has <em class="emphasis">both</em> ends in <span class="process-math">\(A\text{,}\)</span> so not every edge crosses. Hence <span class="process-math">\((A,B)\)</span> is not a bipartition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">What that does and does not prove.</em> It proves only that <em class="emphasis">this particular split</em> fails. Definition <a href="L11.html#L11-def-bip" class="xref" data-knowl="./knowl/xref/L11-def-bip.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 11.2.1: Bipartite graph, bipartition, partite sets">11.2.1</a> asks whether <em class="emphasis">some</em> split works, and with six vertices there are many to try. So we keep looking.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A second attempt.</em> Try</div>
+<div class="displaymath process-math">
+\begin{equation*}
+X=\{u,x,z\},\qquad Y=\{v,w,y\}.
+\end{equation*}
+</div>
+<div class="para">Check the two requirements.</div>
+<ul class="disc" id="L11-ex-tangle-5-3">
+<li>
+<div class="para">
+<em class="emphasis">They partition <span class="process-math">\(V(H)\)</span></em>: together they contain all six vertices, they share none, and neither is empty ✓.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L11-ex-tangle-5-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Every edge crosses</em>: we test all seven, one at a time.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{lll} uv:\ u\in X,\ v\in Y &amp;\checkmark \qquad&amp; uw:\ u\in X,\ w\in Y \ \checkmark\\ uy:\ u\in X,\ y\in Y &amp;\checkmark &amp; xv:\ x\in X,\ v\in Y \ \checkmark\\ xy:\ x\in X,\ y\in Y &amp;\checkmark &amp; zw:\ z\in X,\ w\in Y \ \checkmark\\ zy:\ z\in X,\ y\in Y &amp;\checkmark &amp; \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-5-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L11-ex-tangle-5-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">All seven edges run from <span class="process-math">\(X\)</span> to <span class="process-math">\(Y\text{.}\)</span> So <span class="process-math">\((X,Y)\)</span> <em class="emphasis">is</em> a bipartition, and <span class="process-math">\(H\)</span> <em class="alert">is bipartite</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Redrawing.</em> Once the bipartition is known, redraw with <span class="process-math">\(X\)</span> on one row and <span class="process-math">\(Y\)</span> on the other: Figure <a href="L11.html#L11-fig-tangle" class="xref" data-knowl="./knowl/xref/L11-fig-tangle.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 11.2.1">11.2.1</a>(b). The graph has not changed — same vertices, same edges — but now the structure is obvious at a glance.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">The moral.</em> You cannot decide bipartiteness by looking at a picture. A graph may be bipartite and drawn so as to conceal it. We need a systematic method, and Section <a href="L11.html#L11-sec-algorithm" class="internal" title="Section 11.5: Two-colouring by breadth-first layering">11.5</a> supplies one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L11-ex-tangle-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 11.2.3: A bipartite graph in disguise"><a tabindex="-1" href="#L11-ex-tangle" title="Copy heading and permalink for Example 11.2.3: A bipartite graph in disguise" aria-label="Copy heading and permalink for Example 11.2.3: A bipartite graph in disguise">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L11.html#L11-ex-tangle">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.6.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Every circuit contains a cycle.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be a graph. Every circuit in <span class="process-math">\(G\)</span> contains a cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-circcyc-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.6.9: Every circuit contains a cycle"><a tabindex="-1" href="#L04-thm-circcyc" title="Copy heading and permalink for Theorem 4.6.9: Every circuit contains a cycle" aria-label="Copy heading and permalink for Theorem 4.6.9: Every circuit contains a cycle">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(C\)</span> be a circuit in <span class="process-math">\(G\text{,}\)</span> and consider the collection</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L04-def-circuit.html">
+\begin{equation*}
+\mathcal{T} = \{\, C' : C' \text{ is a circuit in } G \text{ all of whose edges occur in } C \,\} .
+\end{equation*}
+</div>
+<div class="para">As before, <span class="process-math">\(\mathcal T\neq\emptyset\)</span> because <span class="process-math">\(C\in\mathcal T\text{,}\)</span> and every member has length at least <span class="process-math">\(2\)</span> by Definition <a href="L04.html#L04-def-circuit" class="xref" data-knowl="./knowl/xref/L04-def-circuit.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 4.4.2: Circuit">4.4.2</a>; so by the Well-Ordering Principle we may choose <span class="process-math">\(C^{*}\in\mathcal T\)</span> of least length. Write</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L04-def-circuit.html">
+\begin{equation*}
+C^{*} = w_0\,g_0\,w_1\,g_1\,\cdots\,g_{l-1}\,w_l, \qquad w_0=w_l,\quad l\ge 2,
+\end{equation*}
+</div>
+<div class="para">with <span class="process-math">\(g_0,\dots,g_{l-1}\)</span> pairwise distinct.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-circcyc-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We claim <span class="process-math">\(C^{*}\)</span> is a cycle. Suppose not. Then by Definition <a href="L04.html#L04-def-cycle" class="xref" data-knowl="./knowl/xref/L04-def-cycle.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 4.4.5: Cycle">4.4.5</a> some vertex other than the endpoint pair is repeated: there are indices <span class="process-math">\(i&lt;j\)</span> with <span class="process-math">\(w_i=w_j\)</span> and <span class="process-math">\((i,j)\neq(0,l)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-circcyc-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Consider the segment of <span class="process-math">\(C^{*}\)</span> between these two positions,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+D = w_i\,g_i\,w_{i+1}\,\cdots\,g_{j-1}\,w_j .
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert"><span class="process-math">\(D\)</span> is a walk</em>, since every incidence condition it uses is inherited from <span class="process-math">\(C^{*}\text{.}\)</span> <em class="alert"><span class="process-math">\(D\)</span> is closed</em>, since <span class="process-math">\(w_i=w_j\text{.}\)</span> <em class="alert"><span class="process-math">\(D\)</span> has no repeated edge</em>, since its edges <span class="process-math">\(g_i,\dots,g_{j-1}\)</span> are among the pairwise distinct edges of <span class="process-math">\(C^{*}\text{.}\)</span> <em class="alert"><span class="process-math">\(D\)</span> has length at least <span class="process-math">\(2\)</span></em>: its length is <span class="process-math">\(j-i\ge 1\text{,}\)</span> and <span class="process-math">\(j-i=1\)</span> is impossible, for that would make <span class="process-math">\(g_i\)</span> an edge joining <span class="process-math">\(w_i\)</span> to <span class="process-math">\(w_j=w_i\text{,}\)</span> i.e. a loop, and <span class="process-math">\(G\)</span> has no loops. Hence <span class="process-math">\(j-i\ge2\)</span> and <span class="process-math">\(D\)</span> is a circuit, all of whose edges occur in <span class="process-math">\(C\text{;}\)</span> that is, <span class="process-math">\(D\in\mathcal T\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-circcyc-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Finally, <span class="process-math">\(\operatorname{length}(D)=j-i&lt;l\text{:}\)</span> indeed <span class="process-math">\(j-i\le l\)</span> always, and <span class="process-math">\(j-i=l\)</span> would force <span class="process-math">\(i=0\)</span> and <span class="process-math">\(j=l\text{,}\)</span> which we excluded. So <span class="process-math">\(D\)</span> is a member of <span class="process-math">\(\mathcal T\)</span> shorter than <span class="process-math">\(C^{*}\text{,}\)</span> contradicting the minimality of <span class="process-math">\(C^{*}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-circcyc-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Therefore no such repetition exists, <span class="process-math">\(C^{*}\)</span> is a cycle, and its edges all occur in <span class="process-math">\(C\text{;}\)</span> that is, <span class="process-math">\(C\)</span> contains a cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-circcyc-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.6.9.1"><a tabindex="-1" href="#L04-thm-circcyc-3" title="Copy heading and permalink for Proof 4.6.9.1" aria-label="Copy heading and permalink for Proof 4.6.9.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04.html#L04-thm-circcyc">In Context</a></span>
+</body>
+</html>

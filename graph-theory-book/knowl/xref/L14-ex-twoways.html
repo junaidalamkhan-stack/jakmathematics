@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14.5.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The same graph, two different edge choices.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(H\)</span> be the “house”: the square <span class="process-math">\(1\,2\,3\,4\)</span> together with an apex <span class="process-math">\(5\)</span> joined to <span class="process-math">\(1\)</span> and <span class="process-math">\(2\text{.}\)</span> So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+V(H)=\{1,2,3,4,5\},\qquad E(H)=\{12,\;23,\;34,\;41,\;15,\;25\},
+\end{equation*}
+</div>
+<div class="para">with <span class="process-math">\(n=5\)</span> and <span class="process-math">\(m=6\text{.}\)</span> We compute <span class="process-math">\(\tau(H)\)</span> twice, using different edges, to see that the answer does not depend on the route.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Route 1: start with <span class="process-math">\(e=12\)</span> (the edge shared by the two cycles).</em></div>
+<ul class="disc" id="L14-ex-twoways-3-2">
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(H-12\)</span></em> consists of the path <span class="process-math">\(5\)</span>–<span class="process-math">\(1\)</span>–<span class="process-math">\(4\)</span>–<span class="process-math">\(3\)</span>–<span class="process-math">\(2\)</span>–<span class="process-math">\(5\text{,}\)</span> that is a cycle of length <span class="process-math">\(5\)</span> through <span class="process-math">\(1,4,3,2,5\text{.}\)</span> Check the edges: <span class="process-math">\(15,14,43,32,25\)</span> — all present, and they form <span class="process-math">\(C_5\text{.}\)</span> So <span class="process-math">\(\tau(H-12)=5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-ex-twoways-3-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(H\cdot 12\)</span></em> merges <span class="process-math">\(1\)</span> and <span class="process-math">\(2\)</span> into <span class="process-math">\(\hat1\text{,}\)</span> deleting <span class="process-math">\(12\text{.}\)</span> Then <span class="process-math">\(15\)</span> and <span class="process-math">\(25\)</span> both become <span class="process-math">\(\hat1 5\text{:}\)</span> a double edge. And <span class="process-math">\(14\)</span> becomes <span class="process-math">\(\hat14\text{,}\)</span> <span class="process-math">\(23\)</span> becomes <span class="process-math">\(\hat13\text{,}\)</span> with <span class="process-math">\(34\)</span> unchanged. So we have a triangle <span class="process-math">\(\hat1\,3\,4\)</span> (edges <span class="process-math">\(\hat13\text{,}\)</span> <span class="process-math">\(34\text{,}\)</span> <span class="process-math">\(4\hat1\)</span>) with a double edge hanging from <span class="process-math">\(\hat1\)</span> to <span class="process-math">\(5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">To count: the double edge to <span class="process-math">\(5\)</span> is a “bundle” joining <span class="process-math">\(5\)</span> to the rest, and <span class="process-math">\(5\)</span> has no other edges, so exactly one of its two edges must be used — <span class="process-math">\(2\)</span> ways. The rest of the tree must be a spanning tree of the triangle — <span class="process-math">\(3\)</span> ways. So <span class="process-math">\(\tau(H\cdot12)=2\times3=6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-ex-twoways-3-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Total: <span class="process-math">\(\tau(H)=5+6=11\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Route 2: start with <span class="process-math">\(f=34\)</span> (an edge on only one cycle).</em></div>
+<ul class="disc" id="L14-ex-twoways-4-2">
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(H-34\)</span></em>: the vertices <span class="process-math">\(3\)</span> and <span class="process-math">\(4\)</span> now hang as pendants off <span class="process-math">\(2\)</span> and <span class="process-math">\(1\)</span> respectively. Pendant edges are bridges, so they lie in every spanning tree; what is left to choose is a spanning tree of the triangle <span class="process-math">\(1\,2\,5\text{.}\)</span> Hence <span class="process-math">\(\tau(H-34)=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-ex-twoways-4-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(H\cdot34\)</span></em> merges <span class="process-math">\(3\)</span> and <span class="process-math">\(4\)</span> into <span class="process-math">\(\hat3\text{,}\)</span> deleting <span class="process-math">\(34\text{.}\)</span> The edges <span class="process-math">\(23\)</span> and <span class="process-math">\(14\)</span> become <span class="process-math">\(2\hat3\)</span> and <span class="process-math">\(1\hat3\text{.}\)</span> The surviving edges are: <span class="process-math">\(12\text{,}\)</span> <span class="process-math">\(2\hat3\text{,}\)</span> <span class="process-math">\(\hat31\text{,}\)</span> <span class="process-math">\(15\text{,}\)</span> <span class="process-math">\(25\text{.}\)</span> That is a triangle <span class="process-math">\(1\,2\,\hat3\)</span> and a triangle <span class="process-math">\(1\,2\,5\text{,}\)</span> sharing the edge <span class="process-math">\(12\text{.}\)</span> This is the graph of Exercise 6 with <span class="process-math">\(p=q=3\text{;}\)</span> we may compute it by the recurrence on <span class="process-math">\(12\text{:}\)</span> deleting <span class="process-math">\(12\)</span> leaves the four-cycle <span class="process-math">\(5\,1\,\hat3\,2\,5\text{,}\)</span> giving <span class="process-math">\(4\text{;}\)</span> contracting <span class="process-math">\(12\)</span> leaves a double edge to <span class="process-math">\(5\)</span> and a double edge to <span class="process-math">\(\hat3\text{,}\)</span> giving <span class="process-math">\(2\times2=4\text{.}\)</span> So <span class="process-math">\(\tau(H\cdot34)=4+4=8\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-ex-twoways-4-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Total: <span class="process-math">\(\tau(H)=3+8=11\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Both routes give <span class="process-math">\(11\text{,}\)</span> as Remark <a href="L14.html#L14-rem-reading" class="xref" data-knowl="./knowl/xref/L14-rem-reading.html" data-reveal-label="Reveal" data-close-label="Close" title="Remark 14.4.2: How to use the recurrence">14.4.2</a>(2) promised. Route 1 took two steps, Route 2 took three; a well-chosen edge saves work.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-twoways-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 14.5.2: The same graph, two different edge choices"><a tabindex="-1" href="#L14-ex-twoways" title="Copy heading and permalink for Example 14.5.2: The same graph, two different edge choices" aria-label="Copy heading and permalink for Example 14.5.2: The same graph, two different edge choices">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14.html#L14-ex-twoways">In Context</a></span>
+</body>
+</html>

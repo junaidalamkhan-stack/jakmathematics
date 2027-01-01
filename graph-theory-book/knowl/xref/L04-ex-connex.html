@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.5.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A connected graph and a disconnected graph.</span>
+</h2>
+<div class="para">Consider the two graphs of Figure <a href="L04.html#L04-fig-conn" class="xref" data-knowl="./knowl/xref/L04-fig-conn.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 4.5.1">4.5.1</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-connex-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The graph <span class="process-math">\(G\)</span> of Figure <a href="L04.html#L04-fig-conn" class="xref" data-knowl="./knowl/xref/L04-fig-conn.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 4.5.1">4.5.1</a>(a) is connected.</em> We should in principle check all <span class="process-math">\(\binom{5}{2}=10\)</span> pairs of vertices, but there is a shortcut that we shall use often: it is enough to show that every vertex is connected to <em class="emphasis">one</em> fixed vertex, say <span class="process-math">\(v_1\text{,}\)</span> because being connected is transitive (Theorem <a href="L04.html#L04-thm-equiv" class="xref" data-knowl="./knowl/xref/L04-thm-equiv.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.6.7: “Is connected to” is an equivalence relation">4.6.7</a>). Here</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L04-fig-conn.html ./knowl/xref/L04-thm-equiv.html">
+\begin{equation*}
+v_1 v_2,\qquad v_1 v_3,\qquad v_1 v_2 v_4,\qquad v_1 v_3 v_5
+\end{equation*}
+</div>
+<div class="para">are paths from <span class="process-math">\(v_1\)</span> to <span class="process-math">\(v_2, v_3, v_4, v_5\)</span> respectively. Hence every vertex is connected to <span class="process-math">\(v_1\text{,}\)</span> and so any two vertices are connected to each other. <span class="process-math">\(G\)</span> is connected.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-connex-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The graph <span class="process-math">\(H'\)</span> of Figure <a href="L04.html#L04-fig-conn" class="xref" data-knowl="./knowl/xref/L04-fig-conn.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 4.5.1">4.5.1</a>(b) is disconnected.</em> We exhibit one bad pair: the vertices <span class="process-math">\(r\)</span> and <span class="process-math">\(u\text{.}\)</span> Consider the set <span class="process-math">\(S=\{r,s,t\}\text{.}\)</span> Every edge of <span class="process-math">\(H'\)</span> with an end in <span class="process-math">\(S\)</span> has its other end also in <span class="process-math">\(S\)</span> (the only edges meeting <span class="process-math">\(S\)</span> are <span class="process-math">\(rs\)</span> and <span class="process-math">\(rt\)</span>). Now suppose, for contradiction, that there were an <span class="process-math">\(r-u\)</span> path</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L04-fig-conn.html">
+\begin{equation*}
+r = w_0\,w_1\,w_2\cdots w_k = u .
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(w_0 = r\in S\)</span> and <span class="process-math">\(w_k = u\notin S\text{,}\)</span> there must be a <em class="emphasis">first</em> index <span class="process-math">\(i\)</span> with <span class="process-math">\(w_i\in S\)</span> and <span class="process-math">\(w_{i+1}\notin S\text{.}\)</span> But then the edge <span class="process-math">\(w_iw_{i+1}\)</span> of the path has one end inside <span class="process-math">\(S\)</span> and one end outside <span class="process-math">\(S\text{,}\)</span> and we have just observed that <span class="process-math">\(H'\)</span> has no such edge — a contradiction. Hence no <span class="process-math">\(r-u\)</span> path exists, <span class="process-math">\(r\)</span> and <span class="process-math">\(u\)</span> are not connected, and <span class="process-math">\(H'\)</span> is disconnected.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-connex-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.5.3: A connected graph and a disconnected graph"><a tabindex="-1" href="#L04-ex-connex" title="Copy heading and permalink for Example 4.5.3: A connected graph and a disconnected graph" aria-label="Copy heading and permalink for Example 4.5.3: A connected graph and a disconnected graph">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04.html#L04-ex-connex">In Context</a></span>
+</body>
+</html>

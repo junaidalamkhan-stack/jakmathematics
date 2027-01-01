@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The unique path characterisation.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be a graph. Then <span class="process-math">\(G\)</span> is a tree if and only if every two vertices of <span class="process-math">\(G\)</span> are joined by exactly one path.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 12.4.1: The unique path characterisation"><a tabindex="-1" href="#L12-thm-unique" title="Copy heading and permalink for Theorem 12.4.1: The unique path characterisation" aria-label="Copy heading and permalink for Theorem 12.4.1: The unique path characterisation">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Rightarrow\)</span>)</em> Let <span class="process-math">\(G\)</span> be a tree and let <span class="process-math">\(u,v\)</span> be distinct vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">At least one path.</em> <span class="process-math">\(G\)</span> is connected, so some <span class="process-math">\(u\)</span>–<span class="process-math">\(v\)</span> path exists.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">At most one path.</em> Suppose, for a contradiction, that <span class="process-math">\(P\)</span> and <span class="process-math">\(Q\)</span> are two <em class="emphasis">different</em> <span class="process-math">\(u\)</span>–<span class="process-math">\(v\)</span> paths. We extract a cycle from them, carefully.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Both paths start at <span class="process-math">\(u\text{.}\)</span> Reading them side by side from <span class="process-math">\(u\text{,}\)</span> let <span class="process-math">\(x\)</span> be the last vertex at which they still agree — that is, <span class="process-math">\(P\)</span> and <span class="process-math">\(Q\)</span> traverse exactly the same vertices up to <span class="process-math">\(x\text{,}\)</span> and then take different edges. Such an <span class="process-math">\(x\)</span> exists, since they agree at <span class="process-math">\(u\)</span> and differ somewhere. After <span class="process-math">\(x\)</span> the two paths separate; but they must meet again, since both end at <span class="process-math">\(v\text{.}\)</span> Let <span class="process-math">\(y\)</span> be the first vertex after <span class="process-math">\(x\)</span> that lies on <em class="emphasis">both</em> <span class="process-math">\(P\)</span> and <span class="process-math">\(Q\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now let <span class="process-math">\(P'\)</span> be the segment of <span class="process-math">\(P\)</span> from <span class="process-math">\(x\)</span> to <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(Q'\)</span> the segment of <span class="process-math">\(Q\)</span> from <span class="process-math">\(x\)</span> to <span class="process-math">\(y\text{.}\)</span> Then:</div>
+<ul class="disc" id="L12-thm-unique-3-5-9">
+<li>
+<div class="para">
+<span class="process-math">\(P'\)</span> and <span class="process-math">\(Q'\)</span> are both <span class="process-math">\(x\)</span>–<span class="process-math">\(y\)</span> paths, of lengths <span class="process-math">\(a\ge1\)</span> and <span class="process-math">\(b\ge1\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-5-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-unique-3-5-9-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">they have <em class="emphasis">no vertex in common except <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span></em>, by the choice of <span class="process-math">\(y\)</span> as the <em class="emphasis">first</em> common vertex after <span class="process-math">\(x\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-5-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-unique-3-5-9-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">they are not both single edges: if <span class="process-math">\(a=b=1\)</span> then <span class="process-math">\(P'\)</span> and <span class="process-math">\(Q'\)</span> would both be the edge <span class="process-math">\(xy\text{,}\)</span> so <span class="process-math">\(P\)</span> and <span class="process-math">\(Q\)</span> would still agree after <span class="process-math">\(x\text{,}\)</span> contradicting the choice of <span class="process-math">\(x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-5-9-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-unique-3-5-9-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Hence <span class="process-math">\(a+b\ge3\text{,}\)</span> and gluing <span class="process-math">\(P'\)</span> to the reverse of <span class="process-math">\(Q'\)</span> gives a closed walk through <span class="process-math">\(x\)</span> whose vertices are distinct apart from the repetition of <span class="process-math">\(x\)</span> — that is, a <em class="alert">cycle</em> of length <span class="process-math">\(a+b\ge3\)</span> in <span class="process-math">\(G\text{.}\)</span> This contradicts the acyclicity of <span class="process-math">\(G\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So no two distinct <span class="process-math">\(u\)</span>–<span class="process-math">\(v\)</span> paths exist, and the path is unique.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Leftarrow\)</span>)</em> Suppose every two vertices of <span class="process-math">\(G\)</span> are joined by exactly one path.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(G\)</span> is connected</em>, since in particular every two vertices are joined by <em class="emphasis">at least</em> one path.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis"><span class="process-math">\(G\)</span> is acyclic.</em> Suppose <span class="process-math">\(G\)</span> contained a cycle <span class="process-math">\(C=w_1w_2\cdots w_kw_1\)</span> with <span class="process-math">\(k\ge3\text{.}\)</span> Take the two distinct vertices <span class="process-math">\(w_1\)</span> and <span class="process-math">\(w_2\text{.}\)</span> Going one way round the cycle gives the path <span class="process-math">\(w_1\,w_2\)</span> (the single edge); going the other way gives the path</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w_1\,w_k\,w_{k-1}\,\cdots\,w_3\,w_2 ,
+\end{equation*}
+</div>
+<div class="para">whose vertices are distinct and which has length <span class="process-math">\(k-1\ge2\text{.}\)</span> These are two <em class="emphasis">different</em> <span class="process-math">\(w_1\)</span>–<span class="process-math">\(w_2\)</span> paths, contradicting uniqueness.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So <span class="process-math">\(G\)</span> is connected and acyclic: a tree.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-unique-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 12.4.1.1"><a tabindex="-1" href="#L12-thm-unique-3" title="Copy heading and permalink for Proof 12.4.1.1" aria-label="Copy heading and permalink for Proof 12.4.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12.html#L12-thm-unique">In Context</a></span>
+</body>
+</html>

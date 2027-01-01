@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12.6.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The leaf-count formula.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(T\)</span> be a tree of order <span class="process-math">\(n\ge2\text{,}\)</span> and for each <span class="process-math">\(i\ge1\)</span> let <span class="process-math">\(n_i\)</span> denote the number of vertices of <span class="process-math">\(T\)</span> of degree <span class="process-math">\(i\text{.}\)</span> Put <span class="process-math">\(k=\Delta(T)\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+n_1=2+n_3+2n_4+3n_5+\cdots+(k-2)n_k \;=\;2+\sum_{i=3}^{k}(i-2)\,n_i .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafcount-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 12.6.1: The leaf-count formula"><a tabindex="-1" href="#L12-thm-leafcount" title="Copy heading and permalink for Theorem 12.6.1: The leaf-count formula" aria-label="Copy heading and permalink for Theorem 12.6.1: The leaf-count formula">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">Every vertex of <span class="process-math">\(T\)</span> has degree between <span class="process-math">\(1\)</span> and <span class="process-math">\(k\)</span> — at least <span class="process-math">\(1\)</span> because <span class="process-math">\(T\)</span> is connected with <span class="process-math">\(n\ge2\text{,}\)</span> so no vertex is isolated. Counting the vertices by degree,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L12-thm-main.html ./knowl/xref/L12-eq-one.html ./knowl/xref/L12-eq-two.html">
+\begin{equation}
+\sum_{i=1}^{k} n_i = n .\tag{12.6.1}
+\end{equation}
+</div>
+<div class="para">Counting the degree-sum by degree, and using the Handshake Lemma together with Theorem <a href="L12.html#L12-thm-main" class="xref" data-knowl="./knowl/xref/L12-thm-main.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 12.4.3: Trees are the connected graphs with n-1 edges">12.4.3</a>,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L12-thm-main.html ./knowl/xref/L12-eq-one.html ./knowl/xref/L12-eq-two.html">
+\begin{equation}
+\sum_{i=1}^{k} i\,n_i \;=\; \sum_{v\in V(T)} d(v) \;=\; 2\,e(T) \;=\; 2(n-1).\tag{12.6.2}
+\end{equation}
+</div>
+<div class="para">Now substitute <span class="process-math">\(n\)</span> from <a href="L12.html#L12-eq-one" class="xref" data-knowl="./knowl/xref/L12-eq-one.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 12.6.1">(12.6.1)</a> into the right-hand side of <a href="L12.html#L12-eq-two" class="xref" data-knowl="./knowl/xref/L12-eq-two.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 12.6.2">(12.6.2)</a>:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L12-thm-main.html ./knowl/xref/L12-eq-one.html ./knowl/xref/L12-eq-two.html">
+\begin{equation*}
+\sum_{i=1}^{k} i\,n_i = 2\sum_{i=1}^{k} n_i - 2 .
+\end{equation*}
+</div>
+<div class="para">Bringing everything to one side,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L12-thm-main.html ./knowl/xref/L12-eq-one.html ./knowl/xref/L12-eq-two.html">
+\begin{equation*}
+\sum_{i=1}^{k} i\,n_i - \sum_{i=1}^{k} 2n_i = -2, \qquad\text{that is}\qquad \sum_{i=1}^{k} (i-2)\,n_i = -2 .
+\end{equation*}
+</div>
+<div class="para">Split off the terms <span class="process-math">\(i=1\)</span> and <span class="process-math">\(i=2\text{.}\)</span> The <span class="process-math">\(i=2\)</span> term is <span class="process-math">\((2-2)n_2=0\text{,}\)</span> and the <span class="process-math">\(i=1\)</span> term is <span class="process-math">\((1-2)n_1=-n_1\text{.}\)</span> So</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L12-thm-main.html ./knowl/xref/L12-eq-one.html ./knowl/xref/L12-eq-two.html">
+\begin{equation*}
+-n_1+0+\sum_{i=3}^{k}(i-2)n_i=-2 ,
+\end{equation*}
+</div>
+<div class="para">and rearranging gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L12-thm-main.html ./knowl/xref/L12-eq-one.html ./knowl/xref/L12-eq-two.html">
+\begin{equation*}
+n_1=2+\sum_{i=3}^{k}(i-2)n_i ,
+\end{equation*}
+</div>
+<div class="para">as claimed.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-leafcount-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 12.6.1.1"><a tabindex="-1" href="#L12-thm-leafcount-3" title="Copy heading and permalink for Proof 12.6.1.1" aria-label="Copy heading and permalink for Proof 12.6.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12.html#L12-thm-leafcount">In Context</a></span>
+</body>
+</html>

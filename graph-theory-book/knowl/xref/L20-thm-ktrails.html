@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">20.7.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Covering the edges with trails.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected multigraph with exactly <span class="process-math">\(2k\)</span> odd vertices, where <span class="process-math">\(k\ge1\text{.}\)</span> Then:</div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="L20-thm-ktrails-2-1-4">
+<li>
+<div class="para">
+<span class="process-math">\(E(G)\)</span> can be partitioned into <span class="process-math">\(k\)</span> trails, each of which starts and ends at odd vertices, with every odd vertex the end of exactly one of them;<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-2-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#L20-thm-ktrails-2-1-4-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(E(G)\)</span> <em class="alert">cannot</em> be partitioned into fewer than <span class="process-math">\(k\)</span> trails.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-2-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#L20-thm-ktrails-2-1-4-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 20.7.1: Covering the edges with trails"><a tabindex="-1" href="#L20-thm-ktrails" title="Copy heading and permalink for Theorem 20.7.1: Covering the edges with trails" aria-label="Copy heading and permalink for Theorem 20.7.1: Covering the edges with trails">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">(ii) At least <span class="process-math">\(k\)</span> trails are needed.</em> Suppose <span class="process-math">\(E(G)\)</span> is partitioned into trails <span class="process-math">\(Q_1,\dots,Q_t\text{.}\)</span> Fix a vertex <span class="process-math">\(v\text{.}\)</span> Arguing exactly as in Theorem <a href="L20.html#L20-thm-necessity" class="xref" data-knowl="./knowl/xref/L20-thm-necessity.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 20.3.1: Where odd vertices can be">20.3.1</a>, each trail contributes to <span class="process-math">\(d(v)\)</span> an even number of edge-ends from its interior visits to <span class="process-math">\(v\text{,}\)</span> plus one for each end of the trail that is at <span class="process-math">\(v\text{.}\)</span> Since every edge at <span class="process-math">\(v\)</span> lies in exactly one trail,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L20-thm-necessity.html">
+\begin{equation*}
+d(v)\equiv(\text{number of trail-ends located at } v)\pmod 2 .
+\end{equation*}
+</div>
+<div class="para">So every <em class="emphasis">odd</em> vertex is the end of at least one trail. There are <span class="process-math">\(2k\)</span> odd vertices and only <span class="process-math">\(2t\)</span> trail-ends in total (a closed trail may be counted as having both ends at one vertex), so <span class="process-math">\(2t\ge2k\text{,}\)</span> that is <span class="process-math">\(t\ge k\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(i) <span class="process-math">\(k\)</span> trails suffice.</em> Label the odd vertices and split them into <span class="process-math">\(k\)</span> pairs <span class="process-math">\(\{u_1,w_1\},\dots,\{u_k,w_k\}\)</span> in any way. Form <span class="process-math">\(G^{*}\)</span> by adding <span class="process-math">\(k\)</span> new edges <span class="process-math">\(e_1^{*},\dots,e_k^{*}\text{,}\)</span> with <span class="process-math">\(e_i^{*}\)</span> joining <span class="process-math">\(u_i\)</span> and <span class="process-math">\(w_i\text{.}\)</span>
+</div>
+<ul class="disc" id="L20-thm-ktrails-3-2-10">
+<li>
+<div class="para">Every odd vertex of <span class="process-math">\(G\)</span> receives exactly one new edge, so becomes even; every even vertex receives none. And <span class="process-math">\(G^{*}\)</span> is connected. So <span class="process-math">\(G^{*}\)</span> is Eulerian; let <span class="process-math">\(W^{*}\)</span> be an Euler circuit.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(W^{*}\)</span> contains the <span class="process-math">\(k\)</span> new edges. Deleting them from the closed trail <span class="process-math">\(W^{*}\)</span> cuts it into exactly <span class="process-math">\(k\)</span> consecutive pieces. Each piece is non-empty: two new edges cannot be consecutive in <span class="process-math">\(W^{*}\text{,}\)</span> since consecutive edges share a vertex and no two new edges do (the pairs are disjoint).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">Each piece is a trail in <span class="process-math">\(G\)</span> (a piece of a trail, containing no new edge), and every edge of <span class="process-math">\(G\)</span> lies in exactly one piece.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">The ends of the pieces are exactly the ends of the deleted edges — the <span class="process-math">\(2k\)</span> odd vertices, each appearing once.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-thm-ktrails-3-2-10-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">So the <span class="process-math">\(k\)</span> pieces are the required trails.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-thm-ktrails-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 20.7.1.1"><a tabindex="-1" href="#L20-thm-ktrails-3" title="Copy heading and permalink for Proof 20.7.1.1" aria-label="Copy heading and permalink for Proof 20.7.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20.html#L20-thm-ktrails">In Context</a></span>
+</body>
+</html>

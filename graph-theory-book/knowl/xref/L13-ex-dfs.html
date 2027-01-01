@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Running DFS.</span>
+</h2>
+<div class="para">Same graph <span class="process-math">\(G\text{,}\)</span> starting at <span class="process-math">\(a\)</span> and again breaking ties alphabetically. We record every step.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-dfs-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">step</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">at</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">unlabelled neighbours</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">action</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">edge added</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="l m b0 r0 l0 t0 lines">—</td>
+<td class="l m b0 r0 l0 t0 lines">—</td>
+<td class="l m b0 r0 l0 t0 lines">label <span class="process-math">\(a\)</span> as <span class="process-math">\(1\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">—</td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(a\)</span> <span class="process-math">\((1)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(b,c,d\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(b\text{,}\)</span> label <span class="process-math">\(2\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(ab\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(b\)</span> <span class="process-math">\((2)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(e\text{,}\)</span> label <span class="process-math">\(3\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(be\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(e\)</span> <span class="process-math">\((3)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(f\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(f\text{,}\)</span> label <span class="process-math">\(4\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(ef\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(f\)</span> <span class="process-math">\((4)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(c,h\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(c\text{,}\)</span> label <span class="process-math">\(5\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(fc\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(c\)</span> <span class="process-math">\((5)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(g\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(g\text{,}\)</span> label <span class="process-math">\(6\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(cg\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(g\)</span> <span class="process-math">\((6)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(d,h\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(d\text{,}\)</span> label <span class="process-math">\(7\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(gd\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(d\)</span> <span class="process-math">\((7)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><em class="emphasis">none</em></td>
+<td class="l m b0 r0 l0 t0 lines">back up to <span class="process-math">\(g\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">—</td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(g\)</span> <span class="process-math">\((6)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(h\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">go to <span class="process-math">\(h\text{,}\)</span> label <span class="process-math">\(8\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(gh\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">10</td>
+<td class="l m b1 r0 l0 t0 lines">
+<span class="process-math">\(h\)</span> <span class="process-math">\((8)\)</span>
+</td>
+<td class="l m b1 r0 l0 t0 lines">
+<em class="emphasis">none</em>; and <span class="process-math">\(i=n=8\)</span>
+</td>
+<td class="l m b1 r0 l0 t0 lines">stop</td>
+<td class="l m b1 r0 l0 t0 lines">—</td>
+</tr>
+</table></div>
+<div class="para">
+<em class="alert">Key decisions.</em> At <span class="process-math">\(f\)</span> choose unvisited <span class="process-math">\(c\)</span> before <span class="process-math">\(h\text{.}\)</span> At <span class="process-math">\(d\)</span> both neighbours are already labelled, so backtrack to <span class="process-math">\(g\text{,}\)</span> then visit <span class="process-math">\(h\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-dfs-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Output.</em> The depth-first labelling is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-rem-counts.html">
+\begin{equation*}
+a\!:\!1,\quad b\!:\!2,\quad e\!:\!3,\quad f\!:\!4,\quad c\!:\!5,\quad g\!:\!6,\quad d\!:\!7,\quad h\!:\!8,
+\end{equation*}
+</div>
+<div class="para">and the tree has edges</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-rem-counts.html">
+\begin{equation*}
+E(T_{\mathrm{DFS}})=\{ab,\;be,\;ef,\;fc,\;cg,\;gd,\;gh\},
+\end{equation*}
+</div>
+<div class="para">seven of them ✓. The chords are <span class="process-math">\(ac\text{,}\)</span> <span class="process-math">\(ad\)</span> and <span class="process-math">\(fh\)</span> — again three, as Remark <a href="L13.html#L13-rem-counts" class="xref" data-knowl="./knowl/xref/L13-rem-counts.html" data-reveal-label="Reveal" data-close-label="Close" title="Remark 13.3.6: Counting cycles and cuts; why exchange matters">13.3.6</a> requires.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-dfs-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Contrast with BFS.</em> The BFS tree of Example <a href="L13.html#L13-ex-bfs" class="xref" data-knowl="./knowl/xref/L13-ex-bfs.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 13.4.1: Running BFS">13.4.1</a> was <em class="emphasis">bushy</em>: the root had three children and the tree had depth <span class="process-math">\(3\text{.}\)</span> The DFS tree is <em class="emphasis">stringy</em>: it is essentially one long path <span class="process-math">\(a\,b\,e\,f\,c\,g\)</span> with two branches hanging off <span class="process-math">\(g\text{.}\)</span> Same graph, same starting vertex — utterly different trees. Figure <a href="L13.html#L13-fig-bfsdfs" class="xref" data-knowl="./knowl/xref/L13-fig-bfsdfs.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 13.4.1">13.4.1</a> shows them side by side.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-dfs-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 13.4.2: Running DFS"><a tabindex="-1" href="#L13-ex-dfs" title="Copy heading and permalink for Example 13.4.2: Running DFS" aria-label="Copy heading and permalink for Example 13.4.2: Running DFS">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L13.html#L13-ex-dfs">In Context</a></span>
+</body>
+</html>

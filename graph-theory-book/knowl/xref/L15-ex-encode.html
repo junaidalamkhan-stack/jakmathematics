@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">15.5.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Encoding a tree.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(T\)</span> be the tree on <span class="process-math">\(\{1,2,\dots,8\}\)</span> of Figure <a href="L15.html#L15-fig-prufer" class="xref" data-knowl="./knowl/xref/L15-fig-prufer.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 15.5.1">15.5.1</a>, with edges</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L15-fig-prufer.html">
+\begin{equation*}
+E(T)=\{14,\;24,\;34,\;45,\;56,\;67,\;68\}.
+\end{equation*}
+</div>
+<div class="para">Its degrees are <span class="process-math">\(d(4)=4\text{,}\)</span> <span class="process-math">\(d(6)=3\text{,}\)</span> <span class="process-math">\(d(5)=2\)</span> and <span class="process-math">\(d(1)=d(2)=d(3)=d(7)=d(8)=1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-encode-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We run the algorithm, recording each step.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-encode-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">step</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">leaves now</em></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">smallest</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">neighbour</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">sequence so far</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(1,2,3,7,8\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((4)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(2,3,7,8\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((4,4)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(3,7,8\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((4,4,4)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4,7,8\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((4,4,4,5)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(5,7,8\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(6\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((4,4,4,5,6)\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">6</td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(7,8\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(7\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(6\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\((4,4,4,5,6,6)\)</span></td>
+</tr>
+</table></div>
+<div class="para">
+<em class="alert">Comments on the interesting steps.</em> After step 3 the vertex <span class="process-math">\(4\)</span> has lost the neighbours <span class="process-math">\(1,2,3\)</span> and retains only <span class="process-math">\(5\text{,}\)</span> so <span class="process-math">\(4\)</span> has <em class="emphasis">become</em> a leaf and joins the list. Similarly <span class="process-math">\(5\)</span> becomes a leaf after step 4. After step 6 only the vertices <span class="process-math">\(6\)</span> and <span class="process-math">\(8\)</span> remain, so we stop.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-encode-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">The result.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+P(T)=(4,4,4,5,6,6),
+\end{equation*}
+</div>
+<div class="para">of length <span class="process-math">\(6=8-2\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-encode-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">An observation to remember.</em> Count how often each label appears:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L15-thm-degcount.html">
+\begin{equation*}
+4 \text{ appears } 3 \text{ times},\quad 5 \text{ appears } 1,\quad 6 \text{ appears } 2,\quad 1,2,3,7,8 \text{ appear } 0 \text{ times}.
+\end{equation*}
+</div>
+<div class="para">Compare with the degrees: <span class="process-math">\(d(4)=4\text{,}\)</span> <span class="process-math">\(d(5)=2\text{,}\)</span> <span class="process-math">\(d(6)=3\text{,}\)</span> and the rest have degree <span class="process-math">\(1\text{.}\)</span> In every case,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L15-thm-degcount.html">
+\begin{equation*}
+(\text{number of appearances of } v)=d(v)-1 .
+\end{equation*}
+</div>
+<div class="para">Theorem <a href="L15.html#L15-thm-degcount" class="xref" data-knowl="./knowl/xref/L15-thm-degcount.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 15.5.4: How often a label appears">15.5.4</a> proves this always holds. In particular the labels that never appear are exactly the leaves.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-encode-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 15.5.3: Encoding a tree"><a tabindex="-1" href="#L15-ex-encode" title="Copy heading and permalink for Example 15.5.3: Encoding a tree" aria-label="Copy heading and permalink for Example 15.5.3: Encoding a tree">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15.html#L15-ex-encode">In Context</a></span>
+</body>
+</html>

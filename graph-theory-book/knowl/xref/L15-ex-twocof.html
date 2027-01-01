@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">15.2.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two cofactors of the same Laplacian.</span>
+</h2>
+<div class="para">Take <span class="process-math">\(L=L(G)\)</span> from Example <a href="L15.html#L15-ex-buildlap" class="xref" data-knowl="./knowl/xref/L15-ex-buildlap.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 15.2.3: Building L for a multigraph">15.2.3</a>. We compute two different cofactors and compare.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-twocof-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The <span class="process-math">\((1,1)\)</span>-cofactor.</em> Delete row <span class="process-math">\(1\)</span> and column <span class="process-math">\(1\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+C_{11}=(-1)^{1+1}\det\begin{pmatrix}5&amp;-3&amp;-1\\ -3&amp;4&amp;-1\\ -1&amp;-1&amp;4\end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">Expand along the first row:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \det &amp;= 5\det\begin{pmatrix}4&amp;-1\\-1&amp;4\end{pmatrix} -(-3)\det\begin{pmatrix}-3&amp;-1\\-1&amp;4\end{pmatrix} +(-1)\det\begin{pmatrix}-3&amp;4\\-1&amp;-1\end{pmatrix}\\[3pt] &amp;= 5\bigl(16-1\bigr)+3\bigl(-12-1\bigr)-\bigl(3+4\bigr)\\ &amp;= 5(15)+3(-13)-7\\ &amp;= 75-39-7 \;=\; 29 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(C_{11}=29\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-twocof-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The <span class="process-math">\((3,2)\)</span>-cofactor.</em> Delete row <span class="process-math">\(3\)</span> and column <span class="process-math">\(2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+C_{32}=(-1)^{3+2}\det\begin{pmatrix}3&amp;0&amp;-2\\ -1&amp;-3&amp;-1\\ -2&amp;-1&amp;4\end{pmatrix} =-\det\begin{pmatrix}3&amp;0&amp;-2\\ -1&amp;-3&amp;-1\\ -2&amp;-1&amp;4\end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">Expand along the first row:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{aligned} \det &amp;= 3\det\begin{pmatrix}-3&amp;-1\\-1&amp;4\end{pmatrix} -0+(-2)\det\begin{pmatrix}-1&amp;-3\\-2&amp;-1\end{pmatrix}\\ &amp;= 3(-12-1)-2\bigl(1-6\bigr)\\ &amp;= 3(-13)-2(-5)=-39+10=-29 . \end{aligned}
+\end{equation*}
+</div>
+<div class="para">Hence <span class="process-math">\(C_{32}=-(-29)=29\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-twocof-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">The two agree.</em> That is no coincidence, and Theorem <a href="L15.html#L15-thm-allcof" class="xref" data-knowl="./knowl/xref/L15-thm-allcof.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 15.2.6: All cofactors of the Laplacian are equal">15.2.6</a> explains it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-twocof-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 15.2.5: Two cofactors of the same Laplacian"><a tabindex="-1" href="#L15-ex-twocof" title="Copy heading and permalink for Example 15.2.5: Two cofactors of the same Laplacian" aria-label="Copy heading and permalink for Example 15.2.5: Two cofactors of the same Laplacian">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15.html#L15-ex-twocof">In Context</a></span>
+</body>
+</html>

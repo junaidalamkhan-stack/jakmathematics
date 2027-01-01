@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">26.5.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A closure computed step by step.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be the graph of Figure <a href="L26.html#L26-fig-closure" class="xref" data-knowl="./knowl/xref/L26-fig-closure.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 26.5.1">26.5.1</a>(a), with <span class="process-math">\(n=6\)</span> vertices and <span class="process-math">\(11\)</span> edges:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L26-fig-closure.html">
+\begin{equation*}
+ab,\;ac,\;ad,\;bc,\;bd,\;cd,\;ea,\;eb,\;ec,\;fa,\;fd .
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(\{a,b,c,d\}\)</span> is a <span class="process-math">\(K_4\text{,}\)</span> the vertex <span class="process-math">\(e\)</span> is joined to <span class="process-math">\(a,b,c\text{,}\)</span> and <span class="process-math">\(f\)</span> is joined to <span class="process-math">\(a,d\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Round 0: degrees and non-adjacent pairs.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+d(a)=5,\quad d(b)=d(c)=d(d)=4,\quad d(e)=3,\quad d(f)=2 .
+\end{equation*}
+</div>
+<div class="para">The missing edges are <span class="process-math">\(de\text{,}\)</span> <span class="process-math">\(bf\text{,}\)</span> <span class="process-math">\(cf\text{,}\)</span> <span class="process-math">\(ef\text{.}\)</span> Their current degree sums, against the threshold <span class="process-math">\(n=6\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+de:\ 4+3=7\ \checkmark\qquad bf:\ 4+2=6\ \checkmark\qquad cf:\ 4+2=6\ \checkmark\qquad ef:\ 3+2=5\ \times .
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Ore’s condition fails</em> (because of <span class="process-math">\(ef\)</span>), and so does Dirac’s (<span class="process-math">\(d(f)=2&lt;3\)</span>). Neither theorem applies. But the closure keeps going.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1: add <span class="process-math">\(de\text{.}\)</span></em> Now <span class="process-math">\(d(d)=5\text{,}\)</span> <span class="process-math">\(d(e)=4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: add <span class="process-math">\(bf\text{.}\)</span></em> Now <span class="process-math">\(d(b)=5\text{,}\)</span> <span class="process-math">\(d(f)=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: add <span class="process-math">\(cf\text{.}\)</span></em> Now <span class="process-math">\(d(c)=5\text{,}\)</span> <span class="process-math">\(d(f)=4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: re-examine <span class="process-math">\(ef\text{.}\)</span></em> Its degree sum is now <span class="process-math">\(d(e)+d(f)=4+4=8\ge6\text{.}\)</span> Add <span class="process-math">\(ef\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Result.</em> Every pair is now adjacent: <span class="process-math">\(\operatorname{cl}(G)=K_6\text{.}\)</span> By the Bondy–Chvátal theorem below, <span class="process-math">\(G\)</span> is Hamiltonian.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">A Hamiltonian cycle of <span class="process-math">\(G\)</span> itself</em>, for reassurance: <span class="process-math">\(f\,a\,e\,b\,c\,d\,f\text{,}\)</span> with edges <span class="process-math">\(fa,ae,eb,bc,cd,df\)</span> — all original edges of <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L26-ex-closure-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 26.5.2: A closure computed step by step"><a tabindex="-1" href="#L26-ex-closure" title="Copy heading and permalink for Example 26.5.2: A closure computed step by step" aria-label="Copy heading and permalink for Example 26.5.2: A closure computed step by step">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L26.html#L26-ex-closure">In Context</a></span>
+</body>
+</html>

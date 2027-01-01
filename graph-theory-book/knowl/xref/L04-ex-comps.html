@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.5.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the components of a disconnected graph.</span>
+</h2>
+<div class="para">We compute the components of the graph <span class="process-math">\(H'\)</span> of Figure <a href="L04.html#L04-fig-conn" class="xref" data-knowl="./knowl/xref/L04-fig-conn.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 4.5.1">4.5.1</a>(b) directly from Definition <a href="L04.html#L04-def-component" class="xref" data-knowl="./knowl/xref/L04-def-component.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 4.5.4: Component; the number c(G)">4.5.4</a>, by starting at a vertex and repeatedly asking “where can I reach in one more edge?”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-comps-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Start at <span class="process-math">\(r\text{.}\)</span></em> From <span class="process-math">\(r\)</span> we can reach <span class="process-math">\(s\)</span> (via the edge <span class="process-math">\(rs\)</span>) and <span class="process-math">\(t\)</span> (via <span class="process-math">\(rt\)</span>). From <span class="process-math">\(s\)</span> there is no further edge; from <span class="process-math">\(t\)</span> there is no further edge. The process stops, so <span class="process-math">\(C(r)=\{r,s,t\}\text{,}\)</span> and the first component consists of these three vertices with the two edges <span class="process-math">\(rs, rt\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-comps-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Start at <span class="process-math">\(u\text{,}\)</span> a vertex not yet used.</em> From <span class="process-math">\(u\)</span> we reach <span class="process-math">\(v\text{;}\)</span> from <span class="process-math">\(v\)</span> we reach <span class="process-math">\(w\)</span> and <span class="process-math">\(x\text{;}\)</span> from <span class="process-math">\(w\)</span> we reach <span class="process-math">\(y\text{;}\)</span> from <span class="process-math">\(x\)</span> we reach <span class="process-math">\(y\)</span> (already found). The process stops, so <span class="process-math">\(C(u)=\{u,v,w,x,y\}\text{,}\)</span> giving a second component with the five edges <span class="process-math">\(uv,vw,vx,xy,wy\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-comps-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Start at <span class="process-math">\(p\text{,}\)</span> again not yet used.</em> From <span class="process-math">\(p\)</span> we reach <span class="process-math">\(q\text{,}\)</span> and no further. So <span class="process-math">\(C(p)=\{p,q\}\text{,}\)</span> a third component.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-comps-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Every vertex of <span class="process-math">\(H'\)</span> has now been placed in exactly one piece, so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L04-fig-comps.html">
+\begin{equation*}
+c(H')=3 .
+\end{equation*}
+</div>
+<div class="para">The three components are drawn separately in Figure <a href="L04.html#L04-fig-comps" class="xref" data-knowl="./knowl/xref/L04-fig-comps.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 4.5.2">4.5.2</a>. Observe two features that the next theorem will explain: the three vertex sets are <em class="emphasis">pairwise disjoint</em>, and their <em class="emphasis">union is all of</em> <span class="process-math">\(V(H')\text{.}\)</span> That is, the components partition the vertex set.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-ex-comps-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.5.5: Finding the components of a disconnected graph"><a tabindex="-1" href="#L04-ex-comps" title="Copy heading and permalink for Example 4.5.5: Finding the components of a disconnected graph" aria-label="Copy heading and permalink for Example 4.5.5: Finding the components of a disconnected graph">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04.html#L04-ex-comps">In Context</a></span>
+</body>
+</html>

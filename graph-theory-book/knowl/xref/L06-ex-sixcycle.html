@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two drawings of a six-cycle.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> be the graphs of Figure <a href="L06.html#L06-fig-sixcycle" class="xref" data-knowl="./knowl/xref/L06-fig-sixcycle.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 6.4.1">6.4.1</a>, with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L06-fig-sixcycle.html">
+\begin{equation*}
+V(G)=\{v_1,\dots,v_6\},\quad E(G)=\{v_1v_2,\,v_2v_3,\,v_3v_4,\,v_4v_5,\,v_5v_6,\,v_6v_1\},
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L06-fig-sixcycle.html">
+\begin{equation*}
+V(H)=\{u_1,\dots,u_6\},\quad E(H)=\{u_1u_2,\,u_2u_3,\,u_3u_4,\,u_4u_5,\,u_5u_6,\,u_6u_1\}.
+\end{equation*}
+</div>
+<div class="para">The drawings look nothing alike: <span class="process-math">\(G\)</span> is a tidy hexagon, <span class="process-math">\(H\)</span> a zigzag. We claim <span class="process-math">\(G\cong H\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1: preliminary checks.</em> <span class="process-math">\(v(G)=v(H)=6\)</span> and <span class="process-math">\(e(G)=e(H)=6\text{.}\)</span> Every vertex has degree <span class="process-math">\(2\)</span> in both graphs. Nothing rules out an isomorphism, so we look for one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: propose the map.</em> Define <span class="process-math">\(f(v_i)=u_i\)</span> for <span class="process-math">\(i=1,2,\dots,6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: <span class="process-math">\(f\)</span> is a bijection.</em> Distinct subscripts give distinct images, so <span class="process-math">\(f\)</span> is one-one; and every <span class="process-math">\(u_i\)</span> is hit, so <span class="process-math">\(f\)</span> is onto.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: verify the edges.</em> Since <span class="process-math">\(e(G)=e(H)=6\text{,}\)</span> Lemma <a href="L06.html#L06-lem-edgebij" class="xref" data-knowl="./knowl/xref/L06-lem-edgebij.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 6.2.4: Edges to edges is enough, provided the sizes match">6.2.4</a> applies and it suffices to check the six edges:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">edge of</em> <span class="process-math">\(G\)</span>
+</th>
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">image under</em> <span class="process-math">\(f\)</span>
+</th>
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">in</em> <span class="process-math">\(E(H)\text{?}\)</span>
+</th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_1v_2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(u_1u_2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_2v_3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(u_2u_3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_3v_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(u_3u_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_4v_5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(u_4u_5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_5v_6\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(u_5u_6\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">yes ✓</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(v_6v_1\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(u_6u_1\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">yes ✓</td>
+</tr>
+</table></div>
+<div class="para">All six edges of <span class="process-math">\(G\)</span> are carried to edges of <span class="process-math">\(H\text{,}\)</span> so by Lemma <a href="L06.html#L06-lem-edgebij" class="xref" data-knowl="./knowl/xref/L06-lem-edgebij.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 6.2.4: Edges to edges is enough, provided the sizes match">6.2.4</a> <span class="process-math">\(f\)</span> is an isomorphism and <span class="process-math">\(G\cong H\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 5 (optional, but instructive): the non-edges.</em> Had we not invoked the lemma we would need to check the <span class="process-math">\(\binom{6}{2}-6=9\)</span> non-edges as well: <span class="process-math">\(v_1v_3\mapsto u_1u_3\notin E(H)\)</span> ✓, <span class="process-math">\(v_1v_4\mapsto u_1u_4\notin E(H)\)</span> ✓, and so on for <span class="process-math">\(v_1v_5\text{,}\)</span> <span class="process-math">\(v_2v_4\text{,}\)</span> <span class="process-math">\(v_2v_5\text{,}\)</span> <span class="process-math">\(v_2v_6\text{,}\)</span> <span class="process-math">\(v_3v_5\text{,}\)</span> <span class="process-math">\(v_3v_6\text{,}\)</span> <span class="process-math">\(v_4v_6\text{.}\)</span> All nine pass. Nine checks avoided is exactly the saving Lemma <a href="L06.html#L06-lem-edgebij" class="xref" data-knowl="./knowl/xref/L06-lem-edgebij.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 6.2.4: Edges to edges is enough, provided the sizes match">6.2.4</a> promised.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Moral.</em> Both graphs are the cycle <span class="process-math">\(C_6\)</span> — with different names for the vertices and very different drawings. Two graphs can look utterly unlike and still be isomorphic; the drawing carries no information.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-ex-sixcycle-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.4.1: Two drawings of a six-cycle"><a tabindex="-1" href="#L06-ex-sixcycle" title="Copy heading and permalink for Example 6.4.1: Two drawings of a six-cycle" aria-label="Copy heading and permalink for Example 6.4.1: Two drawings of a six-cycle">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L06.html#L06-ex-sixcycle">In Context</a></span>
+</body>
+</html>

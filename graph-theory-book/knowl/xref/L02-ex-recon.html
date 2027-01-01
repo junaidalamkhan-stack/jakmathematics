@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.6.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Reconstructing a multigraph from its adjacency matrix.</span>
+</h2>
+<div class="para logical">
+<div class="para">Suppose we are told only that a multigraph <span class="process-math">\(G\)</span> has</div>
+<div class="displaymath process-math">
+\begin{equation*}
+A(G)=\begin{pmatrix} 0&amp;2&amp;1&amp;0&amp;1\\ 2&amp;0&amp;1&amp;0&amp;0\\ 1&amp;1&amp;0&amp;3&amp;2\\ 0&amp;0&amp;3&amp;0&amp;0\\ 1&amp;0&amp;2&amp;0&amp;0 \end{pmatrix}.
+\end{equation*}
+</div>
+<div class="para">Draw a diagram of <span class="process-math">\(G\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-ex-recon-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1: check the matrix is admissible.</em> It is <span class="process-math">\(5\times5\)</span> with non-negative integer entries, it is symmetric (compare <span class="process-math">\((1,3)=1\)</span> with <span class="process-math">\((3,1)=1\text{,}\)</span> <span class="process-math">\((3,5)=2\)</span> with <span class="process-math">\((5,3)=2\text{,}\)</span> and so on), and its diagonal is zero. By Theorem <a href="L02.html#L02-thm-adjrecon" class="xref" data-knowl="./knowl/xref/L02-thm-adjrecon.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.6.5: Every admissible matrix comes from a multigraph">2.6.5</a> a multigraph with this adjacency matrix exists, and the proof tells us how to build it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-ex-recon-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: read off the order.</em> The matrix is <span class="process-math">\(5\times5\text{,}\)</span> so <span class="process-math">\(v(G)=5\text{;}\)</span> name the vertices <span class="process-math">\(v_1,\dots,v_5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-ex-recon-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 3: read the entries above the diagonal</em> — these suffice, by symmetry:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{llll} a_{12}=2: &amp; \text{two edges } v_1v_2, \qquad &amp; a_{13}=1: &amp; \text{one edge } v_1v_3,\\ a_{14}=0: &amp; \text{no edge } v_1v_4, &amp; a_{15}=1: &amp; \text{one edge } v_1v_5,\\ a_{23}=1: &amp; \text{one edge } v_2v_3, &amp; a_{24}=0,\ a_{25}=0: &amp; \text{none},\\ a_{34}=3: &amp; \text{three edges } v_3v_4, &amp; a_{35}=2: &amp; \text{two edges } v_3v_5,\\ a_{45}=0: &amp; \text{none}. &amp;&amp; \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-ex-recon-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: count the edges as a check.</em> Adding the entries above the diagonal:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L02-thm-adjprops.html">
+\begin{equation*}
+e(G)=2+1+0+1+1+0+0+3+2+0=10 .
+\end{equation*}
+</div>
+<div class="para">(Equivalently, by Theorem <a href="L02.html#L02-thm-adjprops" class="xref" data-knowl="./knowl/xref/L02-thm-adjprops.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.6.4: Basic properties of the adjacency matrix">2.6.4</a>(4), the sum of <em class="emphasis">all</em> entries is <span class="process-math">\(20=2\cdot 10\text{.}\)</span>) So <span class="process-math">\(G\)</span> is a <span class="process-math">\((5,10)\)</span>-multigraph.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-ex-recon-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 5: draw.</em> Figure <a href="L02.html#L02-fig-recon" class="xref" data-knowl="./knowl/xref/L02-fig-recon.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 2.6.2">2.6.2</a> shows the result. Any other drawing with the same joining data is equally correct — remember Remark <a href="L02.html#L02-rem-picture" class="xref" data-knowl="./knowl/xref/L02-rem-picture.html" data-reveal-label="Reveal" data-close-label="Close" title="Remark 2.3.6: Common misconception: “the picture is the graph”">2.3.6</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-ex-recon-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.6.6: Reconstructing a multigraph from its adjacency matrix"><a tabindex="-1" href="#L02-ex-recon" title="Copy heading and permalink for Example 2.6.6: Reconstructing a multigraph from its adjacency matrix" aria-label="Copy heading and permalink for Example 2.6.6: Reconstructing a multigraph from its adjacency matrix">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L02.html#L02-ex-recon">In Context</a></span>
+</body>
+</html>

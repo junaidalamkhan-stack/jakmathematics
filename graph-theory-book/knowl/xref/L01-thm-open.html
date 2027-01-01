@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The open version.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be a multigraph, and suppose <span class="process-math">\(G\)</span> has a route which uses every edge exactly once and which starts at a vertex <span class="process-math">\(u\)</span> and finishes at a different vertex <span class="process-math">\(w\text{.}\)</span> Then <span class="process-math">\(u\)</span> and <span class="process-math">\(w\)</span> are odd, and every other vertex of <span class="process-math">\(G\)</span> is even. In particular <span class="process-math">\(G\)</span> has <em class="alert">exactly two</em> odd vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-open-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 1.5.1: The open version"><a tabindex="-1" href="#L01-thm-open" title="Copy heading and permalink for Theorem 1.5.1: The open version" aria-label="Copy heading and permalink for Theorem 1.5.1: The open version">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">As in the proof of Theorem <a href="L01.html#L01-thm-parity" class="xref" data-knowl="./knowl/xref/L01-thm-parity.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 1.4.2: Euler’s parity condition">1.4.2</a>, each edge incident with a vertex <span class="process-math">\(v\)</span> is used exactly once by the route, either as an arrival at <span class="process-math">\(v\)</span> or as a departure from <span class="process-math">\(v\text{,}\)</span> so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L01-thm-parity.html">
+\begin{equation*}
+d(v)=(\text{arrivals at } v)+(\text{departures from } v).
+\end{equation*}
+</div>
+<div class="para">It remains to compare the two counts, and now there are three cases rather than two.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-open-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Case 1: <span class="process-math">\(v\notin\{u,w\}\text{.}\)</span></em> The route neither begins nor ends at <span class="process-math">\(v\text{,}\)</span> so every arrival at <span class="process-math">\(v\)</span> is followed by a departure and every departure is preceded by an arrival. The two counts are equal, say both <span class="process-math">\(t\text{,}\)</span> and <span class="process-math">\(d(v)=2t\)</span> is even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-open-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Case 2: <span class="process-math">\(v=u\text{.}\)</span></em> The route begins at <span class="process-math">\(u\)</span> with a departure that is preceded by no arrival. Every later visit to <span class="process-math">\(u\)</span> consists of an arrival followed by a departure (the journey does not stop at <span class="process-math">\(u\text{,}\)</span> since it stops at <span class="process-math">\(w\ne u\)</span>). So if there are <span class="process-math">\(k\)</span> later visits,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{departures}=k+1,\qquad \text{arrivals}=k,\qquad d(u)=(k+1)+k=2k+1,
+\end{equation*}
+</div>
+<div class="para">which is odd.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-open-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Case 3: <span class="process-math">\(v=w\text{.}\)</span></em> Symmetrically, the route ends at <span class="process-math">\(w\)</span> with an arrival followed by no departure, and every earlier visit pairs up. So <span class="process-math">\(d(w)=k+(k+1)=2k+1\)</span> for some <span class="process-math">\(k\ge0\text{,}\)</span> which is odd.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-open-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Hence exactly the two vertices <span class="process-math">\(u\)</span> and <span class="process-math">\(w\)</span> are odd, and all others are even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-open-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.5.1.1"><a tabindex="-1" href="#L01-thm-open-3" title="Copy heading and permalink for Proof 1.5.1.1" aria-label="Copy heading and permalink for Proof 1.5.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L01.html#L01-thm-open">In Context</a></span>
+</body>
+</html>

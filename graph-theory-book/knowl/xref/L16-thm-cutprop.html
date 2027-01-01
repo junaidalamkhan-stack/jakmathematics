@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">16.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The cut property (the exchange argument).</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected weighted graph. Suppose</div>
+<ul class="disc" id="L16-thm-cutprop-2-1-2">
+<li>
+<div class="para">
+<span class="process-math">\(F\subseteq E(G)\)</span> is a set of edges contained in some minimum spanning tree of <span class="process-math">\(G\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L16-thm-cutprop-2-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\bigl(S,V(G)\setminus S\bigr)\)</span> is a cut which <span class="process-math">\(F\)</span> respects (no edge of <span class="process-math">\(F\)</span> crosses it);<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L16-thm-cutprop-2-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(e\)</span> is a crossing edge of <em class="emphasis">smallest weight</em> among all crossing edges.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-2-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L16-thm-cutprop-2-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Then <span class="process-math">\(F\cup\{e\}\)</span> is contained in some minimum spanning tree of <span class="process-math">\(G\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 16.4.3: The cut property (the exchange argument)"><a tabindex="-1" href="#L16-thm-cutprop" title="Copy heading and permalink for Theorem 16.4.3: The cut property (the exchange argument)" aria-label="Copy heading and permalink for Theorem 16.4.3: The cut property (the exchange argument)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">By hypothesis there is a minimum spanning tree <span class="process-math">\(T\)</span> with <span class="process-math">\(F\subseteq E(T)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Case 1: <span class="process-math">\(e\in E(T)\text{.}\)</span></em> Then <span class="process-math">\(F\cup\{e\}\subseteq E(T)\)</span> and we are done, taking the same tree <span class="process-math">\(T\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Case 2: <span class="process-math">\(e\notin E(T)\text{.}\)</span></em> We build a new tree.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 1: find the cycle.</em> By the edge-exchange theorem of Lecture 13, the graph <span class="process-math">\(T+e\)</span> contains exactly one cycle, the fundamental cycle <span class="process-math">\(C=C_T(e)\text{,}\)</span> consisting of <span class="process-math">\(e\)</span> together with the unique path of <span class="process-math">\(T\)</span> joining the two ends of <span class="process-math">\(e\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 2: find a second crossing edge.</em> The edge <span class="process-math">\(e\)</span> crosses the cut, and <span class="process-math">\(e\)</span> lies on <span class="process-math">\(C\text{;}\)</span> so by Lemma <a href="L16.html#L16-lem-even" class="xref" data-knowl="./knowl/xref/L16-lem-even.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 16.4.2: A cycle crosses a cut an even number of times">16.4.2</a> some other edge <span class="process-math">\(f\)</span> of <span class="process-math">\(C\)</span> also crosses the cut. Note <span class="process-math">\(f\ne e\)</span> and <span class="process-math">\(f\in E(T)\text{,}\)</span> since <span class="process-math">\(e\)</span> is the only edge of <span class="process-math">\(C\)</span> outside <span class="process-math">\(T\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 3: <span class="process-math">\(f\notin F\text{.}\)</span></em> This is where the hypothesis that <span class="process-math">\(F\)</span> respects the cut is used: <span class="process-math">\(f\)</span> crosses the cut, and no edge of <span class="process-math">\(F\)</span> does, so <span class="process-math">\(f\)</span> cannot belong to <span class="process-math">\(F\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 4: exchange.</em> Put</div>
+<div class="displaymath process-math">
+\begin{equation*}
+T'=T+e-f .
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(f\)</span> lies on the cycle <span class="process-math">\(C\)</span> of <span class="process-math">\(T+e\text{,}\)</span> Lecture 13 tells us <span class="process-math">\(T'\)</span> is again a spanning tree of <span class="process-math">\(G\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Step 5: compare the weights.</em> Both <span class="process-math">\(e\)</span> and <span class="process-math">\(f\)</span> cross the cut, and <span class="process-math">\(e\)</span> was chosen to be of minimum weight among crossing edges, so <span class="process-math">\(w(e)\le w(f)\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w(T')=w(T)+w(e)-w(f)\ \le\ w(T).
+\end{equation*}
+</div>
+<div class="para">But <span class="process-math">\(T\)</span> is a <em class="emphasis">minimum</em> spanning tree, so no spanning tree can weigh less than <span class="process-math">\(T\text{;}\)</span> in particular <span class="process-math">\(w(T')\ge w(T)\text{.}\)</span> The two inequalities force</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w(T')=w(T),
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(T'\)</span> is also a minimum spanning tree. (Incidentally this shows <span class="process-math">\(w(e)=w(f)\text{.}\)</span>)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Step 6: check <span class="process-math">\(T'\)</span> contains what we need.</em> We have <span class="process-math">\(e\in E(T')\)</span> by construction. And <span class="process-math">\(F\subseteq E(T')\text{:}\)</span> every edge of <span class="process-math">\(F\)</span> was in <span class="process-math">\(T\text{,}\)</span> and the only edge removed was <span class="process-math">\(f\text{,}\)</span> which by Step 3 is not in <span class="process-math">\(F\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So <span class="process-math">\(F\cup\{e\}\subseteq E(T')\)</span> with <span class="process-math">\(T'\)</span> a minimum spanning tree, as required.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-thm-cutprop-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 16.4.3.1"><a tabindex="-1" href="#L16-thm-cutprop-3" title="Copy heading and permalink for Proof 16.4.3.1" aria-label="Copy heading and permalink for Proof 16.4.3.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L16.html#L16-thm-cutprop">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14.6.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Four reduction rules.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a multigraph.</div>
+<ol class="decimal" style="list-style: ptx-marker-9;" id="L14-thm-rules-2-1-2">
+<li>
+<div class="para">
+<em class="alert">Bridges.</em> If <span class="process-math">\(e\)</span> is a bridge of <span class="process-math">\(G\text{,}\)</span> then <span class="process-math">\(\tau(G)=\tau(G\cdot e)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#L14-thm-rules-2-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="alert">Parallel bundles.</em> Suppose <span class="process-math">\(u\)</span> and <span class="process-math">\(v\)</span> are joined by exactly <span class="process-math">\(k\ge1\)</span> parallel edges, and let <span class="process-math">\(G'\)</span> be obtained from <span class="process-math">\(G\)</span> by replacing that bundle with a single edge <span class="process-math">\(e\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau(G)=k\,\tau(G'\cdot e)+\tau(G'-e).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#L14-thm-rules-2-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="alert">Vertex gluing.</em> <span class="process-math">\(\tau(H_1\bullet H_2)=\tau(H_1)\tau(H_2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-2-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#L14-thm-rules-2-1-2-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="alert">Subdivision.</em> Let <span class="process-math">\(G(e)\)</span> be obtained from <span class="process-math">\(G\)</span> by inserting a new vertex of degree <span class="process-math">\(2\)</span> in the middle of the edge <span class="process-math">\(e\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau\bigl(G(e)\bigr)=\tau(G)+\tau(G-e).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-2-1-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#L14-thm-rules-2-1-2-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 14.6.1: Four reduction rules"><a tabindex="-1" href="#L14-thm-rules" title="Copy heading and permalink for Theorem 14.6.1: Four reduction rules" aria-label="Copy heading and permalink for Theorem 14.6.1: Four reduction rules">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="alert">(R1)</em> If <span class="process-math">\(e\)</span> is a bridge then <span class="process-math">\(G-e\)</span> is disconnected, so <span class="process-math">\(\tau(G-e)=0\)</span> by Theorem <a href="L14.html#L14-thm-easy" class="xref" data-knowl="./knowl/xref/L14-thm-easy.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 14.2.4: Four easy values of \tau">14.2.4</a>(1). Substituting into Theorem <a href="L14.html#L14-thm-dc" class="xref" data-knowl="./knowl/xref/L14-thm-dc.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 14.4.1: Deletion–contraction">14.4.1</a> gives <span class="process-math">\(\tau(G)=0+\tau(G\cdot e)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(R2)</em> Split the spanning trees of <span class="process-math">\(G\)</span> by how many edges of the bundle they use. A spanning tree cannot use two of them, since two parallel edges form a cycle. So it uses either none or exactly one.</div>
+<ul class="disc" id="L14-thm-rules-3-2-3">
+<li>
+<div class="para">
+<em class="emphasis">None:</em> then it is a spanning tree of the graph with the whole bundle removed, which is <span class="process-math">\(G'-e\text{.}\)</span> That accounts for <span class="process-math">\(\tau(G'-e)\)</span> trees.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-thm-rules-3-2-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis">Exactly one:</em> there are <span class="process-math">\(k\)</span> choices of which. Having fixed the choice, the rest of the tree is determined exactly as in Step 2 of the proof of Theorem <a href="L14.html#L14-thm-dc" class="xref" data-knowl="./knowl/xref/L14-thm-dc.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 14.4.1: Deletion–contraction">14.4.1</a>: contracting the chosen edge (which deletes the whole bundle) gives a spanning tree of <span class="process-math">\(G'\cdot e\text{,}\)</span> and the correspondence is a bijection. That accounts for <span class="process-math">\(k\,\tau(G'\cdot e)\)</span> trees.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-thm-rules-3-2-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Adding gives the formula.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(R3)</em> This is Theorem <a href="L14.html#L14-thm-easy" class="xref" data-knowl="./knowl/xref/L14-thm-easy.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 14.2.4: Four easy values of \tau">14.2.4</a>(4), already proved.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(R4)</em> Write <span class="process-math">\(e=uv\text{,}\)</span> and let <span class="process-math">\(w\)</span> be the new vertex, so <span class="process-math">\(G(e)\)</span> has the two edges <span class="process-math">\(uw\)</span> and <span class="process-math">\(wv\)</span> in place of <span class="process-math">\(e\text{.}\)</span> Apply Theorem <a href="L14.html#L14-thm-dc" class="xref" data-knowl="./knowl/xref/L14-thm-dc.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 14.4.1: Deletion–contraction">14.4.1</a> to the edge <span class="process-math">\(uw\)</span> of <span class="process-math">\(G(e)\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L14-thm-dc.html">
+\begin{equation*}
+\tau(G(e))=\tau\bigl(G(e)-uw\bigr)+\tau\bigl(G(e)\cdot uw\bigr).
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">The contraction.</em> Merging <span class="process-math">\(u\)</span> and <span class="process-math">\(w\)</span> turns the edge <span class="process-math">\(wv\)</span> into an edge from <span class="process-math">\(u\)</span> to <span class="process-math">\(v\text{,}\)</span> and leaves everything else alone: we recover exactly <span class="process-math">\(G\text{.}\)</span> So <span class="process-math">\(\tau(G(e)\cdot uw)=\tau(G)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">The deletion.</em> In <span class="process-math">\(G(e)-uw\)</span> the vertex <span class="process-math">\(w\)</span> has the single edge <span class="process-math">\(wv\text{,}\)</span> so <span class="process-math">\(w\)</span> is a leaf; that edge is a bridge and lies in every spanning tree. Removing the leaf leaves <span class="process-math">\(G-e\text{.}\)</span> So the spanning trees of <span class="process-math">\(G(e)-uw\)</span> correspond exactly to those of <span class="process-math">\(G-e\text{,}\)</span> and <span class="process-math">\(\tau(G(e)-uw)=\tau(G-e)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Adding gives <span class="process-math">\(\tau(G(e))=\tau(G)+\tau(G-e)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-thm-rules-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 14.6.1.1"><a tabindex="-1" href="#L14-thm-rules-3" title="Copy heading and permalink for Proof 14.6.1.1" aria-label="Copy heading and permalink for Proof 14.6.1.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14.html#L14-thm-rules">In Context</a></span>
+</body>
+</html>

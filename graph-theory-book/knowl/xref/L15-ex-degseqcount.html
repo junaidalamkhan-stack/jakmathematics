@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">15.5.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Counting trees with prescribed degrees.</span>
+</h2>
+<div class="para">Prüfer’s correspondence gives more than Cayley’s formula — it lets us count trees with a prescribed degree at each vertex.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-degseqcount-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">How many trees on <span class="process-math">\(\{1,2,\dots,n\}\)</span> have <span class="process-math">\(d(i)=d_i\)</span> for each <span class="process-math">\(i\text{?}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-degseqcount-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">By Theorem <a href="L15.html#L15-thm-degcount" class="xref" data-knowl="./knowl/xref/L15-thm-degcount.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 15.5.4: How often a label appears">15.5.4</a>, such a tree corresponds to a sequence of length <span class="process-math">\(n-2\)</span> in which the label <span class="process-math">\(i\)</span> appears exactly <span class="process-math">\(d_i-1\)</span> times. Counting the arrangements of a multiset, there are</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L15-thm-degcount.html">
+\begin{equation*}
+\binom{n-2}{d_1-1,\;d_2-1,\;\dots,\;d_n-1} =\frac{(n-2)!}{(d_1-1)!\,(d_2-1)!\cdots(d_n-1)!}
+\end{equation*}
+</div>
+<div class="para">such sequences, and therefore that many trees. (The multinomial coefficient is defined provided the numbers <span class="process-math">\(d_i-1\)</span> are non-negative and add up to <span class="process-math">\(n-2\text{;}\)</span> and indeed <span class="process-math">\(\sum_i (d_i-1)=\sum_i d_i-n=2(n-1)-n=n-2\)</span> by the Handshake Lemma, so the arithmetic always works out.)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-degseqcount-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A worked case.</em> How many trees on <span class="process-math">\(\{1,\dots,5\}\)</span> have degrees <span class="process-math">\(d_1=3\text{,}\)</span> <span class="process-math">\(d_2=2\)</span> and <span class="process-math">\(d_3=d_4=d_5=1\text{?}\)</span> Here <span class="process-math">\(n=5\text{,}\)</span> and the required exponents are <span class="process-math">\(d_i-1=2,1,0,0,0\text{,}\)</span> summing to <span class="process-math">\(3=n-2\)</span> ✓. So the count is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\frac{3!}{2!\,1!\,0!\,0!\,0!}=\frac{6}{2}=3 .
+\end{equation*}
+</div>
+<div class="para">The three trees correspond to the sequences <span class="process-math">\((1,1,2)\text{,}\)</span> <span class="process-math">\((1,2,1)\)</span> and <span class="process-math">\((2,1,1)\text{;}\)</span> decode them to see the three shapes.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-degseqcount-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A check on Cayley.</em> Summing over all admissible degree sequences must give <span class="process-math">\(n^{n-2}\)</span> — which is the multinomial theorem in disguise, since</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\sum \frac{(n-2)!}{\prod_i (d_i-1)!}=(\underbrace{1+1+\cdots+1}_{n})^{\,n-2}=n^{\,n-2}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L15-ex-degseqcount-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 15.5.9: Counting trees with prescribed degrees"><a tabindex="-1" href="#L15-ex-degseqcount" title="Copy heading and permalink for Example 15.5.9: Counting trees with prescribed degrees" aria-label="Copy heading and permalink for Example 15.5.9: Counting trees with prescribed degrees">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L15.html#L15-ex-degseqcount">In Context</a></span>
+</body>
+</html>

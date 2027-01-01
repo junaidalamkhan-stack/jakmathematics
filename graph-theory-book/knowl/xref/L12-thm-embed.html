@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12.7.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Trees embed in graphs of large minimum degree.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(T\)</span> be a tree of order <span class="process-math">\(k\ge1\)</span> and let <span class="process-math">\(G\)</span> be a nonempty graph with <span class="process-math">\(\delta(G)\ge k-1\text{.}\)</span> Then <span class="process-math">\(G\)</span> contains a subgraph isomorphic to <span class="process-math">\(T\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 12.7.3: Trees embed in graphs of large minimum degree"><a tabindex="-1" href="#L12-thm-embed" title="Copy heading and permalink for Theorem 12.7.3: Trees embed in graphs of large minimum degree" aria-label="Copy heading and permalink for Theorem 12.7.3: Trees embed in graphs of large minimum degree">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">By induction on <span class="process-math">\(k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Base case <span class="process-math">\(k=1\text{.}\)</span></em> Then <span class="process-math">\(T=K_1\text{,}\)</span> and any single vertex of <span class="process-math">\(G\)</span> gives a copy. (<span class="process-math">\(G\)</span> is non-empty, since every graph has at least one vertex.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Induction hypothesis.</em> Let <span class="process-math">\(k\ge2\)</span> and suppose the statement holds for trees of order <span class="process-math">\(k-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Induction step.</em> Let <span class="process-math">\(T\)</span> have order <span class="process-math">\(k\)</span> and let <span class="process-math">\(G\)</span> satisfy <span class="process-math">\(\delta(G)\ge k-1\text{.}\)</span>
+</div>
+<ul class="disc" id="L12-thm-embed-3-4-6">
+<li>
+<div class="para">
+<em class="alert">Find a leaf.</em> By Theorem <a href="L12.html#L12-thm-twoleaves" class="xref" data-knowl="./knowl/xref/L12-thm-twoleaves.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 12.3.1: Every tree of order at least two has at least two leaves">12.3.1</a>, <span class="process-math">\(T\)</span> has a leaf <span class="process-math">\(w\text{;}\)</span> let <span class="process-math">\(p\)</span> be its unique neighbour in <span class="process-math">\(T\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-4-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-embed-3-4-6-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="alert">Delete it.</em> <span class="process-math">\(T-w\)</span> is a tree of order <span class="process-math">\(k-1\)</span> (Theorem <a href="L12.html#L12-thm-leafdel" class="xref" data-knowl="./knowl/xref/L12-thm-leafdel.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 12.3.2: Deleting a leaf leaves a tree">12.3.2</a>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-4-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-embed-3-4-6-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="alert">Apply the hypothesis.</em> Since <span class="process-math">\(\delta(G)\ge k-1\ge(k-1)-1\text{,}\)</span> the induction hypothesis gives a subgraph <span class="process-math">\(S\subseteq G\)</span> with <span class="process-math">\(S\cong T-w\text{.}\)</span> Let <span class="process-math">\(p'\)</span> be the vertex of <span class="process-math">\(S\)</span> corresponding to <span class="process-math">\(p\)</span> under this isomorphism.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-4-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-embed-3-4-6-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">
+<em class="alert">Restore.</em> We must find a vertex of <span class="process-math">\(G\)</span> outside <span class="process-math">\(S\)</span> adjacent to <span class="process-math">\(p'\text{,}\)</span> to play the role of <span class="process-math">\(w\text{.}\)</span> Now <span class="process-math">\(d_G(p')\ge\delta(G)\ge k-1\text{,}\)</span> so <span class="process-math">\(p'\)</span> has at least <span class="process-math">\(k-1\)</span> neighbours in <span class="process-math">\(G\text{.}\)</span> Of these, at most <span class="process-math">\(k-2\)</span> can lie in <span class="process-math">\(S\text{,}\)</span> because <span class="process-math">\(S\)</span> has <span class="process-math">\(k-1\)</span> vertices of which one is <span class="process-math">\(p'\)</span> itself. Hence at least</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(k-1)-(k-2)=1
+\end{equation*}
+</div>
+<div class="para">neighbour of <span class="process-math">\(p'\)</span> lies outside <span class="process-math">\(S\text{;}\)</span> call it <span class="process-math">\(w'\text{.}\)</span> Adding <span class="process-math">\(w'\)</span> and the edge <span class="process-math">\(p'w'\)</span> to <span class="process-math">\(S\)</span> produces a subgraph of <span class="process-math">\(G\)</span> isomorphic to <span class="process-math">\(T\text{:}\)</span> the isomorphism <span class="process-math">\(S\to T-w\)</span> extends by sending <span class="process-math">\(w'\mapsto w\text{,}\)</span> and it preserves adjacency because the only new edge on each side is <span class="process-math">\(p'w'\)</span> and <span class="process-math">\(pw\)</span> respectively.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-4-6-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L12-thm-embed-3-4-6-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">This completes the induction.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L12-thm-embed-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 12.7.3.1"><a tabindex="-1" href="#L12-thm-embed-3" title="Copy heading and permalink for Proof 12.7.3.1" aria-label="Copy heading and permalink for Proof 12.7.3.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L12.html#L12-thm-embed">In Context</a></span>
+</body>
+</html>

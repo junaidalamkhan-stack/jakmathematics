@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">27.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A five-town instance solved exactly.</span>
+</h2>
+<div class="para logical">
+<div class="para">A courier based at depot <span class="process-math">\(P\)</span> serves four customers <span class="process-math">\(Q,R,S,T\text{.}\)</span> The cost (in hundreds of rupees, including tolls and fares) of travelling directly between each pair is shown in Figure <a href="L27.html#L27-fig-five" class="xref" data-knowl="./knowl/xref/L27-fig-five.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 27.5.1">27.5.1</a>(a):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L27-fig-five.html ./knowl/xref/L27-sec-quality.html">
+\begin{equation*}
+\begin{array}{lllll} PQ{:}\,4 &amp; PR{:}\,15 &amp; PS{:}\,9 &amp; PT{:}\,11 &amp; QR{:}\,3\\ QS{:}\,10 &amp; QT{:}\,2 &amp; RS{:}\,14 &amp; RT{:}\,7 &amp; ST{:}\,6 \end{array}
+\end{equation*}
+</div>
+<div class="para">(These are costs, not distances: for example <span class="process-math">\(PR=15\)</span> exceeds <span class="process-math">\(PQ+QR=7\text{,}\)</span> perhaps because of an expensive toll. So the triangle inequality fails here — a point we return to in Section <a href="L27.html#L27-sec-quality" class="internal" title="Section 27.6: How good is a heuristic tour?">27.6</a>.)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L27-ex-five-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">How many tours?</em> With <span class="process-math">\(n=5\)</span> there are <span class="process-math">\(4!/2=12\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L27-ex-five-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">List them all.</em> Fix the start <span class="process-math">\(P\)</span> and list the orderings of <span class="process-math">\(Q,R,S,T\)</span> whose second vertex comes alphabetically before the last:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L27-ex-five-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<td class="r m b1 r0 l0 t1 lines"></td>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">tour</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">edge weights</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">total</em></th>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">1</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,Q\,R\,S\,T\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+3+14+6+11\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(38\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">2</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,Q\,R\,T\,S\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+3+7+6+9\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\mathbf{29}\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">3</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,Q\,S\,R\,T\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+10+14+7+11\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(46\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">4</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,Q\,S\,T\,R\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+10+6+7+15\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(42\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,Q\,T\,R\,S\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+2+7+14+9\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(36\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">6</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,Q\,T\,S\,R\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+2+6+14+15\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(41\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,R\,Q\,S\,T\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(15+3+10+6+11\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(45\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,R\,Q\,T\,S\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(15+3+2+6+9\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(35\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">9</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,R\,S\,Q\,T\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(15+14+10+2+11\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(52\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">10</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,R\,T\,Q\,S\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(15+7+2+10+9\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(43\)</span></td>
+</tr>
+<tr>
+<td class="r m b0 r0 l0 t0 lines">11</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(P\,S\,Q\,R\,T\,P\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(9+10+3+7+11\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(40\)</span></td>
+</tr>
+<tr>
+<td class="r m b1 r0 l0 t0 lines">12</td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(P\,S\,R\,Q\,T\,P\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(9+14+3+2+11\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(39\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Answer.</em> The unique optimal tour is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\;P\;Q\;R\;T\;S\;P\;},\qquad \mathrm{OPT}=29 .
+\end{equation*}
+</div>
+<div class="para">The worst tour costs <span class="process-math">\(52\text{,}\)</span> almost twice as much. Choosing well matters.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L27-ex-five-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 27.3.2: A five-town instance solved exactly"><a tabindex="-1" href="#L27-ex-five" title="Copy heading and permalink for Example 27.3.2: A five-town instance solved exactly" aria-label="Copy heading and permalink for Example 27.3.2: A five-town instance solved exactly">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L27.html#L27-ex-five">In Context</a></span>
+</body>
+</html>

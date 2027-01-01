@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Postman tours are Eulerian duplications.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected weighted multigraph.</div>
+<ol class="decimal" style="list-style: ptx-marker-2;" id="L22-thm-reformulate-2-1-2">
+<li>
+<div class="para">If <span class="process-math">\(W\)</span> is a postman tour, then <span class="process-math">\(k(e)=m_W(e)-1\)</span> defines an Eulerian duplication, and <span class="process-math">\(w(W)=w(G)+c(k)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-thm-reformulate-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#L22-thm-reformulate-2-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para">If <span class="process-math">\(k\)</span> is an Eulerian duplication, then <span class="process-math">\(G^{+k}\)</span> has an Euler circuit, which is a postman tour of <span class="process-math">\(G\)</span> of weight <span class="process-math">\(w(G)+c(k)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-thm-reformulate-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#L22-thm-reformulate-2-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="para">Consequently the minimum weight of a postman tour is <span class="process-math">\(w(G)+\min c(k)\text{,}\)</span> the minimum taken over all Eulerian duplications.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-thm-reformulate-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 22.4.2: Postman tours are Eulerian duplications"><a tabindex="-1" href="#L22-thm-reformulate" title="Copy heading and permalink for Theorem 22.4.2: Postman tours are Eulerian duplications" aria-label="Copy heading and permalink for Theorem 22.4.2: Postman tours are Eulerian duplications">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="alert">(1)</em> Build <span class="process-math">\(G_W\)</span> with <span class="process-math">\(m_W(e)\)</span> copies of each edge <span class="process-math">\(e\text{;}\)</span> this is <span class="process-math">\(G^{+k}\)</span> with <span class="process-math">\(k(e)=m_W(e)-1\ge0\text{.}\)</span> The walk <span class="process-math">\(W\text{,}\)</span> with each traversal of <span class="process-math">\(e\)</span> assigned to a different copy, uses every edge of <span class="process-math">\(G_W\)</span> exactly once and is closed: it is an Euler circuit of <span class="process-math">\(G_W\text{.}\)</span> By Euler’s theorem (Lecture 19, the easy direction) every vertex of <span class="process-math">\(G_W\)</span> has even degree, so <span class="process-math">\(k\)</span> is Eulerian. The weight identity is the formula in Remark <a href="L22.html#L22-rem-extra" class="xref" data-knowl="./knowl/xref/L22-rem-extra.html" data-reveal-label="Reveal" data-close-label="Close" title="Remark 22.3.2: The “extra cost” of a tour">22.3.2</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-thm-reformulate-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(2)</em> <span class="process-math">\(G^{+k}\)</span> is connected (it contains <span class="process-math">\(G\)</span>) and every degree is even, so by Euler’s theorem it has an Euler circuit <span class="process-math">\(W\text{.}\)</span> Replacing each copy of an edge by the original edge turns <span class="process-math">\(W\)</span> into a closed walk in <span class="process-math">\(G\)</span> traversing every edge at least once — a postman tour — of weight <span class="process-math">\(w(G^{+k})=w(G)+c(k)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-thm-reformulate-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The final sentence follows by combining (1) and (2).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-thm-reformulate-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 22.4.2.1"><a tabindex="-1" href="#L22-thm-reformulate-3" title="Copy heading and permalink for Proof 22.4.2.1" aria-label="Copy heading and permalink for Proof 22.4.2.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22.html#L22-thm-reformulate">In Context</a></span>
+</body>
+</html>

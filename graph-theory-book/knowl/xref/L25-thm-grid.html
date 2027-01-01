@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">25.5.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Grid graphs (Koh et al., Exercise 5.2.3).</span>
+</h2>
+<div class="para">For <span class="process-math">\(m,n\ge2\text{,}\)</span> let <span class="process-math">\(P_m\square P_n\)</span> be the <span class="process-math">\(m\times n\)</span> grid graph: vertices <span class="process-math">\((i,j)\)</span> with <span class="process-math">\(1\le i\le m\text{,}\)</span> <span class="process-math">\(1\le j\le n\text{,}\)</span> two vertices being adjacent when they agree in one coordinate and differ by <span class="process-math">\(1\)</span> in the other. Then <span class="process-math">\(P_m\square P_n\)</span> is Hamiltonian if and only if <span class="process-math">\(m\)</span> or <span class="process-math">\(n\)</span> is even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 25.5.5: Grid graphs (Koh et al., Exercise 5.2.3)"><a tabindex="-1" href="#L25-thm-grid" title="Copy heading and permalink for Theorem 25.5.5: Grid graphs (Koh et al., Exercise 5.2.3)" aria-label="Copy heading and permalink for Theorem 25.5.5: Grid graphs (Koh et al., Exercise 5.2.3)">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Rightarrow\)</span>) If <span class="process-math">\(m\)</span> and <span class="process-math">\(n\)</span> are both odd, the grid is not Hamiltonian.</em> Colour <span class="process-math">\((i,j)\)</span> <em class="emphasis">black</em> if <span class="process-math">\(i+j\)</span> is even and <em class="emphasis">white</em> if odd. Moving to a neighbour changes <span class="process-math">\(i+j\)</span> by exactly <span class="process-math">\(1\text{,}\)</span> so every edge joins a black vertex to a white one: the grid is bipartite. Now count. There are <span class="process-math">\(mn\)</span> vertices, an odd number. The corner <span class="process-math">\((1,1)\)</span> has <span class="process-math">\(i+j=2\text{,}\)</span> so it is black. In each row of odd length <span class="process-math">\(n\)</span> the colours alternate and the two ends have the same colour, so a row starting black has <span class="process-math">\(\frac{n+1}{2}\)</span> black and <span class="process-math">\(\frac{n-1}{2}\)</span> white; a row starting white has the reverse. Rows start black, white, black, … alternately, and with <span class="process-math">\(m\)</span> odd there are <span class="process-math">\(\frac{m+1}{2}\)</span> black-starting rows. So</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L25-cor-bipartite.html">
+\begin{equation*}
+\#\text{black}=\tfrac{m+1}{2}\cdot\tfrac{n+1}{2}+\tfrac{m-1}{2}\cdot\tfrac{n-1}{2}=\tfrac{mn+1}{2}, \qquad \#\text{white}=\tfrac{mn-1}{2}.
+\end{equation*}
+</div>
+<div class="para">The black class is larger, so by Corollary <a href="L25.html#L25-cor-bipartite" class="xref" data-knowl="./knowl/xref/L25-cor-bipartite.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 25.4.3: Bipartite graphs with unequal parts">25.4.3</a> the grid is not Hamiltonian. (Explicitly: <span class="process-math">\(S=\)</span> the white vertices gives <span class="process-math">\(c(G-S)=\frac{mn+1}{2}&gt;\frac{mn-1}{2}=|S|\text{.}\)</span>)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Leftarrow\)</span>) If <span class="process-math">\(m\)</span> is even, here is a Hamiltonian cycle.</em> Traverse</div>
+<ul class="disc" id="L25-thm-grid-3-2-2">
+<li>
+<div class="para">row <span class="process-math">\(1\)</span> from <span class="process-math">\((1,1)\)</span> rightwards to <span class="process-math">\((1,n)\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-thm-grid-3-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">row <span class="process-math">\(2\)</span> leftwards from <span class="process-math">\((2,n)\)</span> to <span class="process-math">\((2,2)\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-thm-grid-3-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">row <span class="process-math">\(3\)</span> rightwards from <span class="process-math">\((3,2)\)</span> to <span class="process-math">\((3,n)\text{;}\)</span> row <span class="process-math">\(4\)</span> leftwards from <span class="process-math">\((4,n)\)</span> to <span class="process-math">\((4,2)\text{;}\)</span> and so on, snaking through columns <span class="process-math">\(2,\dots,n\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-thm-grid-3-2-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">since <span class="process-math">\(m\)</span> is even, row <span class="process-math">\(m\)</span> is traversed leftwards, ending at <span class="process-math">\((m,2)\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-2-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-thm-grid-3-2-2-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">finally go to <span class="process-math">\((m,1)\)</span> and straight up column <span class="process-math">\(1\text{:}\)</span> <span class="process-math">\((m,1),(m-1,1),\dots,(2,1)\text{,}\)</span> and back to <span class="process-math">\((1,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-2-2-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L25-thm-grid-3-2-2-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Every step moves to a neighbour. Column <span class="process-math">\(1\)</span> is visited once (row <span class="process-math">\(1\)</span>’s start and the final climb), and every vertex in columns <span class="process-math">\(2,\dots,n\)</span> is visited once in its row. So this is a Hamiltonian cycle. If instead <span class="process-math">\(n\)</span> is even, apply the same construction with rows and columns exchanged.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-thm-grid-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 25.5.5.1"><a tabindex="-1" href="#L25-thm-grid-3" title="Copy heading and permalink for Proof 25.5.5.1" aria-label="Copy heading and permalink for Proof 25.5.5.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L25.html#L25-thm-grid">In Context</a></span>
+</body>
+</html>

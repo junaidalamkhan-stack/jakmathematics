@@ -126,4 +126,6 @@ python3 -m http.server 8000          # then open http://localhost:8000/#course-<
 
 **Group Theory web edition.** `group-theory-book/` is the Group Theory book as a PreTeXt web book, built the same way as the Linear Algebra one (outside this repo, from the book's LaTeX; cut-out pages included as figures). `site.json → books[].web` points to it. Do not edit its files by hand: rebuild and replace the whole folder. Its pages carry canonical tags to https://jakmathematics.com/group-theory-book/.
 
+**Graph Theory web edition.** `graph-theory-book/` is the Graph Theory book as a PreTeXt web book (one page per lecture). It was built outside this repo from the 28 lecture .tex files, with the book's editorial parts (unit introductions, objectives, "Where this lecture fits", unit resources) taken from the book PDF. `site.json → books[].web` points to it. Do not edit its files by hand: rebuild and replace the whole folder. Its pages carry canonical tags to https://jakmathematics.com/graph-theory-book/.
+
 **Moved or renamed files.** When a PDF or page that was already live moves or is renamed, add a line `/old/path /new/path 301` to `_redirects` in the site root, so old links and Google results still open. Never delete `_redirects` lines for addresses Google may still know.

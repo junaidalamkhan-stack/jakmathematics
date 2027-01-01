@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">16.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Prim’s algorithm, step by step.</span>
+</h2>
+<div class="para">Run Prim’s algorithm on the same graph <span class="process-math">\(G\)</span> of Figure <a href="L16.html#L16-fig-bigW" class="xref" data-knowl="./knowl/xref/L16-fig-bigW.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 16.2.1">16.2.1</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-primrun-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: the first edge.</em> The cheapest edge in the whole graph is <span class="process-math">\(v_2v_4\text{,}\)</span> of weight <span class="process-math">\(3\text{.}\)</span> So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+E_1=\{v_2v_4\},\qquad S_1=\{v_2,v_4\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-primrun-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Now grow.</em> At each round we list every edge with exactly one end in <span class="process-math">\(S\)</span> and pick the cheapest.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-primrun-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">round</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert"><span class="process-math">\(S\)</span> before</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">candidate edges (weight)</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">chosen</em></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{v_2,v_4\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(v_1v_2(4)\text{,}\)</span> <span class="process-math">\(v_1v_4(4)\text{,}\)</span> <span class="process-math">\(v_3v_4(6)\text{,}\)</span> <span class="process-math">\(v_2v_5(8)\text{,}\)</span> <span class="process-math">\(v_4v_6(11)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_1v_4\,(4)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{v_1,v_2,v_4\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(v_3v_4(6)\text{,}\)</span> <span class="process-math">\(v_1v_5(7)\text{,}\)</span> <span class="process-math">\(v_2v_5(8)\text{,}\)</span> <span class="process-math">\(v_1v_3(9)\text{,}\)</span> <span class="process-math">\(v_4v_6(11)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_3v_4\,(6)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{v_1,v_2,v_3,v_4\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(v_1v_5(7)\text{,}\)</span> <span class="process-math">\(v_3v_6(7)\text{,}\)</span> <span class="process-math">\(v_2v_5(8)\text{,}\)</span> <span class="process-math">\(v_3v_7(10)\text{,}\)</span> <span class="process-math">\(v_4v_6(11)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_1v_5\,(7)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{v_1,v_2,v_3,v_4,v_5\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(v_3v_6(7)\text{,}\)</span> <span class="process-math">\(v_3v_7(10)\text{,}\)</span> <span class="process-math">\(v_5v_7(10)\text{,}\)</span> <span class="process-math">\(v_4v_6(11)\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(v_3v_6\,(7)\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">5</td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(\{v_1,\dots,v_6\}\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">
+<span class="process-math">\(v_6v_7(5)\text{,}\)</span> <span class="process-math">\(v_3v_7(10)\text{,}\)</span> <span class="process-math">\(v_5v_7(10)\)</span>
+</td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(v_6v_7\,(5)\)</span></td>
+</tr>
+</table></div>
+<div class="para">After round 5 we hold <span class="process-math">\(1+5=6\)</span> edges, which is <span class="process-math">\(n-1\text{,}\)</span> so we stop.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-primrun-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Why the order matters.</em> Ties at weights <span class="process-math">\(4\)</span> and <span class="process-math">\(7\)</span> may be resolved either way. The last selected edge has weight <span class="process-math">\(5\text{,}\)</span> even though weight-<span class="process-math">\(7\)</span> edges were already chosen: <span class="process-math">\(v_6v_7\)</span> was not eligible until <span class="process-math">\(v_6\)</span> joined <span class="process-math">\(S\text{.}\)</span> <em class="alert">The answer.</em>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+E(T')=\{\,v_2v_4,\;v_1v_4,\;v_3v_4,\;v_1v_5,\;v_3v_6,\;v_6v_7\,\}, \qquad w(T')=3+4+6+7+7+5=32 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-primrun-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 16.3.2: Prim’s algorithm, step by step"><a tabindex="-1" href="#L16-ex-primrun" title="Copy heading and permalink for Example 16.3.2: Prim’s algorithm, step by step" aria-label="Copy heading and permalink for Example 16.3.2: Prim’s algorithm, step by step">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L16.html#L16-ex-primrun">In Context</a></span>
+</body>
+</html>

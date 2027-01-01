@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14.5.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A full recursion: <span class="process-math">\(\tau(K_4)=16\)</span>.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G=K_4\text{,}\)</span> the complete graph on <span class="process-math">\(\{1,2,3,4\}\text{,}\)</span> with all six edges. We compute <span class="process-math">\(\tau(K_4)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Level 1.</em> Choose <span class="process-math">\(e=12\text{.}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau(K_4)=\tau(K_4-12)+\tau(K_4\cdot 12).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">The deletion <span class="process-math">\(D=K_4-12\)</span></em> is the “diamond”: four vertices, five edges, namely <span class="process-math">\(13,14,23,24,34\text{.}\)</span> Drawn as a four-cycle <span class="process-math">\(1\,3\,2\,4\,1\)</span> with the chord <span class="process-math">\(34\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">The contraction <span class="process-math">\(M=K_4\cdot 12\)</span></em> merges <span class="process-math">\(1\)</span> and <span class="process-math">\(2\)</span> into <span class="process-math">\(\hat1\text{.}\)</span> The edge <span class="process-math">\(12\)</span> disappears; the edges <span class="process-math">\(13,23\)</span> both become <span class="process-math">\(\hat1 3\text{,}\)</span> and <span class="process-math">\(14,24\)</span> both become <span class="process-math">\(\hat1 4\text{;}\)</span> the edge <span class="process-math">\(34\)</span> survives. So <span class="process-math">\(M\)</span> has three vertices <span class="process-math">\(\hat1,3,4\text{,}\)</span> with two parallel edges <span class="process-math">\(\hat13\text{,}\)</span> two parallel edges <span class="process-math">\(\hat14\text{,}\)</span> and one edge <span class="process-math">\(34\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Level 2a: computing <span class="process-math">\(\tau(D)\text{.}\)</span></em> Apply the recurrence to the chord <span class="process-math">\(f=34\text{.}\)</span>
+</div>
+<ul class="disc" id="L14-ex-k4-6-3">
+<li>
+<div class="para">
+<span class="process-math">\(D-f\)</span> is the four-cycle <span class="process-math">\(1\,3\,2\,4\,1\text{,}\)</span> so <span class="process-math">\(\tau(D-f)=4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-ex-k4-6-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(D\cdot f\)</span> merges <span class="process-math">\(3\)</span> and <span class="process-math">\(4\)</span> into <span class="process-math">\(\hat3\text{,}\)</span> deleting the edge <span class="process-math">\(34\text{.}\)</span> The edges <span class="process-math">\(13,14\)</span> become two parallel <span class="process-math">\(1\hat3\text{;}\)</span> the edges <span class="process-math">\(23,24\)</span> become two parallel <span class="process-math">\(2\hat3\text{.}\)</span> So <span class="process-math">\(D\cdot f\)</span> has three vertices <span class="process-math">\(1,2,\hat3\)</span> with a double edge on each side and nothing between <span class="process-math">\(1\)</span> and <span class="process-math">\(2\text{.}\)</span> A spanning tree needs two edges, one from each bundle: <span class="process-math">\(2\times2=4\)</span> ways. So <span class="process-math">\(\tau(D\cdot f)=4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-6-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L14-ex-k4-6-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau(D)=4+4=8 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Level 2b: computing <span class="process-math">\(\tau(M)\text{.}\)</span></em> <span class="process-math">\(M\)</span> has three vertices and five edges, so a spanning tree has two edges. It must connect <span class="process-math">\(\hat1\text{,}\)</span> <span class="process-math">\(3\)</span> and <span class="process-math">\(4\text{,}\)</span> so it uses exactly two of the three “bundles” <span class="process-math">\(\{\hat13\}\)</span> (size <span class="process-math">\(2\)</span>), <span class="process-math">\(\{\hat14\}\)</span> (size <span class="process-math">\(2\)</span>), <span class="process-math">\(\{34\}\)</span> (size <span class="process-math">\(1\)</span>); using two edges from the same bundle would give a cycle of length <span class="process-math">\(2\)</span> and leave a vertex out. Counting by which pair of bundles is used:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\underbrace{2\times2}_{\hat13,\ \hat14}\;+\;\underbrace{2\times1}_{\hat13,\ 34}\;+\;\underbrace{2\times1}_{\hat14,\ 34}\;=\;4+2+2=8 .
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(\tau(M)=8\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Total.</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau(K_4)=\tau(D)+\tau(M)=8+8=\boxed{16}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">A check, and a preview.</em> In Session 15 you will meet <em class="emphasis">Cayley’s formula</em>, which says that the complete graph <span class="process-math">\(K_n\)</span> has</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau(K_n)=n^{\,n-2}
+\end{equation*}
+</div>
+<div class="para">spanning trees. For <span class="process-math">\(n=4\)</span> that predicts <span class="process-math">\(4^{2}=16\)</span> ✓; for <span class="process-math">\(n=3\)</span> it predicts <span class="process-math">\(3^{1}=3\text{,}\)</span> which is <span class="process-math">\(\tau(C_3)=3\)</span> ✓. Our recursion has just verified the first non-trivial case of a famous theorem.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-k4-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 14.5.1: A full recursion: \tau(K_4)=16"><a tabindex="-1" href="#L14-ex-k4" title="Copy heading and permalink for Example 14.5.1: A full recursion: \tau(K_4)=16" aria-label="Copy heading and permalink for Example 14.5.1: A full recursion: \tau(K_4)=16">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14.html#L14-ex-k4">In Context</a></span>
+</body>
+</html>

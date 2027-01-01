@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing every degree of a multigraph.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(M\)</span> be the multigraph of Figure <a href="L03.html#L03-fig-M" class="xref" data-knowl="./knowl/xref/L03-fig-M.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 3.2.2">3.2.2</a>, of order <span class="process-math">\(9\)</span> and size <span class="process-math">\(12\text{.}\)</span> We compute <span class="process-math">\(d(v)\)</span> for every vertex by listing the incident edges — always list them, never count from the picture by eye.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-degtable-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">vertex</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">edges incident with it</em></th>
+<th scope="col" class="c m b1 r0 l0 t1 lines"><span class="process-math">\(d(v)\)</span></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><span class="process-math">\(N(v)\)</span></th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(a\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e_1\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{x\}\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(b\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e_2,\;e_3\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{x,c\}\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(c\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e_3,\;e_9,\;e_{12}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{b,y,z\}\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(j\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><em class="emphasis">none</em></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(0\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\emptyset\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(p\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><em class="emphasis">none</em></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(0\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\emptyset\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(w\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e_4,\;e_5,\;e_6,\;e_{10}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{x,y,z\}\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(x\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e_1,e_2,e_4,e_5,e_7,e_8,e_{11}\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(7\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{a,b,w,y,z\}\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(y\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(e_6,\;e_7,\;e_8,\;e_9\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{w,x,c\}\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(z\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(e_{10},\;e_{11},\;e_{12}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(\{w,x,c\}\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para"><em class="alert">Two observations to take away.</em></div>
+<ol class="decimal" style="list-style: ptx-marker-2;" id="L03-ex-degtable-4-2">
+<li>
+<div class="para">
+<em class="emphasis">Degree and neighbourhood really do differ here.</em> At <span class="process-math">\(w\)</span> we have <span class="process-math">\(d(w)=4\)</span> but <span class="process-math">\(|N(w)|=3\text{,}\)</span> because the parallel edges <span class="process-math">\(e_4,e_5\)</span> both run from <span class="process-math">\(w\)</span> to <span class="process-math">\(x\text{:}\)</span> two edges, one neighbour. Likewise <span class="process-math">\(d(x)=7\)</span> while <span class="process-math">\(|N(x)|=5\text{,}\)</span> and <span class="process-math">\(d(y)=4\)</span> while <span class="process-math">\(|N(y)|=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-degtable-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#L03-ex-degtable-4-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para"><em class="emphasis">The sum of the degrees is</em></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L03-sec-handshake.html">
+\begin{equation*}
+1+2+3+0+0+4+7+4+3 \;=\; 24 \;=\; 2\times 12 \;=\; 2\,e(M).
+\end{equation*}
+</div>
+<div class="para">Is this a coincidence? Section <a href="L03.html#L03-sec-handshake" class="internal" title="Section 3.4: The Handshake Lemma">3.4</a> shows that it never is.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-degtable-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#L03-ex-degtable-4-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-degtable-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.5: Computing every degree of a multigraph"><a tabindex="-1" href="#L03-ex-degtable" title="Copy heading and permalink for Example 3.2.5: Computing every degree of a multigraph" aria-label="Copy heading and permalink for Example 3.2.5: Computing every degree of a multigraph">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L03.html#L03-ex-degtable">In Context</a></span>
+</body>
+</html>

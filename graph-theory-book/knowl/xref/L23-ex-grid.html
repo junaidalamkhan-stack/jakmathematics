@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">23.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Snow clearance in a two-by-two block.</span>
+</h2>
+<div class="para logical">
+<div class="para">A snowplough based at the depot <span class="process-math">\(C\)</span> must clear every street of the small grid of Figure <a href="L23.html#L23-fig-grid" class="xref" data-knowl="./knowl/xref/L23-fig-grid.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 23.4.4">23.4.4</a>. Street lengths (in hundreds of metres):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L23-fig-grid.html">
+\begin{equation*}
+\begin{array}{llllll} AN{:}2 &amp; NB{:}5 &amp; WO{:}3 &amp; OE{:}2 &amp; CS{:}4 &amp; SD{:}3\\ AW{:}3 &amp; WC{:}2 &amp; NO{:}4 &amp; OS{:}3 &amp; BE{:}3 &amp; ED{:}2 \end{array}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: odd vertices.</em> The four corners <span class="process-math">\(A,B,C,D\)</span> have degree <span class="process-math">\(2\text{,}\)</span> the centre <span class="process-math">\(O\)</span> has degree <span class="process-math">\(4\text{,}\)</span> and the four mid-side junctions <span class="process-math">\(N,E,S,W\)</span> have degree <span class="process-math">\(3\text{.}\)</span> So <span class="process-math">\(S=\{N,E,S,W\}\text{.}\)</span> The total length is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w(G)=2+5+3+2+4+3+3+2+4+3+3+2=36 .
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Note that no two odd vertices are adjacent.</em> Every link between them must pass through at least one even junction — a case where thinking in terms of distances, not edges, is essential.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: distances.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">pair</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">shortest path</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><span class="process-math">\(d\)</span></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">competitors</em></th>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(N,W\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(N\,A\,W\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(2+3=5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(N\,O\,W\text{:}\)</span> <span class="process-math">\(7\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(N,E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(N\,O\,E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+2=6\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(N\,B\,E\text{:}\)</span> <span class="process-math">\(8\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(N,S\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(N\,O\,S\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4+3=7\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(N\,A\,W\,C\,S\text{:}\)</span> <span class="process-math">\(11\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(W,E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(W\,O\,E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(3+2=5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(W,S\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(W\,C\,S\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(2+4=6\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(W\,O\,S\text{:}\)</span> <span class="process-math">\(6\)</span> (a tie)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(E,S\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(E\,D\,S\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(2+3=5\)</span></td>
+<td class="l m b1 r0 l0 t0 lines">
+<span class="process-math">\(E\,O\,S\text{:}\)</span> <span class="process-math">\(5\)</span> (a tie)</td>
+</tr>
+</table></div>
+<div class="para">
+<em class="alert">Step 3: pairings.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">pairing</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">weight</em></th>
+<td class="l m b1 r0 l0 t1 lines"></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{\{N,W\},\{E,S\}\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(5+5=10\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\leftarrow\)</span> <em class="alert">optimal</em>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\{\{N,E\},\{W,S\}\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(6+6=12\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(\{\{N,S\},\{W,E\}\}\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"><span class="process-math">\(7+5=12\)</span></td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: duplicate and route.</em> Duplicate <span class="process-math">\(N\,A\,W\)</span> (streets <span class="process-math">\(NA\text{,}\)</span> <span class="process-math">\(AW\)</span>) and <span class="process-math">\(E\,D\,S\)</span> (streets <span class="process-math">\(ED\text{,}\)</span> <span class="process-math">\(DS\)</span>). Now <span class="process-math">\(A\)</span> and <span class="process-math">\(D\)</span> have degree <span class="process-math">\(4\text{;}\)</span> <span class="process-math">\(N,E,S,W\)</span> have degree <span class="process-math">\(4\text{;}\)</span> everything is even. Hierholzer from <span class="process-math">\(C\text{:}\)</span>
+</div>
+<ul class="disc" id="L23-ex-grid-8-14">
+<li>
+<div class="para">
+<span class="process-math">\(C\to W\to A\to N\to B\to E\to D\to S\to C\)</span>   (round the outside);<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-8-14-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L23-ex-grid-8-14-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">from <span class="process-math">\(W\text{:}\)</span> <span class="process-math">\(W\to A\to N\to O\to W\)</span> (second copies of <span class="process-math">\(WA\)</span> and <span class="process-math">\(AN\)</span>), spliced at <span class="process-math">\(W\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-8-14-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L23-ex-grid-8-14-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">from <span class="process-math">\(O\text{:}\)</span> <span class="process-math">\(O\to E\to D\to S\to O\)</span> (second copies of <span class="process-math">\(ED\)</span> and <span class="process-math">\(DS\)</span>), spliced at <span class="process-math">\(O\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-8-14-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L23-ex-grid-8-14-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\;C\,W\,A\,N\,O\,E\,D\,S\,O\,W\,A\,N\,B\,E\,D\,S\,C\;}
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Check:</em> <span class="process-math">\(16=12+4\)</span> traversals; weight</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2+3+2+4+2+2+3+3+3+3+2+5+3+2+3+4=46=w(G)+10\ \checkmark .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Interpretation.</em> The plough drives <span class="process-math">\(4.6\)</span> km, of which <span class="process-math">\(1.0\)</span> km is deadheading: it passes twice along the north-west corner <span class="process-math">\(N\,A\,W\)</span> and the south-east corner <span class="process-math">\(E\,D\,S\text{.}\)</span> The two cross streets through the centre, which might look like natural “shortcuts”, are <em class="emphasis">not</em> used twice. In a real plan, the second pass along a corner would be made with the blade raised.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L23-ex-grid-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 23.4.3: Snow clearance in a two-by-two block"><a tabindex="-1" href="#L23-ex-grid" title="Copy heading and permalink for Example 23.4.3: Snow clearance in a two-by-two block" aria-label="Copy heading and permalink for Example 23.4.3: Snow clearance in a two-by-two block">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L23.html#L23-ex-grid">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Euler’s parity condition.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(G\)</span> be a multigraph. If <span class="process-math">\(G\)</span> has a closed route using every edge exactly once, then <em class="alert">every vertex of <span class="process-math">\(G\)</span> has even degree</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 1.4.2: Euler’s parity condition"><a tabindex="-1" href="#L01-thm-parity" title="Copy heading and permalink for Theorem 1.4.2: Euler’s parity condition" aria-label="Copy heading and permalink for Theorem 1.4.2: Euler’s parity condition">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Suppose such a closed route <span class="process-math">\(W\)</span> exists; say it starts and finishes at the vertex <span class="process-math">\(s\text{.}\)</span> Fix any vertex <span class="process-math">\(v\)</span> of <span class="process-math">\(G\text{;}\)</span> we must show <span class="process-math">\(d(v)\)</span> is even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: classify the uses of the edges at <span class="process-math">\(v\text{.}\)</span></em> As the route proceeds, it repeatedly enters and leaves vertices. Let us record, for the vertex <span class="process-math">\(v\)</span> only, every moment at which the route touches <span class="process-math">\(v\text{,}\)</span> and label each edge-use at <span class="process-math">\(v\)</span> as either</div>
+<ul class="disc" id="L01-thm-parity-3-2-5">
+<li>
+<div class="para">an <em class="alert">arrival</em>: the route travelled along an edge and reached <span class="process-math">\(v\text{;}\)</span> or<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-2-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L01-thm-parity-3-2-5-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">a <em class="alert">departure</em>: the route left <span class="process-math">\(v\)</span> along an edge.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L01-thm-parity-3-2-5-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: every edge at <span class="process-math">\(v\)</span> is used exactly once, as an arrival or as a departure.</em> Let <span class="process-math">\(e\)</span> be any edge incident with <span class="process-math">\(v\text{.}\)</span> By condition (iii) of Definition <a href="L01.html#L01-def-circuit" class="xref" data-knowl="./knowl/xref/L01-def-circuit.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.4.1: Closed route using every edge exactly once">1.4.1</a>, the route uses <span class="process-math">\(e\)</span> exactly once. On that single occasion the route traverses <span class="process-math">\(e\)</span> from one end to the other; since <span class="process-math">\(v\)</span> is an end of <span class="process-math">\(e\text{,}\)</span> either the route ended that traversal at <span class="process-math">\(v\)</span> — an arrival — or began it at <span class="process-math">\(v\)</span> — a departure. It cannot be both, because that would require traversing <span class="process-math">\(e\)</span> twice. Hence</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L01-def-circuit.html ./knowl/xref/L01-eq-split.html">
+\begin{equation}
+d(v)=(\text{number of arrivals at } v)+(\text{number of departures from } v).\tag{1.4.1}
+\end{equation}
+</div>
+<div class="para">Moreover distinct edges give distinct arrivals or departures, so nothing is counted twice in <a href="L01.html#L01-eq-split" class="xref" data-knowl="./knowl/xref/L01-eq-split.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.1">(1.4.1)</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: arrivals and departures come in equal numbers.</em> We consider two cases.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Case 1: <span class="process-math">\(v\ne s\text{.}\)</span></em> The route begins at <span class="process-math">\(s\text{,}\)</span> not at <span class="process-math">\(v\text{,}\)</span> so the first time the route is at <span class="process-math">\(v\)</span> it must have got there by an arrival. And the route ends at <span class="process-math">\(s\text{,}\)</span> not at <span class="process-math">\(v\text{,}\)</span> so it does not stop at <span class="process-math">\(v\text{:}\)</span> after every arrival at <span class="process-math">\(v\)</span> the journey continues, and the only way to continue is to leave along an edge — a departure. So the visits to <span class="process-math">\(v\)</span> occur as a sequence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\underbrace{\text{arrival, departure}}_{\text{visit }1},\quad \underbrace{\text{arrival, departure}}_{\text{visit }2},\quad\dots,\quad \underbrace{\text{arrival, departure}}_{\text{visit }k},
+\end{equation*}
+</div>
+<div class="para">for some <span class="process-math">\(k\ge0\text{,}\)</span> and therefore</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(\text{arrivals at } v)=(\text{departures from } v)=k .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Case 2: <span class="process-math">\(v=s\text{.}\)</span></em> Now the journey begins at <span class="process-math">\(v\)</span> with a departure (no arrival precedes it) and ends at <span class="process-math">\(v\)</span> with an arrival (no departure follows it); in between, each visit to <span class="process-math">\(v\)</span> is again an arrival followed by a departure. So the pattern is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{departure},\quad \underbrace{\text{arrival, departure}}_{\text{visit }1},\ \dots,\ \underbrace{\text{arrival, departure}}_{\text{visit }k},\quad \text{arrival},
+\end{equation*}
+</div>
+<div class="para">giving <span class="process-math">\(k+1\)</span> departures and <span class="process-math">\(k+1\)</span> arrivals. Once more the two numbers are equal.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: conclude.</em> In both cases write <span class="process-math">\(t\)</span> for the common number of arrivals and departures. Substituting into <a href="L01.html#L01-eq-split" class="xref" data-knowl="./knowl/xref/L01-eq-split.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.1">(1.4.1)</a>,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L01-eq-split.html">
+\begin{equation*}
+d(v)=t+t=2t,
+\end{equation*}
+</div>
+<div class="para">which is an even number. Since <span class="process-math">\(v\)</span> was an arbitrary vertex of <span class="process-math">\(G\text{,}\)</span> every vertex of <span class="process-math">\(G\)</span> is even.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L01-thm-parity-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.4.2.1"><a tabindex="-1" href="#L01-thm-parity-3" title="Copy heading and permalink for Proof 1.4.2.1" aria-label="Copy heading and permalink for Proof 1.4.2.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L01.html#L01-thm-parity">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.4.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A stack trace.</span>
+</h2>
+<div class="para">Run the stack version on Koh’s graph (edges <span class="process-math">\(ax,ay,bx,by,cx,cy,xy\)</span>), starting at <span class="process-math">\(a\text{,}\)</span> always taking the unused edge whose other end is alphabetically first.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-ex-stack-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r0 l0 t1 lines"><em class="alert">step</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">top</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines"><em class="alert">action</em></th>
+<th scope="col" class="l m b1 r0 l0 t1 lines">
+<em class="alert">stack (bottom <span class="process-math">\(\to\)</span> top)</em> / <em class="alert">output</em>
+</th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(ax\text{,}\)</span> push <span class="process-math">\(x\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(x\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(xb\text{,}\)</span> push <span class="process-math">\(b\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\,b\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(b\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(by\text{,}\)</span> push <span class="process-math">\(y\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\,b\,y\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(y\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(ya\text{,}\)</span> push <span class="process-math">\(a\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\,b\,y\,a\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">stuck: pop <span class="process-math">\(a\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(a\,x\,b\,y\)</span> / <span class="process-math">\(a\)</span>
+</td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(y\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(yc\text{,}\)</span> push <span class="process-math">\(c\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\,b\,y\,c\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">7</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(c\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(cx\text{,}\)</span> push <span class="process-math">\(x\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\,b\,y\,c\,x\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">8</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(x\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">use <span class="process-math">\(xy\text{,}\)</span> push <span class="process-math">\(y\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a\,x\,b\,y\,c\,x\,y\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r0 l0 t0 lines">9–15</td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+<td class="l m b1 r0 l0 t0 lines">stuck each time: pop all</td>
+<td class="l m b1 r0 l0 t0 lines">/ <span class="process-math">\(a\,y\,x\,c\,y\,b\,x\,a\)</span>
+</td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">After step 8 every edge is used, so each remaining vertex is popped in turn: <span class="process-math">\(y,x,c,y,b,x,a\text{.}\)</span> The output list is <span class="process-math">\(a,y,x,c,y,b,x,a\text{,}\)</span> and reversing it gives the Euler circuit</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\;a\;x\;b\;y\;c\;x\;y\;a\;}
+\end{equation*}
+</div>
+<div class="para">with edges <span class="process-math">\(ax,xb,by,yc,cx,xy,ya\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-ex-stack-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Where was the splice?</em> At step 5 the walk returned to <span class="process-math">\(a\)</span> early — the first circuit <span class="process-math">\(a\,x\,b\,y\,a\)</span> — but the algorithm did not stop. It popped <span class="process-math">\(a\text{,}\)</span> found <span class="process-math">\(y\)</span> still had unused edges, and walked the second circuit <span class="process-math">\(y\,c\,x\,y\)</span> from there. That second circuit was spliced in at <span class="process-math">\(y\)</span> automatically, simply by the order in which vertices were popped.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-ex-stack-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 21.4.4: A stack trace"><a tabindex="-1" href="#L21-ex-stack" title="Copy heading and permalink for Example 21.4.4: A stack trace" aria-label="Copy heading and permalink for Example 21.4.4: A stack trace">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21.html#L21-ex-stack">In Context</a></span>
+</body>
+</html>

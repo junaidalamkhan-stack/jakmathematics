@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.6.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding all possible degree distributions.</span>
+</h2>
+<div class="para">
+<em class="emphasis">Let <span class="process-math">\(H\)</span> be an <span class="process-math">\((8,13)\)</span>-graph with <span class="process-math">\(\delta(H)=2\)</span> and <span class="process-math">\(\Delta(H)=4\text{.}\)</span> For <span class="process-math">\(i=2,3,4\)</span> let <span class="process-math">\(n_i\)</span> be the number of vertices of degree <span class="process-math">\(i\text{,}\)</span> and assume <span class="process-math">\(n_3\ge1\text{.}\)</span> Find all possible triples <span class="process-math">\((n_2,n_3,n_4)\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: the constraints.</em> Since <span class="process-math">\(\delta(H)=2\)</span> and <span class="process-math">\(\Delta(H)=4\text{,}\)</span> every degree lies in <span class="process-math">\(\{2,3,4\}\text{;}\)</span> moreover the value <span class="process-math">\(2\)</span> is actually attained (that is what <span class="process-math">\(\delta=2\)</span> means) and so is the value <span class="process-math">\(4\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+n_2\ge1,\qquad n_4\ge1,\qquad n_3\ge1 \ \text{(given)} .
+\end{equation*}
+</div>
+<div class="para">Counting vertices and applying the Handshake Lemma:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+n_2+n_3+n_4=8, \tag{i}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2n_2+3n_3+4n_4=2\,e(H)=26 . \tag{ii}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: eliminate.</em> Multiply (i) by <span class="process-math">\(2\)</span> and subtract from (ii):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(2n_2+3n_3+4n_4)-(2n_2+2n_3+2n_4)=26-16 \;\Longrightarrow\; n_3+2n_4=10 . \tag{iii}
+\end{equation*}
+</div>
+<div class="para">From (iii), <span class="process-math">\(n_3=10-2n_4\text{;}\)</span> substituting into (i),</div>
+<div class="displaymath process-math">
+\begin{equation*}
+n_2=8-n_3-n_4=8-(10-2n_4)-n_4=n_4-2 . \tag{iv}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">Step 3: impose the inequalities.</em></div>
+<ul class="disc" id="L03-ex-eightthirteen-5-2">
+<li>
+<div class="para">
+<span class="process-math">\(n_2\ge1\)</span> and (iv) give <span class="process-math">\(n_4-2\ge1\text{,}\)</span> i.e. <span class="process-math">\(n_4\ge3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L03-ex-eightthirteen-5-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(n_3\ge1\)</span> and (iii) give <span class="process-math">\(10-2n_4\ge1\text{,}\)</span> i.e. <span class="process-math">\(n_4\le 4.5\text{,}\)</span> and since <span class="process-math">\(n_4\)</span> is an integer, <span class="process-math">\(n_4\le4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L03-ex-eightthirteen-5-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Hence <span class="process-math">\(n_4\in\{3,4\}\text{,}\)</span> and these give</div>
+<div class="displaymath process-math">
+\begin{equation*}
+n_4=3:\quad (n_2,n_3,n_4)=(1,4,3); \qquad\qquad n_4=4:\quad (n_2,n_3,n_4)=(2,2,4).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: verify both.</em> For <span class="process-math">\((1,4,3)\text{:}\)</span> vertex count <span class="process-math">\(1+4+3=8\)</span> ✓; degree sum <span class="process-math">\(2\cdot1+3\cdot4+4\cdot3=2+12+12=26=2\cdot13\)</span> ✓. For <span class="process-math">\((2,2,4)\text{:}\)</span> <span class="process-math">\(2+2+4=8\)</span> ✓; <span class="process-math">\(2\cdot2+3\cdot2+4\cdot4=4+6+16=26\)</span> ✓. In both cases the number of odd vertices is <span class="process-math">\(n_3\text{,}\)</span> namely <span class="process-math">\(4\)</span> and <span class="process-math">\(2\)</span> respectively — both even, as Corollary <a href="L03.html#L03-cor-evenodd" class="xref" data-knowl="./knowl/xref/L03-cor-evenodd.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 3.4.6: The number of odd vertices is even">3.4.6</a> demands.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 5: realise one of them.</em> Figure <a href="L03.html#L03-fig-eightthirteen" class="xref" data-knowl="./knowl/xref/L03-fig-eightthirteen.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 3.6.3">3.6.3</a> shows a graph with degree distribution <span class="process-math">\((n_2,n_3,n_4)=(2,2,4)\text{:}\)</span> take a <span class="process-math">\(K_4\)</span> on <span class="process-math">\(\{A,B,C,D\}\)</span> (each vertex then has degree <span class="process-math">\(3\)</span>), add a vertex <span class="process-math">\(E\)</span> joined to <span class="process-math">\(A,B,C\text{,}\)</span> a vertex <span class="process-math">\(F\)</span> joined to <span class="process-math">\(D\text{,}\)</span> and two vertices <span class="process-math">\(G,H\)</span> with the edges <span class="process-math">\(FG,FH,GH\text{.}\)</span> Then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L03-fig-eightthirteen.html">
+\begin{equation*}
+d(A)=d(B)=d(C)=3+1=4,\qquad d(D)=3+1=4,\qquad d(E)=3,
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L03-fig-eightthirteen.html">
+\begin{equation*}
+d(F)=1+2=3,\qquad d(G)=d(H)=2,
+\end{equation*}
+</div>
+<div class="para">and the size is <span class="process-math">\(6+3+1+3=13\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">The other distribution is also realizable.</em> On vertices <span class="process-math">\(0,\ldots,7\)</span> take edges <span class="process-math">\(01,02,03,04,12,13,14, 25,26,34,56,57,67\)</span> (here <span class="process-math">\(ij\)</span> means the edge joining <span class="process-math">\(i\)</span> and <span class="process-math">\(j\)</span>). This gives degrees <span class="process-math">\((4,4,4,3,3,3,3,2)\text{,}\)</span> hence <span class="process-math">\((n_2,n_3,n_4)=(1,4,3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L03-ex-eightthirteen-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.6.6: Finding all possible degree distributions"><a tabindex="-1" href="#L03-ex-eightthirteen" title="Copy heading and permalink for Example 3.6.6: Finding all possible degree distributions" aria-label="Copy heading and permalink for Example 3.6.6: Finding all possible degree distributions">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L03.html#L03-ex-eightthirteen">In Context</a></span>
+</body>
+</html>

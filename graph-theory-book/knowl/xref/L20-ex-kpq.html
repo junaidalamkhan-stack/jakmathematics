@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">20.5.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Complete bipartite graphs <span class="process-math">\(K_{p,q}\text{,}\)</span> <span class="process-math">\(p\ge q\ge1\)</span>.</span>
+</h2>
+<div class="para logical">
+<div class="para">In <span class="process-math">\(K_{p,q}\)</span> the <span class="process-math">\(p\)</span> vertices on one side have degree <span class="process-math">\(q\text{,}\)</span> and the <span class="process-math">\(q\)</span> vertices on the other side have degree <span class="process-math">\(p\text{.}\)</span> Hence</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{number of odd vertices}= p\cdot[\,q\text{ odd}\,]\;+\;q\cdot[\,p\text{ odd}\,],
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\([\,\cdot\,]\)</span> is <span class="process-math">\(1\)</span> if the statement is true and <span class="process-math">\(0\)</span> if false. We need this to equal <span class="process-math">\(2\text{.}\)</span> Work through the four parity cases.</div>
+<ul class="disc" id="L20-ex-kpq-2-11">
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(p,q\)</span> both even:</em> <span class="process-math">\(0\)</span> odd vertices. Eulerian, not semi-Eulerian.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-ex-kpq-2-11-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-ex-kpq-2-11-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(p\)</span> even, <span class="process-math">\(q\)</span> odd:</em> the count is <span class="process-math">\(p\text{.}\)</span> So we need <span class="process-math">\(p=2\text{;}\)</span> then <span class="process-math">\(q\le p=2\)</span> and <span class="process-math">\(q\)</span> odd force <span class="process-math">\(q=1\text{.}\)</span> This gives <span class="process-math">\(K_{2,1}\text{,}\)</span> the path on three vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-ex-kpq-2-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-ex-kpq-2-11-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(p\)</span> odd, <span class="process-math">\(q\)</span> even:</em> the count is <span class="process-math">\(q\text{.}\)</span> So we need <span class="process-math">\(q=2\text{,}\)</span> and <span class="process-math">\(p\)</span> is any odd number with <span class="process-math">\(p\ge2\text{,}\)</span> that is <span class="process-math">\(p\in\{3,5,7,\dots\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-ex-kpq-2-11-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-ex-kpq-2-11-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<em class="emphasis"><span class="process-math">\(p,q\)</span> both odd:</em> the count is <span class="process-math">\(p+q\text{.}\)</span> So <span class="process-math">\(p+q=2\text{,}\)</span> forcing <span class="process-math">\(p=q=1\text{:}\)</span> <span class="process-math">\(K_{1,1}\text{,}\)</span> a single edge.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-ex-kpq-2-11-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L20-ex-kpq-2-11-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">
+<em class="alert">Conclusion.</em> With <span class="process-math">\(p\ge q\ge1\text{,}\)</span> <span class="process-math">\(K_{p,q}\)</span> is semi-Eulerian exactly for</div>
+<div class="displaymath process-math">
+\begin{equation*}
+K_{1,1},\qquad K_{2,1},\qquad\text{and}\qquad K_{p,2} \text{ with } p \text{ odd},\ p\ge3 .
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Check one.</em> <span class="process-math">\(K_{3,2}\)</span> has sides <span class="process-math">\(\{a_1,a_2,a_3\}\)</span> (degree <span class="process-math">\(2\)</span>) and <span class="process-math">\(\{b_1,b_2\}\)</span> (degree <span class="process-math">\(3\)</span>). The odd vertices are <span class="process-math">\(b_1,b_2\text{.}\)</span> An open Euler trail from <span class="process-math">\(b_1\)</span> to <span class="process-math">\(b_2\text{:}\)</span> <span class="process-math">\(b_1\,a_1\,b_2\,a_2\,b_1\,a_3\,b_2\)</span> — six edges, all of them, each once ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L20-ex-kpq-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 20.5.2: Complete bipartite graphs K_{p,q}, p\ge q\ge1"><a tabindex="-1" href="#L20-ex-kpq" title="Copy heading and permalink for Example 20.5.2: Complete bipartite graphs K_{p,q}, p\ge q\ge1" aria-label="Copy heading and permalink for Example 20.5.2: Complete bipartite graphs K_{p,q}, p\ge q\ge1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L20.html#L20-ex-kpq">In Context</a></span>
+</body>
+</html>

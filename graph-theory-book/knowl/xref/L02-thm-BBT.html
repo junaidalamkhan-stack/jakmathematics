@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.8.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Enrichment: the two matrices are linked.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be an <span class="process-math">\((n,m)\)</span>-multigraph with adjacency matrix <span class="process-math">\(A=A(G)\)</span> and incidence matrix <span class="process-math">\(B=B(G)\text{,}\)</span> and let <span class="process-math">\(B^{\mathsf T}\)</span> denote the transpose of <span class="process-math">\(B\text{.}\)</span> Then, for all <span class="process-math">\(i,j\in\{1,\dots,n\}\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(BB^{\mathsf T}\bigr)_{ij}= \begin{cases} a_{ij}, &amp; \text{if } i\ne j,\\[2pt] \text{the number of edges incident with } v_i, &amp; \text{if } i=j . \end{cases}
+\end{equation*}
+</div>
+<div class="para">Equivalently, <span class="process-math">\(BB^{\mathsf T}=A+D\text{,}\)</span> where <span class="process-math">\(D\)</span> is the diagonal matrix whose <span class="process-math">\(i\)</span>-th diagonal entry is the number of edges incident with <span class="process-math">\(v_i\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-thm-BBT-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.8.2: Enrichment: the two matrices are linked"><a tabindex="-1" href="#L02-thm-BBT" title="Copy heading and permalink for Theorem 2.8.2: Enrichment: the two matrices are linked" aria-label="Copy heading and permalink for Theorem 2.8.2: Enrichment: the two matrices are linked">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">By the definition of matrix multiplication, and since the <span class="process-math">\((k,j)\)</span>-entry of <span class="process-math">\(B^{\mathsf T}\)</span> is <span class="process-math">\(b_{jk}\text{,}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L02-def-incmat.html">
+\begin{equation*}
+\bigl(BB^{\mathsf T}\bigr)_{ij}=\sum_{k=1}^{m} b_{ik}\,b_{jk}.
+\end{equation*}
+</div>
+<div class="para">Each term <span class="process-math">\(b_{ik}b_{jk}\)</span> is a product of two numbers, each <span class="process-math">\(0\)</span> or <span class="process-math">\(1\text{;}\)</span> hence the term equals <span class="process-math">\(1\)</span> precisely when <span class="process-math">\(b_{ik}=1\)</span> <em class="emphasis">and</em> <span class="process-math">\(b_{jk}=1\text{,}\)</span> and equals <span class="process-math">\(0\)</span> otherwise. By Definition <a href="L02.html#L02-def-incmat" class="xref" data-knowl="./knowl/xref/L02-def-incmat.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.7.1: Incidence matrix">2.7.1</a>, that happens exactly when the edge <span class="process-math">\(e_k\)</span> is incident with <span class="process-math">\(v_i\)</span> and also incident with <span class="process-math">\(v_j\text{.}\)</span> Therefore</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L02-def-incmat.html">
+\begin{equation*}
+\bigl(BB^{\mathsf T}\bigr)_{ij}=\#\{\,k : e_k \text{ is incident with both } v_i \text{ and } v_j\,\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-thm-BBT-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Case <span class="process-math">\(i\ne j\text{.}\)</span></em> An edge incident with both of the distinct vertices <span class="process-math">\(v_i\)</span> and <span class="process-math">\(v_j\)</span> is precisely an edge joining <span class="process-math">\(v_i\)</span> and <span class="process-math">\(v_j\)</span> (an edge has exactly two ends, so if both <span class="process-math">\(v_i\)</span> and <span class="process-math">\(v_j\)</span> are ends, they are <em class="emphasis">the</em> two ends). The number of such edges is <span class="process-math">\(a_{ij}\)</span> by Definition <a href="L02.html#L02-def-adjmat" class="xref" data-knowl="./knowl/xref/L02-def-adjmat.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.6.1: Adjacency matrix">2.6.1</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-thm-BBT-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Case <span class="process-math">\(i=j\text{.}\)</span></em> The condition becomes “<span class="process-math">\(e_k\)</span> is incident with <span class="process-math">\(v_i\)</span>”, so the count is the number of edges incident with <span class="process-math">\(v_i\)</span> — which is also the row sum of row <span class="process-math">\(i\)</span> of <span class="process-math">\(B\text{,}\)</span> by Theorem <a href="L02.html#L02-thm-incprops" class="xref" data-knowl="./knowl/xref/L02-thm-incprops.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.7.3: Basic properties of the incidence matrix">2.7.3</a>(4).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L02-thm-BBT-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.8.2.1"><a tabindex="-1" href="#L02-thm-BBT-3" title="Copy heading and permalink for Proof 2.8.2.1" aria-label="Copy heading and permalink for Proof 2.8.2.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L02.html#L02-thm-BBT">In Context</a></span>
+</body>
+</html>

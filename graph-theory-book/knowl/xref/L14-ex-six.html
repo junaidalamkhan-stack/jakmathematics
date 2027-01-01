@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A multigraph with twelve spanning trees.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be the multigraph of Figure <a href="L14.html#L14-fig-six" class="xref" data-knowl="./knowl/xref/L14-fig-six.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 14.2.1">14.2.1</a>(a): vertices <span class="process-math">\(u,v,x,y\text{,}\)</span> with <span class="process-math">\(u\)</span> and <span class="process-math">\(v\)</span> joined by the two <em class="emphasis">parallel</em> edges <span class="process-math">\(e_1,e_2\text{,}\)</span> with the following additional edges:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L14-fig-six.html">
+\begin{equation*}
+E(G)=\{\,e_1,\;e_2\;(\text{both joining } u,v),\quad ux,\quad xv,\quad uy,\quad yv \,\}.
+\end{equation*}
+</div>
+<div class="para">So <span class="process-math">\(n=4\)</span> and <span class="process-math">\(m=6\text{.}\)</span> Every spanning tree has <span class="process-math">\(n-1=3\)</span> edges.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-six-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Counting them.</em> Read <span class="process-math">\(G\)</span> as four <em class="emphasis">routes</em> from <span class="process-math">\(u\)</span> to <span class="process-math">\(v\text{,}\)</span> internally disjoint:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+R_1=\{e_1\},\qquad R_2=\{e_2\},\qquad R_3=\{ux,\,xv\},\qquad R_4=\{uy,\,yv\},
+\end{equation*}
+</div>
+<div class="para">of lengths <span class="process-math">\(1,1,2,2\text{.}\)</span> A spanning tree keeps <span class="process-math">\(3\)</span> edges and therefore omits <span class="process-math">\(6-3=3\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-six-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Which edges may be omitted?</em> Not two from the same route: <span class="process-math">\(R_1\)</span> and <span class="process-math">\(R_2\)</span> have only one edge each, and omitting both edges of <span class="process-math">\(R_3\)</span> would leave <span class="process-math">\(x\)</span> with no edges at all, disconnecting it (similarly for <span class="process-math">\(R_4\)</span>). So each route loses at most one edge. Since three edges must go and there are four routes, exactly three routes lose exactly one edge each and one route survives intact.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-six-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="emphasis">Does every such choice work?</em> Yes. The surviving route keeps <span class="process-math">\(u\)</span> and <span class="process-math">\(v\)</span> connected; each broken route leaves its interior vertex attached to <span class="process-math">\(u\)</span> or to <span class="process-math">\(v\text{;}\)</span> and no cycle survives, since every cycle of <span class="process-math">\(G\)</span> uses two complete routes and at most one route is complete.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-six-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">So count the choices</em>, according to which route survives:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{array}{lcl} R_1 \text{ survives:} &amp;\quad 1\times2\times2=4 &amp;\quad(\text{one edge omitted from each of } R_2,R_3,R_4)\\ R_2 \text{ survives:} &amp;\quad 1\times2\times2=4 &amp;\\ R_3 \text{ survives:} &amp;\quad 1\times1\times2=2 &amp;\\ R_4 \text{ survives:} &amp;\quad 1\times1\times2=2 &amp; \end{array}
+\end{equation*}
+</div>
+<div class="para">Adding up,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\tau(G)=4+4+2+2=12 .
+\end{equation*}
+</div>
+<div class="para">Some spanning trees are isomorphic (e.g. the stars using <span class="process-math">\(e_1,ux,uy\)</span> and <span class="process-math">\(e_2,ux,uy\)</span>), but their edge sets differ and both count.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L14-ex-six-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 14.2.3: A multigraph with twelve spanning trees"><a tabindex="-1" href="#L14-ex-six" title="Copy heading and permalink for Example 14.2.3: A multigraph with twelve spanning trees" aria-label="Copy heading and permalink for Example 14.2.3: A multigraph with twelve spanning trees">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L14.html#L14-ex-six">In Context</a></span>
+</body>
+</html>

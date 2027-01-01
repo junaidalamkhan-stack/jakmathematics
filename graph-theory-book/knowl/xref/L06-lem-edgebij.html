@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="lemma theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.2.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Edges to edges is enough, provided the sizes match.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> be graphs with <span class="process-math">\(e(G)=e(H)\text{,}\)</span> and let <span class="process-math">\(f:V(G)\to V(H)\)</span> be a bijection such that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+uv\in E(G)\ \Longrightarrow\ f(u)f(v)\in E(H) \qquad\text{for all } u,v\in V(G).
+\end{equation*}
+</div>
+<div class="para">Then <span class="process-math">\(f\)</span> is an isomorphism from <span class="process-math">\(G\)</span> to <span class="process-math">\(H\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 6.2.4: Edges to edges is enough, provided the sizes match"><a tabindex="-1" href="#L06-lem-edgebij" title="Copy heading and permalink for Lemma 6.2.4: Edges to edges is enough, provided the sizes match" aria-label="Copy heading and permalink for Lemma 6.2.4: Edges to edges is enough, provided the sizes match">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">We must supply the missing half of condition (ii): that non-adjacent vertices have non-adjacent images.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 1: an induced map on edges.</em> Define</div>
+<div class="displaymath process-math">
+\begin{equation*}
+F:E(G)\to E(H),\qquad F(uv)=f(u)f(v).
+\end{equation*}
+</div>
+<div class="para">This is well defined: by hypothesis <span class="process-math">\(f(u)f(v)\)</span> really is an edge of <span class="process-math">\(H\text{,}\)</span> and the edge <span class="process-math">\(uv\)</span> determines the unordered pair <span class="process-math">\(\{u,v\}\text{,}\)</span> hence the unordered pair <span class="process-math">\(\{f(u),f(v)\}\text{,}\)</span> hence the edge <span class="process-math">\(f(u)f(v)\)</span> (in a simple graph an edge is determined by its two ends).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2: <span class="process-math">\(F\)</span> is injective.</em> Suppose <span class="process-math">\(F(uv)=F(u'v')\text{,}\)</span> i.e. <span class="process-math">\(\{f(u),f(v)\}=\{f(u'),f(v')\}\text{.}\)</span> Applying the injective map <span class="process-math">\(f^{-1}\)</span> elementwise gives <span class="process-math">\(\{u,v\}=\{u',v'\}\text{,}\)</span> so <span class="process-math">\(uv\)</span> and <span class="process-math">\(u'v'\)</span> are the same edge.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: <span class="process-math">\(F\)</span> is surjective.</em> <span class="process-math">\(F\)</span> is an injective map between the finite sets <span class="process-math">\(E(G)\)</span> and <span class="process-math">\(E(H)\text{,}\)</span> which have the same number of elements by hypothesis. An injective map between finite sets of equal size is surjective. Hence every edge of <span class="process-math">\(H\)</span> is <span class="process-math">\(F(uv)\)</span> for some edge <span class="process-math">\(uv\)</span> of <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4: non-edges go to non-edges.</em> Let <span class="process-math">\(u,v\)</span> be distinct and <em class="emphasis">non</em>-adjacent in <span class="process-math">\(G\text{,}\)</span> and suppose for contradiction that <span class="process-math">\(f(u)f(v)\in E(H)\text{.}\)</span> By Step 3 there is an edge <span class="process-math">\(u'v'\in E(G)\)</span> with <span class="process-math">\(F(u'v')=f(u)f(v)\text{,}\)</span> that is <span class="process-math">\(\{f(u'),f(v')\}=\{f(u),f(v)\}\text{.}\)</span> As in Step 2, applying <span class="process-math">\(f^{-1}\)</span> gives <span class="process-math">\(\{u',v'\}=\{u,v\}\text{;}\)</span> but <span class="process-math">\(u'v'\)</span> is an edge of <span class="process-math">\(G\text{,}\)</span> so <span class="process-math">\(uv\in E(G)\)</span> — contradicting that <span class="process-math">\(u,v\)</span> are non-adjacent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Hence <span class="process-math">\(u,v\)</span> non-adjacent implies <span class="process-math">\(f(u)f(v)\)</span> non-adjacent, and together with the hypothesis this gives the biconditional of Definition <a href="L06.html#L06-def-iso" class="xref" data-knowl="./knowl/xref/L06-def-iso.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 6.2.1: Isomorphic graphs; isomorphism">6.2.1</a>. So <span class="process-math">\(f\)</span> is an isomorphism.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L06-lem-edgebij-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 6.2.4.1"><a tabindex="-1" href="#L06-lem-edgebij-3" title="Copy heading and permalink for Proof 6.2.4.1" aria-label="Copy heading and permalink for Proof 6.2.4.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L06.html#L06-lem-edgebij">In Context</a></span>
+</body>
+</html>

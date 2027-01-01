@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Characterisation of bridges.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a connected graph and let <span class="process-math">\(e\in E(G)\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+e \text{ is a bridge of } G \iff e \text{ lies on no cycle of } G .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-bridgecycle-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.7.5: Characterisation of bridges"><a tabindex="-1" href="#L04-thm-bridgecycle" title="Copy heading and permalink for Theorem 4.7.5: Characterisation of bridges" aria-label="Copy heading and permalink for Theorem 4.7.5: Characterisation of bridges">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Write <span class="process-math">\(e=uv\)</span> with <span class="process-math">\(u\ne v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-bridgecycle-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Rightarrow\)</span>) A bridge lies on no cycle.</em> Suppose <span class="process-math">\(e\)</span> lies on a cycle. Removing <span class="process-math">\(e\)</span> from that cycle gives a <span class="process-math">\(u-v\)</span> path <span class="process-math">\(Q\)</span> in <span class="process-math">\(G-e\)</span> (including when the cycle has length two, formed by parallel edges). Given any vertices <span class="process-math">\(s,t\text{,}\)</span> choose an <span class="process-math">\(s-t\)</span> path in connected <span class="process-math">\(G\text{.}\)</span> If it avoids <span class="process-math">\(e\text{,}\)</span> it survives in <span class="process-math">\(G-e\text{.}\)</span> If it uses <span class="process-math">\(e\text{,}\)</span> replace that occurrence by the path <span class="process-math">\(Q\)</span> (or its reverse), obtaining an <span class="process-math">\(s-t\)</span> walk in <span class="process-math">\(G-e\text{.}\)</span> By Theorem <a href="L04.html#L04-thm-walkpath" class="xref" data-knowl="./knowl/xref/L04-thm-walkpath.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 4.6.2: Every u-v walk contains a u-v path">4.6.2</a>, this contains an <span class="process-math">\(s-t\)</span> path. Therefore <span class="process-math">\(G-e\)</span> is connected, contradicting that <span class="process-math">\(e\)</span> is a bridge.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-bridgecycle-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">(<span class="process-math">\(\Leftarrow\)</span>) An edge on no cycle is a bridge.</em> Suppose <span class="process-math">\(e\)</span> is not a bridge. Then <span class="process-math">\(G-e\)</span> is connected, so its endpoints <span class="process-math">\(u,v\)</span> are joined by a <span class="process-math">\(u-v\)</span> path <span class="process-math">\(P\)</span> in <span class="process-math">\(G-e\text{.}\)</span> Appending <span class="process-math">\(e\)</span> to <span class="process-math">\(P\)</span> forms a closed trail with no repeated interior vertex, hence a cycle in <span class="process-math">\(G\)</span> containing <span class="process-math">\(e\text{,}\)</span> a contradiction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-bridgecycle-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus <span class="process-math">\(e\)</span> is a bridge exactly when it lies on no cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L04-thm-bridgecycle-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.7.5.1"><a tabindex="-1" href="#L04-thm-bridgecycle-3" title="Copy heading and permalink for Proof 4.7.5.1" aria-label="Copy heading and permalink for Proof 4.7.5.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L04.html#L04-thm-bridgecycle">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="lemma theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.3.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Parity bookkeeping.</span>
+</h2>
+<div class="para logical">
+<div class="para">Run Fleury’s algorithm on <span class="process-math">\(G\text{.}\)</span> Define the <em class="alert">target</em> <span class="process-math">\(\tau\)</span> to be <span class="process-math">\(v_0\)</span> if <span class="process-math">\(G\)</span> is Eulerian, and the second odd vertex if <span class="process-math">\(G\)</span> is semi-Eulerian. Then after every step <span class="process-math">\(i\text{,}\)</span> the odd vertices of the remaining graph <span class="process-math">\(G_i\)</span> are</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\{\,v_i,\ \tau\,\}\ \text{ if } v_i\ne\tau,\qquad\text{and none if } v_i=\tau .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-lem-parity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 21.3.5: Parity bookkeeping"><a tabindex="-1" href="#L21-lem-parity" title="Copy heading and permalink for Lemma 21.3.5: Parity bookkeeping" aria-label="Copy heading and permalink for Lemma 21.3.5: Parity bookkeeping">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">
+<em class="emphasis">At the start.</em> If <span class="process-math">\(G\)</span> is Eulerian, <span class="process-math">\(G_0=G\)</span> has no odd vertices and <span class="process-math">\(v_0=\tau\)</span> ✓. If <span class="process-math">\(G\)</span> is semi-Eulerian, its odd vertices are <span class="process-math">\(v_0\)</span> and <span class="process-math">\(\tau\)</span> ✓.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-lem-parity-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="emphasis">Each step.</em> Step <span class="process-math">\(i+1\)</span> deletes the single edge <span class="process-math">\(v_iv_{i+1}\text{.}\)</span> That lowers the degrees of <span class="process-math">\(v_i\)</span> and <span class="process-math">\(v_{i+1}\)</span> by one each — flipping their parity — and changes no other degree. (Discarding isolated vertices changes nothing, since they have degree <span class="process-math">\(0\text{,}\)</span> which is even.) So the set of odd vertices changes by flipping <span class="process-math">\(v_i\)</span> and <span class="process-math">\(v_{i+1}\text{:}\)</span>
+</div>
+<ul class="disc" id="L21-lem-parity-3-2-9">
+<li>
+<div class="para">if before the step the odd set was <span class="process-math">\(\{v_i,\tau\}\text{,}\)</span> then <span class="process-math">\(v_i\)</span> becomes even and <span class="process-math">\(v_{i+1}\)</span> flips: the new odd set is <span class="process-math">\(\{v_{i+1},\tau\}\text{,}\)</span> or empty if <span class="process-math">\(v_{i+1}=\tau\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-lem-parity-3-2-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L21-lem-parity-3-2-9-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">if before the step there were no odd vertices (so <span class="process-math">\(v_i=\tau\)</span>), then both <span class="process-math">\(v_i=\tau\)</span> and <span class="process-math">\(v_{i+1}\)</span> become odd: the new odd set is <span class="process-math">\(\{v_{i+1},\tau\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-lem-parity-3-2-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L21-lem-parity-3-2-9-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">In every case the claim holds after step <span class="process-math">\(i+1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L21-lem-parity-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 21.3.5.1"><a tabindex="-1" href="#L21-lem-parity-3" title="Copy heading and permalink for Proof 21.3.5.1" aria-label="Copy heading and permalink for Proof 21.3.5.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L21.html#L21-lem-parity">In Context</a></span>
+</body>
+</html>

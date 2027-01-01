@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="remark remark-like"><h2 class="heading">
+<span class="type" lang="en-US">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">17.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Negative cycles, shifting weights, and Bellman–Ford.</span>
+</h2>
+<div class="para">
+<em class="alert">Negative cycles.</em> A reachable negative directed cycle can be repeated to drive the cost of <em class="emphasis">walks</em> to downstream vertices to <span class="process-math">\(-\infty\text{.}\)</span> This is different from asking for shortest <em class="emphasis">simple paths</em>, which do not repeat vertices; Figure <a href="L17.html#L17-fig-fail" class="xref" data-knowl="./knowl/xref/L17-fig-fail.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 17.4.1">17.4.1</a>(b) depicts a negative cycle of weight <span class="process-math">\(2+1-4=-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-rem-negfix-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">A constant shift does not work.</em> Replacing each weight by <span class="process-math">\(w(e)+c\)</span> changes a <span class="process-math">\(k\)</span>-edge path’s weight to <span class="process-math">\(w(P)+kc\text{,}\)</span> thereby changing comparisons between routes of different lengths. In Example <a href="L17.html#L17-ex-fails" class="xref" data-knowl="./knowl/xref/L17-ex-fails.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 17.4.1: A three-vertex directed failure">17.4.1</a>, adding <span class="process-math">\(3\)</span> gives <span class="process-math">\(s\to a:5\text{,}\)</span> <span class="process-math">\(s\to b:6\text{,}\)</span> <span class="process-math">\(b\to a:1\text{:}\)</span> the previous best two-edge route now costs <span class="process-math">\(7&gt;5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-rem-negfix-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Alternative.</em> Bellman–Ford repeatedly relaxes edges, allows negative weights, detects reachable negative cycles, and runs in <span class="process-math">\(O(nm)\)</span> time. Its algorithmic details are beyond this lecture.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-rem-negfix-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 17.4.2: Negative cycles, shifting weights, and Bellman–Ford"><a tabindex="-1" href="#L17-rem-negfix" title="Copy heading and permalink for Remark 17.4.2: Negative cycles, shifting weights, and Bellman–Ford" aria-label="Copy heading and permalink for Remark 17.4.2: Negative cycles, shifting weights, and Bellman–Ford">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L17.html#L17-rem-negfix">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.5.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A six-junction network, step by step.</span>
+</h2>
+<div class="para logical">
+<div class="para">Figure <a href="L22.html#L22-fig-sixjunction" class="xref" data-knowl="./knowl/xref/L22-fig-sixjunction.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 22.5.1">22.5.1</a>(a) shows a network with junctions <span class="process-math">\(u,v,w,x,y,z\)</span> and road lengths</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L22-fig-sixjunction.html">
+\begin{equation*}
+uv{:}3,\quad uz{:}4,\quad vw{:}2,\quad wx{:}2,\quad vz{:}6,\quad xz{:}3,\quad xy{:}1,\quad yz{:}2 .
+\end{equation*}
+</div>
+<div class="para">The depot is at <span class="process-math">\(u\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 1: odd vertices and total weight.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b1 r0 l0 t1 lines">junction</td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\(u\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\(v\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\(w\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\(x\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\(y\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\(z\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines">degree</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(\mathbf{3}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(\mathbf{3}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">Exactly two odd junctions, <span class="process-math">\(v\)</span> and <span class="process-math">\(x\text{.}\)</span> And</div>
+<div class="displaymath process-math">
+\begin{equation*}
+w(G)=3+4+2+2+6+3+1+2=23 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 2: a shortest <span class="process-math">\(v\)</span>–<span class="process-math">\(x\)</span> path.</em> Run Dijkstra from <span class="process-math">\(v\text{:}\)</span>
+</div>
+<ul class="disc" id="L22-ex-sixjunction-6-3">
+<li>
+<div class="para">
+<span class="process-math">\(v\)</span> is permanent with <span class="process-math">\(0\text{;}\)</span> its neighbours get <span class="process-math">\(w\!:2\text{,}\)</span> <span class="process-math">\(u\!:3\text{,}\)</span> <span class="process-math">\(z\!:6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(w\)</span> (label <span class="process-math">\(2\)</span>) becomes permanent; relax <span class="process-math">\(wx\text{:}\)</span> <span class="process-math">\(x\)</span> gets <span class="process-math">\(2+2=4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(u\)</span> (label <span class="process-math">\(3\)</span>) becomes permanent; relax <span class="process-math">\(uz\text{:}\)</span> <span class="process-math">\(3+4=7\text{,}\)</span> not better than <span class="process-math">\(6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(x\)</span> (label <span class="process-math">\(4\)</span>) becomes permanent. <em class="alert">Stop:</em> we have <span class="process-math">\(d(v,x)=4\text{,}\)</span> along <span class="process-math">\(v\,w\,x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L22-ex-sixjunction-6-3-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Compare the alternatives: <span class="process-math">\(v\,z\,x\)</span> costs <span class="process-math">\(6+3=9\text{,}\)</span> and <span class="process-math">\(v\,u\,z\,x\)</span> costs <span class="process-math">\(3+4+3=10\text{.}\)</span> So <span class="process-math">\(P=v\,w\,x\text{,}\)</span> of length <span class="process-math">\(4\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 3: double <span class="process-math">\(vw\)</span> and <span class="process-math">\(wx\text{.}\)</span></em> New degrees: <span class="process-math">\(v{:}4\text{,}\)</span> <span class="process-math">\(w{:}4\text{,}\)</span> <span class="process-math">\(x{:}4\text{,}\)</span> and the rest unchanged (<span class="process-math">\(u{:}2\text{,}\)</span> <span class="process-math">\(y{:}2\text{,}\)</span> <span class="process-math">\(z{:}4\)</span>). All even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Step 4: an Euler circuit from the depot <span class="process-math">\(u\text{.}\)</span></em> Using Hierholzer: from <span class="process-math">\(u\)</span> walk <span class="process-math">\(u\to v\to w\to x\to w\to v\to z\to u\text{,}\)</span> which uses <span class="process-math">\(uv\text{,}\)</span> both copies of <span class="process-math">\(vw\)</span> and of <span class="process-math">\(wx\text{,}\)</span> <span class="process-math">\(vz\)</span> and <span class="process-math">\(zu\text{,}\)</span> and returns to <span class="process-math">\(u\text{.}\)</span> The unused roads are <span class="process-math">\(xz\text{,}\)</span> <span class="process-math">\(xy\text{,}\)</span> <span class="process-math">\(yz\text{,}\)</span> which form the triangle <span class="process-math">\(x\,y\,z\text{;}\)</span> the vertex <span class="process-math">\(x\)</span> lies on our circuit, so splice in <span class="process-math">\(x\to y\to z\to x\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\boxed{\;u\;v\;w\;x\;y\;z\;x\;w\;v\;z\;u\;}
+\end{equation*}
+</div>
+<div class="para">
+<em class="emphasis">Check:</em> edges <span class="process-math">\(uv,vw,wx,xy,yz,zx,xw,wv,vz,zu\)</span> — ten traversals, covering all eight roads, with <span class="process-math">\(vw\)</span> and <span class="process-math">\(wx\)</span> twice. Weight:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+3+2+2+1+2+3+2+2+6+4=27=w(G)+d(v,x)=23+4 \ \checkmark .
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Compare a careless choice.</em> Doubling the direct road <span class="process-math">\(vz\)</span> (length <span class="process-math">\(6\)</span>) also makes all degrees even, but gives a tour of weight <span class="process-math">\(23+6=29\text{.}\)</span> The shortest-path choice saves <span class="process-math">\(2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L22-ex-sixjunction-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 22.5.3: A six-junction network, step by step"><a tabindex="-1" href="#L22-ex-sixjunction" title="Copy heading and permalink for Example 22.5.3: A six-junction network, step by step" aria-label="Copy heading and permalink for Example 22.5.3: A six-junction network, step by step">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L22.html#L22-ex-sixjunction">In Context</a></span>
+</body>
+</html>

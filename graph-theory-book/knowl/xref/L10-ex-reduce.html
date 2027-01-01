@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Forming <span class="process-math">\({\mathbf{d}^{*}}\)</span>.</span>
+</h2>
+<div class="para logical">
+<div class="para">
+<em class="alert">(a)</em> Let <span class="process-math">\({\mathbf{d}}=(3,3,3,2,2,1)\text{,}\)</span> so <span class="process-math">\(n=6\)</span> and <span class="process-math">\(d_1=3\text{.}\)</span> We delete the leading <span class="process-math">\(3\text{,}\)</span> then subtract <span class="process-math">\(1\)</span> from the next <span class="process-math">\(d_1=3\)</span> terms (that is, from <span class="process-math">\(d_2,d_3,d_4\)</span>), and leave <span class="process-math">\(d_5,d_6\)</span> alone:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{\mathbf{d}^{*}}=(3-1,\;3-1,\;2-1,\;2,\;1)=(2,2,1,2,1).
+\end{equation*}
+</div>
+<div class="para">Note that <span class="process-math">\({\mathbf{d}^{*}}\)</span> is <em class="emphasis">not</em> non-increasing — the <span class="process-math">\(1\)</span> in the third place is followed by a <span class="process-math">\(2\text{.}\)</span> That is expected, and it is why the algorithm below sorts before each step.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-reduce-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(b)</em> Let <span class="process-math">\({\mathbf{d}}=(4,4,3,2,2,1)\text{,}\)</span> so <span class="process-math">\(d_1=4\text{.}\)</span> Delete the leading <span class="process-math">\(4\)</span> and subtract <span class="process-math">\(1\)</span> from the next four terms <span class="process-math">\(d_2,d_3,d_4,d_5\text{,}\)</span> leaving <span class="process-math">\(d_6\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{\mathbf{d}^{*}}=(4-1,\;3-1,\;2-1,\;2-1,\;1)=(3,2,1,1,1),
+\end{equation*}
+</div>
+<div class="para">which happens to be non-increasing already.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-reduce-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">(c) A check worth doing.</em> Deleting <span class="process-math">\(d_1\)</span> removes <span class="process-math">\(d_1\)</span> from the total, and subtracting <span class="process-math">\(1\)</span> from <span class="process-math">\(d_1\)</span> terms removes a further <span class="process-math">\(d_1\text{.}\)</span> So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\text{sum}({\mathbf{d}^{*}})=\text{sum}({\mathbf{d}})-2d_1 ,
+\end{equation*}
+</div>
+<div class="para">which shows that the parity of the sum is preserved: if <span class="process-math">\(\text{sum}({\mathbf{d}})\)</span> is even then so is <span class="process-math">\(\text{sum}({\mathbf{d}^{*}})\text{.}\)</span> In (b): <span class="process-math">\(16-2\cdot4=8=3+2+1+1+1\)</span> ✓.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L10-ex-reduce-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 10.3.2: Forming {\mathbf{d}^{*}}"><a tabindex="-1" href="#L10-ex-reduce" title="Copy heading and permalink for Example 10.3.2: Forming {\mathbf{d}^{*}}" aria-label="Copy heading and permalink for Example 10.3.2: Forming {\mathbf{d}^{*}}">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L10.html#L10-ex-reduce">In Context</a></span>
+</body>
+</html>

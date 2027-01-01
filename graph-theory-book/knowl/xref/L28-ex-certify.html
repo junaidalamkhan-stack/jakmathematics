@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">28.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Certifying an optimal tour (Koh et al., Exercise 5.4.2(a)).</span>
+</h2>
+<div class="para">Consider the weighted <span class="process-math">\(K_6\)</span> on vertices <span class="process-math">\(1,\dots,6\)</span> with weight matrix<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L28-ex-certify-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<td class="c m b1 r1 l0 t0 lines"></td>
+<th scope="col" class="c m b1 r0 l0 t0 lines"><span class="process-math">\(1\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t0 lines"><span class="process-math">\(2\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t0 lines"><span class="process-math">\(3\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t0 lines"><span class="process-math">\(4\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t0 lines"><span class="process-math">\(5\)</span></th>
+<th scope="col" class="c m b1 r0 l0 t0 lines"><span class="process-math">\(6\)</span></th>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="c m b0 r0 l0 t0 lines">–</td>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines">–</td>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="c m b0 r0 l0 t0 lines">7</td>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines">–</td>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines">–</td>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(5\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines">–</td>
+<td class="c m b0 r0 l0 t0 lines">7</td>
+</tr>
+</table></div>
+<div class="para">(Figure <a href="L28.html#L28-fig-certify" class="xref" data-knowl="./knowl/xref/L28-fig-certify.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 28.3.2">28.3.2</a>(a).) It satisfies the triangle inequality.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L28-ex-certify-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Upper bound.</em> Nearest neighbour from vertex <span class="process-math">\(3\)</span> (ties by smallest label):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+3\xrightarrow{5}1\xrightarrow{3}2\xrightarrow{5}5\xrightarrow{4}4\xrightarrow{3}6\xrightarrow{5}3,\qquad\text{weight } 5+3+5+4+3+5=25 .
+\end{equation*}
+</div>
+<div class="para">(At <span class="process-math">\(3\)</span> the vertices <span class="process-math">\(1,2,4,6\)</span> tie at <span class="process-math">\(5\)</span> and <span class="process-math">\(1\)</span> is taken; at <span class="process-math">\(2\)</span> the nearest unvisited is <span class="process-math">\(5\text{,}\)</span> at distance <span class="process-math">\(5\text{.}\)</span>) So <span class="process-math">\(\mathrm{OPT}\le25\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L28-ex-certify-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Lower bound: delete vertex <span class="process-math">\(4\text{.}\)</span></em> In <span class="process-math">\(G-4\)</span> (vertices <span class="process-math">\(1,2,3,5,6\)</span>), Kruskal takes <span class="process-math">\(12\)</span> (<span class="process-math">\(3\)</span>), then among the edges of weight <span class="process-math">\(5\text{:}\)</span> <span class="process-math">\(13\)</span> ✓, <span class="process-math">\(23\)</span> rejected (cycle <span class="process-math">\(1\,2\,3\)</span>), <span class="process-math">\(25\)</span> ✓, <span class="process-math">\(36\)</span> ✓. So <span class="process-math">\(w(T_4)=3+5+5+5=18\text{.}\)</span> The two cheapest edges at <span class="process-math">\(4\)</span> are <span class="process-math">\(46=3\)</span> and <span class="process-math">\(41=4\)</span> (or <span class="process-math">\(45=4\)</span>). So</div>
+<div class="displaymath process-math">
+\begin{equation*}
+L_4=18+3+4=25 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L28-ex-certify-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para"><em class="alert">The bracket closes:</em></div>
+<div class="displaymath process-math">
+\begin{equation*}
+25\ \le\ \mathrm{OPT}\ \le\ 25 ,
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(\mathrm{OPT}=25\)</span> exactly, and the tour <span class="process-math">\(3\,1\,2\,5\,4\,6\,3\)</span> is <em class="alert">optimal</em>. We have proved it by computing one spanning tree and running one heuristic — no need to examine all <span class="process-math">\(60\)</span> tours. (The other deleted-vertex bounds are all <span class="process-math">\(24\text{:}\)</span> the choice of vertex matters, so compute them all.)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L28-ex-certify-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 28.3.4: Certifying an optimal tour (Koh et al., Exercise 5.4.2(a))"><a tabindex="-1" href="#L28-ex-certify" title="Copy heading and permalink for Example 28.3.4: Certifying an optimal tour (Koh et al., Exercise 5.4.2(a))" aria-label="Copy heading and permalink for Example 28.3.4: Certifying an optimal tour (Koh et al., Exercise 5.4.2(a))">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L28.html#L28-ex-certify">In Context</a></span>
+</body>
+</html>

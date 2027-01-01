@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">7.8.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Counting triangles with the adjacency matrix.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(G\)</span> be a graph with adjacency matrix <span class="process-math">\(A=A(G)\text{,}\)</span> and let <span class="process-math">\(t\)</span> be the number of triangles in <span class="process-math">\(G\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+t=\tfrac16\operatorname{tr}\bigl(A^3\bigr),
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\operatorname{tr}\)</span> denotes the trace (the sum of the diagonal entries).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-thm-trace-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 7.8.4: Counting triangles with the adjacency matrix"><a tabindex="-1" href="#L07-thm-trace" title="Copy heading and permalink for Theorem 7.8.4: Counting triangles with the adjacency matrix" aria-label="Copy heading and permalink for Theorem 7.8.4: Counting triangles with the adjacency matrix">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">By the definition of matrix multiplication, the <span class="process-math">\((i,i)\)</span>-entry of <span class="process-math">\(A^3\)</span> is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bigl(A^3\bigr)_{ii}=\sum_{j=1}^{n}\sum_{k=1}^{n} a_{ij}\,a_{jk}\,a_{ki}.
+\end{equation*}
+</div>
+<div class="para">Each term is a product of three entries, each <span class="process-math">\(0\)</span> or <span class="process-math">\(1\text{,}\)</span> so the term equals <span class="process-math">\(1\)</span> exactly when</div>
+<div class="displaymath process-math">
+\begin{equation*}
+a_{ij}=1,\quad a_{jk}=1,\quad a_{ki}=1,
+\end{equation*}
+</div>
+<div class="para">that is, exactly when <span class="process-math">\(v_i\sim v_j\text{,}\)</span> <span class="process-math">\(v_j\sim v_k\)</span> and <span class="process-math">\(v_k\sim v_i\text{.}\)</span> Since <span class="process-math">\(G\)</span> has no loops, <span class="process-math">\(a_{ii}=0\text{,}\)</span> which forces <span class="process-math">\(j\ne i\)</span> and <span class="process-math">\(k\ne i\text{;}\)</span> and <span class="process-math">\(a_{jk}=1\)</span> forces <span class="process-math">\(j\ne k\text{.}\)</span> So the three vertices <span class="process-math">\(v_i,v_j,v_k\)</span> are distinct and pairwise adjacent: they form a triangle through <span class="process-math">\(v_i\text{.}\)</span> Conversely every triangle through <span class="process-math">\(v_i\)</span> contributes, and it does so twice — once as the ordered pair <span class="process-math">\((j,k)\)</span> and once as <span class="process-math">\((k,j)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-thm-trace-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Hence <span class="process-math">\(\bigl(A^3\bigr)_{ii}=2\cdot(\text{number of triangles containing } v_i)\text{.}\)</span> Summing over <span class="process-math">\(i\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\operatorname{tr}\bigl(A^3\bigr)=\sum_{i=1}^n 2\cdot\#\{\text{triangles through } v_i\} = 2\cdot\sum_{i=1}^n \#\{\text{triangles through } v_i\}.
+\end{equation*}
+</div>
+<div class="para">In the last sum each triangle is counted once for each of its three vertices, i.e. three times, so the sum equals <span class="process-math">\(3t\text{.}\)</span> Therefore <span class="process-math">\(\operatorname{tr}(A^3)=6t\text{,}\)</span> i.e. <span class="process-math">\(t=\tfrac16\operatorname{tr}(A^3)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-thm-trace-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 7.8.4.1"><a tabindex="-1" href="#L07-thm-trace-3" title="Copy heading and permalink for Proof 7.8.4.1" aria-label="Copy heading and permalink for Proof 7.8.4.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07.html#L07-thm-trace">In Context</a></span>
+</body>
+</html>

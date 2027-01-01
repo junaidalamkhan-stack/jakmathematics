@@ -1,0 +1,33 @@
+/* Box colours that follow the colour key of the Graph Theory notes */
+.ptx-content .definition-like, .ptx-content .theorem-like, .ptx-content .example-like,
+.ptx-content .remark-like, .ptx-content .project-like, .ptx-content .assemblage-like {
+  border-width: 0 0 0 4px; border-style: solid; border-radius: 4px; padding: 0.6em 1em; margin: 1.2em 0; }
+.ptx-content .definition-like { border-color: #155696; background: #E9F1F9; }
+.ptx-content .theorem-like { border-color: #742A8C; background: #F3EBF8; }
+.ptx-content .example-like { border-color: #0D7860; background: #E6F6F0; }
+.ptx-content .remark-like { border-color: #BF610A; background: #FDF2E5; }
+.ptx-content .project-like { border-color: #006E8C; background: #E5F5F8; }
+.ptx-content .definition-like > .heading { color: #155696; }
+.ptx-content .theorem-like > .heading { color: #742A8C; }
+.ptx-content .example-like > .heading { color: #0D7860; }
+.ptx-content .remark-like > .heading { color: #BF610A; }
+.ptx-content .project-like > .heading { color: #006E8C; }
+.ptx-content .proof { border-left: 3px solid #46505F; background: #F3F4F6; padding: 0.4em 0.9em; border-radius: 0 4px 4px 0; }
+.ptx-content .assemblage-like[id^="why-"] { border-color: #961A42; background: #FCEBEF; }
+.ptx-content .assemblage-like[id^="why-"] > .heading .title { color: #961A42; }
+.ptx-content .assemblage-like[id^="box-"], .ptx-content .assemblage-like[id^="key-"] { border: 1px solid #155696; border-left-width: 4px; background: #fff; }
+.ptx-content .assemblage-like[id^="box-"] > .heading .title, .ptx-content .assemblage-like[id^="key-"] > .heading .title { color: #155696; }
+.ptx-content .assemblage-like[id^="warn-"] { border-color: #BF610A; background: #FDF2E5; }
+.ptx-content .assemblage-like[id^="warn-"] > .heading .title { color: #BF610A; }
+.ptx-content .assemblage-like[id^="prev-"] { border-color: #9AA0A6; background: #F5F5F3; }
+/* editorial additions, in the green of the book */
+.ptx-content .assemblage-like[id$="-objectives"], .ptx-content .assemblage-like[id$="-intro"] { border-color: #2E7D4F; background: #EEF6F0; }
+.ptx-content .assemblage-like[id$="-objectives"] > .heading .title, .ptx-content .assemblage-like[id$="-intro"] > .heading .title { color: #2E7D4F; }
+.ptx-content p[id$="-fits"] .alert { color: #2E7D4F; }
+.ptx-content .assemblage-like > .heading .title { font-weight: 700; }
+.ptx-content .image-box img { max-width: 100%; }
+body.dark-mode .ptx-content .image-box img, :root.dark-mode .ptx-content .image-box img { background: #fff; }
+/* first page: the cover design, with the text title kept for screen readers */
+.la-cover { margin: 0.5rem auto 1.5rem; text-align: center; }
+.la-cover img { width: 100%; max-width: 560px; height: auto; box-shadow: 0 4px 18px rgba(0,0,0,0.25); border-radius: 4px; }
+section.frontmatter > h1.heading, section.frontmatter > .author { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="lemma theorem-like"><h2 class="heading">
+<span class="type" lang="en-US">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A multigraph with all degrees at least two contains a cycle.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(H\)</span> be a multigraph in which every vertex has degree at least <span class="process-math">\(2\text{.}\)</span> Then <span class="process-math">\(H\)</span> contains a cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-lem-cycle-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 18.3.4: A multigraph with all degrees at least two contains a cycle"><a tabindex="-1" href="#L18-lem-cycle" title="Copy heading and permalink for Lemma 18.3.4: A multigraph with all degrees at least two contains a cycle" aria-label="Copy heading and permalink for Lemma 18.3.4: A multigraph with all degrees at least two contains a cycle">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type" lang="en-US">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para logical">
+<div class="para">Since <span class="process-math">\(H\)</span> has a vertex of degree <span class="process-math">\(\ge2\)</span> it has an edge, hence a path of length <span class="process-math">\(\ge1\text{.}\)</span> A path cannot repeat a vertex, so its length is at most <span class="process-math">\(v(H)-1\text{;}\)</span> among the finitely many paths of <span class="process-math">\(H\)</span> there is therefore one of greatest length. Let it be</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P=v_0\,v_1\,\cdots\,v_k,\qquad k\ge1 .
+\end{equation*}
+</div>
+<div class="para">Now <span class="process-math">\(d(v_0)\ge2\text{,}\)</span> so besides <span class="process-math">\(v_1\)</span> the vertex <span class="process-math">\(v_0\)</span> has a second edge, joining it to some vertex <span class="process-math">\(u\)</span> (possibly <span class="process-math">\(u=v_1\text{,}\)</span> if there are parallel edges).</div>
+<ul class="disc" id="L18-lem-cycle-3-1-12">
+<li>
+<div class="para">If <span class="process-math">\(u\)</span> is not on <span class="process-math">\(P\text{,}\)</span> then <span class="process-math">\(u\,v_0\,v_1\cdots v_k\)</span> is a longer path, contradicting the choice of <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-lem-cycle-3-1-12-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L18-lem-cycle-3-1-12-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">If <span class="process-math">\(u=v_1\)</span> via a <em class="emphasis">second</em> edge, those two parallel edges form a cycle of length <span class="process-math">\(2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-lem-cycle-3-1-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L18-lem-cycle-3-1-12-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">Otherwise <span class="process-math">\(u=v_i\)</span> for some <span class="process-math">\(i\ge2\text{,}\)</span> and <span class="process-math">\(v_0\,v_1\cdots v_i\,v_0\)</span> is a cycle of length <span class="process-math">\(i+1\ge3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-lem-cycle-3-1-12-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#L18-lem-cycle-3-1-12-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">In every case <span class="process-math">\(H\)</span> contains a cycle.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L18-lem-cycle-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 18.3.4.1"><a tabindex="-1" href="#L18-lem-cycle-3" title="Copy heading and permalink for Proof 18.3.4.1" aria-label="Copy heading and permalink for Proof 18.3.4.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L18.html#L18-lem-cycle">In Context</a></span>
+</body>
+</html>
