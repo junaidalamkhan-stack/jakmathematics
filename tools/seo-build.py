@@ -3,10 +3,12 @@
 
 1. Builds the plain, Google-visible pages that the # routes of the app can't give Google:
    /linear-algebra, /graph-theory (from content/courses.json) and /online-maths-tutoring
-   (the Teaching tab, from content/site.json -> tutoring).
+   (the Teaching tab, from content/site.json -> tutoring) and /books (the Books tab, from
+   content/site.json -> books, with the units and sessions of each web edition).
 2. Adds the site icon, og:site_name and twitter:card tags to the <head> of every static page,
    and the "More from JAK Mathematics" link list before </body> (both idempotent).
 3. Rewrites sitemap.xml: every static page, with <lastmod> from its last git commit.
+4. Runs tools/book-seo.py: per-page titles, descriptions and JSON-LD in the web editions of the books.
 
 Rerun it after changing those two courses, the tutoring text, or after any other static
 page generator (tools/make-cambridge-pages.py, the 9709 topic pages) has rewritten pages.
@@ -43,6 +45,7 @@ KEY_PAGES = [
     ("/linear-algebra", "Linear Algebra"),
     ("/graph-theory", "Graph Theory"),
     ("/group-theory", "Group Theory"),
+    ("/books", "Free books"),
     ("/online-maths-tutoring", "Online maths tutoring"),
 ]
 
@@ -115,10 +118,10 @@ def course_page(cid, path, title, desc, h1, intro, taught):
     book = BOOKS.get(c.get("book"))
     if book:
         sub = f': {e(book["subtitle"])}' if book.get("subtitle") else ""
-        parts.append(f'<section><h2>Course book</h2><p><a href="{e(book["pdf"])}">{e(book["title"])}{sub}</a>, '
+        parts.append(f'<section><h2>Course book</h2><p><a href="/{e(book["pdf"])}">{e(book["title"])}{sub}</a>, '
                      f'lecture notes by Junaid Alam Khan (free PDF).'
                      + (f' <a href="/{e(book["web"])}">Read the web edition</a>, with every session as a web page.' if book.get("web") else "")
-                     + '</p></section>')
+                     + f' <a href="/books#{e(book["id"])}">All my books</a>.</p></section>')
     facts = []
     if c.get("prerequisites"):
         facts.append(f'<li>Prerequisites: {e(c["prerequisites"])}</li>')
@@ -188,6 +191,67 @@ def tutoring_page():
             '</main></body></html>\n')
 
 
+def books_page():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("book_seo", ROOT / "tools/book-seo.py")
+    bs = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bs)
+    books = S.get("books", [])
+    path = "/books"
+    names = [b["title"] for b in books]
+    title = "Free " + (", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]) + " Books"
+    desc = (f"Free lecture-note books by Dr. {S['name'].replace('Dr. ', '')}, IBA Karachi: " + ", ".join(names) +
+            ". Read them online or download the PDF, with worked examples, exercises and answers.")
+    desc = desc.replace(", " + names[-1] + ". Read", " and " + names[-1] + ". Read") if len(names) > 1 else desc
+    courses = {c.get("book"): cid for cid, c in C.items() if c.get("book")}
+    parts, items = [], []
+    for i, b in enumerate(books):
+        ld = bs.book_ld(b) if b.get("web") else {
+            "@context": "https://schema.org", "@type": "Book", "name": b["title"] + (f': {b["subtitle"]}' if b.get("subtitle") else ""),
+            "author": PERSON, "url": f'{SITE}/{b["pdf"]}', "image": f'{SITE}/{b["cover"]}', "inLanguage": "en",
+            "description": " ".join(b["description"][:2]), "isAccessibleForFree": True, "genre": "Textbook",
+            "bookFormat": "https://schema.org/EBook", "encodingFormat": "application/pdf", "educationalLevel": "Undergraduate"}
+        ld = {k: v for k, v in ld.items() if k != "@context"}
+        items.append({"@type": "ListItem", "position": i + 1, "item": ld})
+        links = []
+        if b.get("web"):
+            links.append(f'<a class="cta" href="/{e(b["web"])}frontmatter">Read {e(b["title"])} online</a>')
+        links.append(f'<a href="/{e(b["pdf"])}">Download the PDF</a>')
+        cid = courses.get(b["id"])
+        if cid and (ROOT / f"{cid}.html").exists():
+            links.append(f'<a href="/{cid}">{e(C[cid]["title"])} lectures and videos</a>')
+        units = ""
+        if b.get("web"):
+            d = ROOT / b["web"]
+            rows = []
+            for u in sorted(d.glob("unit-*.html"), key=lambda f: int(re.sub(r"\D", "", f.stem) or 0)):
+                body = bs.main_part(u.read_text(encoding="utf-8"))
+                kind, n, uhead = bs.page_info(u, b, body)
+                secs = re.findall(r'<li[^>]*>\s*<a[^>]*href="(L\d+-session)\.html"[^>]*>(.*?)</a>', body, re.S)
+                sl = " · ".join(f'<a href="/{e(b["web"])}{h}">{e(re.sub(r"^\d+\.\d+\s*", "", bs.text(t)))}</a>' for h, t in secs)
+                rows.append(f'<li><a href="/{e(b["web"])}{u.stem}">Unit {n}: {e(uhead)}</a>: {sl}</li>')
+            if rows:
+                units = f'<h3>Contents of the online edition</h3><ul class="links">{"".join(rows)}</ul>'
+        sub = f': {b["subtitle"]}' if b.get("subtitle") else ""
+        parts.append(
+            f'<section id="{e(b["id"])}"><h2>{e(b["title"] + sub)}</h2>'
+            f'<img src="/{e(b["cover"])}" alt="Front cover of {e(b["title"])} by Junaid Alam Khan" width="509" height="659" '
+            'loading="lazy" style="float:right;width:180px;height:auto;margin:0 0 1rem 1rem;border-radius:4px">'
+            + "".join(f"<p>{e(p)}</p>" for p in b["description"]) +
+            f'<p>{" · ".join(links)}</p>{units}<div style="clear:both"></div></section>')
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": SITE + path,
+           "author": PERSON, "mainEntity": {"@type": "ItemList", "itemListElement": items}},
+          crumbs(("/", "JAK Mathematics"), (path, "Books"))]
+    first = books[0]["cover"] if books else "assets/img/jak-mathematics-logo-800.png"
+    return (head(title, desc, path, first, "Front cover of " + (books[0]["title"] if books else "JAK Mathematics"), ld) +
+            '<nav><a href="/">JAK Mathematics</a> / Books</nav><main><header>'
+            f'<h1>Free Mathematics Books by Junaid Alam Khan</h1><p>Lecture-note books written for my courses at the '
+            f'{e(S["institution"])}. Read them online or download the PDF, free of charge.</p></header>'
+            + "".join(parts) +
+            '<p><a href="/#books">Open the Books page on the main site</a>, where the PDFs open in the site\'s PDF viewer.</p>'
+            '</main></body></html>\n')
+
+
 PAGES = {
     "linear-algebra.html": lambda: course_page(
         "linear-algebra", "/linear-algebra",
@@ -214,6 +278,7 @@ PAGES = {
         [C["group-theory"]["description"]],
         "Taught by Dr. Junaid Alam Khan, Associate Professor of Mathematics, IBA Karachi."),
     "online-maths-tutoring.html": tutoring_page,
+    "books.html": books_page,
 }
 
 ICONS = ('<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/assets/img/jak-icon-96.png">'
@@ -286,4 +351,9 @@ if __name__ == "__main__":
         (ROOT / name).write_text(build(), encoding="utf-8")
     for f in static_pages() + [ROOT / "404.html"]:
         patch(f)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("book_seo", ROOT / "tools/book-seo.py")
+    bs = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bs)
+    print("web book pages tagged:", bs.run())
     print("sitemap URLs:", sitemap())
