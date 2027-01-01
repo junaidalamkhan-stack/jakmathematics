@@ -19,7 +19,7 @@
 </head>
 <body class="ignore-math">
 <article class="example example-like"><h2 class="heading">
-<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">16.1.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A small connector problem, solved by hand.</span>
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">16.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A small connector problem, solved by hand.</span>
 </h2>
 <div class="para logical">
 <div class="para">Four villages <span class="process-math">\(a,b,c,d\)</span> are to be linked. The possible roads and their costs are</div>
@@ -28,7 +28,7 @@
 ab:1,\qquad bc:2,\qquad ac:3,\qquad ad:4,\qquad bd:5,\qquad cd:6 ,
 \end{equation*}
 </div>
-<div class="para">as drawn in Figure <a href="L16.html#L16-fig-small" class="xref" data-knowl="./knowl/xref/L16-fig-small.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 16.1.1">16.1.1</a>(a). Since <span class="process-math">\(n=4\text{,}\)</span> every spanning tree has <span class="process-math">\(3\)</span> edges.</div>
+<div class="para">as drawn in Figure <a href="L16.html#L16-fig-small" class="xref" data-knowl="./knowl/xref/L16-fig-small.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 16.1">16.1</a>(a). Since <span class="process-math">\(n=4\text{,}\)</span> every spanning tree has <span class="process-math">\(3\)</span> edges.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-small-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical">
@@ -45,12 +45,12 @@ ab:1,\qquad bc:2,\qquad ac:3,\qquad ad:4,\qquad bd:5,\qquad cd:6 ,
 <em class="alert">Is <span class="process-math">\(7\)</span> really the best?</em> Every spanning tree must reach the vertex <span class="process-math">\(d\text{,}\)</span> and the cheapest edge at <span class="process-math">\(d\)</span> costs <span class="process-math">\(4\text{.}\)</span> It must also contain at least two more edges, and the two cheapest edges anywhere are <span class="process-math">\(ab\)</span> (<span class="process-math">\(1\)</span>) and <span class="process-math">\(bc\)</span> (<span class="process-math">\(2\)</span>). So no spanning tree can cost less than <span class="process-math">\(4+1+2=7\text{.}\)</span> Our tree achieves <span class="process-math">\(7\text{,}\)</span> so it is minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-small-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para">
-<em class="alert">The tree.</em> <span class="process-math">\(T=\{ab,\,bc,\,ad\}\text{,}\)</span> drawn in Figure <a href="L16.html#L16-fig-small" class="xref" data-knowl="./knowl/xref/L16-fig-small.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 16.1.1">16.1.1</a>(b), with <span class="process-math">\(w(T)=7\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-small-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<em class="alert">The tree.</em> <span class="process-math">\(T=\{ab,\,bc,\,ad\}\text{,}\)</span> drawn in Figure <a href="L16.html#L16-fig-small" class="xref" data-knowl="./knowl/xref/L16-fig-small.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 16.1">16.1</a>(b), with <span class="process-math">\(w(T)=7\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-small-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para">
 <em class="alert">What we actually did.</em> We repeatedly grabbed the cheapest edge that did not create a cycle. That is precisely Kruskal’s algorithm, which Section <a href="L16.html#L16-sec-kruskal" class="internal" title="Section 16.2: Kruskal’s algorithm">16.2</a> states properly. The surprise — and it is a genuine surprise — is that this short-sighted, grab-the-cheapest strategy always produces an optimal answer. Section <a href="L16.html#L16-sec-proof" class="internal" title="Section 16.4: Why greed works: the exchange argument">16.4</a> proves it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L16-ex-small-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 16.1.5: A small connector problem, solved by hand"><a tabindex="-1" href="#L16-ex-small" title="Copy heading and permalink for Example 16.1.5: A small connector problem, solved by hand" aria-label="Copy heading and permalink for Example 16.1.5: A small connector problem, solved by hand">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 16.5: A small connector problem, solved by hand"><a tabindex="-1" href="#L16-ex-small" title="Copy heading and permalink for Example 16.5: A small connector problem, solved by hand" aria-label="Copy heading and permalink for Example 16.5: A small connector problem, solved by hand">🔗</a></div>
 </article><span class="incontext"><a class="internal" href="L16.html#L16-ex-small">In Context</a></span>
 </body>
 </html>

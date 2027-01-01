@@ -19,10 +19,10 @@
 </head>
 <body class="ignore-math">
 <article class="example example-like"><h2 class="heading">
-<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Running BFS.</span>
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Running BFS.</span>
 </h2>
 <div class="para logical">
-<div class="para">Take the graph <span class="process-math">\(G\)</span> of Figure <a href="L13.html#L13-fig-fund" class="xref" data-knowl="./knowl/xref/L13-fig-fund.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 13.3.1">13.3.1</a>(a) — forget the tree drawn there — with</div>
+<div class="para">Take the graph <span class="process-math">\(G\)</span> of Figure <a href="L13.html#L13-fig-fund" class="xref" data-knowl="./knowl/xref/L13-fig-fund.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 13.3">13.3</a>(a) — forget the tree drawn there — with</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L13-fig-fund.html">
 \begin{equation*}
 E(G)=\{ab,ac,ad,be,cf,cg,dg,ef,fh,gh\},
@@ -78,7 +78,7 @@ E(G)=\{ab,ac,ad,be,cf,cg,dg,ef,fh,gh\},
 <em class="alert">Layer checks.</em> At layer <span class="process-math">\(2\text{,}\)</span> <span class="process-math">\(e\)</span> is reached from <span class="process-math">\(b\text{,}\)</span> while <span class="process-math">\(f\)</span> and <span class="process-math">\(g\)</span> are reached from <span class="process-math">\(c\text{;}\)</span> <span class="process-math">\(dg\)</span> is a non-tree edge. At layer <span class="process-math">\(3\text{,}\)</span> <span class="process-math">\(h\)</span> is first reached from <span class="process-math">\(f\text{,}\)</span> so <span class="process-math">\(gh\)</span> is also a chord.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-bfs-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para">
-<em class="alert">Output.</em> <span class="process-math">\(E(T)=\{ab,ac,ad,be,cf,cg,fh\}\text{,}\)</span> seven edges <span class="process-math">\(=n-1\)</span> ✓. This is exactly the tree used in Example <a href="L13.html#L13-ex-fund" class="xref" data-knowl="./knowl/xref/L13-ex-fund.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 13.3.7: Computing fundamental cycles and cuts">13.3.7</a>. The chords are <span class="process-math">\(dg\text{,}\)</span> <span class="process-math">\(ef\text{,}\)</span> <span class="process-math">\(gh\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-bfs-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<em class="alert">Output.</em> <span class="process-math">\(E(T)=\{ab,ac,ad,be,cf,cg,fh\}\text{,}\)</span> seven edges <span class="process-math">\(=n-1\)</span> ✓. This is exactly the tree used in Example <a href="L13.html#L13-ex-fund" class="xref" data-knowl="./knowl/xref/L13-ex-fund.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 13.14: Computing fundamental cycles and cuts">13.14</a>. The chords are <span class="process-math">\(dg\text{,}\)</span> <span class="process-math">\(ef\text{,}\)</span> <span class="process-math">\(gh\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-bfs-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical">
 <div class="para">
@@ -91,7 +91,7 @@ d(a,a)=0;\quad d(a,b)=d(a,c)=d(a,d)=1;\quad d(a,e)=d(a,f)=d(a,g)=2;\quad d(a,h)=
 <div class="para">More is true: the path in <span class="process-math">\(T\)</span> from the root to any vertex is a <em class="emphasis">shortest</em> path of <span class="process-math">\(G\text{.}\)</span> Indeed the tree path from <span class="process-math">\(a\)</span> to a vertex in <span class="process-math">\(L_k\)</span> has length exactly <span class="process-math">\(k=d(a,v)\text{,}\)</span> since it climbs one layer at a time. <em class="emphasis">A BFS tree is a shortest-path tree from its root</em> — which is why BFS, not DFS, is the ancestor of Dijkstra’s algorithm in Session 17.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-bfs-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 13.4.1: Running BFS"><a tabindex="-1" href="#L13-ex-bfs" title="Copy heading and permalink for Example 13.4.1: Running BFS" aria-label="Copy heading and permalink for Example 13.4.1: Running BFS">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 13.15: Running BFS"><a tabindex="-1" href="#L13-ex-bfs" title="Copy heading and permalink for Example 13.15: Running BFS" aria-label="Copy heading and permalink for Example 13.15: Running BFS">🔗</a></div>
 </article><span class="incontext"><a class="internal" href="L13.html#L13-ex-bfs">In Context</a></span>
 </body>
 </html>
