@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.1.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The isomorphism <span class="process-math">\(S_4/V_4\cong S_3\)</span>.</span>
+</h2>
+<div class="para">
+<em class="alert">Choose.</em> <span class="process-math">\(H=\{\sigma\in S_4\mid\sigma(4)=4\}\text{,}\)</span> the permutations that fix 4.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-s4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Verify the hypotheses and name the subgroups.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-s4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(V_4\trianglelefteq S_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">By the relabelling rule <span class="process-math">\(\tau\,{(a\,b)}{(c\,d)}\,\tau^{-1}=(\tau(a)\ \tau(b))(\tau(c)\ \tau(d))\text{.}\)</span> This is again a double transposition, and <span class="process-math">\(V_4\)</span> contains <em class="emphasis">all three</em> of them. (Also, <span class="process-math">\(V_4\le S_4\text{:}\)</span> the product of two different double transpositions is the third.)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(H\le S_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(H\)</span> is the stabilizer of the symbol 4 (<a href="L22-session.html" class="internal" title="Section 5.3: Orbits, Stabilizers and Counting">Lecture 22</a>).</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(H\cong S_3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">An element of <span class="process-math">\(H\)</span> permutes <span class="process-math">\(\{1,2,3\}\text{.}\)</span> Restriction <span class="process-math">\(\sigma\mapsto\sigma|_{\{1,2,3\}}\)</span> is an isomorphism <span class="process-math">\(H\to S_3\text{.}\)</span> So <span class="process-math">\(H=\{e,{(1\,2)},{(1\,3)},{(2\,3)},{(1\,2\,3)},{(1\,3\,2)}\}\text{.}\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(H\cap V_4=\{e\}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">Every nonidentity element of <span class="process-math">\(V_4\)</span> moves 4. No element of <span class="process-math">\(H\)</span> does.</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(HV_4=S_4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(|HV_4|=\dfrac{|H|\,|V_4|}{|H\cap V_4|}=\dfrac{6\cdot4}{1}=24=|S_4|\text{.}\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Apply the Second Isomorphism Theorem</em> with <span class="process-math">\(N=V_4\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+S_4/V_4=HV_4/V_4\cong H/(H\cap V_4)=H/\{e\}\cong H\cong S_3 .
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Describe the isomorphism.</em> The theorem gives <span class="process-math">\(h\{e\}\mapsto hV_4\text{.}\)</span> Since <span class="process-math">\(H\to H/\{e\}\text{,}\)</span> <span class="process-math">\(h\mapsto h\{e\}\text{,}\)</span> is an isomorphism,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+H\to S_4/V_4,\qquad h\mapsto hV_4
+\end{equation*}
+</div>
+<div class="para">is an isomorphism.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-s4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Interpret.</em> Each coset of <span class="process-math">\(V_4\)</span> contains exactly one permutation that fixes 4. To multiply two cosets, multiply these two permutations as in <span class="process-math">\(S_3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L25-ex-s4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 6.1.5: The isomorphism S_4/V_4\cong S_3"><a tabindex="-1" href="#L25-ex-s4" title="Copy heading and permalink for Example 6.1.5: The isomorphism S_4/V_4\cong S_3" aria-label="Copy heading and permalink for Example 6.1.5: The isomorphism S_4/V_4\cong S_3">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L25-session.html#L25-ex-s4">In Context</a></span>
+</body>
+</html>

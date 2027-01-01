@@ -586,8 +586,8 @@
       "title": "Graph Theory",
       "subtitle": "From Königsberg to the Traveling Salesman",
       "meta": "Lecture notes · Junaid Alam Khan · PDF",
-      "pdf": "https://drive.google.com/file/d/1QX_jADSgv0ODVFkbbpzTFeY2el7MbHso/view",
-      "cover": "assets/img/book-graph-theory-cover.jpg",
+      "pdf": "materials/graph-theory/graph-theory-book.pdf",
+      "cover": "assets/img/book-graph-theory-cover-2027.jpg",
       "description": [
         "The lecture notes of Graph Theory, taught in the Department of Mathematical Sciences at the Institute of Business Administration, Karachi, collected in one volume.",
         "Five units cover fundamental concepts (graphs, degrees and distance); graph isomorphisms, subgraphs and degree sequences; bipartite graphs and trees; Eulerian multigraphs and the Chinese Postman Problem; and Hamiltonian graphs and the Traveling Salesman Problem.",
@@ -600,6 +600,7 @@
       "subtitle": "From symmetry to finite abelian groups",
       "meta": "Lecture notes · Junaid Alam Khan · PDF",
       "pdf": "materials/group-theory/group-theory-book.pdf",
+      "web": "group-theory-book/",
       "cover": "assets/img/book-group-theory-cover.jpg",
       "description": [
         "The lecture notes of my undergraduate Group Theory course at the Institute of Business Administration, Karachi, brought together in a single volume and a single design. It is a companion to the Linear Algebra book.",

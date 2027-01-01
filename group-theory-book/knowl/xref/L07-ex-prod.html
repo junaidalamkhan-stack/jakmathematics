@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.3.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Compute <span class="process-math">\(\sigma\tau\)</span> for <span class="process-math">\(\sigma={(1\,2)}\,{(4\,5)}\)</span> and <span class="process-math">\(\tau={(2\,3)}\)</span> in <span class="process-math">\(S_6\)</span>.</span>
+</h2>
+<div class="para">
+<em class="alert">Step 1. One input, slowly.</em> Take <span class="process-math">\(x=1\text{.}\)</span> The factor that acts first is <span class="process-math">\(\tau={(2\,3)}\text{.}\)</span> It does not mention 1, so <span class="process-math">\(\tau(1)=1\text{.}\)</span> Now apply <span class="process-math">\(\sigma\)</span> to the result: <span class="process-math">\(\sigma(1)=2\text{.}\)</span> So <span class="process-math">\((\sigma\tau)(1)=2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-ex-prod-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Take <span class="process-math">\(x=2\text{.}\)</span> First <span class="process-math">\(\tau(2)=3\text{.}\)</span> <em class="alert">Now continue with 3, not with 2:</em> <span class="process-math">\(\sigma\)</span> does not mention 3, so <span class="process-math">\(\sigma(3)=3\)</span> and <span class="process-math">\((\sigma\tau)(2)=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-ex-prod-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 2. The tracing table.</em> The middle column holds the symbol that is passed from <span class="process-math">\(\tau\)</span> to <span class="process-math">\(\sigma\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-ex-prod-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b1 r1 l0 t1 lines"><span class="process-math">\(x\)</span></th>
+<th scope="col" class="c m b1 r1 l0 t1 lines"><span class="process-math">\(\tau(x)\)</span></th>
+<th scope="col" class="c m b1 r1 l0 t1 lines"><span class="process-math">\(\sigma(\tau(x))\)</span></th>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">1</td>
+<td class="c m b1 r1 l0 t0 lines">1</td>
+<td class="c m b1 r1 l0 t0 lines"><em class="alert">2</em></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">2</td>
+<td class="c m b1 r1 l0 t0 lines">3</td>
+<td class="c m b1 r1 l0 t0 lines"><em class="alert">3</em></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">3</td>
+<td class="c m b1 r1 l0 t0 lines">2</td>
+<td class="c m b1 r1 l0 t0 lines"><em class="alert">1</em></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">4</td>
+<td class="c m b1 r1 l0 t0 lines">4</td>
+<td class="c m b1 r1 l0 t0 lines"><em class="alert">5</em></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">5</td>
+<td class="c m b1 r1 l0 t0 lines">5</td>
+<td class="c m b1 r1 l0 t0 lines"><em class="alert">4</em></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">6</td>
+<td class="c m b1 r1 l0 t0 lines">6</td>
+<td class="c m b1 r1 l0 t0 lines"><em class="alert">6</em></td>
+</tr>
+</table></div>
+<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/images/L07-1fe4cf5dc6b1.svg" class="contained"></div>
+<div class="para">
+<em class="alert">Step 3. Two-row form.</em> The last column is the bottom row: <span class="process-math">\(\sigma\tau=\begin{pmatrix}1&amp;2&amp;3&amp;4&amp;5&amp;6\\2&amp;3&amp;1&amp;5&amp;4&amp;6\end{pmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-ex-prod-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 4. Disjoint cycles.</em> <span class="process-math">\(1\mapsto2\mapsto3\mapsto1\text{,}\)</span>  <span class="process-math">\(4\mapsto5\mapsto4\text{,}\)</span>  <span class="process-math">\(6\mapsto6\)</span> (fixed). So <span class="process-math">\(\sigma\tau={(1\,2\,3)}\,{(4\,5)}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-ex-prod-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Step 5. Order.</em> The first <span class="process-math">\(k\)</span> with <span class="process-math">\((\sigma\tau)^k=e\)</span> is found in Worked Example <a href="L07-session.html#L07-ex-resolve" class="xref" data-knowl="./knowl/xref/L07-ex-resolve.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.3.13: The prediction is resolved (and Step 5 of Example 2.3.8)">2.3.13</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L07-ex-prod-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.3.8: Compute \sigma\tau for \sigma={(1\,2)}\,{(4\,5)} and \tau={(2\,3)} in S_6"><a tabindex="-1" href="#L07-ex-prod" title="Copy heading and permalink for Example 2.3.8: Compute \sigma\tau for \sigma={(1\,2)}\,{(4\,5)} and \tau={(2\,3)} in S_6" aria-label="Copy heading and permalink for Example 2.3.8: Compute \sigma\tau for \sigma={(1\,2)}\,{(4\,5)} and \tau={(2\,3)} in S_6">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L07-session.html#L07-ex-prod">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title"><span class="process-math">\(7^{222}\)</span> modulo 15.</span>
+</h2>
+<div class="para">
+<em class="alert">Membership.</em> <span class="process-math">\(\gcd(7,15)=1\text{,}\)</span> so <span class="process-math">\([7]\in U(15)=\{1,2,4,7,8,11,13,14\}\text{.}\)</span> We count <span class="process-math">\(\varphi(15)=8\text{.}\)</span> (15 is not prime, so Fermat’s theorem does not apply. Euler’s does.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fifteen-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Route 1: the guaranteed exponent <span class="process-math">\(\varphi(15)=8\text{.}\)</span></em> By Euler’s theorem <span class="process-math">\(7^8\equiv1\ (\mathrm{mod}\ 15)\text{.}\)</span> No power has been calculated yet.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{\bbox[1px,border:1px solid #6A3D9A;background-color:#F3EEF9;border-radius:3px]{\scriptsize{\color[RGB]{90,52,131}{\textbf{EXPONENT mod }{8}}}}}\quad 222=8\cdot27+6,\qquad\text{so}\qquad 7^{222}\equiv7^6\ (\mathrm{mod}\ 15).
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{\bbox[1px,border:1px solid #333333;background-color:#FFFFFF]{\scriptsize{\color[RGB]{0,0,0}{\textbf{RESIDUE mod }{15}}}}}\quad 7^2=49\equiv4,\qquad 7^4\equiv4^2=16\equiv1,\qquad 7^6=7^4\cdot7^2\equiv1\cdot4=4.
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Route 2: the actual order.</em> The first powers of 7 modulo 15 are</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fifteen-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(k\)</span></td>
+<td class="l m b1 r1 l0 t1 lines">1</td>
+<td class="l m b1 r1 l0 t1 lines">2</td>
+<td class="l m b1 r1 l0 t1 lines">3</td>
+<td class="l m b1 r1 l0 t1 lines">4</td>
+</tr>
+<tr>
+<td class="c m b1 r1 l0 t0 lines">
+<span class="process-math">\(7^k\)</span> modulo 15</td>
+<td class="l m b1 r1 l0 t0 lines">7</td>
+<td class="l m b1 r1 l0 t0 lines"><span class="process-math">\(49\equiv4\)</span></td>
+<td class="l m b1 r1 l0 t0 lines"><span class="process-math">\(28\equiv13\)</span></td>
+<td class="l m b1 r1 l0 t0 lines"><span class="process-math">\(91\equiv1\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">The first 1 appears at <span class="process-math">\(k=4\text{.}\)</span> So <span class="process-math">\(\lvert 7\rvert=4\)</span> in <span class="process-math">\(U(15)\text{,}\)</span> and 4 divides <span class="process-math">\(\varphi(15)=8\text{,}\)</span> as Lagrange requires.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{\bbox[1px,border:1px solid #6A3D9A;background-color:#F3EEF9;border-radius:3px]{\scriptsize{\color[RGB]{90,52,131}{\textbf{EXPONENT mod }{4}}}}}\quad 222=4\cdot55+2,\qquad\text{so}\qquad 7^{222}\equiv7^2\equiv4\ (\mathrm{mod}\ 15).
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Answer.</em> Both routes give the remainder <em class="alert">4</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fifteen-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<em class="alert">Compare.</em> Euler’s theorem says that 8 is <em class="emphasis">a</em> return to 1. It does not say that 8 is the <em class="emphasis">first</em> return. For route 1 you need only <span class="process-math">\(\varphi(15)\text{.}\)</span> For route 2 you must first find the order, but then the remainder is smaller.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L13-ex-fifteen-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.7: 7^{222} modulo 15"><a tabindex="-1" href="#L13-ex-fifteen" title="Copy heading and permalink for Example 3.4.7: 7^{222} modulo 15" aria-label="Copy heading and permalink for Example 3.4.7: 7^{222} modulo 15">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L13-session.html#L13-ex-fifteen">In Context</a></span>
+</body>
+</html>

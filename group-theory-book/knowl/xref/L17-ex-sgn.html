@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type" lang="en-US">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title"><span class="process-math">\(\operatorname{sgn}:S_n\to\{1,-1\}\)</span>.</span>
+</h2>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Map</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\sigma\mapsto\operatorname{sgn}(\sigma)\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Domain</td>
+<td class="l m b0 r0 l0 t0 lines">permutations of <span class="process-math">\(1,\dots,n\text{,}\)</span> composition from right to left, identity <span class="process-math">\(e\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Codomain</td>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(\{1,-1\}\text{,}\)</span> multiplication, identity 1</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Decisive identity</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\((-1)^{m+p}=(-1)^m(-1)^p\)</span></td>
+</tr>
+</table></div>
+<div class="para logical">
+<div class="para">
+<em class="alert">One calculation with overlapping permutations.</em> Let <span class="process-math">\(\sigma={(1\,2\,3)}\)</span> and <span class="process-math">\(\tau={(2\,4)}\)</span> in <span class="process-math">\(S_4\text{.}\)</span> Both move the symbol 2. Trace <span class="process-math">\(\sigma\tau\text{,}\)</span> with <span class="process-math">\(\tau\)</span> first:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+1\mapsto1\mapsto2,\qquad 2\mapsto4\mapsto4,\qquad 4\mapsto2\mapsto3,\qquad 3\mapsto3\mapsto1,\qquad\text{so}\quad \sigma\tau={(1\,2\,4\,3)}.
+\end{equation*}
+</div>
+<div class="para">
+<span class="process-math">\(\sigma\)</span> is a 3-cycle, so <span class="process-math">\(\operatorname{sgn}(\sigma)=+1\text{.}\)</span> <span class="process-math">\(\tau\)</span> is a transposition, so <span class="process-math">\(\operatorname{sgn}(\tau)=-1\text{.}\)</span> <span class="process-math">\(\sigma\tau\)</span> is a 4-cycle, so <span class="process-math">\(\operatorname{sgn}(\sigma\tau)=-1\text{.}\)</span> Indeed <span class="process-math">\((+1)(-1)=-1\text{.}\)</span> ✓</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-ex-sgn-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">All inputs.</em> Let <span class="process-math">\(\sigma=t_1t_2\cdots t_m\)</span> and <span class="process-math">\(\tau=u_1u_2\cdots u_p\)</span> with transpositions <span class="process-math">\(t_i,u_j\text{.}\)</span> Write one product after the other:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L08-session.html">
+\begin{equation*}
+\sigma\tau=t_1t_2\cdots t_m\,u_1u_2\cdots u_p.
+\end{equation*}
+</div>
+<div class="para">This is a product of <span class="process-math">\(m+p\)</span> transpositions. Therefore</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/L08-session.html">
+\begin{equation*}
+\operatorname{sgn}(\sigma\tau)=(-1)^{m+p}=(-1)^m(-1)^p=\operatorname{sgn}(\sigma)\,\operatorname{sgn}(\tau).
+\end{equation*}
+</div>
+<div class="para">
+<em class="alert">Where do we use <a href="L08-session.html" class="internal" title="Section 2.4: Transpositions, Parity and the Alternating Group">Lecture 8</a>?</em>  <span class="process-math">\(\bbox[1px,border:1px dashed #9A5300;border-radius:3px]{\scriptsize{\color[RGB]{154,83,0}{\text{reason?}}}}\)</span>   Why may we use <em class="emphasis">any</em> product of transpositions? (Appendix B)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#L17-ex-sgn-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.4: \operatorname{sgn}:S_n\to\{1,-1\}"><a tabindex="-1" href="#L17-ex-sgn" title="Copy heading and permalink for Example 4.3.4: \operatorname{sgn}:S_n\to\{1,-1\}" aria-label="Copy heading and permalink for Example 4.3.4: \operatorname{sgn}:S_n\to\{1,-1\}">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="L17-session.html#L17-ex-sgn">In Context</a></span>
+</body>
+</html>

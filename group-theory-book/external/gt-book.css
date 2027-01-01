@@ -1,0 +1,24 @@
+/* Box colours that follow the printed book's colour key (Group Theory: plum book colour) */
+.ptx-content .assemblage-like { border-width: 0 0 0 4px; border-style: solid; border-radius: 4px; padding: 0.6em 1em; margin: 1.2em 0; }
+.ptx-content .assemblage-like[id^="def-"] { border-color: #9A1B5E; background: #EFE4EC; }
+.ptx-content .assemblage-like[id^="why-"] { border-color: #0F7A55; background: #ECF6F2; }
+.ptx-content .assemblage-like[id^="ask-"] { border-color: #9A5300; background: #FFF5E3; }
+.ptx-content .assemblage-like[id^="warn-"] { border-color: #B3261E; background: #FDEFEE; }
+.ptx-content .assemblage-like[id^="alg-"] { border-color: #6A3D9A; background: #F3EEF9; }
+.ptx-content .assemblage-like[id^="box-"] { border-color: #9AA0A6; background: #F5F5F3; }
+.ptx-content .assemblage-like > .heading .title { font-weight: 700; }
+.ptx-content .assemblage-like[id^="def-"] > .heading .title { color: #9A1B5E; }
+.ptx-content .assemblage-like[id^="why-"] > .heading .title { color: #0F7A55; }
+.ptx-content .assemblage-like[id^="ask-"] > .heading .title { color: #9A5300; }
+.ptx-content .assemblage-like[id^="warn-"] > .heading .title { color: #B3261E; }
+.ptx-content .assemblage-like[id^="alg-"] > .heading .title { color: #6A3D9A; }
+.ptx-content .image-box img { max-width: 100%; }
+body.dark-mode .ptx-content .image-box img, :root.dark-mode .ptx-content .image-box img { background: #fff; }
+
+/* first page: the cover design, with the text title kept for screen readers */
+.la-cover { margin: 0.5rem auto 1.5rem; text-align: center; }
+.la-cover img { width: 100%; max-width: 560px; height: auto;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.25); border-radius: 4px; }
+section.frontmatter > h1.heading, section.frontmatter > .author {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; }
