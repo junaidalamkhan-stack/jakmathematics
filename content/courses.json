@@ -18315,7 +18315,7 @@
       "icon": "integral",
       "term": "IGCSE \u00b7 Core \u00b7 Papers 1 & 3",
       "summary": "Fifteen Core student workbooks for 0607, topics C1.1 to C10.7 for Papers 1 and 3: worked examples, graded exercises, and answers with worked solutions.",
-      "description": "A Core student workbook for Cambridge IGCSE International Mathematics 0607, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Fifteen workbooks follow the order of the syllabus and cover all the Core content, from C1.1 Types of number to C10.7 Scatter diagrams; topics that are Extended only (1.16, 1.17, 2.8, 3.4\u20133.7, 4.6, 7.3\u20137.6, 8.2, 8.3 and 10.8) are left out, so there is no Functions 2 workbook. Each starts gently and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 1 (no calculator) or Paper 3 (graphic display calculator), and calculator steps are shown where the syllabus expects them. Everything is posted as PDFs.",
+      "description": "A Core student workbook for Cambridge IGCSE International Mathematics 0607, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Fifteen workbooks follow the order of the syllabus and cover all the Core content, from C1.1 Types of number to C10.7 Scatter diagrams; topics that are Extended only (1.16, 1.17, 2.8, 3.4\u20133.7, 4.6, 7.3\u20137.6, 8.2, 8.3 and 10.8) are left out, so there is no Functions 2 workbook. Each starts gently and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 1 (no calculator) or Paper 3 (graphic display calculator), and calculator steps are shown where the syllabus expects them. The fifteen workbooks are also posted together as one complete 520-page book. Everything is posted as PDFs.",
       "prerequisites": "",
       "textbook": "",
       "itemLabel": "Topics",
@@ -18330,6 +18330,28 @@
         "0607-igcse-international-mathematics-extended-workbook"
       ],
       "lectures": [
+        {
+          "number": 0,
+          "numLabel": "C1.1\u201310.7",
+          "title": "Complete workbook",
+          "topic": "Complete workbook",
+          "summary": "All fifteen Core workbooks in one 520-page book, covering all the Core content from C1.1 Types of number to C10.7 Scatter diagrams (the Extended-only topics are left out): worked examples, graded exercises, and checked answers with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/complete-workbook/complete-workbook-cover-1200.jpg",
+          "coverAlt": "0607 IGCSE International Mathematics Core complete student workbook, topics C1.1 to C10.7, JAK Mathematics",
+          "unitNumber": 0,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Complete workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/complete-workbook/0607-core-complete-workbook-topics-C1.1-to-C10.7.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02"
+        },
         {
           "number": 1,
           "numLabel": "C1.1\u20131.6",
@@ -18679,7 +18701,7 @@
       "icon": "integral",
       "term": "IGCSE \u00b7 Extended \u00b7 Papers 2 & 4",
       "summary": "Sixteen Extended student workbooks for 0607, topics E1.1 to E10.8 for Papers 2 and 4: worked examples, graded exercises, and answers with worked solutions.",
-      "description": "An Extended student workbook for Cambridge IGCSE International Mathematics 0607, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Sixteen workbooks follow the order of the syllabus and cover all the Extended content, from E1.1 Types of number to E10.8 Cumulative frequency diagrams; sections beyond the Core syllabus are marked Extended only, and Functions 2 (E3.4 to E3.7) is all Extended content. Each starts from the basics and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 2 (no calculator) or Paper 4 (graphic display calculator), and calculator steps are shown where the syllabus expects them. Everything is posted as PDFs.",
+      "description": "An Extended student workbook for Cambridge IGCSE International Mathematics 0607, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Sixteen workbooks follow the order of the syllabus and cover all the Extended content, from E1.1 Types of number to E10.8 Cumulative frequency diagrams; sections beyond the Core syllabus are marked Extended only, and Functions 2 (E3.4 to E3.7) is all Extended content. Each starts from the basics and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 2 (no calculator) or Paper 4 (graphic display calculator), and calculator steps are shown where the syllabus expects them. The sixteen workbooks are also posted together as one complete 758-page book. Everything is posted as PDFs.",
       "prerequisites": "",
       "textbook": "",
       "itemLabel": "Topics",
@@ -18694,6 +18716,28 @@
         "0607-igcse-international-mathematics-core-workbook"
       ],
       "lectures": [
+        {
+          "number": 0,
+          "numLabel": "E1.1\u201310.8",
+          "title": "Complete workbook",
+          "topic": "Complete workbook",
+          "summary": "All sixteen Extended workbooks in one 758-page book, covering all the Extended content from E1.1 Types of number to E10.8 Cumulative frequency diagrams: worked examples, graded exercises, and checked answers with worked solutions.",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/complete-workbook/complete-workbook-cover-1200.jpg",
+          "coverAlt": "0607 IGCSE International Mathematics Extended complete student workbook, topics E1.1 to E10.8, JAK Mathematics",
+          "unitNumber": 0,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Complete workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/complete-workbook/0607-extended-complete-workbook-topics-E1.1-to-E10.8.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02"
+        },
         {
           "number": 1,
           "numLabel": "E1.1\u20131.6",
