@@ -62,6 +62,7 @@ PAGES = [
             "These are Cambridge IGCSE International Mathematics 0607 past-paper questions, Core (Papers 1 and 3) and Extended (Papers 2 and 4), sorted by the ten topics of the 2025–2027 syllabus. They come from every question paper from May/June 2020 to March 2026. Papers 1 and 2 are non-calculator papers; a graphic display calculator is allowed in Papers 3 and 4.",
             "Each subtopic has the questions and full worked solutions marked the way the mark scheme marks them. Try a question first, then check your working against the solution.",
         ],
+        "workbook": ["0607-igcse-international-mathematics-core-workbook", "0607-igcse-international-mathematics-extended-workbook"],
         "see_also": [("/0580-igcse-mathematics", "Cambridge IGCSE Mathematics 0580: topic-wise past papers"),
                      ("/9709-pure-mathematics-1", "Cambridge 9709 Pure Mathematics 1: worked solutions and past papers")],
     },

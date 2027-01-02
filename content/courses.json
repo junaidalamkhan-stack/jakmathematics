@@ -13973,15 +13973,17 @@
       "order": 12,
       "icon": "integral",
       "term": "IGCSE \u00b7 Core & Extended",
-      "summary": "Cambridge IGCSE International Mathematics 0607 in one place: Core and Extended topic-wise past papers from 2020 to 2026, with worked solutions.",
-      "description": "Everything for Cambridge IGCSE International Mathematics 0607, in two folders: Core (Papers 1 and 3) and Extended (Papers 2 and 4). Past-paper questions from May/June 2020 to March 2026 are sorted by the ten topics of the 2025\u20132027 syllabus and split by subtopic, with worked solutions marked as in the mark scheme.",
+      "summary": "Cambridge IGCSE International Mathematics 0607 in one place: Core and Extended topic-wise past papers from 2020 to 2026 with worked solutions, and Core and Extended student workbooks for every topic.",
+      "description": "Everything for Cambridge IGCSE International Mathematics 0607, for Core (Papers 1 and 3) and Extended (Papers 2 and 4), in four folders. The topic-wise past papers sort questions from May/June 2020 to March 2026 by the ten topics of the 2025\u20132027 syllabus, split by subtopic, with worked solutions marked as in the mark scheme. The student workbooks, fifteen for Core and sixteen for Extended, teach every topic with worked examples, graded exercises and answers with worked solutions.",
       "prerequisites": "",
       "textbook": "",
       "coveredBy": "",
       "cvTitle": "",
       "children": [
         "0607-igcse-international-mathematics-core-past-papers",
-        "0607-igcse-international-mathematics-past-papers"
+        "0607-igcse-international-mathematics-past-papers",
+        "0607-igcse-international-mathematics-core-workbook",
+        "0607-igcse-international-mathematics-extended-workbook"
       ]
     },
     {
@@ -14009,7 +14011,9 @@
       ],
       "coveredBy": "",
       "cvTitle": "",
-      "related": [],
+      "related": [
+        "0607-igcse-international-mathematics-core-workbook"
+      ],
       "unitWord": "Topic",
       "unitsHeading": "Topics",
       "unitsIntro": "Open a topic for its past-paper questions and worked solutions.",
@@ -16073,7 +16077,9 @@
       ],
       "coveredBy": "",
       "cvTitle": "",
-      "related": [],
+      "related": [
+        "0607-igcse-international-mathematics-extended-workbook"
+      ],
       "unitWord": "Topic",
       "unitsHeading": "Topics",
       "unitsIntro": "Open a topic for its past-paper questions and worked solutions.",
@@ -18291,6 +18297,754 @@
               "url": "materials/0607-igcse-international-mathematics-past-papers/topic-10-statistics/0607-extended-10-statistics-past-paper-solutions.pdf"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "0607-igcse-international-mathematics-core-workbook",
+      "parent": "0607-igcse-international-mathematics",
+      "folderLabel": "Core: Student Workbook",
+      "cover": "materials/0607-igcse-international-mathematics-core-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Core, student workbook for topics C1.1 to C10.7",
+      "title": "0607 IGCSE International Mathematics: Core Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 13,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Core \u00b7 Papers 1 & 3",
+      "summary": "Fifteen Core student workbooks for 0607, topics C1.1 to C10.7 for Papers 1 and 3: worked examples, graded exercises, and answers with worked solutions.",
+      "description": "A Core student workbook for Cambridge IGCSE International Mathematics 0607, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Fifteen workbooks follow the order of the syllabus and cover all the Core content, from C1.1 Types of number to C10.7 Scatter diagrams; topics that are Extended only (1.16, 1.17, 2.8, 3.4\u20133.7, 4.6, 7.3\u20137.6, 8.2, 8.3 and 10.8) are left out, so there is no Functions 2 workbook. Each starts gently and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 1 (no calculator) or Paper 3 (graphic display calculator), and calculator steps are shown where the syllabus expects them. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topics",
+      "countLabel": "workbooks",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "0607-igcse-international-mathematics-core-past-papers",
+        "0607-igcse-international-mathematics-extended-workbook"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "C1.1\u20131.6",
+          "title": "Number, sets, powers and the four operations",
+          "topic": "Number, sets, powers and the four operations",
+          "summary": "Topics C1.1 to C1.6: types of number, sets, powers and roots, fractions, decimals and percentages, ordering, and the four operations. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-01-number-1/0607-core-01-number-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-01-number-1/topic-01-number-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 1, topics C1.1\u20131.6: Number, sets, powers and the four operations, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "C1.7\u20131.10",
+          "title": "Indices, standard form, estimation and ratio",
+          "topic": "Indices, standard form, estimation and ratio",
+          "summary": "Topics C1.7 to C1.10: indices, standard form, estimation, and ratio and proportion. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-02-number-2/0607-core-02-number-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-02-number-2/topic-02-number-2-cover-1200.jpg",
+          "coverAlt": "Core workbook 2, topics C1.7\u20131.10: Indices, standard form, estimation and ratio, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "C1.11\u20131.15",
+          "title": "Rates, percentages, calculators, time and money",
+          "topic": "Rates, percentages, calculators, time and money",
+          "summary": "Topics C1.11 to C1.15: rates, speed, percentages, using a calculator, time, and money. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-03-number-3/0607-core-03-number-3-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-03-number-3/topic-03-number-3-cover-1200.jpg",
+          "coverAlt": "Core workbook 3, topics C1.11\u20131.15: Rates, percentages, calculators, time and money, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "C2.1\u20132.4",
+          "title": "Expressions, factorising, algebraic fractions and indices",
+          "topic": "Expressions, factorising, algebraic fractions and indices",
+          "summary": "Topics C2.1 to C2.4: introduction to algebra, expanding brackets and factorising, algebraic fractions, and indices. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-04-algebra-1/0607-core-04-algebra-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-04-algebra-1/topic-04-algebra-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 4, topics C2.1\u20132.4: Expressions, factorising, algebraic fractions and indices, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "C2.5\u20132.6",
+          "title": "Equations and inequalities",
+          "topic": "Equations and inequalities",
+          "summary": "Topics C2.5 and C2.6: equations and inequalities. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-05-algebra-2/0607-core-05-algebra-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-05-algebra-2/topic-05-algebra-2-cover-1200.jpg",
+          "coverAlt": "Core workbook 5, topics C2.5\u20132.6: Equations and inequalities, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "C2.7",
+          "tag": "Topic",
+          "title": "Sequences",
+          "topic": "Sequences",
+          "summary": "Topic C2.7: continuing sequences, the nth term, and sequences of patterns. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-06-algebra-3/0607-core-06-algebra-3-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-06-algebra-3/topic-06-algebra-3-cover-1200.jpg",
+          "coverAlt": "Core workbook 6, topic C2.7: Sequences, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "C3.1\u20133.3",
+          "title": "Functions and graphs on a GDC",
+          "topic": "Functions and graphs on a GDC",
+          "summary": "Topics C3.1 to C3.3: graphs of functions, sketching graphs on a graphic display calculator, and function notation. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-07-functions-1/0607-core-07-functions-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-07-functions-1/topic-07-functions-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 7, topics C3.1\u20133.3: Functions and graphs on a GDC, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "C4.1\u20134.5",
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Topics C4.1 to C4.5: coordinates, gradient, length and midpoint, equations of straight lines, and parallel lines. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-08-coordinate-geometry/0607-core-08-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-08-coordinate-geometry/topic-08-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Core workbook 8, topics C4.1\u20134.5: Coordinate geometry, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "C5.1\u20135.4",
+          "title": "Shapes, similarity and symmetry",
+          "topic": "Shapes, similarity and symmetry",
+          "summary": "Topics C5.1 to C5.4: geometrical terms, angle measurement and bearings, similarity, and symmetry. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-09-geometry-1/0607-core-09-geometry-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-09-geometry-1/topic-09-geometry-1-cover-1200.jpg",
+          "coverAlt": "Core workbook 9, topics C5.1\u20135.4: Shapes, similarity and symmetry, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 10,
+          "numLabel": "C5.5\u20135.7",
+          "title": "Angles and circles",
+          "topic": "Angles and circles",
+          "summary": "Topics C5.5 to C5.7: angle facts, parallel lines, polygons, and circle theorems, with tangents from an external point. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-10-geometry-2/0607-core-10-geometry-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-10-geometry-2/topic-10-geometry-2-cover-1200.jpg",
+          "coverAlt": "Core workbook 10, topics C5.5\u20135.7: Angles and circles, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 11,
+          "numLabel": "C6.1\u20136.5",
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Topics C6.1 to C6.5: units of measure, area and perimeter, circles, arcs and sectors, surface area and volume, and compound shapes. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-11-mensuration/0607-core-11-mensuration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-11-mensuration/topic-11-mensuration-cover-1200.jpg",
+          "coverAlt": "Core workbook 11, topics C6.1\u20136.5: Mensuration, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 12,
+          "numLabel": "C7.1\u20137.2",
+          "title": "Pythagoras\u2019 theorem and right-angled triangles",
+          "topic": "Pythagoras\u2019 theorem and right-angled triangles",
+          "summary": "Topics C7.1 and C7.2: Pythagoras\u2019 theorem and trigonometry in right-angled triangles, with bearings. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-12-trigonometry/0607-core-12-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-12-trigonometry/topic-12-trigonometry-cover-1200.jpg",
+          "coverAlt": "Core workbook 12, topics C7.1\u20137.2: Pythagoras\u2019 theorem and right-angled triangles, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 13,
+          "numLabel": "C8.1",
+          "tag": "Topic",
+          "title": "Transformations",
+          "topic": "Transformations",
+          "summary": "Topic C8.1: reflections, rotations, translations and enlargements. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-13-transformations/0607-core-13-transformations-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-13-transformations/topic-13-transformations-cover-1200.jpg",
+          "coverAlt": "Core workbook 13, topic C8.1: Transformations, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 14,
+          "numLabel": "C9.1\u20139.3",
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Topics C9.1 to C9.3: single events, relative and expected frequencies, and combined events. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-14-probability/0607-core-14-probability-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-14-probability/topic-14-probability-cover-1200.jpg",
+          "coverAlt": "Core workbook 14, topics C9.1\u20139.3: Probability, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 15,
+          "numLabel": "C10.1\u201310.7",
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Topics C10.1 to C10.7: types of data, averages and range, averages on a calculator, statistical charts, and scatter diagrams. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 15,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Core workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-core-workbook/topic-15-statistics/0607-core-15-statistics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-core-workbook/topic-15-statistics/topic-15-statistics-cover-1200.jpg",
+          "coverAlt": "Core workbook 15, topics C10.1\u201310.7: Statistics, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        }
+      ]
+    },
+    {
+      "id": "0607-igcse-international-mathematics-extended-workbook",
+      "parent": "0607-igcse-international-mathematics",
+      "folderLabel": "Extended: Student Workbook",
+      "cover": "materials/0607-igcse-international-mathematics-extended-workbook/cover-1200.jpg",
+      "coverAlt": "JAK Mathematics: Cambridge IGCSE International Mathematics 0607, Extended, student workbook for topics E1.1 to E10.8",
+      "title": "0607 IGCSE International Mathematics: Extended Student Workbook",
+      "level": "Secondary",
+      "group": "cambridge",
+      "status": "active",
+      "featured": true,
+      "order": 13,
+      "icon": "integral",
+      "term": "IGCSE \u00b7 Extended \u00b7 Papers 2 & 4",
+      "summary": "Sixteen Extended student workbooks for 0607, topics E1.1 to E10.8 for Papers 2 and 4: worked examples, graded exercises, and answers with worked solutions.",
+      "description": "An Extended student workbook for Cambridge IGCSE International Mathematics 0607, written by Dr. Junaid Alam Khan for the 2025\u20132027 and 2028\u20132030 syllabuses. Sixteen workbooks follow the order of the syllabus and cover all the Extended content, from E1.1 Types of number to E10.8 Cumulative frequency diagrams; sections beyond the Core syllabus are marked Extended only, and Functions 2 (E3.4 to E3.7) is all Extended content. Each starts from the basics and builds up to exam-style questions, with key ideas, worked examples, exercises at three levels (warm-up, standard and exam-style), a mixed review, and answers to every question with worked solutions. Questions are tagged for Paper 2 (no calculator) or Paper 4 (graphic display calculator), and calculator steps are shown where the syllabus expects them. Everything is posted as PDFs.",
+      "prerequisites": "",
+      "textbook": "",
+      "itemLabel": "Topics",
+      "countLabel": "workbooks",
+      "hideFacts": [
+        "Prerequisites"
+      ],
+      "coveredBy": "",
+      "cvTitle": "",
+      "related": [
+        "0607-igcse-international-mathematics-past-papers",
+        "0607-igcse-international-mathematics-core-workbook"
+      ],
+      "lectures": [
+        {
+          "number": 1,
+          "numLabel": "E1.1\u20131.6",
+          "title": "Number, sets, powers and the four operations",
+          "topic": "Number, sets, powers and the four operations",
+          "summary": "Topics E1.1 to E1.6: types of number, sets, powers and roots, fractions, decimals and percentages, ordering, and the four operations. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 1,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-01-number-1/0607-extended-01-number-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-01-number-1/topic-01-number-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 1, topics E1.1\u20131.6: Number, sets, powers and the four operations, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 2,
+          "numLabel": "E1.7\u20131.10, 1.17",
+          "title": "Indices, standard form, estimation, ratio and surds",
+          "topic": "Indices, standard form, estimation, ratio and surds",
+          "summary": "Topics E1.7 to E1.10 and E1.17: indices, standard form, estimation, ratio and proportion, and surds. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 2,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-02-number-2/0607-extended-02-number-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-02-number-2/topic-02-number-2-cover-1200.jpg",
+          "coverAlt": "Extended workbook 2, topics E1.7\u20131.10, 1.17: Indices, standard form, estimation, ratio and surds, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 3,
+          "numLabel": "E1.11\u20131.16",
+          "title": "Rates, percentages, time, money, growth and decay",
+          "topic": "Rates, percentages, time, money, growth and decay",
+          "summary": "Topics E1.11 to E1.16: rates, speed, percentages, using a calculator, time, money, and exponential growth and decay. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 3,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-03-number-3/0607-extended-03-number-3-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-03-number-3/topic-03-number-3-cover-1200.jpg",
+          "coverAlt": "Extended workbook 3, topics E1.11\u20131.16: Rates, percentages, time, money, growth and decay, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 4,
+          "numLabel": "E2.1\u20132.4",
+          "title": "Expressions, factorising, algebraic fractions and indices",
+          "topic": "Expressions, factorising, algebraic fractions and indices",
+          "summary": "Topics E2.1 to E2.4: introduction to algebra, expanding brackets and factorising, algebraic fractions, and indices. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 4,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-04-algebra-1/0607-extended-04-algebra-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-04-algebra-1/topic-04-algebra-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 4, topics E2.1\u20132.4: Expressions, factorising, algebraic fractions and indices, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 5,
+          "numLabel": "E2.5\u20132.6",
+          "title": "Equations and inequalities",
+          "topic": "Equations and inequalities",
+          "summary": "Topics E2.5 and E2.6: linear, simultaneous and quadratic equations, and inequalities. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 5,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-05-algebra-2/0607-extended-05-algebra-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-05-algebra-2/topic-05-algebra-2-cover-1200.jpg",
+          "coverAlt": "Extended workbook 5, topics E2.5\u20132.6: Equations and inequalities, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 6,
+          "numLabel": "E2.7\u20132.8",
+          "title": "Sequences and proportion",
+          "topic": "Sequences and proportion",
+          "summary": "Topics E2.7 and E2.8: sequences, and direct and inverse proportion. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 6,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-06-algebra-3/0607-extended-06-algebra-3-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-06-algebra-3/topic-06-algebra-3-cover-1200.jpg",
+          "coverAlt": "Extended workbook 6, topics E2.7\u20132.8: Sequences and proportion, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 7,
+          "numLabel": "E3.1\u20133.3",
+          "title": "Functions and graphs on a GDC",
+          "topic": "Functions and graphs on a GDC",
+          "summary": "Topics E3.1 to E3.3: graphs of functions, sketching graphs on a graphic display calculator, and functions, including domain and range and inverse and composite functions. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 7,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-07-functions-1/0607-extended-07-functions-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-07-functions-1/topic-07-functions-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 7, topics E3.1\u20133.3: Functions and graphs on a GDC, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 8,
+          "numLabel": "E3.4\u20133.7",
+          "title": "Quadratics, asymptotes, transformations and logarithms",
+          "topic": "Quadratics, asymptotes, transformations and logarithms",
+          "summary": "Topics E3.4 to E3.7: finding a quadratic function, asymptotes, transforming graphs, and the logarithmic function. All Extended content. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 8,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-08-functions-2/0607-extended-08-functions-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-08-functions-2/topic-08-functions-2-cover-1200.jpg",
+          "coverAlt": "Extended workbook 8, topics E3.4\u20133.7: Quadratics, asymptotes, transformations and logarithms, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 9,
+          "numLabel": "E4.1\u20134.6",
+          "title": "Coordinate geometry",
+          "topic": "Coordinate geometry",
+          "summary": "Topics E4.1 to E4.6: coordinates, gradient, length and midpoint, equations of straight lines, and parallel and perpendicular lines. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 9,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-09-coordinate-geometry/0607-extended-09-coordinate-geometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-09-coordinate-geometry/topic-09-coordinate-geometry-cover-1200.jpg",
+          "coverAlt": "Extended workbook 9, topics E4.1\u20134.6: Coordinate geometry, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 10,
+          "numLabel": "E5.1\u20135.4",
+          "title": "Shapes, similarity and symmetry",
+          "topic": "Shapes, similarity and symmetry",
+          "summary": "Topics E5.1 to E5.4: geometrical terms, angle measurement and bearings, similarity, and symmetry. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 10,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-10-geometry-1/0607-extended-10-geometry-1-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-10-geometry-1/topic-10-geometry-1-cover-1200.jpg",
+          "coverAlt": "Extended workbook 10, topics E5.1\u20135.4: Shapes, similarity and symmetry, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 11,
+          "numLabel": "E5.5\u20135.7",
+          "title": "Angles and circles",
+          "topic": "Angles and circles",
+          "summary": "Topics E5.5 to E5.7: angle facts, parallel lines, polygons, circle theorems, and the symmetry properties of circles. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 11,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-11-geometry-2/0607-extended-11-geometry-2-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-11-geometry-2/topic-11-geometry-2-cover-1200.jpg",
+          "coverAlt": "Extended workbook 11, topics E5.5\u20135.7: Angles and circles, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 12,
+          "numLabel": "E6.1\u20136.5",
+          "title": "Mensuration",
+          "topic": "Mensuration",
+          "summary": "Topics E6.1 to E6.5: units of measure, area and perimeter, circles, arcs and sectors, surface area and volume, and compound shapes, including frustums. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 12,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-12-mensuration/0607-extended-12-mensuration-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-12-mensuration/topic-12-mensuration-cover-1200.jpg",
+          "coverAlt": "Extended workbook 12, topics E6.1\u20136.5: Mensuration, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 13,
+          "numLabel": "E7.1\u20137.6",
+          "title": "Trigonometry",
+          "topic": "Trigonometry",
+          "summary": "Topics E7.1 to E7.6: Pythagoras\u2019 theorem, right-angled triangles, exact values, trigonometric graphs, the sine and cosine rules, and problems in three dimensions. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 13,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-13-trigonometry/0607-extended-13-trigonometry-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-13-trigonometry/topic-13-trigonometry-cover-1200.jpg",
+          "coverAlt": "Extended workbook 13, topics E7.1\u20137.6: Trigonometry, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 14,
+          "numLabel": "E8.1\u20138.3",
+          "title": "Transformations and vectors",
+          "topic": "Transformations and vectors",
+          "summary": "Topics E8.1 to E8.3: transformations, vectors in two dimensions, and the magnitude of a vector. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 14,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-14-transformations-vectors/0607-extended-14-transformations-vectors-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-14-transformations-vectors/topic-14-transformations-vectors-cover-1200.jpg",
+          "coverAlt": "Extended workbook 14, topics E8.1\u20138.3: Transformations and vectors, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 15,
+          "numLabel": "E9.1\u20139.3",
+          "title": "Probability",
+          "topic": "Probability",
+          "summary": "Topics E9.1 to E9.3: single events, relative and expected frequencies, and combined events, with and without replacement. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 15,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-15-probability/0607-extended-15-probability-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-15-probability/topic-15-probability-cover-1200.jpg",
+          "coverAlt": "Extended workbook 15, topics E9.1\u20139.3: Probability, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
+        },
+        {
+          "number": 16,
+          "numLabel": "E10.1\u201310.8",
+          "title": "Statistics",
+          "topic": "Statistics",
+          "summary": "Topics E10.1 to E10.8: types of data, averages and measures of spread, statistical charts, scatter diagrams and regression, and cumulative frequency. Worked examples, graded exercises, a mixed review, and answers with worked solutions.",
+          "unitNumber": 16,
+          "lecture": "",
+          "slides": "",
+          "notes": "",
+          "extras": [
+            {
+              "label": "Extended workbook",
+              "type": "notes",
+              "url": "materials/0607-igcse-international-mathematics-extended-workbook/topic-16-statistics/0607-extended-16-statistics-workbook.pdf"
+            }
+          ],
+          "video": "",
+          "updated": "2027-01-02",
+          "cover": "materials/0607-igcse-international-mathematics-extended-workbook/topic-16-statistics/topic-16-statistics-cover-1200.jpg",
+          "coverAlt": "Extended workbook 16, topics E10.1\u201310.8: Statistics, 0607 IGCSE International Mathematics student workbook, JAK Mathematics"
         }
       ]
     },
